@@ -1,0 +1,347 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - generic [ref=e12]:
+            - combobox [ref=e15]:
+              - button [ref=e16] [cursor=pointer]:
+                - img [ref=e18]
+            - combobox [ref=e23]:
+              - generic [ref=e24]:
+                - button [ref=e25] [cursor=pointer]:
+                  - img [ref=e26]
+                - textbox "Search symbol..." [ref=e28]: NIFTY2632425550CE
+          - generic [ref=e33]:
+            - button "30m" [ref=e38] [cursor=pointer]:
+              - generic [ref=e39]: 30m
+              - img [ref=e40]
+            - button "Charts" [ref=e46] [cursor=pointer]:
+              - img [ref=e48]
+              - generic [ref=e55]: Charts
+              - img [ref=e56]
+            - button "Compare" [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]:
+                - img [ref=e64]
+                - generic [ref=e67]: Compare
+            - button "Study" [ref=e72] [cursor=pointer]:
+              - img [ref=e74]
+              - generic [ref=e76]: Study
+              - img [ref=e77]
+            - button [ref=e83] [cursor=pointer]:
+              - img [ref=e86]
+            - button "Replay" [ref=e92] [cursor=pointer]:
+              - generic [ref=e93]:
+                - img [ref=e95]
+                - generic [ref=e98]: Replay
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - link "UPGRADE" [ref=e105] [cursor=pointer]:
+              - /url: /pricing
+            - button [ref=e107] [cursor=pointer]:
+              - img [ref=e108]
+          - combobox [ref=e113]:
+            - button [ref=e114] [cursor=pointer]:
+              - img [ref=e115]
+          - combobox [ref=e119]:
+            - button [ref=e120] [cursor=pointer]:
+              - img [ref=e122]
+      - generic [ref=e124]:
+        - generic [ref=e126]:
+          - generic [ref=e129]:
+            - button [ref=e134] [cursor=pointer]:
+              - img [ref=e136]
+              - img [ref=e140]
+            - generic [ref=e144]:
+              - button [ref=e146] [cursor=pointer]:
+                - img [ref=e148]
+                - img [ref=e153]
+              - generic [ref=e156]: Tools
+            - button [ref=e160] [cursor=pointer]:
+              - img [ref=e161]
+            - button [ref=e167] [cursor=pointer]:
+              - img [ref=e168]
+            - button [ref=e180] [cursor=pointer]:
+              - img [ref=e181]
+            - button [ref=e188] [cursor=pointer]:
+              - img [ref=e189]
+            - button [ref=e200] [cursor=pointer]:
+              - img [ref=e201]
+            - button [ref=e213] [cursor=pointer]:
+              - img [ref=e214]
+            - button [ref=e221] [cursor=pointer]:
+              - img [ref=e222]
+            - button [ref=e229] [cursor=pointer]:
+              - img [ref=e230]
+            - button [ref=e239] [cursor=pointer]:
+              - img [ref=e240]
+            - button [ref=e250] [cursor=pointer]:
+              - img [ref=e252]
+            - button [ref=e258] [cursor=pointer]:
+              - img [ref=e259]
+            - button [ref=e265] [cursor=pointer]:
+              - img [ref=e267]
+              - img [ref=e270]
+            - button [ref=e276] [cursor=pointer]:
+              - img [ref=e278]
+              - img [ref=e282]
+            - button [ref=e287] [cursor=pointer]:
+              - img [ref=e289]
+            - button [ref=e296] [cursor=pointer]:
+              - img [ref=e298]
+          - button [ref=e310] [cursor=pointer]:
+            - img [ref=e311]
+        - generic [ref=e316]:
+          - generic [ref=e327]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic "Go Left [←]" [ref=e331] [cursor=pointer]:
+                      - img [ref=e332]
+                    - generic:
+                      - generic:
+                        - generic "Undo [Ctrl + Z]":
+                          - img
+                        - generic "Zoom Out [-]" [ref=e334] [cursor=pointer]:
+                          - img [ref=e335]
+                        - generic "Reset [Home]" [ref=e338] [cursor=pointer]:
+                          - img [ref=e339]
+                        - generic "Zoom In [+]" [ref=e341] [cursor=pointer]:
+                          - img [ref=e342]
+                        - generic "Redo [Ctrl + Y]":
+                          - img
+                    - generic "Go Right [→]" [ref=e345] [cursor=pointer]:
+                      - img [ref=e346]
+                - generic: 🟠 EOD
+                - generic:
+                  - 'button "profile-img-logo Expired Contract NSE:NIFTY2632425550CE (30m) O: 0.05 H: 0.10 L: 0.05 C: 0.05 V: 28.28K OI: 115.51K + 0.00 (+0.00%)" [ref=e348] [cursor=pointer]':
+                    - img [ref=e351]
+                    - img "profile-img-logo" [ref=e358]
+                    - generic "Expired Contract" [ref=e359]:
+                      - img [ref=e360]
+                    - generic [ref=e365]: NSE:NIFTY2632425550CE (30m)
+                    - generic [ref=e366]:
+                      - generic [ref=e367]: "O:"
+                      - generic [ref=e368]: "0.05"
+                      - generic [ref=e369]: "H:"
+                      - generic [ref=e370]: "0.10"
+                      - generic [ref=e371]: "L:"
+                      - generic [ref=e372]: "0.05"
+                      - generic [ref=e373]: "C:"
+                      - generic [ref=e374]: "0.05"
+                      - generic [ref=e375]: "V:"
+                      - generic [ref=e376]: 28.28K
+                      - generic [ref=e377]: "OI:"
+                      - generic [ref=e378]: 115.51K
+                      - generic [ref=e379]: +
+                      - generic [ref=e380]: "0.00"
+                      - generic [ref=e381]: (+0.00%)
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button
+                - img [ref=e383] [cursor=pointer]
+          - generic [ref=e385]:
+            - generic [ref=e386]:
+              - navigation [ref=e387]:
+                - button "1D" [ref=e388] [cursor=pointer]
+                - button "5D" [ref=e389] [cursor=pointer]
+                - button "15D" [ref=e390] [cursor=pointer]
+                - button "1M" [ref=e391] [cursor=pointer]
+                - button "3M" [ref=e392] [cursor=pointer]
+                - button "6M" [ref=e393] [cursor=pointer]
+                - button "1Y" [ref=e394] [cursor=pointer]
+                - button "5Y" [ref=e395] [cursor=pointer]
+                - button "All" [ref=e396] [cursor=pointer]
+              - combobox [ref=e397]:
+                - button "20:07:48 (UTC+05:30)" [ref=e399] [cursor=pointer]:
+                  - generic [ref=e400]: 20:07:48
+                  - generic [ref=e401]: (UTC+05:30)
+              - button "GoTo..." [ref=e402] [cursor=pointer]:
+                - generic [ref=e403]: GoTo...
+            - generic [ref=e404]:
+              - navigation [ref=e405]:
+                - combobox [ref=e406]:
+                  - navigation [ref=e407] [cursor=pointer]:
+                    - button "Prob Cone" [ref=e408]
+              - navigation [ref=e409]:
+                - combobox [ref=e410]:
+                  - navigation [ref=e411] [cursor=pointer]:
+                    - button "OI Profile" [ref=e412]
+              - navigation [ref=e413]:
+                - button "⭐" [ref=e414] [cursor=pointer]
+              - navigation [ref=e415]:
+                - button "Auto" [ref=e416] [cursor=pointer]
+              - navigation [ref=e417]:
+                - button "Log" [ref=e418] [cursor=pointer]
+        - generic [ref=e420]:
+          - generic [ref=e431]:
+            - button [ref=e432] [cursor=pointer]:
+              - img [ref=e433]
+            - button [ref=e437] [cursor=pointer]:
+              - img [ref=e438]
+            - button [ref=e441] [cursor=pointer]:
+              - img [ref=e442]
+            - button [ref=e445] [cursor=pointer]:
+              - img [ref=e446]
+            - button [ref=e455] [cursor=pointer]:
+              - img [ref=e456]
+            - button [ref=e457] [cursor=pointer]:
+              - img [ref=e458]
+            - generic [ref=e462]: Tools
+            - button [ref=e463] [cursor=pointer]:
+              - img [ref=e464]
+            - button [ref=e467] [cursor=pointer]:
+              - img [ref=e469]
+            - button [ref=e483] [cursor=pointer]:
+              - img [ref=e484]
+            - button "Calendar" [ref=e489] [cursor=pointer]:
+              - img "Calendar" [ref=e491]
+          - button [ref=e494] [cursor=pointer]:
+            - img [ref=e495]
+    - generic [ref=e503]:
+      - generic [ref=e505]:
+        - iframe [ref=e506]:
+          
+        - generic [ref=e508] [cursor=pointer]:
+          - img "overlay-clever" [ref=e509]
+          - img "close" [ref=e510]
+          - link "Logo":
+            - /url: https://cleveradvertising.com
+            - img "Logo" [ref=e511]
+          - iframe [ref=e512]:
+            - generic [ref=f3e5]:
+              - generic [ref=f3e7] [cursor=pointer]:
+                - generic:
+                  - img "legal"
+                - generic:
+                  - img "#ad"
+                - generic:
+                  - img "logo 1"
+                - generic:
+                  - img "copy 1"
+                - generic:
+                  - img "copy 2"
+                - generic:
+                  - img "Your capital is at risk. *T&Cs apply."
+                - generic:
+                  - img "cta"
+                - generic:
+                  - img "Layer 1 2"
+                - generic:
+                  - img "bg-300x250-1"
+              - generic [ref=f3e9] [cursor=pointer]:
+                - generic:
+                  - img "legal"
+                - generic:
+                  - img "#ad"
+                - generic:
+                  - img "logo 1"
+                - generic:
+                  - img "copy 1"
+                - generic:
+                  - img "copy 2"
+                - generic:
+                  - img "Your capital is at risk. *T&Cs apply."
+                - generic:
+                  - img "cta"
+                - generic:
+                  - img "Layer 1 2"
+                - generic:
+                  - img "bg-300x250-2"
+              - generic [ref=f3e11] [cursor=pointer]:
+                - generic:
+                  - img "legal"
+                - generic:
+                  - img "#ad"
+                - generic:
+                  - img "logo 1"
+                - generic:
+                  - img "copy 1"
+                - generic:
+                  - img "copy 2"
+                - generic:
+                  - img "Your capital is at risk. *T&Cs apply."
+                - generic:
+                  - img "cta"
+                - generic:
+                  - img "Layer 1 2"
+                - generic:
+                  - img "bg-300x250-3"
+              - generic [ref=f3e13] [cursor=pointer]:
+                - generic:
+                  - img "legal"
+                - generic:
+                  - img "#ad"
+                - generic:
+                  - img "logo 1"
+                - generic:
+                  - img "copy 1"
+                - generic:
+                  - img "copy 2"
+                - generic:
+                  - img "Your capital is at risk. *T&Cs apply."
+                - generic:
+                  - img "cta"
+                - generic:
+                  - img "Layer 1 2"
+                - generic:
+                  - img "bg-300x250-4"
+      - img [ref=e514]
+      - generic [ref=e517]: Ad
+    - generic [ref=e518]:
+      - generic [ref=e519]:
+        - generic [ref=e521]:
+          - img [ref=e523]
+          - img [ref=e526]
+          - combobox [ref=e529]:
+            - img [ref=e531]
+        - img [ref=e536] [cursor=pointer]
+        - button [ref=e540] [cursor=pointer]:
+          - combobox [ref=e542]:
+            - img [ref=e544]
+        - combobox [ref=e553]:
+          - button "Save" [ref=e554] [cursor=pointer]:
+            - generic [ref=e555]:
+              - img [ref=e556]
+              - generic [ref=e559]: Save
+        - button "Script Editor Script" [ref=e562] [cursor=pointer]:
+          - generic [ref=e563]:
+            - img "Script Editor" [ref=e564]
+            - generic [ref=e567]: Script
+        - button "Alert" [ref=e570] [cursor=pointer]:
+          - generic [ref=e571]:
+            - img [ref=e572]
+            - generic [ref=e575]: Alert
+        - button "Financials" [ref=e578] [cursor=pointer]:
+          - generic [ref=e579]:
+            - img [ref=e580]
+            - generic [ref=e582]: Financials
+        - button "Account" [ref=e585] [cursor=pointer]:
+          - generic [ref=e586]:
+            - img [ref=e587]
+            - generic [ref=e592]: Account
+        - button "Trade" [ref=e595] [cursor=pointer]:
+          - generic [ref=e596]:
+            - img [ref=e597]
+            - generic [ref=e599]: Trade
+        - button "☝ One Click" [ref=e602] [cursor=pointer]:
+          - generic [ref=e603]:
+            - generic [ref=e604]: ☝
+            - generic [ref=e605]: One Click
+      - generic [ref=e609]:
+        - combobox [ref=e612]:
+          - button [ref=e613] [cursor=pointer]:
+            - img [ref=e614]
+        - button [ref=e619] [cursor=pointer]:
+          - img [ref=e621]
+        - button [ref=e625] [cursor=pointer]:
+          - img [ref=e626]
+        - generic [ref=e634] [cursor=pointer]:
+          - img [ref=e635]
+          - generic [ref=e643]: Publish
+  - status [ref=e644]
+  - generic [ref=e647] [cursor=pointer]:
+    - emphasis [ref=e648]: 
+    - text: 

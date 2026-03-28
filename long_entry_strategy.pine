@@ -1,0 +1,187 @@
+//@version=5
+// Assumptions:
+// 1. "Fibonacci Pivot" for the retest entry is the central pivot point (PP).
+// 2. "Continue with 80% SL" means SL advances to 80% of the completed pivot leg.
+strategy("Long Entry Pivot VWAP Strategy", overlay=true, calc_on_every_tick=true, process_orders_on_close=false, pyramiding=0, initial_capital=100000)
+
+sessionMorning = input.session("1000-1200", "Morning Session")
+sessionAfternoon = input.session("1300-1430", "Afternoon Session")
+eodHour = input.int(15, "EOD Exit Hour", minval=0, maxval=23)
+eodMinute = input.int(20, "EOD Exit Minute", minval=0, maxval=59)
+maxPivotVwapGapPct = input.float(0.08, "Max Pivot-VWAP Gap %", minval=0.0, step=0.01)
+fallbackTrailPct = input.float(0.25, "Fallback Trailing SL %", minval=0.01, step=0.01)
+
+isFiveMinuteChart = timeframe.isminutes and timeframe.multiplier == 5
+inMorningSession = not na(time(timeframe.period, sessionMorning))
+inAfternoonSession = not na(time(timeframe.period, sessionAfternoon))
+inEntrySession = inMorningSession or inAfternoonSession
+
+prevDayHigh = request.security(syminfo.tickerid, "D", high[1], lookahead=barmerge.lookahead_on)
+prevDayLow = request.security(syminfo.tickerid, "D", low[1], lookahead=barmerge.lookahead_on)
+prevDayClose = request.security(syminfo.tickerid, "D", close[1], lookahead=barmerge.lookahead_on)
+
+pp = (prevDayHigh + prevDayLow + prevDayClose) / 3.0
+dayRange = prevDayHigh - prevDayLow
+
+fibPivot = pp
+fibR1 = pp + 0.382 * dayRange
+fibR2 = pp + 0.618 * dayRange
+fibR3 = pp + 1.000 * dayRange
+
+tradR1 = 2.0 * pp - prevDayLow
+tradR2 = pp + dayRange
+tradR3 = prevDayHigh + 2.0 * (pp - prevDayLow)
+
+vwapLive = ta.vwap(hlc3)
+vwap15 = request.security(syminfo.tickerid, "15", ta.vwap(hlc3), lookahead=barmerge.lookahead_off)
+close15 = request.security(syminfo.tickerid, "15", close, lookahead=barmerge.lookahead_off)
+time15 = request.security(syminfo.tickerid, "15", time, lookahead=barmerge.lookahead_off)
+new15Bar = ta.change(time15) != 0
+
+maxGapRatio = maxPivotVwapGapPct / 100.0
+confirmation15 = close15 > vwap15 and close15 > fibPivot and fibPivot > vwap15 and ((fibPivot - vwap15) / vwap15) <= maxGapRatio
+
+nextFibAbove(price) =>
+    float nextLevel = na
+    if fibR1 > price
+        nextLevel := fibR1
+    else if fibR2 > price
+        nextLevel := fibR2
+    else if fibR3 > price
+        nextLevel := fibR3
+    nextLevel
+
+nextTraditionalAbove(price) =>
+    float nextLevel = na
+    if tradR1 > price
+        nextLevel := tradR1
+    else if tradR2 > price
+        nextLevel := tradR2
+    else if tradR3 > price
+        nextLevel := tradR3
+    nextLevel
+
+selectNextTarget(price) =>
+    float fibLevel = nextFibAbove(price)
+    float tradLevel = nextTraditionalAbove(price)
+    na(fibLevel) ? tradLevel : fibLevel
+
+var bool morningTaken = false
+var bool afternoonTaken = false
+var bool armedLong = false
+var string armedSession = ""
+var float entryPriceState = na
+var float highestSinceEntry = na
+
+nextPivotAbove(price) =>
+    float nextLevel = na
+    float[] candidates = array.from(fibR1, fibR2, fibR3, tradR1, tradR2, tradR3)
+    for i = 0 to array.size(candidates) - 1
+        level = array.get(candidates, i)
+        if level > price and (na(nextLevel) or level < nextLevel)
+            nextLevel := level
+    nextLevel
+
+calcLongPivotStop(entryPrice, maxPrice) =>
+    float stopLevel = na
+    bool useFallbackTrail = false
+    float legStart = entryPrice
+    float target = nextFibAbove(entryPrice)
+    if na(target)
+        target := nextTraditionalAbove(entryPrice)
+
+    while not na(target)
+        float legRange = target - legStart
+        float leg50 = legStart + 0.5 * legRange
+        float leg80 = legStart + 0.8 * legRange
+
+        if maxPrice >= leg50
+            stopLevel := na(stopLevel) ? legStart : math.max(stopLevel, legStart)
+        if maxPrice >= leg80
+            stopLevel := na(stopLevel) ? leg50 : math.max(stopLevel, leg50)
+
+        if maxPrice >= target
+            stopLevel := na(stopLevel) ? leg80 : math.max(stopLevel, leg80)
+            float nextTarget = nextPivotAbove(target)
+            if na(nextTarget)
+                useFallbackTrail := true
+                break
+            legStart := target
+            target := nextTarget
+        else
+            break
+
+    [stopLevel, useFallbackTrail]
+
+newDay = ta.change(time("D")) != 0
+if newDay
+    morningTaken := false
+    afternoonTaken := false
+    armedLong := false
+    armedSession := ""
+
+if not inEntrySession and strategy.position_size == 0
+    armedLong := false
+    armedSession := ""
+
+if strategy.position_size == 0 and new15Bar and inEntrySession
+    if confirmation15
+        bool morningAvailable = inMorningSession and not morningTaken
+        bool afternoonAvailable = inAfternoonSession and not afternoonTaken
+        if morningAvailable or afternoonAvailable
+            armedLong := true
+            armedSession := inMorningSession ? "morning" : "afternoon"
+
+canEnterCurrentSession = armedSession == "morning" ? (inMorningSession and not morningTaken) : (armedSession == "afternoon" ? (inAfternoonSession and not afternoonTaken) : false)
+retestTouch = low <= fibPivot and high >= fibPivot
+allowEntry = isFiveMinuteChart and strategy.position_size == 0 and armedLong and canEnterCurrentSession and retestTouch
+
+if allowEntry
+    strategy.entry("Long", strategy.long)
+    armedLong := false
+    if armedSession == "morning"
+        morningTaken := true
+    if armedSession == "afternoon"
+        afternoonTaken := true
+    entryPriceState := fibPivot
+    highestSinceEntry := high
+
+inTrade = strategy.position_size > 0
+
+if inTrade
+    highestSinceEntry := na(highestSinceEntry) ? high : math.max(highestSinceEntry, high)
+
+    if na(entryPriceState)
+        entryPriceState := strategy.position_avg_price
+
+    [pivotStop, fallbackTrailActive] = calcLongPivotStop(entryPriceState, highestSinceEntry)
+    trailingStop = fallbackTrailActive ? highestSinceEntry * (1.0 - fallbackTrailPct / 100.0) : na
+    combinedStop = vwapLive
+    if not na(pivotStop)
+        combinedStop := math.max(combinedStop, pivotStop)
+    if not na(trailingStop)
+        combinedStop := math.max(combinedStop, trailingStop)
+
+    strategy.exit("Long Exit", "Long", stop=combinedStop)
+
+currHour = hour(time, syminfo.timezone)
+currMinute = minute(time, syminfo.timezone)
+eodExitNow = currHour > eodHour or (currHour == eodHour and currMinute >= eodMinute)
+
+if inTrade and eodExitNow
+    strategy.close("Long", comment="EOD Exit")
+
+if strategy.position_size == 0
+    entryPriceState := na
+    highestSinceEntry := na
+
+plot(vwapLive, "VWAP", color=color.orange, linewidth=2)
+plot(fibPivot, "Fib Pivot", color=color.yellow, linewidth=2)
+plot(fibR1, "Fib R1", color=color.new(color.green, 0))
+plot(fibR2, "Fib R2", color=color.new(color.green, 20))
+plot(fibR3, "Fib R3", color=color.new(color.green, 40))
+plot(tradR1, "Traditional R1", color=color.new(color.blue, 0))
+plot(tradR2, "Traditional R2", color=color.new(color.blue, 20))
+plot(tradR3, "Traditional R3", color=color.new(color.blue, 40))
+
+bgcolor(not isFiveMinuteChart ? color.new(color.red, 85) : na, title="Use 5m Chart")

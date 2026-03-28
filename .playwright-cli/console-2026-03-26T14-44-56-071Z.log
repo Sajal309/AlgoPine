@@ -1,0 +1,8 @@
+[    1542ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://gocharting.com/unknown:0
+[    1951ms] TypeError: e[n].toUpperCase is not a function
+    at e (https://cdn.amplitude.com/libs/amplitude-8.11.0-min.gz.js:1:29033)
+    at https://cdn.amplitude.com/libs/amplitude-8.11.0-min.gz.js:1:43729
+    at https://cdn.amplitude.com/libs/amplitude-8.11.0-min.gz.js:1:44053
+    at ye (https://cdn.amplitude.com/libs/amplitude-8.11.0-min.gz.js:1:20574)
+    at https://cdn.amplitude.com/libs/amplitude-8.11.0-min.gz.js:1:28956
+    at https://cdn.amplitude.com/libs/amplitude-8.11.0-min.gz.js:1:71866

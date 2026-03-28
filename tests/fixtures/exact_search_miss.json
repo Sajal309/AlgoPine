@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "payload": {
+    "results": [
+      {
+        "exchange": "NSE",
+        "segment": "SPOT",
+        "symbol": "BANKPSU",
+        "name": "MIRAEAMC - BANKPSU",
+        "message": "Could not find an exact match"
+      }
+    ]
+  }
+}

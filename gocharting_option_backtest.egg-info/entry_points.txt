@@ -1,0 +1,3 @@
+[console_scripts]
+alp = alp.cli:main
+goc-backtest = goc_backtest.cli:main

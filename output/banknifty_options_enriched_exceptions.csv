@@ -1,0 +1,2 @@
+trade_no,underlying,entry_time,direction,option_side,requested_strike,stage,reason,details
+1,BANKNIFTY,2025-09-08 11:55:00,LONG,CE,54300,extract_chart,ChartExtractionError,GoCharting stayed on 30m instead of 5m

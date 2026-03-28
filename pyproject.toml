@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gocharting-option-backtest"
+version = "0.1.0"
+description = "TradingView utilities and direct Dhan trading engine"
+requires-python = ">=3.11"
+dependencies = [
+    "certifi>=2024.0.0",
+    "pyarrow>=15.0.0",
+    "websockets>=12.0",
+]
+
+[project.scripts]
+goc-backtest = "goc_backtest.cli:main"
+alp = "alp.cli:main"
+
+[tool.setuptools]
+packages = ["goc_backtest", "alp"]

@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "payload": {
+    "results": [
+      {
+        "exchange": "NSE",
+        "segment": "OPTIONS",
+        "symbol": "NIFTY2632425500CE",
+        "name": "NIFTY 24 MAR WEEKLY 25500 CE",
+        "asset_type": "EQUITY",
+        "source_id": "NIFTY2632425500CE",
+        "contract_size": 65,
+        "tick_size": 0.05,
+        "expiry": "2026-03-24",
+        "strike_price": 25500,
+        "option_type": "CALL",
+        "underlying_symbol": "NIFTY"
+      }
+    ]
+  }
+}

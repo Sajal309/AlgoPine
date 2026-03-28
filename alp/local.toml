@@ -1,0 +1,39 @@
+[dhan]
+client_id = "1110998323"
+access_token_path = "/Users/sajal/Documents/AlgoPine/.secrets/dhan_token.json"
+access_token = ""
+underlying_security_id = "25"
+underlying_exchange_segment = "IDX_I"
+option_exchange_segment = "NSE_FNO"
+option_instrument = "OPTIDX"
+market_feed_request_code = 15
+
+[strategy]
+underlying_symbol = "BANKNIFTY"
+session_morning = "1100-1200"
+session_afternoon = "1300-1430"
+eod_hour = 15
+eod_minute = 15
+atr_length = 10
+initial_atr_mult = 1.0
+trail_atr_mult = 1.0
+max_trades_per_session = 1
+max_pivot_vwap_gap_pct = 0.25
+enable_fib_gap_filter = true
+min_fib_gap_points = 100.0
+max_fib_gap_points = 275.0
+order_quantity = 1
+atm_strike_step = 100
+expiry_flag = "WEEK"
+expiry_code = 0
+
+[runtime]
+mode = "paper"
+capture_live_ticks = false
+
+[paths]
+root = "/Users/sajal/Documents/AlgoPine"
+sqlite_path = "/Users/sajal/Documents/AlgoPine/data/sqlite/engine.db"
+parquet_root = "/Users/sajal/Documents/AlgoPine/data/parquet"
+output_root = "/Users/sajal/Documents/AlgoPine/output/backtests"
+logs_root = "/Users/sajal/Documents/AlgoPine/logs"

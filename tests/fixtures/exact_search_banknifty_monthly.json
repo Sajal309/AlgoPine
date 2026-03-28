@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "payload": {
+    "results": [
+      {
+        "exchange": "NSE",
+        "segment": "OPTIONS",
+        "symbol": "BANKNIFTY25SEP54300CE",
+        "name": "BANKNIFTY 2025 SEP 54300 CE",
+        "asset_type": "EQUITY",
+        "source_id": "BANKNIFTY25SEP54300CE",
+        "contract_size": 35,
+        "tick_size": 0.05,
+        "expiry": "2025-09-30",
+        "strike_price": 54300,
+        "option_type": "CALL",
+        "underlying_symbol": "BANKNIFTY"
+      }
+    ]
+  }
+}
