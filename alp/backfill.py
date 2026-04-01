@@ -98,7 +98,10 @@ def load_candles_from_parquet(paths: list[Path], source: str) -> list[Candle]:
     for path in paths:
         if path.exists():
             rows.extend(read_parquet(path))
-    rows.sort(key=lambda row: row["timestamp"])
+    deduped_rows: dict[str, dict] = {}
+    for row in rows:
+        deduped_rows[str(row["timestamp"])] = row
+    rows = sorted(deduped_rows.values(), key=lambda row: row["timestamp"])
     return [
         Candle(
             timestamp=datetime.fromisoformat(row["timestamp"]),

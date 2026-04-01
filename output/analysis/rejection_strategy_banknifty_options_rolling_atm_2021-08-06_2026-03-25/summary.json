@@ -1,0 +1,68 @@
+{
+  "strategy": "Rejection Strategy",
+  "underlying": "BANKNIFTY",
+  "execution_instrument": "BANKNIFTY options",
+  "data_range": {
+    "from": "2021-08-06",
+    "to": "2026-03-25"
+  },
+  "index_trade_source": "/Users/sajal/Documents/AlgoPine/output/analysis/rejection_strategy_dhan_2021-08-04_2026-03-27/trades.csv",
+  "option_data_source": "Cached Dhan rolling ATM expired options minute data",
+  "requested_atm_logic": {
+    "strike_step": 50,
+    "rule": "round half up to nearest strike step from index price"
+  },
+  "pricing_model": {
+    "entry_exit_alignment": "Exact timestamp match to index trade entry/exit times",
+    "option_side": {
+      "LONG": "CE buy",
+      "SHORT": "PE buy"
+    },
+    "capital_model": "Rs 10,00,000 initial capital, 100% of equity per trade, no lot rounding",
+    "important_note": "Dhan historical minute options available here are rolling ATM series. The output records the requested rounded strike and the actual Dhan rolling strike used at entry and exit."
+  },
+  "trade_counts": {
+    "index_trades": 1722,
+    "matched_option_trades": 1687,
+    "missing_option_trades": 35
+  },
+  "strike_match_summary": {
+    "entry_strike_match_count": 619,
+    "entry_strike_match_pct": 36.69,
+    "exit_strike_match_count": 662,
+    "exit_strike_match_pct": 39.24,
+    "requested_strike_step": 50
+  },
+  "option_points_summary": {
+    "total_trades": 1687,
+    "net_pnl_points": 674.75,
+    "gross_profit_points": 17069.7,
+    "gross_loss_points": 16394.95,
+    "profit_factor_points": 1.041,
+    "win_rate_pct": 44.93,
+    "avg_trade_points": 0.4,
+    "avg_trade_return_pct": 97.47,
+    "avg_winner_points": 22.52,
+    "avg_loser_points": 17.76,
+    "risk_reward_ratio_points": 1.268,
+    "max_drawdown_points": 885.6,
+    "long_call_trades": 1069,
+    "long_put_trades": 618
+  },
+  "capital_summary": {
+    "initial_capital": 1000000.0,
+    "final_capital": 1.6,
+    "net_pnl_inr": -999998.4,
+    "return_pct": -100.0,
+    "total_trades": 1687,
+    "profit_factor_inr": 0.121,
+    "win_rate_pct": 44.93,
+    "avg_trade_pnl_inr": -592.77,
+    "avg_winner_inr": 181.17,
+    "avg_loser_inr": 1224.25,
+    "risk_reward_ratio_inr": 0.148,
+    "max_drawdown_inr": 1066510.49,
+    "max_drawdown_pct": 106.65
+  },
+  "output_dir": "/Users/sajal/Documents/AlgoPine/output/analysis/rejection_strategy_banknifty_options_rolling_atm_2021-08-06_2026-03-25"
+}

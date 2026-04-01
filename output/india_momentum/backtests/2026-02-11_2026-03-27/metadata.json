@@ -1,0 +1,27 @@
+{
+  "from": "2026-02-11",
+  "to": "2026-03-27",
+  "trades": 0,
+  "signals": 0,
+  "candidates": 45,
+  "strategy": "india_momentum",
+  "performance_summary": {
+    "total_trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "win_rate": 0.0,
+    "net_pnl": 0,
+    "gross_profit": 0,
+    "gross_loss": 0,
+    "average_trade_pnl": 0.0,
+    "expectancy_r": 0.0,
+    "average_win": 0.0,
+    "average_loss": 0.0,
+    "profit_factor": 0.0,
+    "start_equity": 1000000.0,
+    "end_equity": 1000000.0,
+    "return_pct": 0.0,
+    "max_drawdown": 0.0,
+    "max_drawdown_pct": 0.0
+  }
+}

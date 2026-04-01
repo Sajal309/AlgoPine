@@ -1,0 +1,4 @@
+setup_type,trades,wins,losses,win_rate,gross_pnl,net_pnl,transaction_costs,average_pnl,expectancy_r,weighted_expectancy_r,average_risk_utilization_pct,best_trade_pnl,worst_trade_pnl
+ema_compression,3,0,3,0.0,-9553.55,-10308.5228,754.9728,-3436.1743,-1.0948,-1.0943,63.0733,-2888.6417,-3743.402
+inside_day,8,2,6,0.25,-6486.2581,-8347.9434,1861.6853,-1043.4929,-0.3283,-0.4366,67.3375,3603.8862,-3816.1784
+potent_day,9,3,6,0.3333,-1486.3377,-3438.2854,1951.9477,-382.0317,-0.2477,-0.1571,64.0767,4906.3954,-3845.887

@@ -1,0 +1,407 @@
+//@version=6
+// Non-repainting implementation notes:
+// 1. Run this strategy on the selected entry timeframe chart. Entries are only enabled there.
+// 2. The higher-timeframe rejection candle is confirmed only after that candle closes.
+// 3. Because of that, historical backtests cannot enter on earlier entry-timeframe bars inside an unconfirmed
+//    higher-timeframe candle without repainting. This script arms the setup once the confirmation candle is closed.
+
+strategy(
+     "Fibb Pivot + EMA Rejection Retest Strategy",
+     overlay=true,
+     calc_on_every_tick=true,
+     process_orders_on_close=true,
+     pyramiding=0,
+     initial_capital=100000
+)
+
+enableLong             = input.bool(true, "Enable Long")
+enableShort            = input.bool(true, "Enable Short")
+enableMorningSession   = input.bool(true, "Morning Session ON")
+morningSession         = input.session("0915-1200", "Morning Session Time")
+enableAfternoonSession = input.bool(true, "Afternoon Session ON")
+afternoonSession       = input.session("1300-1515", "Afternoon Session Time")
+
+enableFibS1            = input.bool(true, "Enable Fib S1")
+enableFibS2            = input.bool(true, "Enable Fib S2")
+enableFibS3            = input.bool(true, "Enable Fib S3")
+enableFibCenter        = input.bool(true, "Enable Fib Center")
+enableFibR1            = input.bool(true, "Enable Fib R1")
+enableFibR2            = input.bool(true, "Enable Fib R2")
+enableFibR3            = input.bool(true, "Enable Fib R3")
+
+entryTfMinutes         = input.int(5, "Entry TF (Minutes)", minval=1)
+confirmationTfMinutes  = input.int(15, "Fibb Pivot Confirmation TF (Minutes)", minval=1)
+enableEmaFilter        = input.bool(true, "EMA Filter ON")
+emaTfMinutes           = input.int(15, "EMA TF (Minutes)", minval=1)
+emaLength              = input.int(29, "EMA Length", minval=1)
+
+atrLength              = input.int(14, "ATR Length", minval=1)
+enableCurrentInitialSl = input.bool(true, "Current Initial SL ON")
+enableInitialAtrSl     = input.bool(false, "Initial ATR SL ON")
+initialAtrMult         = input.float(0.0, "Initial ATR Multiplier", minval=0.0, step=0.1)
+trailAtrMult           = input.float(1.0, "Trailing ATR Multiplier", minval=0.1, step=0.1)
+enableAtrTrailing      = input.bool(true, "ATR Trailing ON")
+enablePivotTarget      = input.bool(true, "Pivot Target ON")
+
+enableFibGapFilter     = input.bool(false, "Fibb Pivot Gap % Filter ON")
+minPivotGapPct         = input.float(0.20, "Min Next Pivot Gap %", minval=0.0, step=0.05)
+maxTradesPerSession    = input.int(0, "Max Trades Per Session (0 = Unlimited)", minval=0)
+
+enableEodExit          = input.bool(false, "EOD Exit ON")
+eodHour                = input.int(15, "EOD Exit Hour", minval=0, maxval=23)
+eodMinute              = input.int(20, "EOD Exit Minute", minval=0, maxval=59)
+
+enableRsiDivFilter     = input.bool(false, "RSI Divergence on Entry TF ON")
+rsiDivTfMinutes        = input.int(5, "RSI Divergence TF (Minutes)", minval=1)
+rsiLength              = input.int(14, "RSI Length", minval=1)
+rsiPivotLeft           = input.int(5, "RSI Pivot Left", minval=1)
+rsiPivotRight          = input.int(5, "RSI Pivot Right", minval=1)
+rsiDivMaxAgeBars       = input.int(12, "RSI Divergence Max Age (Entry TF bars)", minval=1)
+backtestLengthDays     = input.int(0, "Backtest Length (Days, 0 = Full History)", minval=0)
+
+confirmTf              = str.tostring(confirmationTfMinutes)
+emaTf                  = str.tostring(emaTfMinutes)
+rsiDivTf               = str.tostring(rsiDivTfMinutes)
+isEntryTimeframeChart  = timeframe.isminutes and timeframe.multiplier == entryTfMinutes
+inMorningSession       = enableMorningSession and not na(time(timeframe.period, morningSession))
+inAfternoonSession     = enableAfternoonSession and not na(time(timeframe.period, afternoonSession))
+inEntrySession         = inMorningSession or inAfternoonSession
+sessionId              = inMorningSession ? 1 : inAfternoonSession ? 2 : 0
+newSession             = sessionId != 0 and sessionId != nz(sessionId[1], 0)
+backtestStartTime      = backtestLengthDays > 0 ? last_bar_time - backtestLengthDays * 24 * 60 * 60 * 1000 : na
+inBacktestWindow       = backtestLengthDays <= 0 or time >= backtestStartTime
+
+prevDayHigh            = request.security(syminfo.tickerid, "D", high[1], lookahead=barmerge.lookahead_on)
+prevDayLow             = request.security(syminfo.tickerid, "D", low[1], lookahead=barmerge.lookahead_on)
+prevDayClose           = request.security(syminfo.tickerid, "D", close[1], lookahead=barmerge.lookahead_on)
+
+pp                     = (prevDayHigh + prevDayLow + prevDayClose) / 3.0
+dayRange               = prevDayHigh - prevDayLow
+
+fibPivot               = pp
+fibR1                  = pp + 0.382 * dayRange
+fibR2                  = pp + 0.618 * dayRange
+fibR3                  = pp + 1.000 * dayRange
+fibS1                  = pp - 0.382 * dayRange
+fibS2                  = pp - 0.618 * dayRange
+fibS3                  = pp - 1.000 * dayRange
+
+confirmHigh            = request.security(syminfo.tickerid, confirmTf, high, lookahead=barmerge.lookahead_off)
+confirmLow             = request.security(syminfo.tickerid, confirmTf, low, lookahead=barmerge.lookahead_off)
+confirmClose           = request.security(syminfo.tickerid, confirmTf, close, lookahead=barmerge.lookahead_off)
+confirmEma             = request.security(syminfo.tickerid, emaTf, ta.ema(close, emaLength), lookahead=barmerge.lookahead_off)
+confirmAtr             = request.security(syminfo.tickerid, confirmTf, ta.atr(atrLength), lookahead=barmerge.lookahead_off)
+confirmBarStart        = request.security(syminfo.tickerid, confirmTf, time, lookahead=barmerge.lookahead_off)
+newConfirmedBar        = ta.change(confirmBarStart) != 0
+eodReferenceTime       = barstate.isrealtime ? timenow : time_close
+eodTimestamp           = timestamp(
+     syminfo.timezone,
+     year(eodReferenceTime, syminfo.timezone),
+     month(eodReferenceTime, syminfo.timezone),
+     dayofmonth(eodReferenceTime, syminfo.timezone),
+     eodHour,
+     eodMinute
+)
+eodExitNow             = enableEodExit and eodReferenceTime >= eodTimestamp
+
+atrValue               = ta.atr(atrLength)
+rsiValue               = request.security(syminfo.tickerid, rsiDivTf, ta.rsi(close, rsiLength), lookahead=barmerge.lookahead_off)
+
+pricePivotLow          = request.security(syminfo.tickerid, rsiDivTf, ta.pivotlow(low, rsiPivotLeft, rsiPivotRight), lookahead=barmerge.lookahead_off)
+pricePivotHigh         = request.security(syminfo.tickerid, rsiDivTf, ta.pivothigh(high, rsiPivotLeft, rsiPivotRight), lookahead=barmerge.lookahead_off)
+prevPricePivotLow      = request.security(syminfo.tickerid, rsiDivTf, ta.valuewhen(not na(ta.pivotlow(low, rsiPivotLeft, rsiPivotRight)), ta.pivotlow(low, rsiPivotLeft, rsiPivotRight), 1), lookahead=barmerge.lookahead_off)
+prevPricePivotHigh     = request.security(syminfo.tickerid, rsiDivTf, ta.valuewhen(not na(ta.pivothigh(high, rsiPivotLeft, rsiPivotRight)), ta.pivothigh(high, rsiPivotLeft, rsiPivotRight), 1), lookahead=barmerge.lookahead_off)
+currRsiAtPivotLow      = request.security(syminfo.tickerid, rsiDivTf, not na(ta.pivotlow(low, rsiPivotLeft, rsiPivotRight)) ? ta.rsi(close, rsiLength)[rsiPivotRight] : na, lookahead=barmerge.lookahead_off)
+prevRsiAtPivotLow      = request.security(syminfo.tickerid, rsiDivTf, ta.valuewhen(not na(ta.pivotlow(low, rsiPivotLeft, rsiPivotRight)), ta.rsi(close, rsiLength)[rsiPivotRight], 1), lookahead=barmerge.lookahead_off)
+currRsiAtPivotHigh     = request.security(syminfo.tickerid, rsiDivTf, not na(ta.pivothigh(high, rsiPivotLeft, rsiPivotRight)) ? ta.rsi(close, rsiLength)[rsiPivotRight] : na, lookahead=barmerge.lookahead_off)
+prevRsiAtPivotHigh     = request.security(syminfo.tickerid, rsiDivTf, ta.valuewhen(not na(ta.pivothigh(high, rsiPivotLeft, rsiPivotRight)), ta.rsi(close, rsiLength)[rsiPivotRight], 1), lookahead=barmerge.lookahead_off)
+
+bullishRsiDivergence   = not na(pricePivotLow) and not na(prevPricePivotLow) and not na(currRsiAtPivotLow) and not na(prevRsiAtPivotLow) and pricePivotLow < prevPricePivotLow and currRsiAtPivotLow > prevRsiAtPivotLow
+bearishRsiDivergence   = not na(pricePivotHigh) and not na(prevPricePivotHigh) and not na(currRsiAtPivotHigh) and not na(prevRsiAtPivotHigh) and pricePivotHigh > prevPricePivotHigh and currRsiAtPivotHigh < prevRsiAtPivotHigh
+
+pivotEnabled(int idx) =>
+    switch idx
+        0 => enableFibS3
+        1 => enableFibS2
+        2 => enableFibS1
+        3 => enableFibCenter
+        4 => enableFibR1
+        5 => enableFibR2
+        6 => enableFibR3
+        => false
+
+pivotValue(int idx) =>
+    switch idx
+        0 => fibS3
+        1 => fibS2
+        2 => fibS1
+        3 => fibPivot
+        4 => fibR1
+        5 => fibR2
+        6 => fibR3
+        => na
+
+pivotName(int idx) =>
+    switch idx
+        0 => "S3"
+        1 => "S2"
+        2 => "S1"
+        3 => "PP"
+        4 => "R1"
+        5 => "R2"
+        6 => "R3"
+        => ""
+
+nextEnabledAboveIndex(int idx) =>
+    int nextIdx = na
+    if idx < 6
+        for i = idx + 1 to 6
+            if pivotEnabled(i)
+                nextIdx := i
+                break
+    nextIdx
+
+nextEnabledBelowIndex(int idx) =>
+    int nextIdx = na
+    if idx > 0
+        for offset = 1 to idx
+            int i = idx - offset
+            if pivotEnabled(i)
+                nextIdx := i
+                break
+    nextIdx
+
+longGapOkay(int idx) =>
+    int nextIdx = nextEnabledAboveIndex(idx)
+    float level = pivotValue(idx)
+    float nextLevel = na(nextIdx) ? na : pivotValue(nextIdx)
+    float gapPct = na(nextLevel) or na(level) or level == 0 ? na : ((nextLevel - level) / level) * 100.0
+    not enableFibGapFilter or (not na(gapPct) and gapPct >= minPivotGapPct)
+
+shortGapOkay(int idx) =>
+    int nextIdx = nextEnabledBelowIndex(idx)
+    float level = pivotValue(idx)
+    float nextLevel = na(nextIdx) ? na : pivotValue(nextIdx)
+    float gapPct = na(nextLevel) or na(level) or level == 0 ? na : ((level - nextLevel) / level) * 100.0
+    not enableFibGapFilter or (not na(gapPct) and gapPct >= minPivotGapPct)
+
+int longCandidateIdx = na
+bool longEmaOkay = not enableEmaFilter or (not na(confirmEma) and confirmClose > confirmEma)
+if not na(confirmClose) and not na(confirmLow) and longEmaOkay
+    for offset = 0 to 6
+        int i = 6 - offset
+        float level = pivotValue(i)
+        bool valid = pivotEnabled(i) and not na(level) and confirmLow <= level and confirmClose > level and longGapOkay(i)
+        if valid
+            longCandidateIdx := i
+            break
+
+int shortCandidateIdx = na
+bool shortEmaOkay = not enableEmaFilter or (not na(confirmEma) and confirmClose < confirmEma)
+if not na(confirmClose) and not na(confirmHigh) and shortEmaOkay
+    for i = 0 to 6
+        float level = pivotValue(i)
+        bool valid = pivotEnabled(i) and not na(level) and confirmHigh >= level and confirmClose < level and shortGapOkay(i)
+        if valid
+            shortCandidateIdx := i
+            break
+
+var int lastRsiDivDirection = 0
+var int lastRsiDivBar = na
+
+if bullishRsiDivergence
+    lastRsiDivDirection := 1
+    lastRsiDivBar := bar_index - rsiPivotRight
+else if bearishRsiDivergence
+    lastRsiDivDirection := -1
+    lastRsiDivBar := bar_index - rsiPivotRight
+
+rsiBullAllowed = not enableRsiDivFilter or (lastRsiDivDirection == 1 and not na(lastRsiDivBar) and bar_index - lastRsiDivBar <= rsiDivMaxAgeBars)
+rsiBearAllowed = not enableRsiDivFilter or (lastRsiDivDirection == -1 and not na(lastRsiDivBar) and bar_index - lastRsiDivBar <= rsiDivMaxAgeBars)
+
+var int pendingDirection = 0
+var float pendingPivot = na
+var float pendingStop = na
+var float pendingTarget = na
+var string pendingPivotLabel = ""
+var int pendingConfirmBar = na
+
+var float tradeInitialStop = na
+var float tradeTarget = na
+var float extremeSinceEntry = na
+var float activeStopPlot = na
+var float activeTargetPlot = na
+var int tradesThisSession = 0
+
+newDay = ta.change(time("D")) != 0
+if newDay
+    pendingDirection := 0
+    pendingPivot := na
+    pendingStop := na
+    pendingTarget := na
+    pendingPivotLabel := ""
+    pendingConfirmBar := na
+    lastRsiDivDirection := 0
+    lastRsiDivBar := na
+    tradesThisSession := 0
+
+if newSession
+    tradesThisSession := 0
+
+sessionTradeLimitReached = maxTradesPerSession > 0 and tradesThisSession >= maxTradesPerSession
+
+if strategy.position_size == 0 and not inEntrySession
+    pendingDirection := 0
+    pendingPivot := na
+    pendingStop := na
+    pendingTarget := na
+    pendingPivotLabel := ""
+    pendingConfirmBar := na
+
+if strategy.position_size == 0 and eodExitNow
+    pendingDirection := 0
+    pendingPivot := na
+    pendingStop := na
+    pendingTarget := na
+    pendingPivotLabel := ""
+    pendingConfirmBar := na
+
+if strategy.position_size == 0 and sessionTradeLimitReached
+    pendingDirection := 0
+    pendingPivot := na
+    pendingStop := na
+    pendingTarget := na
+    pendingPivotLabel := ""
+    pendingConfirmBar := na
+
+if strategy.position_size == 0 and not inBacktestWindow
+    pendingDirection := 0
+    pendingPivot := na
+    pendingStop := na
+    pendingTarget := na
+    pendingPivotLabel := ""
+    pendingConfirmBar := na
+
+if strategy.position_size == 0 and isEntryTimeframeChart and inBacktestWindow and inEntrySession and not eodExitNow and not sessionTradeLimitReached and newConfirmedBar
+    if not na(longCandidateIdx) and not na(shortCandidateIdx)
+        pendingDirection := 0
+        pendingPivot := na
+        pendingStop := na
+        pendingTarget := na
+        pendingPivotLabel := ""
+        pendingConfirmBar := na
+    else if enableLong and not na(longCandidateIdx) and rsiBullAllowed
+        int nextIdx = nextEnabledAboveIndex(longCandidateIdx)
+        pendingDirection := 1
+        pendingPivot := pivotValue(longCandidateIdx)
+        pendingStop := enableCurrentInitialSl ? confirmLow - (nz(confirmAtr) * initialAtrMult) : na
+        pendingTarget := na(nextIdx) ? na : pivotValue(nextIdx)
+        pendingPivotLabel := pivotName(longCandidateIdx)
+        pendingConfirmBar := bar_index
+    else if enableShort and not na(shortCandidateIdx) and rsiBearAllowed
+        int nextIdx = nextEnabledBelowIndex(shortCandidateIdx)
+        pendingDirection := -1
+        pendingPivot := pivotValue(shortCandidateIdx)
+        pendingStop := enableCurrentInitialSl ? confirmHigh + (nz(confirmAtr) * initialAtrMult) : na
+        pendingTarget := na(nextIdx) ? na : pivotValue(nextIdx)
+        pendingPivotLabel := pivotName(shortCandidateIdx)
+        pendingConfirmBar := bar_index
+    else
+        pendingDirection := 0
+        pendingPivot := na
+        pendingStop := na
+        pendingTarget := na
+        pendingPivotLabel := ""
+        pendingConfirmBar := na
+
+longRetestTouch = pendingDirection == 1 and not na(pendingPivot) and low <= pendingPivot
+shortRetestTouch = pendingDirection == -1 and not na(pendingPivot) and high >= pendingPivot
+
+allowLongEntry = isEntryTimeframeChart and inBacktestWindow and strategy.position_size == 0 and inEntrySession and not eodExitNow and not sessionTradeLimitReached and pendingDirection == 1 and longRetestTouch and rsiBullAllowed
+allowShortEntry = isEntryTimeframeChart and inBacktestWindow and strategy.position_size == 0 and inEntrySession and not eodExitNow and not sessionTradeLimitReached and pendingDirection == -1 and shortRetestTouch and rsiBearAllowed
+
+if allowLongEntry
+    tradeInitialStop := pendingStop
+    tradeTarget := pendingTarget
+    extremeSinceEntry := high
+    tradesThisSession := tradesThisSession + 1
+    strategy.entry("Long", strategy.long, comment="Retest " + pendingPivotLabel)
+    pendingDirection := 0
+    pendingPivot := na
+    pendingStop := na
+    pendingTarget := na
+    pendingPivotLabel := ""
+    pendingConfirmBar := na
+
+if allowShortEntry
+    tradeInitialStop := pendingStop
+    tradeTarget := pendingTarget
+    extremeSinceEntry := low
+    tradesThisSession := tradesThisSession + 1
+    strategy.entry("Short", strategy.short, comment="Retest " + pendingPivotLabel)
+    pendingDirection := 0
+    pendingPivot := na
+    pendingStop := na
+    pendingTarget := na
+    pendingPivotLabel := ""
+    pendingConfirmBar := na
+
+inLongTrade = strategy.position_size > 0
+inShortTrade = strategy.position_size < 0
+
+if inLongTrade
+    extremeSinceEntry := na(extremeSinceEntry) ? high : math.max(extremeSinceEntry, high)
+    float atrInitialStopLong = enableInitialAtrSl ? strategy.position_avg_price - atrValue * initialAtrMult : na
+    float baseStop = enableCurrentInitialSl and enableInitialAtrSl ? na(tradeInitialStop) ? atrInitialStopLong : na(atrInitialStopLong) ? tradeInitialStop : math.max(tradeInitialStop, atrInitialStopLong) : enableCurrentInitialSl ? tradeInitialStop : enableInitialAtrSl ? atrInitialStopLong : na
+    float atrTrailLong = extremeSinceEntry - atrValue * trailAtrMult
+    float activeStopLong = enableAtrTrailing ? na(baseStop) ? atrTrailLong : math.max(baseStop, atrTrailLong) : baseStop
+    float activeTargetLong = enablePivotTarget ? tradeTarget : na
+    activeStopPlot := activeStopLong
+    activeTargetPlot := activeTargetLong
+    strategy.exit("Long Exit", "Long", stop=activeStopLong, limit=activeTargetLong)
+
+if inShortTrade
+    extremeSinceEntry := na(extremeSinceEntry) ? low : math.min(extremeSinceEntry, low)
+    float atrInitialStopShort = enableInitialAtrSl ? strategy.position_avg_price + atrValue * initialAtrMult : na
+    float baseStop = enableCurrentInitialSl and enableInitialAtrSl ? na(tradeInitialStop) ? atrInitialStopShort : na(atrInitialStopShort) ? tradeInitialStop : math.min(tradeInitialStop, atrInitialStopShort) : enableCurrentInitialSl ? tradeInitialStop : enableInitialAtrSl ? atrInitialStopShort : na
+    float atrTrailShort = extremeSinceEntry + atrValue * trailAtrMult
+    float activeStopShort = enableAtrTrailing ? na(baseStop) ? atrTrailShort : math.min(baseStop, atrTrailShort) : baseStop
+    float activeTargetShort = enablePivotTarget ? tradeTarget : na
+    activeStopPlot := activeStopShort
+    activeTargetPlot := activeTargetShort
+    strategy.exit("Short Exit", "Short", stop=activeStopShort, limit=activeTargetShort)
+
+if inLongTrade and eodExitNow
+    strategy.close("Long", comment="EOD Exit", immediately=true)
+
+if inShortTrade and eodExitNow
+    strategy.close("Short", comment="EOD Exit", immediately=true)
+
+positionClosedThisBar = strategy.position_size == 0 and strategy.position_size[1] != 0
+if strategy.position_size == 0
+    extremeSinceEntry := na
+    activeStopPlot := na
+    activeTargetPlot := na
+    if positionClosedThisBar
+        tradeInitialStop := na
+        tradeTarget := na
+
+plot(fibPivot, "Fib Pivot", color=enableFibCenter ? color.yellow : color.new(color.yellow, 85), linewidth=2)
+plot(fibR1, "Fib R1", color=enableFibR1 ? color.new(color.green, 0) : color.new(color.green, 85))
+plot(fibR2, "Fib R2", color=enableFibR2 ? color.new(color.green, 20) : color.new(color.green, 85))
+plot(fibR3, "Fib R3", color=enableFibR3 ? color.new(color.green, 40) : color.new(color.green, 85))
+plot(fibS1, "Fib S1", color=enableFibS1 ? color.new(color.red, 0) : color.new(color.red, 85))
+plot(fibS2, "Fib S2", color=enableFibS2 ? color.new(color.red, 20) : color.new(color.red, 85))
+plot(fibS3, "Fib S3", color=enableFibS3 ? color.new(color.red, 40) : color.new(color.red, 85))
+plot(enableEmaFilter ? confirmEma : na, "Confirmation EMA", color=color.aqua, linewidth=2, style=plot.style_linebr)
+
+plot(pendingPivot, "Pending Retest Pivot", color=color.orange, linewidth=2, style=plot.style_linebr)
+plot(activeStopPlot, "Active Stop", color=color.fuchsia, linewidth=2, style=plot.style_linebr)
+plot(activeTargetPlot, "Pivot Target", color=color.lime, linewidth=2, style=plot.style_linebr)
+
+plotshape(newConfirmedBar and not na(longCandidateIdx), title="15m Long Rejection", style=shape.triangleup, location=location.belowbar, color=color.new(color.lime, 0), size=size.tiny, text="L")
+plotshape(newConfirmedBar and not na(shortCandidateIdx), title="15m Short Rejection", style=shape.triangledown, location=location.abovebar, color=color.new(color.red, 0), size=size.tiny, text="S")
+plotshape(bullishRsiDivergence, title="Bull RSI Divergence", style=shape.circle, location=location.belowbar, color=color.new(color.lime, 0), size=size.tiny)
+plotshape(bearishRsiDivergence, title="Bear RSI Divergence", style=shape.circle, location=location.abovebar, color=color.new(color.red, 0), size=size.tiny)
+
+bgcolor(not isEntryTimeframeChart ? color.new(color.red, 88) : na, title="Use Entry TF Chart")

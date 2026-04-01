@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 856.75,
+    "high": 869.75,
+    "low": 854.05,
+    "close": 860.0,
+    "volume": 997411.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 860.55,
+    "high": 874.0,
+    "low": 850.4,
+    "close": 860.1,
+    "volume": 1284028.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 860.15,
+    "high": 882.65,
+    "low": 858.45,
+    "close": 874.7,
+    "volume": 1423174.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 885.0,
+    "high": 885.0,
+    "low": 862.25,
+    "close": 874.1,
+    "volume": 988966.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 875.6,
+    "high": 887.95,
+    "low": 871.2,
+    "close": 880.65,
+    "volume": 1035333.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 883.85,
+    "high": 905.65,
+    "low": 877.85,
+    "close": 895.2,
+    "volume": 1630387.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 899.0,
+    "high": 904.0,
+    "low": 894.6,
+    "close": 902.3,
+    "volume": 1227755.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 907.0,
+    "high": 911.45,
+    "low": 889.95,
+    "close": 896.4,
+    "volume": 1541022.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 899.6,
+    "high": 904.1,
+    "low": 887.4,
+    "close": 895.6,
+    "volume": 724408.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 897.6,
+    "high": 909.9,
+    "low": 891.6,
+    "close": 896.05,
+    "volume": 1299814.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 896.3,
+    "high": 901.0,
+    "low": 889.05,
+    "close": 895.0,
+    "volume": 538522.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 895.0,
+    "high": 906.55,
+    "low": 892.6,
+    "close": 894.85,
+    "volume": 852948.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 895.95,
+    "high": 903.85,
+    "low": 889.05,
+    "close": 893.95,
+    "volume": 1122856.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 891.0,
+    "high": 926.3,
+    "low": 885.8,
+    "close": 923.25,
+    "volume": 3054360.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 926.0,
+    "high": 944.0,
+    "low": 917.1,
+    "close": 932.1,
+    "volume": 3380153.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 937.3,
+    "high": 937.3,
+    "low": 898.1,
+    "close": 903.8,
+    "volume": 1771352.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 905.1,
+    "high": 916.4,
+    "low": 890.95,
+    "close": 910.05,
+    "volume": 1599124.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 911.9,
+    "high": 925.0,
+    "low": 907.5,
+    "close": 909.75,
+    "volume": 1724529.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 909.75,
+    "high": 918.0,
+    "low": 893.05,
+    "close": 896.35,
+    "volume": 965496.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 880.3,
+    "high": 886.85,
+    "low": 823.1,
+    "close": 832.3,
+    "volume": 5612259.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 833.4,
+    "high": 849.8,
+    "low": 826.2,
+    "close": 840.95,
+    "volume": 2764351.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 841.0,
+    "high": 844.85,
+    "low": 827.25,
+    "close": 841.8,
+    "volume": 1844424.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 845.0,
+    "high": 874.4,
+    "low": 845.0,
+    "close": 872.0,
+    "volume": 2074466.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 872.0,
+    "high": 881.3,
+    "low": 862.3,
+    "close": 864.4,
+    "volume": 1995777.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 866.05,
+    "high": 868.8,
+    "low": 857.45,
+    "close": 863.0,
+    "volume": 1494313.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 865.0,
+    "high": 868.5,
+    "low": 858.05,
+    "close": 863.4,
+    "volume": 1833050.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 863.0,
+    "high": 872.65,
+    "low": 850.2,
+    "close": 853.85,
+    "volume": 1005858.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 861.1,
+    "high": 875.3,
+    "low": 845.35,
+    "close": 865.1,
+    "volume": 2609957.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 873.0,
+    "high": 891.15,
+    "low": 843.0,
+    "close": 876.75,
+    "volume": 3985430.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 877.45,
+    "high": 890.15,
+    "low": 869.1,
+    "close": 874.3,
+    "volume": 1985637.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 876.3,
+    "high": 881.8,
+    "low": 864.7,
+    "close": 877.95,
+    "volume": 3218266.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 880.0,
+    "high": 881.15,
+    "low": 872.1,
+    "close": 875.3,
+    "volume": 781858.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 877.0,
+    "high": 886.5,
+    "low": 871.45,
+    "close": 872.85,
+    "volume": 1018243.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 872.85,
+    "high": 902.0,
+    "low": 870.45,
+    "close": 900.05,
+    "volume": 2517414.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 903.05,
+    "high": 923.0,
+    "low": 901.4,
+    "close": 920.65,
+    "volume": 2200955.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 925.85,
+    "high": 929.8,
+    "low": 921.15,
+    "close": 923.9,
+    "volume": 522764.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 927.4,
+    "high": 943.0,
+    "low": 920.7,
+    "close": 934.4,
+    "volume": 4121681.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 943.0,
+    "high": 943.0,
+    "low": 902.35,
+    "close": 926.4,
+    "volume": 8920106.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 930.4,
+    "high": 955.95,
+    "low": 926.85,
+    "close": 940.15,
+    "volume": 4885418.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 941.0,
+    "high": 962.7,
+    "low": 936.8,
+    "close": 959.65,
+    "volume": 2716006.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 964.15,
+    "high": 970.0,
+    "low": 956.5,
+    "close": 961.7,
+    "volume": 1555478.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 962.9,
+    "high": 972.55,
+    "low": 948.2,
+    "close": 970.35,
+    "volume": 2111499.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 970.9,
+    "high": 972.4,
+    "low": 950.2,
+    "close": 953.65,
+    "volume": 1545420.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 957.95,
+    "high": 979.6,
+    "low": 955.7,
+    "close": 975.4,
+    "volume": 1954182.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 978.0,
+    "high": 986.0,
+    "low": 970.55,
+    "close": 983.15,
+    "volume": 2347486.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 985.0,
+    "high": 994.8,
+    "low": 975.5,
+    "close": 979.8,
+    "volume": 1667068.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 977.0,
+    "high": 989.8,
+    "low": 975.0,
+    "close": 982.15,
+    "volume": 1087182.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 985.0,
+    "high": 1004.0,
+    "low": 983.0,
+    "close": 1001.05,
+    "volume": 1569187.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 1001.05,
+    "high": 1005.0,
+    "low": 970.35,
+    "close": 985.7,
+    "volume": 1828103.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 994.0,
+    "high": 997.4,
+    "low": 984.85,
+    "close": 989.25,
+    "volume": 1468376.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 989.25,
+    "high": 1005.0,
+    "low": 984.65,
+    "close": 997.05,
+    "volume": 1039405.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 1001.2,
+    "high": 1014.4,
+    "low": 992.95,
+    "close": 999.0,
+    "volume": 1785705.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 1001.05,
+    "high": 1025.0,
+    "low": 997.3,
+    "close": 1021.85,
+    "volume": 1696744.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 1028.0,
+    "high": 1033.5,
+    "low": 1000.6,
+    "close": 1006.9,
+    "volume": 2922214.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 1010.0,
+    "high": 1010.0,
+    "low": 982.15,
+    "close": 987.5,
+    "volume": 1288996.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 990.0,
+    "high": 993.9,
+    "low": 970.25,
+    "close": 987.1,
+    "volume": 1375536.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 988.6,
+    "high": 994.15,
+    "low": 975.1,
+    "close": 978.2,
+    "volume": 1425481.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 979.0,
+    "high": 988.7,
+    "low": 974.5,
+    "close": 979.55,
+    "volume": 1348847.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 982.0,
+    "high": 988.0,
+    "low": 971.4,
+    "close": 977.55,
+    "volume": 1005154.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 981.0,
+    "high": 989.45,
+    "low": 973.35,
+    "close": 986.6,
+    "volume": 2951910.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 990.0,
+    "high": 1011.9,
+    "low": 981.1,
+    "close": 1003.2,
+    "volume": 2606483.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 1007.0,
+    "high": 1032.75,
+    "low": 1006.5,
+    "close": 1031.35,
+    "volume": 2486519.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 1035.0,
+    "high": 1040.2,
+    "low": 1006.1,
+    "close": 1029.4,
+    "volume": 2002768.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 1028.2,
+    "high": 1036.9,
+    "low": 1015.0,
+    "close": 1020.2,
+    "volume": 1465264.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 1023.3,
+    "high": 1026.9,
+    "low": 1007.8,
+    "close": 1016.5,
+    "volume": 972564.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 1016.5,
+    "high": 1021.3,
+    "low": 1001.6,
+    "close": 1013.5,
+    "volume": 971897.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 1017.5,
+    "high": 1028.5,
+    "low": 1005.8,
+    "close": 1026.1,
+    "volume": 936977.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 1026.0,
+    "high": 1032.0,
+    "low": 996.1,
+    "close": 1004.1,
+    "volume": 1382140.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 1003.2,
+    "high": 1026.9,
+    "low": 985.9,
+    "close": 1021.4,
+    "volume": 1464780.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 1024.0,
+    "high": 1035.9,
+    "low": 1015.8,
+    "close": 1018.4,
+    "volume": 1186441.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 1021.8,
+    "high": 1032.2,
+    "low": 1013.4,
+    "close": 1019.3,
+    "volume": 818322.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 1016.1,
+    "high": 1027.5,
+    "low": 1006.1,
+    "close": 1012.3,
+    "volume": 1244218.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 1006.9,
+    "high": 1011.7,
+    "low": 994.2,
+    "close": 1004.9,
+    "volume": 895430.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 1000.0,
+    "high": 1007.6,
+    "low": 992.6,
+    "close": 1001.3,
+    "volume": 945609.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 1005.9,
+    "high": 1018.8,
+    "low": 1001.6,
+    "close": 1010.0,
+    "volume": 1284797.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 1006.6,
+    "high": 1020.1,
+    "low": 997.4,
+    "close": 1015.5,
+    "volume": 870778.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 1020.0,
+    "high": 1049.0,
+    "low": 1018.6,
+    "close": 1045.2,
+    "volume": 2844049.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 1050.7,
+    "high": 1070.0,
+    "low": 1047.6,
+    "close": 1064.2,
+    "volume": 1357581.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 1068.5,
+    "high": 1073.1,
+    "low": 1055.1,
+    "close": 1068.4,
+    "volume": 1229233.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 1073.9,
+    "high": 1092.6,
+    "low": 1070.5,
+    "close": 1084.8,
+    "volume": 1711875.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 1086.0,
+    "high": 1089.1,
+    "low": 1078.9,
+    "close": 1085.0,
+    "volume": 940862.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 1085.0,
+    "high": 1089.0,
+    "low": 1076.3,
+    "close": 1081.4,
+    "volume": 1522054.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 1082.9,
+    "high": 1098.4,
+    "low": 1077.0,
+    "close": 1091.9,
+    "volume": 2806339.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 1095.0,
+    "high": 1119.0,
+    "low": 1083.9,
+    "close": 1108.0,
+    "volume": 1585443.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 1108.0,
+    "high": 1115.9,
+    "low": 1101.1,
+    "close": 1110.4,
+    "volume": 959580.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 1110.0,
+    "high": 1115.9,
+    "low": 1103.2,
+    "close": 1106.5,
+    "volume": 953854.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 1106.5,
+    "high": 1113.5,
+    "low": 1096.7,
+    "close": 1103.2,
+    "volume": 1017074.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 1134.0,
+    "high": 1134.0,
+    "low": 1105.2,
+    "close": 1115.9,
+    "volume": 1138196.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 1115.9,
+    "high": 1141.0,
+    "low": 1113.8,
+    "close": 1128.5,
+    "volume": 1358594.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 1131.9,
+    "high": 1131.9,
+    "low": 1092.7,
+    "close": 1100.9,
+    "volume": 1379464.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 1095.0,
+    "high": 1107.8,
+    "low": 1079.6,
+    "close": 1083.0,
+    "volume": 1612326.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 1085.0,
+    "high": 1087.0,
+    "low": 1025.3,
+    "close": 1043.2,
+    "volume": 2428156.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 1043.2,
+    "high": 1063.2,
+    "low": 1023.8,
+    "close": 1058.3,
+    "volume": 1574593.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 1063.0,
+    "high": 1098.9,
+    "low": 1057.8,
+    "close": 1090.5,
+    "volume": 2383234.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 1095.0,
+    "high": 1096.9,
+    "low": 1070.4,
+    "close": 1076.8,
+    "volume": 1410479.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 1067.0,
+    "high": 1075.8,
+    "low": 1052.2,
+    "close": 1062.7,
+    "volume": 4147522.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 1065.0,
+    "high": 1066.4,
+    "low": 1015.0,
+    "close": 1035.5,
+    "volume": 2915781.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 1033.6,
+    "high": 1050.0,
+    "low": 980.1,
+    "close": 987.9,
+    "volume": 2490377.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 1003.0,
+    "high": 1021.4,
+    "low": 986.1,
+    "close": 1005.8,
+    "volume": 4268831.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 1017.9,
+    "high": 1044.8,
+    "low": 1000.0,
+    "close": 1016.4,
+    "volume": 4200801.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 1030.0,
+    "high": 1041.0,
+    "low": 990.1,
+    "close": 1000.2,
+    "volume": 5389025.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 1010.0,
+    "high": 1012.6,
+    "low": 987.0,
+    "close": 999.0,
+    "volume": 1981540.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 1001.7,
+    "high": 1006.9,
+    "low": 965.8,
+    "close": 973.3,
+    "volume": 2161278.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 974.0,
+    "high": 983.3,
+    "low": 951.8,
+    "close": 965.0,
+    "volume": 1976994.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 970.0,
+    "high": 973.95,
+    "low": 920.4,
+    "close": 930.2,
+    "volume": 1707729.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 918.85,
+    "high": 958.0,
+    "low": 917.95,
+    "close": 953.95,
+    "volume": 1745349.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 1005.0,
+    "high": 1020.0,
+    "low": 969.9,
+    "close": 975.6,
+    "volume": 1922427.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 980.0,
+    "high": 995.0,
+    "low": 971.05,
+    "close": 980.3,
+    "volume": 1157756.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 985.0,
+    "high": 985.2,
+    "low": 956.4,
+    "close": 963.95,
+    "volume": 1009240.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 961.75,
+    "high": 962.75,
+    "low": 939.7,
+    "close": 950.55,
+    "volume": 1261968.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 958.0,
+    "high": 988.2,
+    "low": 949.15,
+    "close": 985.5,
+    "volume": 1493978.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 991.0,
+    "high": 994.95,
+    "low": 964.35,
+    "close": 966.35,
+    "volume": 1173485.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 968.0,
+    "high": 1016.75,
+    "low": 961.95,
+    "close": 1013.65,
+    "volume": 2286558.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 1018.95,
+    "high": 1026.8,
+    "low": 985.0,
+    "close": 1018.6,
+    "volume": 1833896.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 1008.5,
+    "high": 1021.35,
+    "low": 1001.8,
+    "close": 1010.6,
+    "volume": 1053338.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 1014.5,
+    "high": 1024.55,
+    "low": 1006.1,
+    "close": 1012.45,
+    "volume": 927968.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 1012.0,
+    "high": 1021.7,
+    "low": 1006.05,
+    "close": 1013.4,
+    "volume": 600623.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 1019.0,
+    "high": 1039.5,
+    "low": 1011.45,
+    "close": 1037.45,
+    "volume": 1427372.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 1044.8,
+    "high": 1044.8,
+    "low": 1016.0,
+    "close": 1021.2,
+    "volume": 1153462.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 1021.2,
+    "high": 1028.9,
+    "low": 1012.9,
+    "close": 1019.0,
+    "volume": 772468.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 1024.4,
+    "high": 1032.95,
+    "low": 1009.0,
+    "close": 1017.05,
+    "volume": 546049.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 1017.05,
+    "high": 1034.8,
+    "low": 996.9,
+    "close": 1028.5,
+    "volume": 1411849.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 1035.0,
+    "high": 1078.9,
+    "low": 1032.15,
+    "close": 1076.35,
+    "volume": 2096497.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 1080.0,
+    "high": 1103.55,
+    "low": 1073.0,
+    "close": 1092.75,
+    "volume": 2451607.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 1088.4,
+    "high": 1099.85,
+    "low": 1067.85,
+    "close": 1075.8,
+    "volume": 1691058.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 1030.0,
+    "high": 1073.9,
+    "low": 1030.0,
+    "close": 1065.0,
+    "volume": 2261544.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 1059.0,
+    "high": 1061.0,
+    "low": 1019.9,
+    "close": 1030.6,
+    "volume": 1499364.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 1037.0,
+    "high": 1057.7,
+    "low": 1033.7,
+    "close": 1045.9,
+    "volume": 938473.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 1045.0,
+    "high": 1055.0,
+    "low": 1022.4,
+    "close": 1026.2,
+    "volume": 810949.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 1005.0,
+    "high": 1026.1,
+    "low": 975.0,
+    "close": 1021.0,
+    "volume": 1955333.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 1030.0,
+    "high": 1051.9,
+    "low": 1030.0,
+    "close": 1038.0,
+    "volume": 1367343.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 1043.7,
+    "high": 1068.0,
+    "low": 1031.0,
+    "close": 1041.0,
+    "volume": 1839756.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 1042.0,
+    "high": 1057.0,
+    "low": 1017.6,
+    "close": 1046.8,
+    "volume": 1300644.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 1037.0,
+    "high": 1050.5,
+    "low": 980.8,
+    "close": 1003.4,
+    "volume": 3068139.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 997.7,
+    "high": 1013.9,
+    "low": 951.8,
+    "close": 960.8,
+    "volume": 2979584.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 962.9,
+    "high": 987.0,
+    "low": 962.0,
+    "close": 968.7,
+    "volume": 1580678.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 976.9,
+    "high": 991.8,
+    "low": 968.5,
+    "close": 983.4,
+    "volume": 1187761.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 975.0,
+    "high": 975.2,
+    "low": 936.3,
+    "close": 944.9,
+    "volume": 1329267.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 960.8,
+    "high": 990.9,
+    "low": 953.0,
+    "close": 987.2,
+    "volume": 1763554.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 979.1,
+    "high": 981.4,
+    "low": 957.4,
+    "close": 961.4,
+    "volume": 1068049.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 978.0,
+    "high": 1001.5,
+    "low": 966.0,
+    "close": 992.6,
+    "volume": 1521765.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 1009.0,
+    "high": 1029.0,
+    "low": 995.4,
+    "close": 1023.5,
+    "volume": 1421805.0,
+    "symbol": "LAURUSLABS",
+    "source": "dhan_daily"
+  }
+]

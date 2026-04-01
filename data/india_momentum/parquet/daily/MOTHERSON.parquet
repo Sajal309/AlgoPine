@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 94.4,
+    "high": 96.95,
+    "low": 93.42,
+    "close": 96.74,
+    "volume": 30257885.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 96.74,
+    "high": 97.4,
+    "low": 95.22,
+    "close": 96.47,
+    "volume": 12452715.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 96.37,
+    "high": 96.89,
+    "low": 95.25,
+    "close": 96.53,
+    "volume": 12129613.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 98.4,
+    "high": 98.4,
+    "low": 94.12,
+    "close": 94.32,
+    "volume": 14039109.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 94.8,
+    "high": 96.1,
+    "low": 93.49,
+    "close": 94.6,
+    "volume": 19637004.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 96.93,
+    "high": 99.33,
+    "low": 95.09,
+    "close": 98.57,
+    "volume": 56299081.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 99.1,
+    "high": 99.5,
+    "low": 97.25,
+    "close": 98.82,
+    "volume": 22643077.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 99.0,
+    "high": 102.2,
+    "low": 98.91,
+    "close": 100.6,
+    "volume": 39207033.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 100.91,
+    "high": 101.95,
+    "low": 100.2,
+    "close": 100.67,
+    "volume": 19218566.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 100.7,
+    "high": 105.3,
+    "low": 100.57,
+    "close": 104.69,
+    "volume": 46300257.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 105.76,
+    "high": 108.07,
+    "low": 105.31,
+    "close": 107.81,
+    "volume": 44585391.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 108.5,
+    "high": 110.9,
+    "low": 107.22,
+    "close": 109.89,
+    "volume": 42750129.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 110.5,
+    "high": 111.9,
+    "low": 108.87,
+    "close": 109.34,
+    "volume": 23963434.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 109.87,
+    "high": 110.08,
+    "low": 108.06,
+    "close": 108.98,
+    "volume": 16247845.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 108.98,
+    "high": 110.18,
+    "low": 108.56,
+    "close": 109.08,
+    "volume": 13983683.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 109.08,
+    "high": 110.23,
+    "low": 108.55,
+    "close": 109.95,
+    "volume": 16627782.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 109.95,
+    "high": 112.38,
+    "low": 109.37,
+    "close": 112.08,
+    "volume": 33790140.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 112.5,
+    "high": 112.6,
+    "low": 107.5,
+    "close": 107.96,
+    "volume": 24814885.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 107.75,
+    "high": 108.7,
+    "low": 105.05,
+    "close": 105.38,
+    "volume": 14787443.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 105.0,
+    "high": 106.01,
+    "low": 103.26,
+    "close": 105.66,
+    "volume": 24534407.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 106.0,
+    "high": 107.3,
+    "low": 105.46,
+    "close": 106.88,
+    "volume": 26556235.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 106.69,
+    "high": 107.16,
+    "low": 104.54,
+    "close": 105.65,
+    "volume": 22843513.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 105.6,
+    "high": 106.61,
+    "low": 105.12,
+    "close": 106.0,
+    "volume": 7448493.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 105.99,
+    "high": 107.11,
+    "low": 105.56,
+    "close": 106.67,
+    "volume": 8086392.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 107.0,
+    "high": 107.4,
+    "low": 105.95,
+    "close": 106.22,
+    "volume": 7260072.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 105.9,
+    "high": 106.75,
+    "low": 103.54,
+    "close": 104.12,
+    "volume": 18966822.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 104.7,
+    "high": 104.95,
+    "low": 101.22,
+    "close": 101.64,
+    "volume": 11890467.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 101.28,
+    "high": 103.75,
+    "low": 101.01,
+    "close": 103.44,
+    "volume": 13623431.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 103.11,
+    "high": 104.9,
+    "low": 102.82,
+    "close": 104.1,
+    "volume": 9724654.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 103.0,
+    "high": 104.5,
+    "low": 102.03,
+    "close": 104.1,
+    "volume": 16216577.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 104.0,
+    "high": 105.34,
+    "low": 102.8,
+    "close": 105.05,
+    "volume": 24973101.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 105.0,
+    "high": 105.9,
+    "low": 103.9,
+    "close": 104.78,
+    "volume": 13717505.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 104.9,
+    "high": 108.55,
+    "low": 104.69,
+    "close": 107.27,
+    "volume": 18610741.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 106.69,
+    "high": 106.87,
+    "low": 103.83,
+    "close": 104.7,
+    "volume": 14290399.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 104.7,
+    "high": 106.03,
+    "low": 104.66,
+    "close": 105.77,
+    "volume": 5352437.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 106.61,
+    "high": 106.61,
+    "low": 105.0,
+    "close": 105.37,
+    "volume": 1768861.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 106.9,
+    "high": 109.65,
+    "low": 106.41,
+    "close": 107.31,
+    "volume": 30104528.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 107.31,
+    "high": 107.47,
+    "low": 104.93,
+    "close": 106.25,
+    "volume": 11030911.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 106.75,
+    "high": 107.27,
+    "low": 106.1,
+    "close": 106.93,
+    "volume": 8676084.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 106.93,
+    "high": 107.72,
+    "low": 106.11,
+    "close": 106.98,
+    "volume": 7582607.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 107.0,
+    "high": 108.25,
+    "low": 105.15,
+    "close": 107.73,
+    "volume": 12702765.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 108.8,
+    "high": 108.8,
+    "low": 106.16,
+    "close": 106.88,
+    "volume": 9808066.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 106.91,
+    "high": 107.7,
+    "low": 105.17,
+    "close": 105.39,
+    "volume": 5215003.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 105.4,
+    "high": 106.1,
+    "low": 103.82,
+    "close": 105.57,
+    "volume": 9823455.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 106.08,
+    "high": 106.1,
+    "low": 103.75,
+    "close": 104.49,
+    "volume": 8923020.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 104.49,
+    "high": 105.07,
+    "low": 102.08,
+    "close": 103.92,
+    "volume": 11443281.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 103.92,
+    "high": 104.27,
+    "low": 102.35,
+    "close": 103.8,
+    "volume": 8431755.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 103.75,
+    "high": 104.27,
+    "low": 102.18,
+    "close": 102.55,
+    "volume": 18067302.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 102.65,
+    "high": 105.98,
+    "low": 101.08,
+    "close": 105.46,
+    "volume": 20357785.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 105.9,
+    "high": 106.85,
+    "low": 104.51,
+    "close": 105.92,
+    "volume": 26930415.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 106.3,
+    "high": 111.75,
+    "low": 103.89,
+    "close": 109.13,
+    "volume": 45246799.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 111.31,
+    "high": 113.47,
+    "low": 108.8,
+    "close": 109.84,
+    "volume": 68460187.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 109.85,
+    "high": 110.7,
+    "low": 109.06,
+    "close": 110.02,
+    "volume": 12995776.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 110.0,
+    "high": 110.4,
+    "low": 108.14,
+    "close": 108.96,
+    "volume": 9891961.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 108.91,
+    "high": 112.99,
+    "low": 108.45,
+    "close": 112.16,
+    "volume": 33900889.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 112.75,
+    "high": 113.39,
+    "low": 111.39,
+    "close": 112.0,
+    "volume": 15140498.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 111.97,
+    "high": 112.5,
+    "low": 109.49,
+    "close": 109.8,
+    "volume": 12406270.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 109.8,
+    "high": 110.5,
+    "low": 108.86,
+    "close": 109.22,
+    "volume": 59352567.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 109.22,
+    "high": 110.96,
+    "low": 108.71,
+    "close": 110.21,
+    "volume": 13551413.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 110.21,
+    "high": 112.0,
+    "low": 109.9,
+    "close": 111.81,
+    "volume": 13388286.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 112.0,
+    "high": 116.35,
+    "low": 111.83,
+    "close": 116.13,
+    "volume": 42435479.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 116.64,
+    "high": 117.7,
+    "low": 115.65,
+    "close": 116.31,
+    "volume": 22765742.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 116.5,
+    "high": 118.02,
+    "low": 115.24,
+    "close": 116.55,
+    "volume": 14172449.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 115.5,
+    "high": 119.6,
+    "low": 115.46,
+    "close": 119.26,
+    "volume": 31242759.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 119.0,
+    "high": 119.14,
+    "low": 115.99,
+    "close": 116.57,
+    "volume": 23947588.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 116.57,
+    "high": 118.11,
+    "low": 116.46,
+    "close": 117.56,
+    "volume": 14828624.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 117.5,
+    "high": 118.27,
+    "low": 116.48,
+    "close": 117.05,
+    "volume": 8681992.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 116.75,
+    "high": 117.59,
+    "low": 114.54,
+    "close": 115.3,
+    "volume": 8912150.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 114.5,
+    "high": 117.61,
+    "low": 113.13,
+    "close": 116.75,
+    "volume": 14546773.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 116.75,
+    "high": 117.57,
+    "low": 116.0,
+    "close": 116.28,
+    "volume": 7837414.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 116.36,
+    "high": 120.16,
+    "low": 116.28,
+    "close": 119.8,
+    "volume": 30012240.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 120.49,
+    "high": 121.48,
+    "low": 119.97,
+    "close": 121.3,
+    "volume": 14876284.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 121.03,
+    "high": 121.03,
+    "low": 119.31,
+    "close": 120.31,
+    "volume": 8527618.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 120.0,
+    "high": 120.44,
+    "low": 119.12,
+    "close": 119.57,
+    "volume": 5700638.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 119.0,
+    "high": 120.8,
+    "low": 118.64,
+    "close": 119.56,
+    "volume": 7069688.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 118.53,
+    "high": 118.94,
+    "low": 115.6,
+    "close": 117.15,
+    "volume": 14949216.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 117.25,
+    "high": 121.23,
+    "low": 117.25,
+    "close": 120.98,
+    "volume": 21232127.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 121.5,
+    "high": 122.35,
+    "low": 120.49,
+    "close": 121.11,
+    "volume": 12005771.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 122.8,
+    "high": 122.8,
+    "low": 119.53,
+    "close": 120.24,
+    "volume": 9958172.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 120.61,
+    "high": 120.9,
+    "low": 119.27,
+    "close": 119.53,
+    "volume": 7675699.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 119.53,
+    "high": 121.14,
+    "low": 118.4,
+    "close": 119.29,
+    "volume": 12938540.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 119.27,
+    "high": 120.11,
+    "low": 118.42,
+    "close": 119.64,
+    "volume": 10853968.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 119.21,
+    "high": 120.66,
+    "low": 119.14,
+    "close": 119.75,
+    "volume": 10132129.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 120.0,
+    "high": 121.0,
+    "low": 119.65,
+    "close": 119.94,
+    "volume": 5541329.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 120.4,
+    "high": 122.75,
+    "low": 119.84,
+    "close": 122.52,
+    "volume": 13120204.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 122.9,
+    "high": 124.71,
+    "low": 121.67,
+    "close": 122.04,
+    "volume": 20423410.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 122.74,
+    "high": 122.75,
+    "low": 120.33,
+    "close": 121.81,
+    "volume": 17109084.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 122.41,
+    "high": 122.95,
+    "low": 119.94,
+    "close": 120.83,
+    "volume": 19478525.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 120.7,
+    "high": 121.27,
+    "low": 118.73,
+    "close": 119.35,
+    "volume": 9250970.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 118.0,
+    "high": 118.94,
+    "low": 117.25,
+    "close": 118.11,
+    "volume": 13950281.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 118.0,
+    "high": 118.09,
+    "low": 114.85,
+    "close": 115.64,
+    "volume": 11448466.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 115.64,
+    "high": 116.33,
+    "low": 112.75,
+    "close": 114.99,
+    "volume": 11208157.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 115.55,
+    "high": 116.89,
+    "low": 114.35,
+    "close": 114.93,
+    "volume": 12781089.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 114.38,
+    "high": 115.65,
+    "low": 113.21,
+    "close": 113.55,
+    "volume": 12258494.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 113.55,
+    "high": 116.63,
+    "low": 113.37,
+    "close": 114.79,
+    "volume": 14170255.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 114.3,
+    "high": 114.3,
+    "low": 110.73,
+    "close": 112.33,
+    "volume": 27290462.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 112.0,
+    "high": 112.9,
+    "low": 107.53,
+    "close": 107.89,
+    "volume": 16421476.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 106.32,
+    "high": 111.36,
+    "low": 106.32,
+    "close": 109.67,
+    "volume": 17449709.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 110.59,
+    "high": 113.95,
+    "low": 110.59,
+    "close": 111.33,
+    "volume": 10103546.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 111.33,
+    "high": 111.46,
+    "low": 108.01,
+    "close": 108.4,
+    "volume": 10449787.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 110.24,
+    "high": 110.25,
+    "low": 107.61,
+    "close": 109.67,
+    "volume": 9770928.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 110.09,
+    "high": 111.82,
+    "low": 108.3,
+    "close": 111.43,
+    "volume": 12128916.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 112.8,
+    "high": 114.55,
+    "low": 110.67,
+    "close": 113.88,
+    "volume": 16047659.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 113.45,
+    "high": 113.61,
+    "low": 111.53,
+    "close": 112.9,
+    "volume": 14380990.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 113.0,
+    "high": 114.88,
+    "low": 110.11,
+    "close": 111.88,
+    "volume": 7051471.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 111.47,
+    "high": 115.0,
+    "low": 109.62,
+    "close": 114.09,
+    "volume": 10374677.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 123.99,
+    "high": 125.49,
+    "low": 119.29,
+    "close": 121.32,
+    "volume": 35289099.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 121.2,
+    "high": 123.35,
+    "low": 119.65,
+    "close": 122.62,
+    "volume": 13094471.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 121.95,
+    "high": 122.42,
+    "low": 120.33,
+    "close": 120.99,
+    "volume": 6105921.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 119.0,
+    "high": 119.63,
+    "low": 116.05,
+    "close": 118.1,
+    "volume": 18822881.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 119.7,
+    "high": 124.8,
+    "low": 119.21,
+    "close": 124.41,
+    "volume": 20428343.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 124.9,
+    "high": 131.89,
+    "low": 123.28,
+    "close": 129.43,
+    "volume": 55014074.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 130.63,
+    "high": 135.83,
+    "low": 129.69,
+    "close": 130.17,
+    "volume": 58063031.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 130.21,
+    "high": 133.76,
+    "low": 129.12,
+    "close": 132.74,
+    "volume": 35153226.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 132.58,
+    "high": 133.49,
+    "low": 130.72,
+    "close": 131.26,
+    "volume": 19324007.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 130.5,
+    "high": 132.94,
+    "low": 129.35,
+    "close": 132.31,
+    "volume": 10892515.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 132.31,
+    "high": 133.97,
+    "low": 131.22,
+    "close": 132.66,
+    "volume": 17075133.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 132.65,
+    "high": 135.59,
+    "low": 131.89,
+    "close": 133.92,
+    "volume": 14682801.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 133.92,
+    "high": 134.19,
+    "low": 129.5,
+    "close": 129.88,
+    "volume": 15598959.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 130.1,
+    "high": 132.11,
+    "low": 128.8,
+    "close": 129.42,
+    "volume": 10381669.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 130.0,
+    "high": 131.25,
+    "low": 128.48,
+    "close": 130.82,
+    "volume": 10219233.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 130.82,
+    "high": 132.34,
+    "low": 130.0,
+    "close": 131.56,
+    "volume": 14440301.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 132.5,
+    "high": 133.85,
+    "low": 132.12,
+    "close": 133.24,
+    "volume": 13635449.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 133.24,
+    "high": 135.65,
+    "low": 132.74,
+    "close": 135.31,
+    "volume": 10959037.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 135.5,
+    "high": 136.15,
+    "low": 132.89,
+    "close": 133.34,
+    "volume": 22609831.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 126.2,
+    "high": 131.8,
+    "low": 124.9,
+    "close": 128.65,
+    "volume": 24541706.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 125.0,
+    "high": 125.64,
+    "low": 121.43,
+    "close": 122.88,
+    "volume": 16183188.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 123.98,
+    "high": 127.29,
+    "low": 123.7,
+    "close": 126.34,
+    "volume": 23410571.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 126.34,
+    "high": 126.7,
+    "low": 122.49,
+    "close": 122.77,
+    "volume": 10309068.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 119.01,
+    "high": 119.5,
+    "low": 113.0,
+    "close": 117.98,
+    "volume": 14850245.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 121.0,
+    "high": 123.83,
+    "low": 119.51,
+    "close": 123.41,
+    "volume": 20469615.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 124.01,
+    "high": 125.98,
+    "low": 121.0,
+    "close": 121.39,
+    "volume": 22942902.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 120.25,
+    "high": 120.83,
+    "low": 116.64,
+    "close": 120.17,
+    "volume": 24171355.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 118.99,
+    "high": 119.59,
+    "low": 113.37,
+    "close": 113.82,
+    "volume": 27423685.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 113.82,
+    "high": 115.1,
+    "low": 111.0,
+    "close": 113.32,
+    "volume": 17822186.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 115.0,
+    "high": 116.3,
+    "low": 113.61,
+    "close": 115.83,
+    "volume": 18774691.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 116.58,
+    "high": 119.03,
+    "low": 115.89,
+    "close": 117.78,
+    "volume": 15985408.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 114.47,
+    "high": 114.98,
+    "low": 111.13,
+    "close": 111.75,
+    "volume": 18554751.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 113.0,
+    "high": 115.25,
+    "low": 111.0,
+    "close": 111.59,
+    "volume": 20814836.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 111.0,
+    "high": 111.03,
+    "low": 106.25,
+    "close": 106.59,
+    "volume": 21402616.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 110.5,
+    "high": 111.66,
+    "low": 106.53,
+    "close": 111.13,
+    "volume": 32098828.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 113.0,
+    "high": 115.65,
+    "low": 112.15,
+    "close": 113.13,
+    "volume": 21168651.0,
+    "symbol": "MOTHERSON",
+    "source": "dhan_daily"
+  }
+]

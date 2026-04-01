@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 1427.5,
+    "high": 1447.3,
+    "low": 1411.0,
+    "close": 1415.7,
+    "volume": 322804.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 1420.5,
+    "high": 1438.5,
+    "low": 1411.0,
+    "close": 1415.1,
+    "volume": 230170.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 1426.5,
+    "high": 1498.0,
+    "low": 1417.1,
+    "close": 1488.0,
+    "volume": 589610.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 1500.0,
+    "high": 1514.0,
+    "low": 1471.8,
+    "close": 1475.9,
+    "volume": 309789.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 1477.6,
+    "high": 1490.0,
+    "low": 1456.9,
+    "close": 1478.8,
+    "volume": 199686.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 1482.0,
+    "high": 1482.2,
+    "low": 1452.2,
+    "close": 1460.6,
+    "volume": 233449.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 1460.6,
+    "high": 1535.4,
+    "low": 1460.6,
+    "close": 1493.7,
+    "volume": 521730.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 1501.1,
+    "high": 1579.7,
+    "low": 1501.1,
+    "close": 1559.9,
+    "volume": 564878.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 1570.2,
+    "high": 1570.2,
+    "low": 1520.0,
+    "close": 1527.3,
+    "volume": 278477.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 1528.0,
+    "high": 1554.8,
+    "low": 1514.0,
+    "close": 1518.0,
+    "volume": 287505.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 1521.0,
+    "high": 1528.2,
+    "low": 1504.0,
+    "close": 1513.2,
+    "volume": 142717.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 1519.9,
+    "high": 1572.4,
+    "low": 1519.9,
+    "close": 1549.0,
+    "volume": 402395.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 1557.0,
+    "high": 1564.5,
+    "low": 1520.0,
+    "close": 1548.2,
+    "volume": 146471.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 1552.9,
+    "high": 1556.2,
+    "low": 1515.0,
+    "close": 1526.5,
+    "volume": 194263.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 1528.9,
+    "high": 1533.3,
+    "low": 1495.0,
+    "close": 1505.7,
+    "volume": 263781.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 1505.7,
+    "high": 1512.0,
+    "low": 1475.1,
+    "close": 1481.1,
+    "volume": 193193.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 1482.5,
+    "high": 1494.0,
+    "low": 1474.7,
+    "close": 1476.9,
+    "volume": 133355.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 1476.9,
+    "high": 1509.4,
+    "low": 1455.5,
+    "close": 1490.1,
+    "volume": 291416.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 1490.1,
+    "high": 1507.9,
+    "low": 1468.0,
+    "close": 1476.1,
+    "volume": 173251.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 1446.0,
+    "high": 1450.0,
+    "low": 1325.0,
+    "close": 1336.5,
+    "volume": 2324337.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 1365.0,
+    "high": 1588.0,
+    "low": 1362.0,
+    "close": 1564.4,
+    "volume": 11265455.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 1544.0,
+    "high": 1550.0,
+    "low": 1500.1,
+    "close": 1516.0,
+    "volume": 1440545.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 1510.0,
+    "high": 1524.0,
+    "low": 1465.2,
+    "close": 1492.8,
+    "volume": 806193.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 1506.2,
+    "high": 1508.6,
+    "low": 1450.5,
+    "close": 1460.0,
+    "volume": 574724.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 1460.0,
+    "high": 1467.4,
+    "low": 1425.0,
+    "close": 1429.2,
+    "volume": 428920.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 1431.0,
+    "high": 1469.0,
+    "low": 1413.5,
+    "close": 1424.6,
+    "volume": 448509.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 1425.4,
+    "high": 1428.8,
+    "low": 1390.0,
+    "close": 1394.5,
+    "volume": 293547.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 1408.7,
+    "high": 1429.9,
+    "low": 1393.7,
+    "close": 1399.6,
+    "volume": 468005.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 1407.5,
+    "high": 1443.0,
+    "low": 1397.7,
+    "close": 1418.5,
+    "volume": 319003.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 1400.3,
+    "high": 1423.9,
+    "low": 1385.1,
+    "close": 1388.3,
+    "volume": 294057.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 1395.1,
+    "high": 1400.5,
+    "low": 1365.0,
+    "close": 1368.4,
+    "volume": 219821.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 1374.7,
+    "high": 1388.7,
+    "low": 1344.0,
+    "close": 1355.2,
+    "volume": 303086.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 1360.0,
+    "high": 1368.0,
+    "low": 1345.0,
+    "close": 1356.5,
+    "volume": 254882.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 1356.5,
+    "high": 1358.0,
+    "low": 1325.0,
+    "close": 1342.7,
+    "volume": 461750.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 1349.8,
+    "high": 1379.0,
+    "low": 1330.1,
+    "close": 1339.0,
+    "volume": 334392.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 1355.0,
+    "high": 1380.0,
+    "low": 1348.0,
+    "close": 1372.7,
+    "volume": 135883.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 1383.7,
+    "high": 1389.0,
+    "low": 1351.0,
+    "close": 1358.8,
+    "volume": 214221.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 1360.0,
+    "high": 1360.1,
+    "low": 1321.6,
+    "close": 1332.4,
+    "volume": 229518.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 1333.0,
+    "high": 1338.9,
+    "low": 1291.5,
+    "close": 1294.4,
+    "volume": 582530.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 1299.9,
+    "high": 1311.4,
+    "low": 1291.1,
+    "close": 1296.9,
+    "volume": 240985.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 1303.5,
+    "high": 1328.6,
+    "low": 1289.9,
+    "close": 1306.6,
+    "volume": 335217.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 1314.0,
+    "high": 1314.0,
+    "low": 1289.7,
+    "close": 1291.1,
+    "volume": 189594.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 1288.0,
+    "high": 1314.4,
+    "low": 1276.0,
+    "close": 1281.5,
+    "volume": 290067.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 1290.4,
+    "high": 1433.0,
+    "low": 1288.7,
+    "close": 1413.8,
+    "volume": 6424076.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 1409.5,
+    "high": 1414.8,
+    "low": 1360.1,
+    "close": 1365.3,
+    "volume": 864591.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 1366.1,
+    "high": 1369.9,
+    "low": 1341.3,
+    "close": 1353.3,
+    "volume": 372784.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 1341.1,
+    "high": 1345.9,
+    "low": 1317.5,
+    "close": 1337.7,
+    "volume": 270574.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 1337.7,
+    "high": 1372.4,
+    "low": 1325.0,
+    "close": 1361.3,
+    "volume": 391812.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 1361.3,
+    "high": 1361.3,
+    "low": 1325.3,
+    "close": 1331.8,
+    "volume": 259801.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 1331.9,
+    "high": 1380.0,
+    "low": 1329.3,
+    "close": 1360.2,
+    "volume": 428206.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 1360.2,
+    "high": 1373.4,
+    "low": 1341.5,
+    "close": 1347.0,
+    "volume": 181075.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 1344.8,
+    "high": 1357.0,
+    "low": 1339.8,
+    "close": 1345.5,
+    "volume": 308545.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 1345.5,
+    "high": 1399.8,
+    "low": 1341.1,
+    "close": 1368.3,
+    "volume": 380039.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 1367.8,
+    "high": 1367.8,
+    "low": 1337.7,
+    "close": 1344.4,
+    "volume": 185861.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 1344.4,
+    "high": 1352.5,
+    "low": 1325.1,
+    "close": 1330.6,
+    "volume": 189463.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 1331.0,
+    "high": 1337.7,
+    "low": 1315.0,
+    "close": 1325.1,
+    "volume": 184310.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 1325.1,
+    "high": 1325.1,
+    "low": 1305.0,
+    "close": 1311.3,
+    "volume": 149686.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 1312.0,
+    "high": 1313.2,
+    "low": 1272.0,
+    "close": 1292.6,
+    "volume": 284948.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 1292.6,
+    "high": 1298.5,
+    "low": 1265.0,
+    "close": 1270.2,
+    "volume": 179968.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 1276.4,
+    "high": 1287.1,
+    "low": 1257.7,
+    "close": 1278.8,
+    "volume": 484555.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 1278.8,
+    "high": 1317.9,
+    "low": 1274.1,
+    "close": 1278.7,
+    "volume": 459041.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 1280.0,
+    "high": 1281.5,
+    "low": 1230.0,
+    "close": 1235.0,
+    "volume": 445893.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 1245.1,
+    "high": 1482.0,
+    "low": 1225.2,
+    "close": 1472.2,
+    "volume": 13192223.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 1492.0,
+    "high": 1566.9,
+    "low": 1465.7,
+    "close": 1494.8,
+    "volume": 15813549.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 1475.0,
+    "high": 1479.6,
+    "low": 1404.6,
+    "close": 1415.3,
+    "volume": 2586715.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 1400.0,
+    "high": 1435.4,
+    "low": 1324.1,
+    "close": 1331.9,
+    "volume": 2440874.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 1331.0,
+    "high": 1402.0,
+    "low": 1318.2,
+    "close": 1360.0,
+    "volume": 5339868.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 1360.0,
+    "high": 1360.1,
+    "low": 1308.0,
+    "close": 1315.4,
+    "volume": 807709.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 1317.8,
+    "high": 1343.4,
+    "low": 1291.5,
+    "close": 1321.9,
+    "volume": 775123.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 1322.0,
+    "high": 1377.9,
+    "low": 1312.2,
+    "close": 1333.5,
+    "volume": 1136392.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 1333.8,
+    "high": 1346.4,
+    "low": 1319.2,
+    "close": 1336.2,
+    "volume": 369140.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 1337.1,
+    "high": 1350.6,
+    "low": 1323.0,
+    "close": 1341.2,
+    "volume": 421136.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 1341.2,
+    "high": 1353.8,
+    "low": 1336.0,
+    "close": 1341.0,
+    "volume": 190798.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 1341.0,
+    "high": 1365.0,
+    "low": 1329.3,
+    "close": 1357.2,
+    "volume": 387890.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 1357.2,
+    "high": 1394.4,
+    "low": 1348.3,
+    "close": 1358.9,
+    "volume": 669800.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 1358.9,
+    "high": 1384.8,
+    "low": 1327.3,
+    "close": 1379.5,
+    "volume": 514442.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 1379.5,
+    "high": 1484.0,
+    "low": 1373.3,
+    "close": 1411.1,
+    "volume": 3918116.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 1412.0,
+    "high": 1453.0,
+    "low": 1412.0,
+    "close": 1444.5,
+    "volume": 681003.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 1446.0,
+    "high": 1476.9,
+    "low": 1432.5,
+    "close": 1444.9,
+    "volume": 568252.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 1446.0,
+    "high": 1461.0,
+    "low": 1417.0,
+    "close": 1437.0,
+    "volume": 434423.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 1437.5,
+    "high": 1465.9,
+    "low": 1420.1,
+    "close": 1434.3,
+    "volume": 696300.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 1441.5,
+    "high": 1457.1,
+    "low": 1418.2,
+    "close": 1428.4,
+    "volume": 345689.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 1426.0,
+    "high": 1434.6,
+    "low": 1360.1,
+    "close": 1374.2,
+    "volume": 1435368.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 1381.0,
+    "high": 1467.9,
+    "low": 1373.0,
+    "close": 1446.2,
+    "volume": 2189568.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 1438.0,
+    "high": 1443.8,
+    "low": 1411.6,
+    "close": 1422.9,
+    "volume": 449860.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 1423.0,
+    "high": 1438.0,
+    "low": 1401.7,
+    "close": 1406.2,
+    "volume": 455850.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 1408.0,
+    "high": 1484.0,
+    "low": 1401.0,
+    "close": 1452.4,
+    "volume": 1876769.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 1452.4,
+    "high": 1493.0,
+    "low": 1443.0,
+    "close": 1465.7,
+    "volume": 958247.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 1465.7,
+    "high": 1529.0,
+    "low": 1460.7,
+    "close": 1512.0,
+    "volume": 1537496.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 1511.8,
+    "high": 1516.9,
+    "low": 1453.0,
+    "close": 1458.4,
+    "volume": 623559.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 1458.0,
+    "high": 1465.5,
+    "low": 1395.0,
+    "close": 1403.9,
+    "volume": 538432.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 1410.0,
+    "high": 1417.4,
+    "low": 1355.0,
+    "close": 1393.8,
+    "volume": 712356.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 1400.0,
+    "high": 1408.0,
+    "low": 1378.0,
+    "close": 1387.6,
+    "volume": 269809.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 1387.6,
+    "high": 1418.3,
+    "low": 1384.5,
+    "close": 1395.1,
+    "volume": 326215.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 1395.2,
+    "high": 1459.9,
+    "low": 1393.9,
+    "close": 1427.6,
+    "volume": 628321.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 1419.2,
+    "high": 1437.0,
+    "low": 1394.1,
+    "close": 1417.6,
+    "volume": 449246.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 1417.6,
+    "high": 1417.7,
+    "low": 1361.9,
+    "close": 1376.0,
+    "volume": 479884.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 1367.1,
+    "high": 1399.0,
+    "low": 1335.0,
+    "close": 1348.6,
+    "volume": 694792.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 1367.3,
+    "high": 1386.8,
+    "low": 1351.1,
+    "close": 1360.5,
+    "volume": 320173.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 1363.0,
+    "high": 1367.0,
+    "low": 1342.0,
+    "close": 1351.6,
+    "volume": 259368.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 1375.1,
+    "high": 1411.9,
+    "low": 1335.1,
+    "close": 1348.6,
+    "volume": 436426.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 1351.0,
+    "high": 1364.0,
+    "low": 1343.6,
+    "close": 1356.7,
+    "volume": 293985.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 1358.0,
+    "high": 1378.0,
+    "low": 1340.2,
+    "close": 1371.7,
+    "volume": 373581.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 1365.0,
+    "high": 1391.0,
+    "low": 1350.0,
+    "close": 1382.2,
+    "volume": 249013.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 1371.0,
+    "high": 1394.3,
+    "low": 1341.0,
+    "close": 1353.8,
+    "volume": 286844.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 1348.6,
+    "high": 1354.2,
+    "low": 1275.0,
+    "close": 1315.9,
+    "volume": 571159.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 1390.0,
+    "high": 1397.1,
+    "low": 1330.0,
+    "close": 1350.1,
+    "volume": 626285.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 1353.0,
+    "high": 1440.0,
+    "low": 1346.0,
+    "close": 1408.5,
+    "volume": 791059.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 1404.9,
+    "high": 1408.0,
+    "low": 1359.8,
+    "close": 1395.7,
+    "volume": 330945.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 1388.0,
+    "high": 1400.2,
+    "low": 1366.5,
+    "close": 1398.4,
+    "volume": 228001.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 1410.0,
+    "high": 1463.0,
+    "low": 1399.1,
+    "close": 1411.2,
+    "volume": 613961.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 1426.0,
+    "high": 1455.0,
+    "low": 1387.2,
+    "close": 1429.1,
+    "volume": 2152371.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 1431.1,
+    "high": 1437.9,
+    "low": 1398.0,
+    "close": 1402.1,
+    "volume": 479651.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 1402.1,
+    "high": 1402.1,
+    "low": 1373.0,
+    "close": 1382.9,
+    "volume": 262794.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 1370.0,
+    "high": 1435.0,
+    "low": 1363.0,
+    "close": 1394.8,
+    "volume": 465807.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 1394.7,
+    "high": 1411.9,
+    "low": 1385.5,
+    "close": 1390.1,
+    "volume": 213837.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 1383.0,
+    "high": 1407.1,
+    "low": 1381.0,
+    "close": 1396.2,
+    "volume": 351181.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 1391.0,
+    "high": 1438.8,
+    "low": 1390.0,
+    "close": 1433.4,
+    "volume": 569435.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 1433.5,
+    "high": 1436.9,
+    "low": 1375.1,
+    "close": 1392.4,
+    "volume": 296985.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 1382.4,
+    "high": 1394.0,
+    "low": 1375.2,
+    "close": 1381.6,
+    "volume": 180341.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 1381.6,
+    "high": 1390.5,
+    "low": 1353.2,
+    "close": 1364.9,
+    "volume": 261499.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 1364.9,
+    "high": 1368.5,
+    "low": 1346.8,
+    "close": 1362.0,
+    "volume": 244541.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 1362.0,
+    "high": 1388.0,
+    "low": 1351.2,
+    "close": 1377.1,
+    "volume": 213080.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 1373.2,
+    "high": 1404.7,
+    "low": 1359.0,
+    "close": 1363.6,
+    "volume": 218413.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 1366.7,
+    "high": 1385.4,
+    "low": 1355.0,
+    "close": 1361.9,
+    "volume": 178938.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 1310.0,
+    "high": 1347.4,
+    "low": 1295.2,
+    "close": 1310.0,
+    "volume": 350376.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 1305.0,
+    "high": 1308.3,
+    "low": 1271.9,
+    "close": 1290.3,
+    "volume": 792657.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 1290.3,
+    "high": 1317.0,
+    "low": 1288.2,
+    "close": 1305.2,
+    "volume": 410996.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 1305.1,
+    "high": 1346.0,
+    "low": 1294.8,
+    "close": 1299.6,
+    "volume": 313434.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 1294.9,
+    "high": 1295.0,
+    "low": 1247.0,
+    "close": 1269.2,
+    "volume": 387956.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 1276.0,
+    "high": 1339.8,
+    "low": 1276.0,
+    "close": 1327.4,
+    "volume": 576862.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 1327.4,
+    "high": 1342.0,
+    "low": 1300.1,
+    "close": 1305.4,
+    "volume": 218283.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 1304.7,
+    "high": 1314.9,
+    "low": 1278.1,
+    "close": 1298.6,
+    "volume": 236696.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 1298.0,
+    "high": 1298.0,
+    "low": 1202.6,
+    "close": 1211.3,
+    "volume": 1012951.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 1202.0,
+    "high": 1236.8,
+    "low": 1175.2,
+    "close": 1196.4,
+    "volume": 712261.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 1197.0,
+    "high": 1214.0,
+    "low": 1185.0,
+    "close": 1188.7,
+    "volume": 363884.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 1196.8,
+    "high": 1225.9,
+    "low": 1192.0,
+    "close": 1215.6,
+    "volume": 422211.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 1199.0,
+    "high": 1209.0,
+    "low": 1177.1,
+    "close": 1187.3,
+    "volume": 341228.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 1197.9,
+    "high": 1215.9,
+    "low": 1166.5,
+    "close": 1176.2,
+    "volume": 412681.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 1164.9,
+    "high": 1164.9,
+    "low": 1086.7,
+    "close": 1100.3,
+    "volume": 804592.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 1130.0,
+    "high": 1161.6,
+    "low": 1114.0,
+    "close": 1138.8,
+    "volume": 1034234.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 1155.9,
+    "high": 1246.5,
+    "low": 1144.7,
+    "close": 1197.2,
+    "volume": 2216107.0,
+    "symbol": "WOCKPHARMA",
+    "source": "dhan_daily"
+  }
+]

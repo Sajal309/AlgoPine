@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 34.66,
+    "high": 35.17,
+    "low": 34.52,
+    "close": 35.05,
+    "volume": 3173078.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 35.05,
+    "high": 35.78,
+    "low": 34.91,
+    "close": 35.37,
+    "volume": 4521464.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 35.4,
+    "high": 35.77,
+    "low": 35.4,
+    "close": 35.68,
+    "volume": 2716808.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 35.9,
+    "high": 36.09,
+    "low": 35.24,
+    "close": 35.32,
+    "volume": 2479012.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 35.45,
+    "high": 35.54,
+    "low": 35.06,
+    "close": 35.18,
+    "volume": 2919982.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 35.44,
+    "high": 36.15,
+    "low": 35.3,
+    "close": 35.72,
+    "volume": 4110992.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 35.75,
+    "high": 35.95,
+    "low": 35.5,
+    "close": 35.56,
+    "volume": 2345143.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 35.71,
+    "high": 36.5,
+    "low": 35.71,
+    "close": 36.2,
+    "volume": 5949159.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 36.45,
+    "high": 37.09,
+    "low": 36.25,
+    "close": 36.35,
+    "volume": 6326499.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 36.64,
+    "high": 36.64,
+    "low": 36.15,
+    "close": 36.28,
+    "volume": 3425048.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 36.44,
+    "high": 36.91,
+    "low": 36.3,
+    "close": 36.67,
+    "volume": 4515505.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 36.85,
+    "high": 37.27,
+    "low": 36.62,
+    "close": 36.94,
+    "volume": 5350152.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 37.19,
+    "high": 38.18,
+    "low": 37.02,
+    "close": 37.82,
+    "volume": 11567843.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 38.12,
+    "high": 38.31,
+    "low": 37.52,
+    "close": 37.67,
+    "volume": 6499262.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 37.68,
+    "high": 38.5,
+    "low": 37.55,
+    "close": 38.2,
+    "volume": 9925584.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 38.2,
+    "high": 38.46,
+    "low": 37.67,
+    "close": 37.84,
+    "volume": 6152998.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 37.8,
+    "high": 38.19,
+    "low": 37.42,
+    "close": 37.91,
+    "volume": 5952985.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 38.3,
+    "high": 38.75,
+    "low": 37.57,
+    "close": 37.66,
+    "volume": 11316860.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 37.65,
+    "high": 37.75,
+    "low": 37.19,
+    "close": 37.3,
+    "volume": 3828731.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 37.28,
+    "high": 37.28,
+    "low": 36.1,
+    "close": 36.21,
+    "volume": 5189463.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 36.21,
+    "high": 36.9,
+    "low": 36.08,
+    "close": 36.56,
+    "volume": 5332395.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 36.57,
+    "high": 37.9,
+    "low": 36.5,
+    "close": 37.78,
+    "volume": 8396914.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 37.9,
+    "high": 38.2,
+    "low": 37.45,
+    "close": 37.63,
+    "volume": 9487959.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 37.65,
+    "high": 38.06,
+    "low": 37.51,
+    "close": 37.8,
+    "volume": 4734272.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 38.0,
+    "high": 38.35,
+    "low": 37.63,
+    "close": 37.77,
+    "volume": 5070215.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 37.78,
+    "high": 37.95,
+    "low": 37.49,
+    "close": 37.67,
+    "volume": 4263973.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 37.8,
+    "high": 37.8,
+    "low": 37.15,
+    "close": 37.33,
+    "volume": 3938265.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 37.44,
+    "high": 37.47,
+    "low": 37.02,
+    "close": 37.32,
+    "volume": 3923974.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 37.4,
+    "high": 38.7,
+    "low": 37.25,
+    "close": 38.12,
+    "volume": 12534410.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 37.99,
+    "high": 38.05,
+    "low": 37.45,
+    "close": 37.8,
+    "volume": 4620557.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 37.8,
+    "high": 37.88,
+    "low": 36.66,
+    "close": 36.76,
+    "volume": 6161837.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 36.95,
+    "high": 38.33,
+    "low": 36.69,
+    "close": 38.0,
+    "volume": 11704978.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 38.25,
+    "high": 38.78,
+    "low": 37.74,
+    "close": 37.91,
+    "volume": 7369943.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 37.9,
+    "high": 38.08,
+    "low": 36.79,
+    "close": 36.92,
+    "volume": 8954242.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 37.1,
+    "high": 39.35,
+    "low": 36.76,
+    "close": 38.75,
+    "volume": 33548150.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 39.0,
+    "high": 39.25,
+    "low": 38.9,
+    "close": 39.1,
+    "volume": 3458762.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 39.3,
+    "high": 40.2,
+    "low": 38.87,
+    "close": 39.44,
+    "volume": 18053104.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 39.44,
+    "high": 39.55,
+    "low": 38.8,
+    "close": 39.07,
+    "volume": 7646350.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 39.06,
+    "high": 40.14,
+    "low": 38.9,
+    "close": 39.87,
+    "volume": 11453931.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 40.19,
+    "high": 40.65,
+    "low": 39.45,
+    "close": 40.4,
+    "volume": 21438168.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 40.53,
+    "high": 40.54,
+    "low": 40.01,
+    "close": 40.22,
+    "volume": 9529362.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 40.2,
+    "high": 40.22,
+    "low": 39.15,
+    "close": 39.3,
+    "volume": 8067258.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 39.25,
+    "high": 40.6,
+    "low": 39.12,
+    "close": 39.48,
+    "volume": 18890290.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 39.7,
+    "high": 40.53,
+    "low": 39.33,
+    "close": 39.95,
+    "volume": 14532854.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 40.0,
+    "high": 40.0,
+    "low": 39.05,
+    "close": 39.15,
+    "volume": 9734826.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 39.15,
+    "high": 39.4,
+    "low": 38.0,
+    "close": 38.11,
+    "volume": 8874279.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 38.0,
+    "high": 39.18,
+    "low": 37.47,
+    "close": 38.96,
+    "volume": 9470165.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 39.01,
+    "high": 39.19,
+    "low": 38.56,
+    "close": 38.97,
+    "volume": 6368783.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 38.89,
+    "high": 38.89,
+    "low": 37.58,
+    "close": 37.68,
+    "volume": 11579908.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 38.0,
+    "high": 38.11,
+    "low": 37.55,
+    "close": 37.78,
+    "volume": 6919311.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 37.91,
+    "high": 37.97,
+    "low": 37.34,
+    "close": 37.45,
+    "volume": 7221913.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 37.25,
+    "high": 38.05,
+    "low": 37.24,
+    "close": 37.91,
+    "volume": 5052612.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 38.09,
+    "high": 39.55,
+    "low": 37.91,
+    "close": 38.85,
+    "volume": 16450256.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 38.85,
+    "high": 39.58,
+    "low": 38.52,
+    "close": 38.92,
+    "volume": 12336408.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 38.9,
+    "high": 39.6,
+    "low": 38.51,
+    "close": 39.43,
+    "volume": 9788546.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 39.6,
+    "high": 39.75,
+    "low": 38.55,
+    "close": 38.64,
+    "volume": 7294988.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 38.55,
+    "high": 38.7,
+    "low": 38.0,
+    "close": 38.04,
+    "volume": 4832140.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 38.2,
+    "high": 38.44,
+    "low": 37.7,
+    "close": 37.81,
+    "volume": 5274363.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 37.9,
+    "high": 38.54,
+    "low": 37.75,
+    "close": 38.34,
+    "volume": 4699766.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 38.49,
+    "high": 39.47,
+    "low": 38.35,
+    "close": 38.75,
+    "volume": 8590361.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 38.94,
+    "high": 39.04,
+    "low": 38.5,
+    "close": 38.73,
+    "volume": 3879216.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 38.75,
+    "high": 38.75,
+    "low": 38.27,
+    "close": 38.37,
+    "volume": 3257282.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 38.5,
+    "high": 39.04,
+    "low": 38.1,
+    "close": 38.44,
+    "volume": 6879170.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 38.44,
+    "high": 38.94,
+    "low": 37.87,
+    "close": 38.18,
+    "volume": 6784674.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 38.14,
+    "high": 38.19,
+    "low": 37.1,
+    "close": 37.28,
+    "volume": 7355061.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 37.19,
+    "high": 37.57,
+    "low": 36.96,
+    "close": 37.06,
+    "volume": 4818325.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 37.05,
+    "high": 37.49,
+    "low": 36.8,
+    "close": 36.89,
+    "volume": 8160060.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 36.97,
+    "high": 37.13,
+    "low": 36.0,
+    "close": 36.27,
+    "volume": 7499334.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 36.19,
+    "high": 36.56,
+    "low": 35.52,
+    "close": 36.48,
+    "volume": 5614834.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 36.43,
+    "high": 36.98,
+    "low": 36.12,
+    "close": 36.2,
+    "volume": 4485659.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 36.28,
+    "high": 36.64,
+    "low": 35.94,
+    "close": 36.55,
+    "volume": 4403117.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 36.67,
+    "high": 36.81,
+    "low": 36.25,
+    "close": 36.42,
+    "volume": 3546507.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 36.4,
+    "high": 36.61,
+    "low": 36.03,
+    "close": 36.55,
+    "volume": 3514966.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 36.49,
+    "high": 36.49,
+    "low": 36.06,
+    "close": 36.14,
+    "volume": 3261959.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 36.19,
+    "high": 36.38,
+    "low": 35.75,
+    "close": 35.95,
+    "volume": 5118905.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 35.94,
+    "high": 36.1,
+    "low": 35.4,
+    "close": 36.02,
+    "volume": 4961235.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 36.02,
+    "high": 36.99,
+    "low": 35.89,
+    "close": 36.78,
+    "volume": 7343751.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 36.95,
+    "high": 37.24,
+    "low": 36.7,
+    "close": 37.13,
+    "volume": 4972009.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 37.31,
+    "high": 37.37,
+    "low": 37.01,
+    "close": 37.12,
+    "volume": 2517914.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 37.28,
+    "high": 37.31,
+    "low": 36.95,
+    "close": 37.01,
+    "volume": 2191068.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 37.14,
+    "high": 37.2,
+    "low": 36.76,
+    "close": 36.86,
+    "volume": 2841717.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 37.01,
+    "high": 37.08,
+    "low": 36.44,
+    "close": 36.58,
+    "volume": 3071419.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 36.4,
+    "high": 37.2,
+    "low": 36.25,
+    "close": 37.06,
+    "volume": 5034645.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 37.09,
+    "high": 37.75,
+    "low": 37.05,
+    "close": 37.4,
+    "volume": 7813631.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 37.54,
+    "high": 38.07,
+    "low": 37.24,
+    "close": 37.6,
+    "volume": 3995490.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 37.64,
+    "high": 38.89,
+    "low": 37.64,
+    "close": 38.77,
+    "volume": 10291424.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 39.0,
+    "high": 39.65,
+    "low": 38.27,
+    "close": 38.55,
+    "volume": 12929374.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 38.68,
+    "high": 38.93,
+    "low": 38.3,
+    "close": 38.4,
+    "volume": 6229544.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 38.4,
+    "high": 38.75,
+    "low": 38.11,
+    "close": 38.37,
+    "volume": 4206899.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 38.37,
+    "high": 38.46,
+    "low": 37.2,
+    "close": 37.34,
+    "volume": 5675801.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 37.2,
+    "high": 37.69,
+    "low": 36.8,
+    "close": 36.9,
+    "volume": 5279984.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 36.94,
+    "high": 37.33,
+    "low": 36.3,
+    "close": 37.23,
+    "volume": 7318695.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 37.41,
+    "high": 37.8,
+    "low": 37.25,
+    "close": 37.71,
+    "volume": 5135152.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 37.89,
+    "high": 38.65,
+    "low": 37.5,
+    "close": 38.29,
+    "volume": 11056420.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 38.67,
+    "high": 39.75,
+    "low": 38.44,
+    "close": 38.58,
+    "volume": 38444801.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 38.7,
+    "high": 38.8,
+    "low": 38.16,
+    "close": 38.26,
+    "volume": 9243193.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 38.07,
+    "high": 38.35,
+    "low": 36.61,
+    "close": 36.88,
+    "volume": 8890839.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 36.55,
+    "high": 37.15,
+    "low": 36.16,
+    "close": 36.86,
+    "volume": 10109824.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 37.33,
+    "high": 37.86,
+    "low": 36.92,
+    "close": 37.2,
+    "volume": 5900328.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 37.35,
+    "high": 37.35,
+    "low": 36.2,
+    "close": 36.31,
+    "volume": 5119690.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 36.5,
+    "high": 36.51,
+    "low": 35.5,
+    "close": 36.05,
+    "volume": 8475670.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 36.21,
+    "high": 37.25,
+    "low": 36.13,
+    "close": 37.14,
+    "volume": 5298128.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 37.26,
+    "high": 37.41,
+    "low": 36.6,
+    "close": 36.71,
+    "volume": 4923807.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 36.62,
+    "high": 37.57,
+    "low": 36.15,
+    "close": 37.43,
+    "volume": 8898237.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 36.26,
+    "high": 37.34,
+    "low": 35.7,
+    "close": 36.28,
+    "volume": 9723281.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 36.55,
+    "high": 36.55,
+    "low": 35.52,
+    "close": 36.36,
+    "volume": 5593767.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 37.9,
+    "high": 37.9,
+    "low": 36.3,
+    "close": 36.64,
+    "volume": 6694352.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 36.64,
+    "high": 37.44,
+    "low": 36.4,
+    "close": 37.26,
+    "volume": 5271841.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 37.21,
+    "high": 37.62,
+    "low": 36.83,
+    "close": 36.97,
+    "volume": 3938009.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 36.84,
+    "high": 37.15,
+    "low": 36.52,
+    "close": 37.0,
+    "volume": 4886718.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 37.5,
+    "high": 37.98,
+    "low": 37.25,
+    "close": 37.74,
+    "volume": 5823510.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 38.0,
+    "high": 38.35,
+    "low": 37.74,
+    "close": 37.96,
+    "volume": 5227361.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 38.12,
+    "high": 38.12,
+    "low": 37.41,
+    "close": 37.81,
+    "volume": 4104974.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 37.81,
+    "high": 37.9,
+    "low": 37.37,
+    "close": 37.43,
+    "volume": 4686608.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 37.23,
+    "high": 37.23,
+    "low": 36.76,
+    "close": 36.88,
+    "volume": 4146211.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 36.79,
+    "high": 37.3,
+    "low": 36.6,
+    "close": 37.25,
+    "volume": 3032280.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 37.26,
+    "high": 38.8,
+    "low": 37.23,
+    "close": 37.94,
+    "volume": 8652022.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 38.2,
+    "high": 38.75,
+    "low": 38.14,
+    "close": 38.6,
+    "volume": 7965238.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 39.0,
+    "high": 39.0,
+    "low": 37.96,
+    "close": 38.08,
+    "volume": 8226285.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 37.8,
+    "high": 38.6,
+    "low": 37.8,
+    "close": 38.31,
+    "volume": 4793228.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 38.85,
+    "high": 39.35,
+    "low": 38.36,
+    "close": 38.51,
+    "volume": 10723099.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 38.5,
+    "high": 40.2,
+    "low": 38.2,
+    "close": 39.39,
+    "volume": 32680044.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 40.0,
+    "high": 40.85,
+    "low": 39.3,
+    "close": 40.25,
+    "volume": 29869875.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 40.46,
+    "high": 40.92,
+    "low": 39.84,
+    "close": 40.44,
+    "volume": 21603185.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 40.45,
+    "high": 40.68,
+    "low": 39.95,
+    "close": 40.07,
+    "volume": 13409556.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 37.79,
+    "high": 39.2,
+    "low": 37.79,
+    "close": 38.74,
+    "volume": 16935521.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 38.0,
+    "high": 38.0,
+    "low": 36.86,
+    "close": 37.07,
+    "volume": 14165258.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 37.19,
+    "high": 37.9,
+    "low": 37.12,
+    "close": 37.73,
+    "volume": 7047382.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 37.79,
+    "high": 37.79,
+    "low": 37.0,
+    "close": 37.12,
+    "volume": 4440710.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 36.98,
+    "high": 36.98,
+    "low": 34.92,
+    "close": 35.78,
+    "volume": 11169102.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 36.2,
+    "high": 36.89,
+    "low": 35.73,
+    "close": 36.74,
+    "volume": 9013385.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 36.96,
+    "high": 37.15,
+    "low": 36.5,
+    "close": 36.61,
+    "volume": 5534363.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 36.17,
+    "high": 36.98,
+    "low": 35.62,
+    "close": 36.61,
+    "volume": 6995129.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 36.45,
+    "high": 36.5,
+    "low": 35.22,
+    "close": 35.5,
+    "volume": 7380138.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 35.5,
+    "high": 35.59,
+    "low": 34.52,
+    "close": 35.04,
+    "volume": 9256251.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 35.33,
+    "high": 35.33,
+    "low": 34.69,
+    "close": 34.94,
+    "volume": 4813484.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 35.24,
+    "high": 35.5,
+    "low": 35.01,
+    "close": 35.18,
+    "volume": 5776418.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 34.79,
+    "high": 34.79,
+    "low": 33.52,
+    "close": 33.61,
+    "volume": 10421888.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 33.95,
+    "high": 34.69,
+    "low": 33.85,
+    "close": 34.17,
+    "volume": 10251996.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 33.6,
+    "high": 33.69,
+    "low": 32.4,
+    "close": 32.56,
+    "volume": 12336817.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 33.4,
+    "high": 33.45,
+    "low": 32.48,
+    "close": 33.06,
+    "volume": 7756701.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 33.29,
+    "high": 34.25,
+    "low": 33.29,
+    "close": 34.12,
+    "volume": 6777671.0,
+    "symbol": "CENTRALBK",
+    "source": "dhan_daily"
+  }
+]

@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 240.6,
+    "high": 245.2,
+    "low": 236.2,
+    "close": 243.89,
+    "volume": 1214606.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 245.2,
+    "high": 246.8,
+    "low": 240.21,
+    "close": 240.81,
+    "volume": 1359371.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 239.55,
+    "high": 241.71,
+    "low": 236.3,
+    "close": 237.28,
+    "volume": 1750720.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 240.9,
+    "high": 246.73,
+    "low": 238.1,
+    "close": 242.5,
+    "volume": 2471295.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 243.0,
+    "high": 244.0,
+    "low": 235.64,
+    "close": 236.81,
+    "volume": 1332743.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 237.99,
+    "high": 245.9,
+    "low": 237.02,
+    "close": 242.81,
+    "volume": 2200813.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 242.44,
+    "high": 244.4,
+    "low": 239.0,
+    "close": 243.29,
+    "volume": 1142690.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 244.5,
+    "high": 249.2,
+    "low": 242.4,
+    "close": 244.17,
+    "volume": 1705711.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 244.27,
+    "high": 245.27,
+    "low": 241.33,
+    "close": 242.11,
+    "volume": 595308.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 242.2,
+    "high": 246.7,
+    "low": 242.2,
+    "close": 243.8,
+    "volume": 897760.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 243.8,
+    "high": 245.35,
+    "low": 241.0,
+    "close": 241.42,
+    "volume": 1036095.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 242.2,
+    "high": 289.7,
+    "low": 242.2,
+    "close": 289.3,
+    "volume": 109209967.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 295.0,
+    "high": 304.7,
+    "low": 282.1,
+    "close": 292.18,
+    "volume": 59510999.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 290.0,
+    "high": 291.3,
+    "low": 284.12,
+    "close": 288.14,
+    "volume": 8590924.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 288.14,
+    "high": 314.4,
+    "low": 286.86,
+    "close": 299.73,
+    "volume": 80255917.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 299.5,
+    "high": 302.22,
+    "low": 288.0,
+    "close": 290.2,
+    "volume": 10029149.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 291.5,
+    "high": 292.48,
+    "low": 283.27,
+    "close": 285.03,
+    "volume": 3327492.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 285.0,
+    "high": 285.0,
+    "low": 272.96,
+    "close": 274.06,
+    "volume": 3960191.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 274.1,
+    "high": 277.0,
+    "low": 267.11,
+    "close": 268.83,
+    "volume": 3789384.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 270.1,
+    "high": 270.5,
+    "low": 260.0,
+    "close": 264.83,
+    "volume": 2542719.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 268.75,
+    "high": 299.89,
+    "low": 262.55,
+    "close": 291.24,
+    "volume": 17615667.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 296.78,
+    "high": 296.78,
+    "low": 281.6,
+    "close": 283.43,
+    "volume": 15712755.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 285.0,
+    "high": 285.1,
+    "low": 275.8,
+    "close": 279.0,
+    "volume": 4006458.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 279.0,
+    "high": 282.45,
+    "low": 277.2,
+    "close": 279.85,
+    "volume": 2690560.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 280.9,
+    "high": 281.2,
+    "low": 275.0,
+    "close": 276.9,
+    "volume": 1265916.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 279.05,
+    "high": 279.9,
+    "low": 273.5,
+    "close": 274.75,
+    "volume": 1419368.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 275.8,
+    "high": 278.9,
+    "low": 272.2,
+    "close": 274.15,
+    "volume": 2106237.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 274.35,
+    "high": 275.3,
+    "low": 266.7,
+    "close": 268.6,
+    "volume": 1785776.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 269.7,
+    "high": 293.8,
+    "low": 267.7,
+    "close": 290.1,
+    "volume": 37530912.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 286.0,
+    "high": 286.95,
+    "low": 278.0,
+    "close": 279.4,
+    "volume": 4772640.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 279.3,
+    "high": 279.85,
+    "low": 268.55,
+    "close": 273.0,
+    "volume": 2796136.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 274.5,
+    "high": 278.95,
+    "low": 272.95,
+    "close": 276.6,
+    "volume": 2352910.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 276.0,
+    "high": 276.5,
+    "low": 270.8,
+    "close": 271.7,
+    "volume": 1507563.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 272.45,
+    "high": 274.35,
+    "low": 267.1,
+    "close": 268.9,
+    "volume": 1698221.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 268.65,
+    "high": 270.0,
+    "low": 263.45,
+    "close": 267.2,
+    "volume": 1641610.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 270.4,
+    "high": 272.0,
+    "low": 267.15,
+    "close": 268.5,
+    "volume": 445352.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 269.0,
+    "high": 271.2,
+    "low": 264.95,
+    "close": 265.4,
+    "volume": 2157072.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 265.8,
+    "high": 269.85,
+    "low": 262.9,
+    "close": 264.05,
+    "volume": 1815574.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 265.1,
+    "high": 266.0,
+    "low": 261.0,
+    "close": 261.95,
+    "volume": 1333276.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 263.5,
+    "high": 266.4,
+    "low": 259.3,
+    "close": 261.35,
+    "volume": 1423165.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 263.3,
+    "high": 266.4,
+    "low": 259.85,
+    "close": 263.05,
+    "volume": 1671602.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 265.0,
+    "high": 265.0,
+    "low": 258.0,
+    "close": 258.6,
+    "volume": 1377315.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 258.7,
+    "high": 261.8,
+    "low": 253.0,
+    "close": 253.75,
+    "volume": 2010497.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 255.65,
+    "high": 262.0,
+    "low": 251.0,
+    "close": 252.9,
+    "volume": 3071839.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 254.15,
+    "high": 255.1,
+    "low": 249.5,
+    "close": 250.25,
+    "volume": 1775688.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 265.15,
+    "high": 293.3,
+    "low": 265.0,
+    "close": 289.95,
+    "volume": 88099906.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 286.85,
+    "high": 297.3,
+    "low": 279.15,
+    "close": 292.0,
+    "volume": 35767764.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 289.0,
+    "high": 300.9,
+    "low": 285.0,
+    "close": 287.5,
+    "volume": 10399997.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 287.45,
+    "high": 293.2,
+    "low": 285.15,
+    "close": 288.3,
+    "volume": 4653700.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 288.3,
+    "high": 304.5,
+    "low": 288.0,
+    "close": 294.8,
+    "volume": 13012610.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 296.25,
+    "high": 306.8,
+    "low": 293.15,
+    "close": 296.5,
+    "volume": 8199682.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 296.5,
+    "high": 298.3,
+    "low": 290.25,
+    "close": 294.7,
+    "volume": 2654238.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 296.0,
+    "high": 299.7,
+    "low": 294.6,
+    "close": 296.4,
+    "volume": 1831539.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 297.6,
+    "high": 297.6,
+    "low": 289.4,
+    "close": 290.4,
+    "volume": 1802744.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 291.9,
+    "high": 295.45,
+    "low": 289.25,
+    "close": 293.95,
+    "volume": 1651113.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 294.25,
+    "high": 299.4,
+    "low": 292.65,
+    "close": 295.05,
+    "volume": 1938380.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 290.0,
+    "high": 293.75,
+    "low": 283.65,
+    "close": 284.8,
+    "volume": 1874052.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 295.0,
+    "high": 299.5,
+    "low": 288.1,
+    "close": 291.0,
+    "volume": 17449691.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 290.0,
+    "high": 292.0,
+    "low": 285.65,
+    "close": 288.05,
+    "volume": 2050172.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 290.1,
+    "high": 291.65,
+    "low": 286.0,
+    "close": 287.5,
+    "volume": 1842172.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 289.0,
+    "high": 290.3,
+    "low": 282.0,
+    "close": 283.55,
+    "volume": 2264397.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 283.8,
+    "high": 285.2,
+    "low": 277.55,
+    "close": 281.1,
+    "volume": 2130909.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 281.0,
+    "high": 287.5,
+    "low": 280.65,
+    "close": 282.15,
+    "volume": 2103821.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 282.1,
+    "high": 284.55,
+    "low": 278.0,
+    "close": 280.35,
+    "volume": 1431130.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 280.9,
+    "high": 288.9,
+    "low": 274.0,
+    "close": 275.4,
+    "volume": 2931846.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 276.4,
+    "high": 280.35,
+    "low": 275.25,
+    "close": 278.6,
+    "volume": 1456989.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 278.35,
+    "high": 278.35,
+    "low": 266.25,
+    "close": 268.75,
+    "volume": 2898740.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 268.75,
+    "high": 269.55,
+    "low": 261.6,
+    "close": 267.9,
+    "volume": 2026692.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 267.0,
+    "high": 277.0,
+    "low": 265.3,
+    "close": 275.3,
+    "volume": 2999026.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 277.0,
+    "high": 278.0,
+    "low": 270.5,
+    "close": 275.85,
+    "volume": 1562824.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 275.0,
+    "high": 280.9,
+    "low": 272.7,
+    "close": 279.95,
+    "volume": 1534138.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 281.0,
+    "high": 283.5,
+    "low": 277.55,
+    "close": 280.65,
+    "volume": 1132333.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 280.7,
+    "high": 287.95,
+    "low": 279.75,
+    "close": 281.1,
+    "volume": 1871856.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 281.1,
+    "high": 281.45,
+    "low": 270.3,
+    "close": 271.3,
+    "volume": 1098994.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 271.5,
+    "high": 275.8,
+    "low": 271.2,
+    "close": 273.6,
+    "volume": 1587583.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 273.6,
+    "high": 274.65,
+    "low": 268.0,
+    "close": 269.05,
+    "volume": 758074.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 270.0,
+    "high": 274.2,
+    "low": 266.75,
+    "close": 272.2,
+    "volume": 1344398.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 274.0,
+    "high": 277.0,
+    "low": 272.5,
+    "close": 274.85,
+    "volume": 790614.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 275.0,
+    "high": 276.35,
+    "low": 271.95,
+    "close": 275.35,
+    "volume": 682961.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 276.0,
+    "high": 279.15,
+    "low": 273.25,
+    "close": 274.65,
+    "volume": 983807.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 275.0,
+    "high": 275.45,
+    "low": 270.05,
+    "close": 270.95,
+    "volume": 504667.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 270.8,
+    "high": 274.5,
+    "low": 267.0,
+    "close": 268.15,
+    "volume": 685710.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 268.0,
+    "high": 277.0,
+    "low": 261.0,
+    "close": 268.4,
+    "volume": 6101105.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 268.0,
+    "high": 274.95,
+    "low": 267.05,
+    "close": 272.35,
+    "volume": 1841640.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 270.55,
+    "high": 275.7,
+    "low": 269.15,
+    "close": 274.95,
+    "volume": 899625.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 274.8,
+    "high": 278.35,
+    "low": 274.75,
+    "close": 276.3,
+    "volume": 776265.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 276.4,
+    "high": 281.5,
+    "low": 275.4,
+    "close": 278.45,
+    "volume": 1371997.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 278.7,
+    "high": 293.3,
+    "low": 278.0,
+    "close": 285.8,
+    "volume": 9727865.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 287.95,
+    "high": 292.45,
+    "low": 283.25,
+    "close": 284.2,
+    "volume": 2516816.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 285.6,
+    "high": 299.3,
+    "low": 278.15,
+    "close": 280.65,
+    "volume": 8931588.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 280.15,
+    "high": 282.4,
+    "low": 271.95,
+    "close": 273.3,
+    "volume": 1457919.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 273.3,
+    "high": 280.8,
+    "low": 267.75,
+    "close": 269.15,
+    "volume": 2261122.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 272.0,
+    "high": 274.4,
+    "low": 268.55,
+    "close": 273.05,
+    "volume": 1413673.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 272.6,
+    "high": 276.8,
+    "low": 271.55,
+    "close": 273.65,
+    "volume": 1055689.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 273.5,
+    "high": 273.9,
+    "low": 262.0,
+    "close": 263.5,
+    "volume": 2324762.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 263.75,
+    "high": 269.8,
+    "low": 263.0,
+    "close": 263.9,
+    "volume": 1420856.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 265.6,
+    "high": 271.4,
+    "low": 257.5,
+    "close": 259.0,
+    "volume": 2192511.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 259.2,
+    "high": 267.85,
+    "low": 256.5,
+    "close": 265.0,
+    "volume": 3104856.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 267.4,
+    "high": 269.5,
+    "low": 257.85,
+    "close": 259.4,
+    "volume": 1393781.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 262.7,
+    "high": 262.7,
+    "low": 249.6,
+    "close": 250.7,
+    "volume": 2060276.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 251.5,
+    "high": 258.0,
+    "low": 245.0,
+    "close": 250.4,
+    "volume": 2610712.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 252.6,
+    "high": 261.25,
+    "low": 250.0,
+    "close": 260.05,
+    "volume": 1381200.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 261.35,
+    "high": 264.0,
+    "low": 255.3,
+    "close": 262.85,
+    "volume": 1187824.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 260.0,
+    "high": 273.8,
+    "low": 259.1,
+    "close": 271.45,
+    "volume": 1468467.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 268.4,
+    "high": 271.1,
+    "low": 262.6,
+    "close": 266.45,
+    "volume": 637946.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 269.0,
+    "high": 271.15,
+    "low": 261.0,
+    "close": 268.8,
+    "volume": 1305758.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 280.0,
+    "high": 282.0,
+    "low": 272.6,
+    "close": 276.65,
+    "volume": 1434021.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 276.0,
+    "high": 285.0,
+    "low": 274.5,
+    "close": 283.0,
+    "volume": 1575803.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 275.05,
+    "high": 283.25,
+    "low": 264.8,
+    "close": 267.25,
+    "volume": 3520864.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 267.25,
+    "high": 269.9,
+    "low": 260.7,
+    "close": 268.6,
+    "volume": 1374176.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 273.5,
+    "high": 273.5,
+    "low": 267.9,
+    "close": 271.65,
+    "volume": 1378903.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 273.9,
+    "high": 278.25,
+    "low": 269.45,
+    "close": 270.3,
+    "volume": 1469462.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 270.75,
+    "high": 274.6,
+    "low": 268.0,
+    "close": 269.05,
+    "volume": 1307380.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 268.0,
+    "high": 270.75,
+    "low": 264.3,
+    "close": 265.25,
+    "volume": 819820.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 265.2,
+    "high": 265.8,
+    "low": 260.0,
+    "close": 262.75,
+    "volume": 760948.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 261.4,
+    "high": 261.4,
+    "low": 255.0,
+    "close": 256.05,
+    "volume": 691101.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 256.05,
+    "high": 261.45,
+    "low": 254.5,
+    "close": 260.8,
+    "volume": 619105.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 260.8,
+    "high": 260.95,
+    "low": 256.6,
+    "close": 258.65,
+    "volume": 651397.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 259.8,
+    "high": 259.85,
+    "low": 254.45,
+    "close": 254.9,
+    "volume": 631174.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 254.75,
+    "high": 255.5,
+    "low": 250.5,
+    "close": 251.45,
+    "volume": 839881.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 253.2,
+    "high": 254.0,
+    "low": 244.15,
+    "close": 245.8,
+    "volume": 1452230.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 246.0,
+    "high": 246.5,
+    "low": 238.7,
+    "close": 239.95,
+    "volume": 1445567.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 242.0,
+    "high": 245.3,
+    "low": 239.15,
+    "close": 242.55,
+    "volume": 1193147.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 242.9,
+    "high": 245.5,
+    "low": 238.3,
+    "close": 244.55,
+    "volume": 1345952.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 244.55,
+    "high": 286.0,
+    "low": 244.0,
+    "close": 280.45,
+    "volume": 92286714.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 267.9,
+    "high": 283.45,
+    "low": 260.2,
+    "close": 262.85,
+    "volume": 24008717.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 256.0,
+    "high": 265.35,
+    "low": 247.8,
+    "close": 249.55,
+    "volume": 6668546.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 251.85,
+    "high": 252.85,
+    "low": 245.15,
+    "close": 248.85,
+    "volume": 2658594.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 249.95,
+    "high": 252.25,
+    "low": 244.15,
+    "close": 246.15,
+    "volume": 1741482.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 243.5,
+    "high": 243.5,
+    "low": 229.5,
+    "close": 232.35,
+    "volume": 3388723.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 237.95,
+    "high": 268.5,
+    "low": 237.2,
+    "close": 259.3,
+    "volume": 75960096.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 259.3,
+    "high": 260.7,
+    "low": 246.1,
+    "close": 247.3,
+    "volume": 7866132.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 246.0,
+    "high": 249.85,
+    "low": 236.1,
+    "close": 245.55,
+    "volume": 6367214.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 245.75,
+    "high": 246.9,
+    "low": 232.65,
+    "close": 234.55,
+    "volume": 3342550.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 240.75,
+    "high": 242.0,
+    "low": 227.1,
+    "close": 233.0,
+    "volume": 4963476.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 231.8,
+    "high": 231.85,
+    "low": 221.0,
+    "close": 228.05,
+    "volume": 6343224.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 229.8,
+    "high": 233.55,
+    "low": 226.3,
+    "close": 231.25,
+    "volume": 3574521.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 228.45,
+    "high": 228.45,
+    "low": 218.25,
+    "close": 219.4,
+    "volume": 2327537.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 222.9,
+    "high": 223.55,
+    "low": 214.6,
+    "close": 217.35,
+    "volume": 3950377.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 215.0,
+    "high": 215.0,
+    "low": 203.55,
+    "close": 205.9,
+    "volume": 2760465.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 213.7,
+    "high": 214.5,
+    "low": 205.3,
+    "close": 210.1,
+    "volume": 2766390.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 212.55,
+    "high": 216.0,
+    "low": 210.15,
+    "close": 211.25,
+    "volume": 2937767.0,
+    "symbol": "REDINGTON",
+    "source": "dhan_daily"
+  }
+]

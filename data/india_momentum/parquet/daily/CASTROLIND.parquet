@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 197.4,
+    "high": 200.07,
+    "low": 196.55,
+    "close": 199.33,
+    "volume": 1055963.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 199.68,
+    "high": 202.2,
+    "low": 197.86,
+    "close": 200.5,
+    "volume": 1149654.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 199.0,
+    "high": 200.0,
+    "low": 197.11,
+    "close": 198.53,
+    "volume": 2545651.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 199.75,
+    "high": 201.06,
+    "low": 198.21,
+    "close": 199.37,
+    "volume": 1214607.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 199.4,
+    "high": 199.99,
+    "low": 197.11,
+    "close": 197.77,
+    "volume": 940857.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 198.0,
+    "high": 198.63,
+    "low": 196.0,
+    "close": 197.43,
+    "volume": 965625.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 197.43,
+    "high": 197.83,
+    "low": 196.81,
+    "close": 197.39,
+    "volume": 761940.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 197.6,
+    "high": 199.12,
+    "low": 197.25,
+    "close": 198.87,
+    "volume": 1521848.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 199.6,
+    "high": 201.56,
+    "low": 199.0,
+    "close": 199.84,
+    "volume": 1345569.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 199.94,
+    "high": 200.95,
+    "low": 197.02,
+    "close": 197.34,
+    "volume": 1810732.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 198.0,
+    "high": 200.1,
+    "low": 197.4,
+    "close": 199.46,
+    "volume": 1516364.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 199.9,
+    "high": 204.09,
+    "low": 198.5,
+    "close": 202.9,
+    "volume": 3038052.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 204.5,
+    "high": 210.75,
+    "low": 204.0,
+    "close": 205.01,
+    "volume": 3760776.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 206.0,
+    "high": 206.0,
+    "low": 202.9,
+    "close": 203.5,
+    "volume": 1092314.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 202.76,
+    "high": 203.9,
+    "low": 202.26,
+    "close": 202.61,
+    "volume": 907218.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 202.7,
+    "high": 205.33,
+    "low": 201.77,
+    "close": 202.79,
+    "volume": 1481029.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 202.77,
+    "high": 204.9,
+    "low": 202.01,
+    "close": 203.17,
+    "volume": 1021736.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 203.18,
+    "high": 203.75,
+    "low": 200.54,
+    "close": 202.74,
+    "volume": 1050643.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 202.74,
+    "high": 202.74,
+    "low": 200.0,
+    "close": 200.26,
+    "volume": 601390.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 200.0,
+    "high": 200.25,
+    "low": 195.41,
+    "close": 195.68,
+    "volume": 1124619.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 196.0,
+    "high": 198.7,
+    "low": 195.1,
+    "close": 195.57,
+    "volume": 1184349.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 196.7,
+    "high": 200.0,
+    "low": 196.45,
+    "close": 199.64,
+    "volume": 1014781.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 200.1,
+    "high": 202.5,
+    "low": 197.75,
+    "close": 201.03,
+    "volume": 1887376.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 201.5,
+    "high": 203.1,
+    "low": 200.61,
+    "close": 202.65,
+    "volume": 878565.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 203.0,
+    "high": 203.34,
+    "low": 201.4,
+    "close": 202.86,
+    "volume": 863246.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 202.86,
+    "high": 203.49,
+    "low": 201.39,
+    "close": 202.28,
+    "volume": 941590.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 202.28,
+    "high": 203.75,
+    "low": 200.0,
+    "close": 200.65,
+    "volume": 1184544.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 200.7,
+    "high": 202.24,
+    "low": 199.13,
+    "close": 199.83,
+    "volume": 1104895.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 199.8,
+    "high": 201.82,
+    "low": 199.38,
+    "close": 200.51,
+    "volume": 1145617.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 199.9,
+    "high": 201.29,
+    "low": 199.12,
+    "close": 199.99,
+    "volume": 929252.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 200.0,
+    "high": 200.64,
+    "low": 198.02,
+    "close": 198.53,
+    "volume": 771818.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 199.0,
+    "high": 207.2,
+    "low": 198.81,
+    "close": 203.9,
+    "volume": 3345221.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 205.0,
+    "high": 205.29,
+    "low": 199.7,
+    "close": 199.91,
+    "volume": 1396825.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 200.0,
+    "high": 200.4,
+    "low": 197.8,
+    "close": 198.96,
+    "volume": 1004025.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 200.0,
+    "high": 201.02,
+    "low": 198.51,
+    "close": 200.06,
+    "volume": 870631.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 200.2,
+    "high": 201.6,
+    "low": 200.2,
+    "close": 200.46,
+    "volume": 209545.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 201.38,
+    "high": 201.39,
+    "low": 199.55,
+    "close": 200.3,
+    "volume": 564208.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 200.3,
+    "high": 200.63,
+    "low": 198.66,
+    "close": 199.49,
+    "volume": 810550.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 200.8,
+    "high": 200.8,
+    "low": 197.32,
+    "close": 197.69,
+    "volume": 1059578.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 198.68,
+    "high": 199.26,
+    "low": 197.71,
+    "close": 198.07,
+    "volume": 696061.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 198.49,
+    "high": 198.99,
+    "low": 196.6,
+    "close": 197.9,
+    "volume": 1390471.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 197.89,
+    "high": 198.54,
+    "low": 195.88,
+    "close": 196.23,
+    "volume": 1299470.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 196.44,
+    "high": 197.3,
+    "low": 194.77,
+    "close": 195.01,
+    "volume": 1176926.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 195.01,
+    "high": 196.55,
+    "low": 193.33,
+    "close": 196.21,
+    "volume": 1147536.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 196.0,
+    "high": 197.5,
+    "low": 193.24,
+    "close": 193.71,
+    "volume": 2875251.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 194.3,
+    "high": 194.49,
+    "low": 190.0,
+    "close": 190.36,
+    "volume": 1631177.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 190.0,
+    "high": 191.9,
+    "low": 188.0,
+    "close": 191.1,
+    "volume": 1302338.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 191.0,
+    "high": 192.31,
+    "low": 190.52,
+    "close": 191.12,
+    "volume": 759672.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 191.5,
+    "high": 192.0,
+    "low": 189.55,
+    "close": 191.57,
+    "volume": 990820.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 191.5,
+    "high": 192.4,
+    "low": 189.95,
+    "close": 190.21,
+    "volume": 1545460.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 190.21,
+    "high": 194.84,
+    "low": 190.21,
+    "close": 192.25,
+    "volume": 1836360.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 191.6,
+    "high": 192.89,
+    "low": 191.45,
+    "close": 192.5,
+    "volume": 625514.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 192.5,
+    "high": 194.23,
+    "low": 192.26,
+    "close": 193.47,
+    "volume": 944308.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 193.02,
+    "high": 193.45,
+    "low": 191.07,
+    "close": 191.23,
+    "volume": 840921.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 191.18,
+    "high": 191.66,
+    "low": 190.38,
+    "close": 190.87,
+    "volume": 681592.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 191.25,
+    "high": 192.4,
+    "low": 190.2,
+    "close": 190.68,
+    "volume": 691357.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 190.05,
+    "high": 190.46,
+    "low": 188.01,
+    "close": 189.02,
+    "volume": 1249233.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 188.7,
+    "high": 195.0,
+    "low": 188.2,
+    "close": 194.01,
+    "volume": 2372635.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 194.01,
+    "high": 194.25,
+    "low": 190.26,
+    "close": 191.64,
+    "volume": 1153660.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 191.65,
+    "high": 192.82,
+    "low": 190.33,
+    "close": 192.0,
+    "volume": 817981.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 191.5,
+    "high": 193.0,
+    "low": 190.75,
+    "close": 191.27,
+    "volume": 691591.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 190.74,
+    "high": 192.5,
+    "low": 189.66,
+    "close": 192.25,
+    "volume": 982132.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 193.0,
+    "high": 193.4,
+    "low": 190.7,
+    "close": 191.13,
+    "volume": 915914.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 191.13,
+    "high": 192.51,
+    "low": 189.9,
+    "close": 191.5,
+    "volume": 921676.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 191.79,
+    "high": 193.95,
+    "low": 190.51,
+    "close": 192.0,
+    "volume": 1342220.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 192.0,
+    "high": 192.0,
+    "low": 190.52,
+    "close": 191.28,
+    "volume": 824820.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 191.28,
+    "high": 191.5,
+    "low": 190.69,
+    "close": 191.23,
+    "volume": 572695.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 191.16,
+    "high": 192.8,
+    "low": 187.51,
+    "close": 189.1,
+    "volume": 1300261.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 187.6,
+    "high": 190.0,
+    "low": 185.21,
+    "close": 188.71,
+    "volume": 1345969.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 188.71,
+    "high": 189.0,
+    "low": 185.9,
+    "close": 186.63,
+    "volume": 925754.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 187.5,
+    "high": 187.5,
+    "low": 183.5,
+    "close": 183.86,
+    "volume": 1370381.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 184.41,
+    "high": 184.55,
+    "low": 183.65,
+    "close": 183.98,
+    "volume": 834461.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 183.3,
+    "high": 184.27,
+    "low": 182.06,
+    "close": 183.63,
+    "volume": 890233.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 183.63,
+    "high": 183.63,
+    "low": 181.95,
+    "close": 182.66,
+    "volume": 808261.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 182.9,
+    "high": 184.02,
+    "low": 182.01,
+    "close": 182.86,
+    "volume": 877137.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 182.86,
+    "high": 184.24,
+    "low": 181.28,
+    "close": 183.34,
+    "volume": 790011.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 183.52,
+    "high": 183.6,
+    "low": 181.7,
+    "close": 182.82,
+    "volume": 888709.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 183.1,
+    "high": 185.0,
+    "low": 182.41,
+    "close": 183.94,
+    "volume": 1263592.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 185.0,
+    "high": 190.56,
+    "low": 184.06,
+    "close": 185.93,
+    "volume": 2824376.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 185.93,
+    "high": 202.4,
+    "low": 183.81,
+    "close": 189.39,
+    "volume": 46447634.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 193.89,
+    "high": 198.13,
+    "low": 191.35,
+    "close": 193.48,
+    "volume": 16924568.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 192.6,
+    "high": 193.45,
+    "low": 189.01,
+    "close": 190.18,
+    "volume": 5054408.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 190.16,
+    "high": 190.42,
+    "low": 188.1,
+    "close": 188.65,
+    "volume": 2094995.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 189.64,
+    "high": 194.25,
+    "low": 187.94,
+    "close": 192.55,
+    "volume": 4479975.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 193.3,
+    "high": 193.45,
+    "low": 190.01,
+    "close": 190.79,
+    "volume": 1116643.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 191.0,
+    "high": 194.24,
+    "low": 190.1,
+    "close": 191.5,
+    "volume": 2680126.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 193.35,
+    "high": 195.73,
+    "low": 191.3,
+    "close": 191.64,
+    "volume": 1937214.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 192.0,
+    "high": 192.0,
+    "low": 189.8,
+    "close": 190.39,
+    "volume": 1366909.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 190.01,
+    "high": 190.83,
+    "low": 188.49,
+    "close": 190.12,
+    "volume": 1638920.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 190.13,
+    "high": 190.81,
+    "low": 188.5,
+    "close": 188.72,
+    "volume": 2080464.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 188.72,
+    "high": 190.38,
+    "low": 187.14,
+    "close": 188.65,
+    "volume": 1699403.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 188.93,
+    "high": 189.4,
+    "low": 185.5,
+    "close": 187.17,
+    "volume": 3302774.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 187.52,
+    "high": 187.98,
+    "low": 186.9,
+    "close": 187.47,
+    "volume": 1012946.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 187.47,
+    "high": 188.7,
+    "low": 186.94,
+    "close": 187.57,
+    "volume": 1021528.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 187.57,
+    "high": 187.65,
+    "low": 185.11,
+    "close": 185.28,
+    "volume": 2525284.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 185.18,
+    "high": 185.4,
+    "low": 183.1,
+    "close": 183.76,
+    "volume": 2481135.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 183.8,
+    "high": 183.94,
+    "low": 182.66,
+    "close": 182.75,
+    "volume": 2993156.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 182.8,
+    "high": 186.45,
+    "low": 180.66,
+    "close": 185.8,
+    "volume": 4252638.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 186.49,
+    "high": 187.1,
+    "low": 184.99,
+    "close": 186.04,
+    "volume": 1938104.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 186.5,
+    "high": 186.5,
+    "low": 183.1,
+    "close": 183.68,
+    "volume": 1082808.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 184.0,
+    "high": 184.9,
+    "low": 182.0,
+    "close": 183.38,
+    "volume": 1594944.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 184.49,
+    "high": 186.39,
+    "low": 183.52,
+    "close": 185.3,
+    "volume": 1476317.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 185.8,
+    "high": 185.99,
+    "low": 183.96,
+    "close": 184.57,
+    "volume": 1427789.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 184.63,
+    "high": 185.27,
+    "low": 183.11,
+    "close": 184.15,
+    "volume": 1213892.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 184.01,
+    "high": 185.0,
+    "low": 182.55,
+    "close": 182.81,
+    "volume": 814705.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 182.5,
+    "high": 185.76,
+    "low": 182.02,
+    "close": 185.11,
+    "volume": 1553763.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 187.0,
+    "high": 187.94,
+    "low": 184.38,
+    "close": 184.8,
+    "volume": 2540664.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 185.05,
+    "high": 189.65,
+    "low": 183.64,
+    "close": 187.39,
+    "volume": 6298856.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 187.05,
+    "high": 187.1,
+    "low": 184.9,
+    "close": 185.61,
+    "volume": 2570246.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 185.61,
+    "high": 186.47,
+    "low": 184.1,
+    "close": 185.23,
+    "volume": 2745718.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 185.55,
+    "high": 189.6,
+    "low": 185.55,
+    "close": 189.05,
+    "volume": 2990451.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 189.5,
+    "high": 189.5,
+    "low": 187.1,
+    "close": 187.83,
+    "volume": 1502958.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 188.0,
+    "high": 188.1,
+    "low": 185.05,
+    "close": 186.88,
+    "volume": 1875117.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 186.88,
+    "high": 187.9,
+    "low": 185.51,
+    "close": 186.71,
+    "volume": 1487736.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 186.01,
+    "high": 186.99,
+    "low": 185.0,
+    "close": 185.2,
+    "volume": 1622832.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 185.2,
+    "high": 186.88,
+    "low": 185.1,
+    "close": 186.29,
+    "volume": 891106.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 186.9,
+    "high": 187.98,
+    "low": 186.42,
+    "close": 187.72,
+    "volume": 878739.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 188.0,
+    "high": 188.99,
+    "low": 187.72,
+    "close": 188.24,
+    "volume": 1119865.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 188.24,
+    "high": 190.1,
+    "low": 187.5,
+    "close": 187.65,
+    "volume": 2122989.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 188.0,
+    "high": 188.68,
+    "low": 186.31,
+    "close": 187.74,
+    "volume": 1059246.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 187.74,
+    "high": 188.38,
+    "low": 186.8,
+    "close": 187.3,
+    "volume": 960996.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 187.3,
+    "high": 187.4,
+    "low": 186.05,
+    "close": 186.94,
+    "volume": 1100461.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 187.13,
+    "high": 187.74,
+    "low": 186.25,
+    "close": 186.83,
+    "volume": 996108.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 187.0,
+    "high": 188.23,
+    "low": 186.85,
+    "close": 187.65,
+    "volume": 966283.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 187.9,
+    "high": 188.85,
+    "low": 186.5,
+    "close": 186.91,
+    "volume": 981088.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 185.2,
+    "high": 186.94,
+    "low": 184.1,
+    "close": 185.82,
+    "volume": 2091159.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 185.1,
+    "high": 185.75,
+    "low": 184.5,
+    "close": 185.17,
+    "volume": 1820623.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 185.5,
+    "high": 187.18,
+    "low": 185.5,
+    "close": 186.48,
+    "volume": 1272727.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 186.0,
+    "high": 187.77,
+    "low": 186.0,
+    "close": 186.82,
+    "volume": 1145757.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 185.6,
+    "high": 186.48,
+    "low": 184.5,
+    "close": 185.46,
+    "volume": 1891984.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 186.8,
+    "high": 186.87,
+    "low": 185.5,
+    "close": 185.96,
+    "volume": 1320549.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 186.75,
+    "high": 186.75,
+    "low": 185.68,
+    "close": 185.79,
+    "volume": 952210.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 186.1,
+    "high": 186.29,
+    "low": 185.0,
+    "close": 185.59,
+    "volume": 1465064.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 185.4,
+    "high": 186.61,
+    "low": 185.4,
+    "close": 186.22,
+    "volume": 2156127.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 186.22,
+    "high": 186.6,
+    "low": 185.05,
+    "close": 186.34,
+    "volume": 2607795.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 187.1,
+    "high": 187.1,
+    "low": 185.5,
+    "close": 186.48,
+    "volume": 1297171.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 186.99,
+    "high": 187.45,
+    "low": 186.21,
+    "close": 187.21,
+    "volume": 2314352.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 186.5,
+    "high": 188.06,
+    "low": 186.1,
+    "close": 186.75,
+    "volume": 2847636.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 187.75,
+    "high": 188.5,
+    "low": 186.25,
+    "close": 187.34,
+    "volume": 4664754.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 182.5,
+    "high": 183.7,
+    "low": 177.1,
+    "close": 177.29,
+    "volume": 3759032.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 178.01,
+    "high": 179.09,
+    "low": 170.1,
+    "close": 173.78,
+    "volume": 5430058.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 175.0,
+    "high": 178.61,
+    "low": 173.78,
+    "close": 178.04,
+    "volume": 1948013.0,
+    "symbol": "CASTROLIND",
+    "source": "dhan_daily"
+  }
+]

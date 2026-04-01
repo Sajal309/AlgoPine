@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 721.1,
+    "high": 727.35,
+    "low": 716.5,
+    "close": 721.55,
+    "volume": 1187277.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 722.05,
+    "high": 724.5,
+    "low": 704.2,
+    "close": 708.3,
+    "volume": 3178457.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 710.0,
+    "high": 716.2,
+    "low": 709.05,
+    "close": 713.95,
+    "volume": 997652.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 716.0,
+    "high": 718.8,
+    "low": 692.8,
+    "close": 696.25,
+    "volume": 5466938.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 700.0,
+    "high": 700.0,
+    "low": 682.15,
+    "close": 694.3,
+    "volume": 2961695.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 696.55,
+    "high": 703.8,
+    "low": 694.3,
+    "close": 699.75,
+    "volume": 1949781.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 698.0,
+    "high": 699.75,
+    "low": 694.85,
+    "close": 697.45,
+    "volume": 898505.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 702.0,
+    "high": 715.0,
+    "low": 695.65,
+    "close": 713.8,
+    "volume": 3846563.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 714.4,
+    "high": 714.4,
+    "low": 709.0,
+    "close": 710.95,
+    "volume": 1045318.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 710.95,
+    "high": 718.2,
+    "low": 705.75,
+    "close": 706.65,
+    "volume": 1740388.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 708.0,
+    "high": 715.0,
+    "low": 699.2,
+    "close": 713.4,
+    "volume": 2009111.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 716.5,
+    "high": 720.5,
+    "low": 709.2,
+    "close": 711.2,
+    "volume": 2510810.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 710.0,
+    "high": 712.2,
+    "low": 698.3,
+    "close": 708.75,
+    "volume": 3506666.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 713.05,
+    "high": 722.3,
+    "low": 708.1,
+    "close": 719.65,
+    "volume": 2453800.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 719.65,
+    "high": 724.0,
+    "low": 711.25,
+    "close": 718.7,
+    "volume": 3207374.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 719.9,
+    "high": 719.9,
+    "low": 703.85,
+    "close": 706.05,
+    "volume": 1519343.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 710.0,
+    "high": 734.05,
+    "low": 708.9,
+    "close": 731.65,
+    "volume": 5080969.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 730.0,
+    "high": 743.4,
+    "low": 727.4,
+    "close": 736.15,
+    "volume": 3424417.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 733.25,
+    "high": 747.55,
+    "low": 730.2,
+    "close": 741.6,
+    "volume": 1527974.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 749.5,
+    "high": 759.75,
+    "low": 741.5,
+    "close": 743.2,
+    "volume": 4071836.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 744.1,
+    "high": 755.0,
+    "low": 729.45,
+    "close": 738.4,
+    "volume": 3008287.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 738.0,
+    "high": 740.2,
+    "low": 728.8,
+    "close": 731.4,
+    "volume": 3387971.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 728.0,
+    "high": 741.4,
+    "low": 719.05,
+    "close": 724.55,
+    "volume": 3802747.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 722.05,
+    "high": 743.7,
+    "low": 720.7,
+    "close": 741.9,
+    "volume": 1744199.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 748.05,
+    "high": 764.4,
+    "low": 745.0,
+    "close": 762.95,
+    "volume": 2447302.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 765.5,
+    "high": 766.6,
+    "low": 756.55,
+    "close": 764.0,
+    "volume": 2437438.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 765.0,
+    "high": 772.4,
+    "low": 751.65,
+    "close": 767.7,
+    "volume": 3344639.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 770.0,
+    "high": 771.0,
+    "low": 756.1,
+    "close": 760.0,
+    "volume": 1723753.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 757.7,
+    "high": 765.65,
+    "low": 755.15,
+    "close": 763.25,
+    "volume": 949662.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 771.15,
+    "high": 776.7,
+    "low": 760.75,
+    "close": 767.1,
+    "volume": 2154436.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 767.1,
+    "high": 776.5,
+    "low": 762.35,
+    "close": 772.65,
+    "volume": 2260560.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 776.5,
+    "high": 807.0,
+    "low": 776.1,
+    "close": 802.1,
+    "volume": 3804314.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 801.25,
+    "high": 814.0,
+    "low": 795.0,
+    "close": 798.5,
+    "volume": 1864887.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 796.95,
+    "high": 802.45,
+    "low": 785.05,
+    "close": 792.45,
+    "volume": 4814241.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 818.0,
+    "high": 871.65,
+    "low": 818.0,
+    "close": 865.2,
+    "volume": 20074420.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 866.0,
+    "high": 871.7,
+    "low": 858.45,
+    "close": 861.35,
+    "volume": 483216.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 861.05,
+    "high": 884.0,
+    "low": 861.05,
+    "close": 870.7,
+    "volume": 4807671.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 872.0,
+    "high": 875.05,
+    "low": 858.25,
+    "close": 860.35,
+    "volume": 1778097.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 860.0,
+    "high": 869.65,
+    "low": 855.3,
+    "close": 864.2,
+    "volume": 1499331.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 864.2,
+    "high": 881.4,
+    "low": 864.2,
+    "close": 879.9,
+    "volume": 2737346.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 886.0,
+    "high": 886.45,
+    "low": 874.4,
+    "close": 882.45,
+    "volume": 2921775.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 883.0,
+    "high": 885.5,
+    "low": 874.8,
+    "close": 878.3,
+    "volume": 1730444.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 878.25,
+    "high": 882.75,
+    "low": 872.7,
+    "close": 877.85,
+    "volume": 710153.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 877.0,
+    "high": 885.65,
+    "low": 864.75,
+    "close": 866.95,
+    "volume": 1245468.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 866.95,
+    "high": 881.0,
+    "low": 863.75,
+    "close": 880.3,
+    "volume": 2981577.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 880.9,
+    "high": 892.65,
+    "low": 875.4,
+    "close": 881.0,
+    "volume": 3539271.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 876.05,
+    "high": 909.75,
+    "low": 870.85,
+    "close": 908.7,
+    "volume": 3232246.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 907.15,
+    "high": 922.9,
+    "low": 905.7,
+    "close": 914.6,
+    "volume": 2958937.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 915.0,
+    "high": 916.9,
+    "low": 886.6,
+    "close": 889.4,
+    "volume": 1570525.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 897.45,
+    "high": 897.45,
+    "low": 879.65,
+    "close": 882.05,
+    "volume": 1230211.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 881.5,
+    "high": 891.85,
+    "low": 878.8,
+    "close": 886.7,
+    "volume": 1162548.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 886.0,
+    "high": 894.55,
+    "low": 882.5,
+    "close": 890.6,
+    "volume": 1668762.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 895.0,
+    "high": 919.4,
+    "low": 892.15,
+    "close": 912.7,
+    "volume": 2325495.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 912.65,
+    "high": 929.9,
+    "low": 909.9,
+    "close": 920.15,
+    "volume": 3097067.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 924.75,
+    "high": 928.0,
+    "low": 910.8,
+    "close": 925.65,
+    "volume": 3061415.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 925.65,
+    "high": 929.0,
+    "low": 916.25,
+    "close": 919.3,
+    "volume": 599130.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 918.0,
+    "high": 924.9,
+    "low": 908.6,
+    "close": 915.35,
+    "volume": 1756372.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 915.35,
+    "high": 935.6,
+    "low": 913.35,
+    "close": 925.1,
+    "volume": 3235422.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 925.0,
+    "high": 946.25,
+    "low": 925.0,
+    "close": 944.05,
+    "volume": 2689417.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 943.0,
+    "high": 962.65,
+    "low": 941.0,
+    "close": 953.75,
+    "volume": 2849853.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 953.75,
+    "high": 955.0,
+    "low": 938.8,
+    "close": 947.15,
+    "volume": 1254643.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 949.0,
+    "high": 956.3,
+    "low": 943.6,
+    "close": 955.25,
+    "volume": 1439552.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 955.4,
+    "high": 962.7,
+    "low": 947.8,
+    "close": 950.5,
+    "volume": 1215469.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 949.95,
+    "high": 966.9,
+    "low": 948.55,
+    "close": 953.05,
+    "volume": 1845042.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 951.8,
+    "high": 952.4,
+    "low": 938.4,
+    "close": 948.7,
+    "volume": 2138096.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 949.0,
+    "high": 954.0,
+    "low": 943.65,
+    "close": 948.75,
+    "volume": 651215.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 948.9,
+    "high": 965.0,
+    "low": 946.1,
+    "close": 960.7,
+    "volume": 1640399.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 962.85,
+    "high": 963.3,
+    "low": 947.15,
+    "close": 952.55,
+    "volume": 1172294.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 950.05,
+    "high": 973.7,
+    "low": 948.2,
+    "close": 972.05,
+    "volume": 1880632.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 981.0,
+    "high": 1007.25,
+    "low": 981.0,
+    "close": 993.7,
+    "volume": 7019615.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 981.0,
+    "high": 990.7,
+    "low": 970.35,
+    "close": 973.0,
+    "volume": 1656397.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 974.1,
+    "high": 977.6,
+    "low": 963.4,
+    "close": 968.05,
+    "volume": 1932538.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 965.0,
+    "high": 983.35,
+    "low": 957.4,
+    "close": 979.05,
+    "volume": 1702377.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 976.0,
+    "high": 984.0,
+    "low": 973.3,
+    "close": 980.6,
+    "volume": 1350309.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 981.0,
+    "high": 998.2,
+    "low": 979.4,
+    "close": 990.3,
+    "volume": 3583750.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 991.0,
+    "high": 993.05,
+    "low": 982.15,
+    "close": 987.65,
+    "volume": 1561587.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 977.1,
+    "high": 989.2,
+    "low": 972.7,
+    "close": 985.15,
+    "volume": 2775343.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 985.0,
+    "high": 987.7,
+    "low": 973.25,
+    "close": 984.45,
+    "volume": 1798327.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 975.0,
+    "high": 986.1,
+    "low": 975.0,
+    "close": 980.35,
+    "volume": 1402838.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 985.0,
+    "high": 987.8,
+    "low": 972.55,
+    "close": 974.05,
+    "volume": 1552265.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 974.05,
+    "high": 982.0,
+    "low": 970.0,
+    "close": 974.95,
+    "volume": 1470189.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 972.5,
+    "high": 988.5,
+    "low": 967.0,
+    "close": 986.65,
+    "volume": 997808.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 985.0,
+    "high": 1000.0,
+    "low": 980.5,
+    "close": 996.45,
+    "volume": 10250412.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 996.05,
+    "high": 1006.1,
+    "low": 989.65,
+    "close": 994.5,
+    "volume": 1523909.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 994.5,
+    "high": 1003.15,
+    "low": 991.1,
+    "close": 999.45,
+    "volume": 685959.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 1002.9,
+    "high": 1011.0,
+    "low": 997.05,
+    "close": 999.4,
+    "volume": 1014538.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 1023.0,
+    "high": 1026.8,
+    "low": 1005.1,
+    "close": 1014.95,
+    "volume": 2090372.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 1016.0,
+    "high": 1018.8,
+    "low": 1000.9,
+    "close": 1008.75,
+    "volume": 694271.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 1008.0,
+    "high": 1017.1,
+    "low": 999.0,
+    "close": 1004.55,
+    "volume": 1646106.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 1002.95,
+    "high": 1006.7,
+    "low": 988.85,
+    "close": 992.1,
+    "volume": 1103298.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 993.0,
+    "high": 1006.05,
+    "low": 990.1,
+    "close": 999.2,
+    "volume": 1197452.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 996.0,
+    "high": 1009.8,
+    "low": 991.7,
+    "close": 1007.8,
+    "volume": 1409487.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 1010.0,
+    "high": 1011.0,
+    "low": 959.65,
+    "close": 971.95,
+    "volume": 4628293.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 964.0,
+    "high": 980.8,
+    "low": 963.5,
+    "close": 976.35,
+    "volume": 2737259.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 975.5,
+    "high": 1029.95,
+    "low": 968.55,
+    "close": 1025.4,
+    "volume": 7202895.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 1025.0,
+    "high": 1026.2,
+    "low": 1010.75,
+    "close": 1020.95,
+    "volume": 1984489.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 1021.0,
+    "high": 1021.6,
+    "low": 992.35,
+    "close": 1001.25,
+    "volume": 2014610.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 1009.0,
+    "high": 1027.45,
+    "low": 968.3,
+    "close": 994.9,
+    "volume": 5487389.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 1003.25,
+    "high": 1016.75,
+    "low": 982.15,
+    "close": 1000.55,
+    "volume": 1668127.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 1005.0,
+    "high": 1006.9,
+    "low": 961.3,
+    "close": 966.1,
+    "volume": 2752861.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 970.6,
+    "high": 977.85,
+    "low": 944.1,
+    "close": 963.55,
+    "volume": 1801986.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 965.0,
+    "high": 970.95,
+    "low": 955.15,
+    "close": 962.35,
+    "volume": 1238957.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 962.35,
+    "high": 992.8,
+    "low": 960.0,
+    "close": 987.9,
+    "volume": 4789658.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 968.25,
+    "high": 995.65,
+    "low": 965.0,
+    "close": 982.35,
+    "volume": 2978565.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 982.35,
+    "high": 990.6,
+    "low": 942.75,
+    "close": 979.6,
+    "volume": 1050237.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 965.0,
+    "high": 977.35,
+    "low": 950.45,
+    "close": 965.2,
+    "volume": 1235711.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 985.0,
+    "high": 1019.0,
+    "low": 979.8,
+    "close": 982.3,
+    "volume": 2099845.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 988.95,
+    "high": 989.05,
+    "low": 973.2,
+    "close": 980.95,
+    "volume": 1152883.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 980.95,
+    "high": 989.7,
+    "low": 974.1,
+    "close": 986.0,
+    "volume": 921723.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 986.9,
+    "high": 992.45,
+    "low": 975.8,
+    "close": 991.05,
+    "volume": 1192286.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 995.1,
+    "high": 1009.4,
+    "low": 980.0,
+    "close": 1005.3,
+    "volume": 1879347.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 1011.9,
+    "high": 1011.9,
+    "low": 990.0,
+    "close": 1001.15,
+    "volume": 1918068.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 1000.0,
+    "high": 1009.85,
+    "low": 986.0,
+    "close": 990.25,
+    "volume": 1582054.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 990.25,
+    "high": 1002.95,
+    "low": 980.3,
+    "close": 1000.6,
+    "volume": 2189502.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 998.1,
+    "high": 1004.6,
+    "low": 984.65,
+    "close": 994.9,
+    "volume": 1802819.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 990.0,
+    "high": 1011.0,
+    "low": 985.85,
+    "close": 1010.0,
+    "volume": 2090281.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 1014.4,
+    "high": 1014.4,
+    "low": 994.55,
+    "close": 999.75,
+    "volume": 1966733.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 1001.9,
+    "high": 1024.1,
+    "low": 995.7,
+    "close": 1022.05,
+    "volume": 3081772.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 1023.5,
+    "high": 1039.2,
+    "low": 1014.0,
+    "close": 1017.05,
+    "volume": 2139829.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 1014.0,
+    "high": 1032.5,
+    "low": 1009.2,
+    "close": 1029.65,
+    "volume": 1748085.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 993.0,
+    "high": 998.75,
+    "low": 950.0,
+    "close": 974.1,
+    "volume": 13484919.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 970.0,
+    "high": 1009.85,
+    "low": 968.7,
+    "close": 1002.2,
+    "volume": 3314603.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 1003.8,
+    "high": 1007.85,
+    "low": 977.6,
+    "close": 982.1,
+    "volume": 2811304.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 982.1,
+    "high": 983.95,
+    "low": 967.45,
+    "close": 972.7,
+    "volume": 3615184.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 976.0,
+    "high": 976.0,
+    "low": 951.0,
+    "close": 958.35,
+    "volume": 22827452.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 895.05,
+    "high": 963.5,
+    "low": 895.05,
+    "close": 951.25,
+    "volume": 2534464.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 943.7,
+    "high": 956.8,
+    "low": 935.3,
+    "close": 946.1,
+    "volume": 2342802.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 952.5,
+    "high": 976.05,
+    "low": 949.75,
+    "close": 973.45,
+    "volume": 1878949.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 972.1,
+    "high": 980.15,
+    "low": 962.1,
+    "close": 964.25,
+    "volume": 1174945.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 943.4,
+    "high": 948.3,
+    "low": 913.6,
+    "close": 931.65,
+    "volume": 2564303.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 941.2,
+    "high": 951.3,
+    "low": 929.1,
+    "close": 938.5,
+    "volume": 1965529.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 937.3,
+    "high": 947.5,
+    "low": 914.4,
+    "close": 918.4,
+    "volume": 1679818.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 911.1,
+    "high": 912.75,
+    "low": 899.1,
+    "close": 902.2,
+    "volume": 1828277.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 900.0,
+    "high": 905.85,
+    "low": 881.9,
+    "close": 884.35,
+    "volume": 2558067.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 880.6,
+    "high": 899.3,
+    "low": 868.75,
+    "close": 885.3,
+    "volume": 1859410.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 888.0,
+    "high": 903.95,
+    "low": 874.8,
+    "close": 902.05,
+    "volume": 1867679.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 910.0,
+    "high": 932.0,
+    "low": 900.55,
+    "close": 930.15,
+    "volume": 1605839.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 919.8,
+    "high": 919.8,
+    "low": 896.2,
+    "close": 901.55,
+    "volume": 2442610.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 906.0,
+    "high": 920.65,
+    "low": 891.0,
+    "close": 901.5,
+    "volume": 11121205.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 885.2,
+    "high": 885.5,
+    "low": 846.75,
+    "close": 849.55,
+    "volume": 3406015.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 864.95,
+    "high": 887.25,
+    "low": 857.9,
+    "close": 877.5,
+    "volume": 2000351.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 889.9,
+    "high": 919.2,
+    "low": 881.85,
+    "close": 910.4,
+    "volume": 2124903.0,
+    "symbol": "AUBANK",
+    "source": "dhan_daily"
+  }
+]

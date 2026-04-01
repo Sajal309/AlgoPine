@@ -1,0 +1,57 @@
+{
+  "symbol": "RELIANCE",
+  "data_source": "Dhan intraday_history 1-minute",
+  "window": {
+    "from": "2025-09-08",
+    "to": "2026-03-27"
+  },
+  "settings": {
+    "enable_long": true,
+    "enable_short": true,
+    "enable_fib_s1": true,
+    "enable_fib_s2": false,
+    "enable_fib_s3": false,
+    "enable_fib_center": true,
+    "enable_fib_r1": true,
+    "enable_fib_r2": false,
+    "enable_fib_r3": false,
+    "session_morning": "1015-1200",
+    "session_afternoon": "1300-1430",
+    "eod_exit_hour": 15,
+    "eod_exit_minute": 15,
+    "max_pivot_vwap_gap_pct": 0.15,
+    "atr_length": 10,
+    "initial_atr_mult": 1.0,
+    "trail_atr_mult": 1.0,
+    "max_trades_per_session": 1,
+    "enable_fib_gap_filter": true,
+    "min_fib_gap_points": 6.0,
+    "max_fib_gap_points": 40.0,
+    "initial_capital_inr": 1000000.0,
+    "order_size_pct_of_equity": 90.0,
+    "commission_pct": 0,
+    "slippage_ticks": 0,
+    "margin_long_pct": 100,
+    "margin_short_pct": 100
+  },
+  "results": {
+    "trade_count": 34,
+    "winning_trades": 18,
+    "losing_trades": 16,
+    "win_rate_pct": 52.94,
+    "gross_profit_inr": 23031.82,
+    "gross_loss_inr": 10320.51,
+    "profit_factor": 2.2317,
+    "net_pnl_inr": 12711.32,
+    "ending_capital_inr": 1012711.32,
+    "return_pct": 1.27,
+    "max_closed_trade_drawdown_inr": 3750.68
+  },
+  "tradingview_export": {
+    "trade_count": 32,
+    "win_rate_pct": 65.62,
+    "profit_factor": 5.6005,
+    "net_pnl_inr": 29094.7
+  },
+  "delta_vs_tradingview_inr": -16383.38
+}

@@ -6,7 +6,7 @@ import re
 import subprocess
 import time
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -81,17 +81,14 @@ class GoChartingBrowser:
             )
 
         bars = [candle_from_json(item) for item in state["bars"]]
-        entry_key = format_trade_timestamp(trade.entry_time)
-        exit_key = format_trade_timestamp(trade.exit_time)
-        entry_candle = next((bar for bar in bars if bar.date_str == entry_key), None)
-        exit_candle = next((bar for bar in bars if bar.date_str == exit_key), None)
+        entry_candle, entry_note = pick_trade_candle(bars, trade.entry_time, "entry")
+        exit_candle, exit_note = pick_trade_candle(bars, trade.exit_time, "exit")
+        if entry_note:
+            notes.append(entry_note)
+        if exit_note:
+            notes.append(exit_note)
 
-        if not entry_candle:
-            raise ChartExtractionError(f"Missing entry candle for {entry_key}")
-        if not exit_candle:
-            raise ChartExtractionError(f"Missing exit candle for {exit_key}")
-
-        window = [bar for bar in bars if entry_key <= bar.date_str < exit_key]
+        window = [bar for bar in bars if entry_candle.date_str <= bar.date_str < exit_candle.date_str]
         if not window:
             window = [entry_candle]
 
@@ -126,6 +123,7 @@ class GoChartingBrowser:
         notes: list[str] = []
 
         interval_map = {
+            "1m": ("1 Minute", 1, 60, 1),
             "5m": ("5 Minutes", 5, 300, 4),
         }
         title, units, interval_seconds, resolution_id = interval_map[desired_interval]
@@ -172,13 +170,17 @@ class GoChartingBrowser:
         url = f"{self.gocharting_url}?ticker={exchange}:{ticker}"
         self._run([str(self.pwcli), "--session", self.session, "goto", url], expect_result=False)
 
-    def _chart_state(self) -> dict[str, Any]:
+    def _chart_state(self, expected_symbol: str | None = None) -> dict[str, Any]:
         result = self._run(
             [str(self.pwcli), "--session", self.session, "eval", chart_state_script()],
             expect_result=True,
         )
         if result.get("timeout"):
             raise ChartExtractionError(f"Chart did not load: {result}")
+        if expected_symbol is not None and result.get("securitySymbol") not in {None, expected_symbol}:
+            raise ChartExtractionError(
+                f"Loaded {result.get('securitySymbol')} instead of expected {expected_symbol}"
+            )
         return result
 
     def _run(self, args: list[str], expect_result: bool) -> dict[str, Any]:
@@ -204,6 +206,38 @@ def candle_from_json(payload: dict[str, Any]) -> Candle:
 
 def format_trade_timestamp(value: datetime) -> str:
     return value.strftime("%Y-%m-%dT%H:%M:00+05:30")
+
+
+def pick_trade_candle(bars: list[Candle], target_time: datetime, label: str) -> tuple[Candle, str]:
+    target_key = format_trade_timestamp(target_time)
+    exact = next((bar for bar in bars if bar.date_str == target_key), None)
+    if exact:
+        return exact, ""
+
+    target_dt = datetime.fromisoformat(target_key)
+    forward_limit = target_dt + timedelta(minutes=5)
+    next_bar = next(
+        (
+            bar
+            for bar in bars
+            if target_dt < datetime.fromisoformat(bar.date_str) <= forward_limit
+        ),
+        None,
+    )
+    if next_bar:
+        return next_bar, f"{label}_candle_fallback:{target_key}->{next_bar.date_str}"
+
+    backward_limit = target_dt - timedelta(minutes=5)
+    previous_candidates = [
+        bar
+        for bar in bars
+        if backward_limit <= datetime.fromisoformat(bar.date_str) < target_dt
+    ]
+    if previous_candidates:
+        previous_bar = previous_candidates[-1]
+        return previous_bar, f"{label}_candle_fallback:{target_key}->{previous_bar.date_str}"
+
+    raise ChartExtractionError(f"Missing {label} candle for {target_key}")
 
 
 def parse_playwright_result(stdout: str) -> dict[str, Any]:
@@ -305,17 +339,30 @@ class EdgeLiveBrowser:
                     f" after {'; '.join(notes)}"
                 )
 
+        notes = [f"edge_live_attempt_{attempt}"]
         bars = [candle_from_json(item) for item in state["bars"]]
-        entry_key = format_trade_timestamp(trade.entry_time)
-        exit_key = format_trade_timestamp(trade.exit_time)
-        entry_candle = next((bar for bar in bars if bar.date_str == entry_key), None)
-        exit_candle = next((bar for bar in bars if bar.date_str == exit_key), None)
-        if not entry_candle:
-            raise ChartExtractionError(f"Missing entry candle for {entry_key}")
-        if not exit_candle:
-            raise ChartExtractionError(f"Missing exit candle for {exit_key}")
 
-        window = [bar for bar in bars if entry_key <= bar.date_str < exit_key]
+        entry_note = ""
+        exit_note = ""
+        try:
+            entry_candle, entry_note = pick_trade_candle(bars, trade.entry_time, "entry")
+            exit_candle, exit_note = pick_trade_candle(bars, trade.exit_time, "exit")
+        except ChartExtractionError as initial_error:
+            if self._needs_goto_backfill(bars, trade):
+                goto_result = self._goto_trade_datetime(trade.entry_time)
+                notes.append(goto_result)
+                state = self._chart_state(expected_symbol=contract.symbol)
+                bars = [candle_from_json(item) for item in state["bars"]]
+                entry_candle, entry_note = pick_trade_candle(bars, trade.entry_time, "entry")
+                exit_candle, exit_note = pick_trade_candle(bars, trade.exit_time, "exit")
+            else:
+                raise initial_error
+        if entry_note:
+            notes.append(entry_note)
+        if exit_note:
+            notes.append(exit_note)
+
+        window = [bar for bar in bars if entry_candle.date_str <= bar.date_str < exit_candle.date_str]
         if not window:
             window = [entry_candle]
 
@@ -341,12 +388,44 @@ class EdgeLiveBrowser:
             option_pnl_per_unit=option_pnl_per_unit,
             option_gross_pnl=option_gross_pnl,
             option_profitable=option_points_captured > 0,
-            notes=f"edge_live_attempt_{attempt}",
+            notes="; ".join(notes),
         )
+
+    def _needs_goto_backfill(self, bars: list[Candle], trade: NormalizedTrade) -> bool:
+        if not bars:
+            return True
+        entry_key = format_trade_timestamp(trade.entry_time)
+        exit_key = format_trade_timestamp(trade.exit_time)
+        return entry_key < bars[0].date_str or exit_key > bars[-1].date_str
+
+    def _goto_trade_datetime(self, target_time: datetime) -> str:
+        target_value = target_time.strftime("%Y-%m-%dT%H:%M")
+        result = self._execute_js(
+            f"""
+            (function(){{
+              const btn = document.getElementById('go-to-date-btn');
+              if (!btn) return 'goto:missing_button';
+              btn.click();
+              const input = document.querySelector('input[name="datetime"]');
+              if (!input) return 'goto:missing_input';
+              input.value = {target_value!r};
+              input.dispatchEvent(new Event('input', {{ bubbles: true }}));
+              input.dispatchEvent(new Event('change', {{ bubbles: true }}));
+              const apply = Array.from(document.querySelectorAll('button'))
+                .find((el) => (el.innerText || '').trim() === 'Apply');
+              if (!apply) return 'goto:missing_apply';
+              apply.click();
+              return 'goto:applied:{target_value}';
+            }})()
+            """
+        )
+        time.sleep(4)
+        return result or f"goto:applied:{target_value}"
 
     def _attempt_live_interval_change(self, desired_interval: str) -> list[str]:
         notes: list[str] = []
         interval_map = {
+            "1m": ("1 Minute", 1, 60, 1),
             "5m": ("5 Minutes", 5, 300, 4),
         }
         title, units, interval_seconds, resolution_id = interval_map[desired_interval]

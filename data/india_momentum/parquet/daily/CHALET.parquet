@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 1014.9,
+    "high": 1023.9,
+    "low": 998.4,
+    "close": 1019.7,
+    "volume": 127762.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 1020.0,
+    "high": 1024.4,
+    "low": 978.0,
+    "close": 1004.1,
+    "volume": 259055.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 1005.8,
+    "high": 1039.9,
+    "low": 1005.0,
+    "close": 1023.9,
+    "volume": 220418.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 1045.0,
+    "high": 1045.0,
+    "low": 1004.1,
+    "close": 1015.1,
+    "volume": 218432.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 1011.1,
+    "high": 1032.6,
+    "low": 1011.1,
+    "close": 1020.9,
+    "volume": 82212.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 1020.9,
+    "high": 1033.9,
+    "low": 1007.1,
+    "close": 1029.0,
+    "volume": 106539.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 1029.0,
+    "high": 1048.0,
+    "low": 999.0,
+    "close": 1029.8,
+    "volume": 400268.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 1030.1,
+    "high": 1050.0,
+    "low": 1029.9,
+    "close": 1040.3,
+    "volume": 214318.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 1042.0,
+    "high": 1054.0,
+    "low": 1011.0,
+    "close": 1017.4,
+    "volume": 226084.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 1023.4,
+    "high": 1034.8,
+    "low": 1019.0,
+    "close": 1021.8,
+    "volume": 128721.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 1028.8,
+    "high": 1059.0,
+    "low": 1020.8,
+    "close": 1050.5,
+    "volume": 216052.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 1069.9,
+    "high": 1070.0,
+    "low": 1037.3,
+    "close": 1064.6,
+    "volume": 425558.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 1070.0,
+    "high": 1070.1,
+    "low": 1048.0,
+    "close": 1062.1,
+    "volume": 138892.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 1062.1,
+    "high": 1069.6,
+    "low": 1050.0,
+    "close": 1055.8,
+    "volume": 104864.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 1050.3,
+    "high": 1055.8,
+    "low": 1017.4,
+    "close": 1029.9,
+    "volume": 223143.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 1035.3,
+    "high": 1037.3,
+    "low": 1005.6,
+    "close": 1009.8,
+    "volume": 126309.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 1015.8,
+    "high": 1028.6,
+    "low": 1006.0,
+    "close": 1025.1,
+    "volume": 155343.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 1023.0,
+    "high": 1031.1,
+    "low": 1008.4,
+    "close": 1011.9,
+    "volume": 206021.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 1018.0,
+    "high": 1019.1,
+    "low": 990.0,
+    "close": 995.6,
+    "volume": 99925.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 990.0,
+    "high": 993.4,
+    "low": 952.0,
+    "close": 956.4,
+    "volume": 333567.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 952.1,
+    "high": 969.7,
+    "low": 939.9,
+    "close": 956.5,
+    "volume": 195099.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 940.4,
+    "high": 972.5,
+    "low": 940.4,
+    "close": 951.2,
+    "volume": 318530.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 947.0,
+    "high": 993.0,
+    "low": 935.8,
+    "close": 957.8,
+    "volume": 132674.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 961.0,
+    "high": 989.45,
+    "low": 948.35,
+    "close": 971.5,
+    "volume": 118790.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 971.5,
+    "high": 975.5,
+    "low": 958.0,
+    "close": 968.25,
+    "volume": 86165.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 965.3,
+    "high": 973.95,
+    "low": 953.65,
+    "close": 970.85,
+    "volume": 111945.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 970.8,
+    "high": 970.8,
+    "low": 941.0,
+    "close": 945.0,
+    "volume": 80135.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 948.0,
+    "high": 954.7,
+    "low": 927.15,
+    "close": 941.15,
+    "volume": 144797.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 941.5,
+    "high": 968.1,
+    "low": 941.15,
+    "close": 953.0,
+    "volume": 141977.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 953.0,
+    "high": 954.95,
+    "low": 922.0,
+    "close": 930.2,
+    "volume": 191342.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 930.2,
+    "high": 934.8,
+    "low": 905.3,
+    "close": 910.4,
+    "volume": 184705.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 910.4,
+    "high": 939.7,
+    "low": 905.0,
+    "close": 935.75,
+    "volume": 164005.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 945.0,
+    "high": 973.0,
+    "low": 943.05,
+    "close": 969.9,
+    "volume": 261023.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 970.0,
+    "high": 989.0,
+    "low": 962.0,
+    "close": 976.0,
+    "volume": 238441.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 976.0,
+    "high": 979.8,
+    "low": 945.9,
+    "close": 952.7,
+    "volume": 135983.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 958.0,
+    "high": 968.7,
+    "low": 941.3,
+    "close": 948.35,
+    "volume": 54655.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 948.95,
+    "high": 957.2,
+    "low": 932.45,
+    "close": 949.6,
+    "volume": 370258.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 953.4,
+    "high": 957.9,
+    "low": 935.15,
+    "close": 941.25,
+    "volume": 73807.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 937.0,
+    "high": 950.0,
+    "low": 933.55,
+    "close": 945.4,
+    "volume": 65699.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 945.4,
+    "high": 946.55,
+    "low": 923.0,
+    "close": 930.45,
+    "volume": 132585.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 938.0,
+    "high": 954.1,
+    "low": 927.7,
+    "close": 950.75,
+    "volume": 102269.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 955.0,
+    "high": 967.7,
+    "low": 948.65,
+    "close": 965.55,
+    "volume": 81508.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 970.6,
+    "high": 977.7,
+    "low": 939.85,
+    "close": 949.75,
+    "volume": 148351.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 946.0,
+    "high": 970.0,
+    "low": 946.0,
+    "close": 958.2,
+    "volume": 91856.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 964.9,
+    "high": 970.05,
+    "low": 950.25,
+    "close": 962.15,
+    "volume": 307616.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 959.9,
+    "high": 959.9,
+    "low": 910.2,
+    "close": 929.15,
+    "volume": 494236.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 925.0,
+    "high": 925.55,
+    "low": 907.0,
+    "close": 915.85,
+    "volume": 265422.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 900.5,
+    "high": 909.1,
+    "low": 891.85,
+    "close": 903.65,
+    "volume": 165872.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 900.0,
+    "high": 905.4,
+    "low": 889.45,
+    "close": 892.85,
+    "volume": 306963.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 892.85,
+    "high": 917.8,
+    "low": 892.7,
+    "close": 907.1,
+    "volume": 125837.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 907.1,
+    "high": 908.3,
+    "low": 886.4,
+    "close": 888.4,
+    "volume": 162451.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 888.5,
+    "high": 890.5,
+    "low": 879.0,
+    "close": 884.05,
+    "volume": 148963.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 883.0,
+    "high": 886.8,
+    "low": 869.05,
+    "close": 870.95,
+    "volume": 103085.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 873.9,
+    "high": 884.0,
+    "low": 863.3,
+    "close": 875.35,
+    "volume": 83142.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 875.2,
+    "high": 890.5,
+    "low": 875.0,
+    "close": 885.95,
+    "volume": 76250.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 889.9,
+    "high": 901.0,
+    "low": 883.45,
+    "close": 899.9,
+    "volume": 149232.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 904.55,
+    "high": 905.0,
+    "low": 883.35,
+    "close": 896.8,
+    "volume": 115786.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 904.0,
+    "high": 908.0,
+    "low": 875.65,
+    "close": 882.3,
+    "volume": 72160.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 880.0,
+    "high": 886.85,
+    "low": 875.0,
+    "close": 881.9,
+    "volume": 25586.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 889.65,
+    "high": 889.65,
+    "low": 872.5,
+    "close": 876.7,
+    "volume": 70685.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 876.7,
+    "high": 900.0,
+    "low": 875.45,
+    "close": 896.05,
+    "volume": 97368.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 902.0,
+    "high": 904.0,
+    "low": 882.1,
+    "close": 886.4,
+    "volume": 260322.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 894.4,
+    "high": 903.0,
+    "low": 887.05,
+    "close": 897.1,
+    "volume": 73623.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 900.0,
+    "high": 901.5,
+    "low": 876.2,
+    "close": 879.95,
+    "volume": 135127.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 899.0,
+    "high": 919.0,
+    "low": 889.05,
+    "close": 911.2,
+    "volume": 1040839.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 912.0,
+    "high": 915.45,
+    "low": 891.25,
+    "close": 897.0,
+    "volume": 103979.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 904.0,
+    "high": 909.7,
+    "low": 886.25,
+    "close": 898.45,
+    "volume": 110517.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 898.0,
+    "high": 898.0,
+    "low": 888.6,
+    "close": 892.55,
+    "volume": 125332.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 890.0,
+    "high": 893.6,
+    "low": 871.1,
+    "close": 879.2,
+    "volume": 396340.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 879.25,
+    "high": 891.9,
+    "low": 878.0,
+    "close": 884.95,
+    "volume": 93615.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 884.95,
+    "high": 896.6,
+    "low": 867.7,
+    "close": 885.55,
+    "volume": 141831.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 888.7,
+    "high": 903.05,
+    "low": 884.3,
+    "close": 900.2,
+    "volume": 60768.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 900.0,
+    "high": 901.95,
+    "low": 881.5,
+    "close": 894.4,
+    "volume": 88509.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 891.0,
+    "high": 892.9,
+    "low": 870.0,
+    "close": 878.65,
+    "volume": 125824.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 879.95,
+    "high": 884.0,
+    "low": 864.0,
+    "close": 866.45,
+    "volume": 73194.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 870.0,
+    "high": 870.0,
+    "low": 851.0,
+    "close": 856.55,
+    "volume": 179149.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 860.0,
+    "high": 876.6,
+    "low": 856.35,
+    "close": 871.1,
+    "volume": 54251.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 873.05,
+    "high": 875.7,
+    "low": 862.35,
+    "close": 865.7,
+    "volume": 95055.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 871.0,
+    "high": 904.0,
+    "low": 865.5,
+    "close": 886.15,
+    "volume": 296869.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 886.15,
+    "high": 890.3,
+    "low": 867.0,
+    "close": 873.05,
+    "volume": 97681.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 869.5,
+    "high": 875.7,
+    "low": 865.0,
+    "close": 866.55,
+    "volume": 63260.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 865.05,
+    "high": 875.1,
+    "low": 857.0,
+    "close": 871.4,
+    "volume": 108036.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 868.05,
+    "high": 871.8,
+    "low": 858.0,
+    "close": 864.55,
+    "volume": 137645.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 864.0,
+    "high": 880.5,
+    "low": 860.85,
+    "close": 870.55,
+    "volume": 447614.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 876.0,
+    "high": 902.5,
+    "low": 871.85,
+    "close": 899.7,
+    "volume": 648535.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 899.0,
+    "high": 914.0,
+    "low": 891.05,
+    "close": 902.5,
+    "volume": 298116.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 902.35,
+    "high": 902.4,
+    "low": 872.1,
+    "close": 874.6,
+    "volume": 191187.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 876.0,
+    "high": 879.2,
+    "low": 867.45,
+    "close": 870.95,
+    "volume": 283382.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 872.8,
+    "high": 897.9,
+    "low": 860.0,
+    "close": 878.9,
+    "volume": 351713.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 874.9,
+    "high": 884.6,
+    "low": 865.4,
+    "close": 874.0,
+    "volume": 77671.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 870.0,
+    "high": 888.0,
+    "low": 864.35,
+    "close": 870.95,
+    "volume": 61135.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 865.5,
+    "high": 868.25,
+    "low": 851.0,
+    "close": 862.1,
+    "volume": 74332.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 862.95,
+    "high": 883.4,
+    "low": 862.95,
+    "close": 874.5,
+    "volume": 69047.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 865.3,
+    "high": 886.3,
+    "low": 865.3,
+    "close": 881.85,
+    "volume": 110118.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 877.25,
+    "high": 892.0,
+    "low": 871.3,
+    "close": 877.3,
+    "volume": 408832.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 872.0,
+    "high": 879.7,
+    "low": 861.25,
+    "close": 874.55,
+    "volume": 91484.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 875.8,
+    "high": 877.15,
+    "low": 843.0,
+    "close": 846.5,
+    "volume": 147686.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 850.0,
+    "high": 852.35,
+    "low": 807.65,
+    "close": 840.0,
+    "volume": 282326.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 844.4,
+    "high": 853.45,
+    "low": 834.8,
+    "close": 840.4,
+    "volume": 89915.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 842.1,
+    "high": 843.9,
+    "low": 812.3,
+    "close": 820.05,
+    "volume": 51531.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 812.6,
+    "high": 822.85,
+    "low": 803.0,
+    "close": 818.5,
+    "volume": 76568.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 819.8,
+    "high": 837.4,
+    "low": 815.7,
+    "close": 824.25,
+    "volume": 69714.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 827.75,
+    "high": 839.6,
+    "low": 817.8,
+    "close": 836.4,
+    "volume": 52399.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 837.0,
+    "high": 873.8,
+    "low": 828.05,
+    "close": 871.2,
+    "volume": 136912.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 871.3,
+    "high": 874.85,
+    "low": 852.0,
+    "close": 856.2,
+    "volume": 20735.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 856.2,
+    "high": 864.0,
+    "low": 832.85,
+    "close": 856.0,
+    "volume": 102871.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 865.0,
+    "high": 914.0,
+    "low": 848.0,
+    "close": 895.65,
+    "volume": 365343.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 899.9,
+    "high": 899.9,
+    "low": 863.4,
+    "close": 870.85,
+    "volume": 132978.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 874.05,
+    "high": 875.4,
+    "low": 847.3,
+    "close": 851.7,
+    "volume": 103430.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 847.3,
+    "high": 853.45,
+    "low": 837.0,
+    "close": 849.05,
+    "volume": 45315.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 864.4,
+    "high": 869.0,
+    "low": 851.0,
+    "close": 867.35,
+    "volume": 49632.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 869.75,
+    "high": 886.0,
+    "low": 864.55,
+    "close": 882.35,
+    "volume": 102713.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 882.35,
+    "high": 883.95,
+    "low": 865.0,
+    "close": 878.7,
+    "volume": 48691.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 878.7,
+    "high": 885.0,
+    "low": 865.55,
+    "close": 877.1,
+    "volume": 95531.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 877.0,
+    "high": 877.0,
+    "low": 851.3,
+    "close": 858.4,
+    "volume": 65289.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 854.1,
+    "high": 865.6,
+    "low": 838.0,
+    "close": 862.4,
+    "volume": 74483.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 853.0,
+    "high": 884.0,
+    "low": 850.85,
+    "close": 872.3,
+    "volume": 78542.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 879.8,
+    "high": 879.8,
+    "low": 866.05,
+    "close": 870.65,
+    "volume": 42324.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 868.2,
+    "high": 877.3,
+    "low": 852.25,
+    "close": 862.1,
+    "volume": 188631.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 859.75,
+    "high": 867.9,
+    "low": 844.0,
+    "close": 863.85,
+    "volume": 67807.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 868.7,
+    "high": 871.3,
+    "low": 858.2,
+    "close": 862.5,
+    "volume": 24698.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 862.5,
+    "high": 867.0,
+    "low": 842.0,
+    "close": 843.75,
+    "volume": 57727.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 844.95,
+    "high": 846.4,
+    "low": 805.6,
+    "close": 829.05,
+    "volume": 279638.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 831.8,
+    "high": 834.7,
+    "low": 822.7,
+    "close": 824.85,
+    "volume": 30539.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 825.0,
+    "high": 829.7,
+    "low": 800.0,
+    "close": 808.1,
+    "volume": 105208.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 772.05,
+    "high": 793.5,
+    "low": 770.0,
+    "close": 784.5,
+    "volume": 579942.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 771.0,
+    "high": 776.65,
+    "low": 745.2,
+    "close": 757.0,
+    "volume": 154240.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 757.0,
+    "high": 774.7,
+    "low": 743.3,
+    "close": 771.65,
+    "volume": 206784.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 770.5,
+    "high": 771.35,
+    "low": 760.0,
+    "close": 763.85,
+    "volume": 160235.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 758.0,
+    "high": 758.0,
+    "low": 727.0,
+    "close": 734.8,
+    "volume": 113578.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 744.95,
+    "high": 764.25,
+    "low": 730.3,
+    "close": 742.85,
+    "volume": 67081.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 749.95,
+    "high": 778.3,
+    "low": 738.1,
+    "close": 774.95,
+    "volume": 272078.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 772.0,
+    "high": 779.65,
+    "low": 746.1,
+    "close": 774.55,
+    "volume": 103498.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 768.8,
+    "high": 770.0,
+    "low": 728.0,
+    "close": 733.4,
+    "volume": 69514.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 735.0,
+    "high": 736.15,
+    "low": 713.0,
+    "close": 724.25,
+    "volume": 107884.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 724.8,
+    "high": 736.0,
+    "low": 714.1,
+    "close": 717.4,
+    "volume": 131634.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 717.9,
+    "high": 754.45,
+    "low": 717.5,
+    "close": 750.8,
+    "volume": 162630.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 745.15,
+    "high": 754.3,
+    "low": 728.3,
+    "close": 733.05,
+    "volume": 176567.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 736.9,
+    "high": 744.75,
+    "low": 711.0,
+    "close": 723.5,
+    "volume": 399501.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 713.5,
+    "high": 719.65,
+    "low": 698.4,
+    "close": 712.75,
+    "volume": 172572.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 719.3,
+    "high": 728.7,
+    "low": 705.05,
+    "close": 721.0,
+    "volume": 110156.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 727.0,
+    "high": 744.9,
+    "low": 722.15,
+    "close": 739.4,
+    "volume": 87482.0,
+    "symbol": "CHALET",
+    "source": "dhan_daily"
+  }
+]

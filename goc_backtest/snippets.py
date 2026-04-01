@@ -14,6 +14,7 @@ def chart_state_script() -> str:
         "        interval: c?.store?.getState?.().interval,"
         "        mainInterval: main?.interval,"
         "        security: main?.security,"
+        "        securitySymbol: main?.security?.symbol,"
         "        resolution: main?.resolution,"
         "        bars: main.mainChartData.map((bar) => ({"
         "          date_str: bar.date_str,"

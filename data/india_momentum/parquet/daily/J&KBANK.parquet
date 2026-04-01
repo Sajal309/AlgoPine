@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 99.0,
+    "high": 100.57,
+    "low": 99.0,
+    "close": 100.18,
+    "volume": 1129172.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 100.45,
+    "high": 103.44,
+    "low": 100.22,
+    "close": 102.69,
+    "volume": 1564409.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 102.5,
+    "high": 103.4,
+    "low": 102.0,
+    "close": 102.84,
+    "volume": 950287.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 103.5,
+    "high": 103.67,
+    "low": 100.0,
+    "close": 100.12,
+    "volume": 2012898.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 100.5,
+    "high": 101.42,
+    "low": 100.0,
+    "close": 101.05,
+    "volume": 921214.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 101.2,
+    "high": 101.46,
+    "low": 100.0,
+    "close": 100.21,
+    "volume": 1117670.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 100.5,
+    "high": 100.71,
+    "low": 100.0,
+    "close": 100.17,
+    "volume": 579266.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 100.24,
+    "high": 102.44,
+    "low": 100.24,
+    "close": 101.13,
+    "volume": 1693613.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 101.59,
+    "high": 103.3,
+    "low": 101.24,
+    "close": 101.71,
+    "volume": 1607586.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 102.15,
+    "high": 102.9,
+    "low": 100.74,
+    "close": 101.07,
+    "volume": 1114953.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 101.5,
+    "high": 102.5,
+    "low": 101.01,
+    "close": 101.76,
+    "volume": 1221657.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 102.01,
+    "high": 103.03,
+    "low": 101.5,
+    "close": 101.88,
+    "volume": 1095426.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 102.32,
+    "high": 104.55,
+    "low": 102.13,
+    "close": 104.05,
+    "volume": 2993491.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 105.0,
+    "high": 105.5,
+    "low": 103.05,
+    "close": 104.56,
+    "volume": 2365952.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 104.75,
+    "high": 106.09,
+    "low": 104.09,
+    "close": 105.61,
+    "volume": 2383159.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 105.71,
+    "high": 106.29,
+    "low": 103.73,
+    "close": 104.28,
+    "volume": 1520919.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 104.3,
+    "high": 105.87,
+    "low": 102.84,
+    "close": 105.29,
+    "volume": 2216599.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 105.29,
+    "high": 106.95,
+    "low": 104.1,
+    "close": 104.35,
+    "volume": 2278892.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 104.35,
+    "high": 104.7,
+    "low": 102.27,
+    "close": 102.78,
+    "volume": 1132283.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 102.6,
+    "high": 102.6,
+    "low": 99.2,
+    "close": 99.55,
+    "volume": 2219503.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 99.55,
+    "high": 102.01,
+    "low": 99.55,
+    "close": 100.46,
+    "volume": 1608800.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 100.62,
+    "high": 105.7,
+    "low": 100.62,
+    "close": 105.03,
+    "volume": 7966151.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 105.16,
+    "high": 105.26,
+    "low": 103.4,
+    "close": 104.15,
+    "volume": 1653035.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 104.31,
+    "high": 105.64,
+    "low": 103.75,
+    "close": 105.42,
+    "volume": 1836092.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 105.39,
+    "high": 105.9,
+    "low": 104.0,
+    "close": 104.18,
+    "volume": 1788520.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 104.18,
+    "high": 104.89,
+    "low": 103.75,
+    "close": 104.1,
+    "volume": 1138637.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 104.16,
+    "high": 104.4,
+    "low": 101.7,
+    "close": 102.02,
+    "volume": 1613728.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 102.18,
+    "high": 103.39,
+    "low": 102.1,
+    "close": 102.97,
+    "volume": 1012946.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 103.4,
+    "high": 108.0,
+    "low": 103.03,
+    "close": 107.51,
+    "volume": 6359344.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 107.51,
+    "high": 108.2,
+    "low": 105.6,
+    "close": 106.23,
+    "volume": 2260740.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 106.76,
+    "high": 107.22,
+    "low": 103.29,
+    "close": 103.57,
+    "volume": 1652372.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 104.36,
+    "high": 106.46,
+    "low": 103.67,
+    "close": 105.79,
+    "volume": 2203109.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 106.2,
+    "high": 107.9,
+    "low": 105.5,
+    "close": 106.88,
+    "volume": 3035987.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 106.9,
+    "high": 107.07,
+    "low": 104.0,
+    "close": 104.65,
+    "volume": 1824697.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 104.2,
+    "high": 109.0,
+    "low": 103.1,
+    "close": 106.69,
+    "volume": 10680854.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 107.3,
+    "high": 108.5,
+    "low": 107.02,
+    "close": 107.3,
+    "volume": 721282.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 107.4,
+    "high": 110.0,
+    "low": 106.8,
+    "close": 107.14,
+    "volume": 4431528.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 107.54,
+    "high": 107.8,
+    "low": 105.2,
+    "close": 105.66,
+    "volume": 1937573.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 106.2,
+    "high": 108.45,
+    "low": 105.75,
+    "close": 107.63,
+    "volume": 2508062.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 108.0,
+    "high": 110.0,
+    "low": 107.1,
+    "close": 108.59,
+    "volume": 5681278.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 109.0,
+    "high": 109.35,
+    "low": 107.25,
+    "close": 107.55,
+    "volume": 1960600.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 107.61,
+    "high": 107.8,
+    "low": 105.55,
+    "close": 105.74,
+    "volume": 1719658.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 105.9,
+    "high": 109.1,
+    "low": 105.74,
+    "close": 106.13,
+    "volume": 4370487.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 106.57,
+    "high": 108.94,
+    "low": 106.55,
+    "close": 107.56,
+    "volume": 2849971.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 108.0,
+    "high": 108.01,
+    "low": 105.04,
+    "close": 105.22,
+    "volume": 2310202.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 105.75,
+    "high": 105.79,
+    "low": 102.51,
+    "close": 102.75,
+    "volume": 2616553.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 102.8,
+    "high": 105.8,
+    "low": 101.28,
+    "close": 105.21,
+    "volume": 2465141.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 105.66,
+    "high": 107.82,
+    "low": 104.93,
+    "close": 107.56,
+    "volume": 5073421.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 107.4,
+    "high": 107.78,
+    "low": 106.73,
+    "close": 107.42,
+    "volume": 2619692.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 107.69,
+    "high": 108.05,
+    "low": 106.72,
+    "close": 107.61,
+    "volume": 2116927.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 107.4,
+    "high": 108.55,
+    "low": 106.05,
+    "close": 106.33,
+    "volume": 2334969.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 106.23,
+    "high": 107.65,
+    "low": 106.06,
+    "close": 107.24,
+    "volume": 2024091.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 107.24,
+    "high": 110.0,
+    "low": 107.24,
+    "close": 108.08,
+    "volume": 5698314.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 108.26,
+    "high": 108.8,
+    "low": 106.89,
+    "close": 107.1,
+    "volume": 1782566.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 107.03,
+    "high": 109.65,
+    "low": 106.01,
+    "close": 108.87,
+    "volume": 4943611.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 109.09,
+    "high": 109.9,
+    "low": 106.61,
+    "close": 107.43,
+    "volume": 2096618.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 107.43,
+    "high": 108.16,
+    "low": 104.85,
+    "close": 105.05,
+    "volume": 2578778.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 105.24,
+    "high": 106.35,
+    "low": 103.65,
+    "close": 103.95,
+    "volume": 1850885.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 103.96,
+    "high": 105.95,
+    "low": 103.71,
+    "close": 105.29,
+    "volume": 1522370.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 105.54,
+    "high": 107.93,
+    "low": 105.4,
+    "close": 106.46,
+    "volume": 2392595.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 107.89,
+    "high": 108.45,
+    "low": 106.51,
+    "close": 108.17,
+    "volume": 3089657.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 108.58,
+    "high": 108.58,
+    "low": 106.34,
+    "close": 106.98,
+    "volume": 1751843.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 107.22,
+    "high": 108.59,
+    "low": 106.85,
+    "close": 107.18,
+    "volume": 1371989.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 106.8,
+    "high": 109.49,
+    "low": 106.8,
+    "close": 107.17,
+    "volume": 2628005.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 107.17,
+    "high": 107.28,
+    "low": 103.42,
+    "close": 104.16,
+    "volume": 2775175.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 104.5,
+    "high": 104.99,
+    "low": 103.38,
+    "close": 103.6,
+    "volume": 1200002.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 103.6,
+    "high": 104.15,
+    "low": 102.61,
+    "close": 103.15,
+    "volume": 1511477.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 103.46,
+    "high": 103.48,
+    "low": 99.6,
+    "close": 100.05,
+    "volume": 2619708.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 100.0,
+    "high": 102.39,
+    "low": 98.83,
+    "close": 101.85,
+    "volume": 2578320.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 101.71,
+    "high": 102.9,
+    "low": 100.0,
+    "close": 100.3,
+    "volume": 1323104.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 100.21,
+    "high": 102.55,
+    "low": 100.21,
+    "close": 102.26,
+    "volume": 1263551.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 102.54,
+    "high": 103.22,
+    "low": 102.18,
+    "close": 102.53,
+    "volume": 1294659.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 102.18,
+    "high": 102.62,
+    "low": 100.54,
+    "close": 100.67,
+    "volume": 2853655.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 101.03,
+    "high": 101.57,
+    "low": 99.7,
+    "close": 100.01,
+    "volume": 2179498.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 100.06,
+    "high": 101.38,
+    "low": 99.24,
+    "close": 100.39,
+    "volume": 3338237.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 100.55,
+    "high": 100.97,
+    "low": 99.09,
+    "close": 99.77,
+    "volume": 1434442.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 99.91,
+    "high": 100.36,
+    "low": 98.02,
+    "close": 98.46,
+    "volume": 3718035.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 99.7,
+    "high": 100.49,
+    "low": 99.1,
+    "close": 100.16,
+    "volume": 1314362.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 100.49,
+    "high": 100.86,
+    "low": 99.75,
+    "close": 100.03,
+    "volume": 1198949.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 100.43,
+    "high": 100.47,
+    "low": 99.15,
+    "close": 99.3,
+    "volume": 1487025.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 99.86,
+    "high": 99.86,
+    "low": 98.45,
+    "close": 98.52,
+    "volume": 1152603.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 98.55,
+    "high": 99.0,
+    "low": 97.7,
+    "close": 98.09,
+    "volume": 1087773.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 98.0,
+    "high": 99.58,
+    "low": 97.35,
+    "close": 99.26,
+    "volume": 2278514.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 99.69,
+    "high": 101.24,
+    "low": 99.28,
+    "close": 100.3,
+    "volume": 2490987.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 100.31,
+    "high": 101.67,
+    "low": 99.74,
+    "close": 101.04,
+    "volume": 1950480.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 101.04,
+    "high": 102.7,
+    "low": 100.89,
+    "close": 102.36,
+    "volume": 2428998.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 103.2,
+    "high": 105.3,
+    "low": 102.01,
+    "close": 103.49,
+    "volume": 5189892.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 103.75,
+    "high": 106.15,
+    "low": 103.53,
+    "close": 104.45,
+    "volume": 3943165.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 104.65,
+    "high": 105.4,
+    "low": 103.79,
+    "close": 104.18,
+    "volume": 1597101.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 104.21,
+    "high": 104.39,
+    "low": 101.55,
+    "close": 102.12,
+    "volume": 1648215.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 102.08,
+    "high": 102.9,
+    "low": 100.31,
+    "close": 100.58,
+    "volume": 1511522.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 100.58,
+    "high": 100.85,
+    "low": 98.65,
+    "close": 100.1,
+    "volume": 1820680.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 100.5,
+    "high": 101.46,
+    "low": 99.5,
+    "close": 100.44,
+    "volume": 1345822.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 100.34,
+    "high": 103.39,
+    "low": 100.16,
+    "close": 102.66,
+    "volume": 1979553.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 102.86,
+    "high": 104.05,
+    "low": 102.1,
+    "close": 102.71,
+    "volume": 3587714.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 102.75,
+    "high": 103.3,
+    "low": 101.65,
+    "close": 102.8,
+    "volume": 2099728.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 102.8,
+    "high": 103.57,
+    "low": 98.5,
+    "close": 98.92,
+    "volume": 4323601.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 99.5,
+    "high": 103.88,
+    "low": 99.5,
+    "close": 102.95,
+    "volume": 11842581.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 103.75,
+    "high": 109.8,
+    "low": 103.75,
+    "close": 107.09,
+    "volume": 10150584.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 107.95,
+    "high": 108.06,
+    "low": 103.77,
+    "close": 104.1,
+    "volume": 3245025.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 104.1,
+    "high": 105.2,
+    "low": 101.58,
+    "close": 103.69,
+    "volume": 3956011.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 104.02,
+    "high": 105.5,
+    "low": 103.2,
+    "close": 105.2,
+    "volume": 2617210.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 106.4,
+    "high": 106.5,
+    "low": 104.1,
+    "close": 104.35,
+    "volume": 3929193.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 104.0,
+    "high": 105.64,
+    "low": 102.73,
+    "close": 104.71,
+    "volume": 2562277.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 104.73,
+    "high": 105.0,
+    "low": 101.2,
+    "close": 101.88,
+    "volume": 1540301.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 101.75,
+    "high": 102.6,
+    "low": 98.61,
+    "close": 101.89,
+    "volume": 2647009.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 105.0,
+    "high": 105.0,
+    "low": 102.35,
+    "close": 103.16,
+    "volume": 1805400.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 102.9,
+    "high": 105.7,
+    "low": 102.5,
+    "close": 105.37,
+    "volume": 3181979.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 103.32,
+    "high": 105.35,
+    "low": 103.32,
+    "close": 104.06,
+    "volume": 1420128.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 103.6,
+    "high": 104.27,
+    "low": 101.9,
+    "close": 103.2,
+    "volume": 1413399.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 104.0,
+    "high": 105.8,
+    "low": 104.0,
+    "close": 105.52,
+    "volume": 1995734.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 105.56,
+    "high": 106.53,
+    "low": 105.1,
+    "close": 105.3,
+    "volume": 1539650.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 105.9,
+    "high": 105.9,
+    "low": 103.71,
+    "close": 105.02,
+    "volume": 1057516.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 104.68,
+    "high": 104.78,
+    "low": 102.64,
+    "close": 103.53,
+    "volume": 1689795.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 102.66,
+    "high": 103.03,
+    "low": 101.21,
+    "close": 101.74,
+    "volume": 1537122.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 101.65,
+    "high": 102.96,
+    "low": 100.6,
+    "close": 102.75,
+    "volume": 1327666.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 102.5,
+    "high": 105.6,
+    "low": 102.5,
+    "close": 104.55,
+    "volume": 2484616.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 105.0,
+    "high": 106.0,
+    "low": 104.8,
+    "close": 105.18,
+    "volume": 1671641.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 105.22,
+    "high": 105.78,
+    "low": 102.55,
+    "close": 103.27,
+    "volume": 1792039.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 102.75,
+    "high": 104.28,
+    "low": 102.5,
+    "close": 103.57,
+    "volume": 1496479.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 104.0,
+    "high": 106.82,
+    "low": 104.0,
+    "close": 106.54,
+    "volume": 4830563.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 106.0,
+    "high": 115.5,
+    "low": 105.25,
+    "close": 110.05,
+    "volume": 29853896.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 111.06,
+    "high": 113.98,
+    "low": 109.5,
+    "close": 112.31,
+    "volume": 9317903.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 114.66,
+    "high": 122.25,
+    "low": 113.2,
+    "close": 121.23,
+    "volume": 33891865.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 120.63,
+    "high": 123.6,
+    "low": 119.26,
+    "close": 121.39,
+    "volume": 24570081.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 116.2,
+    "high": 120.95,
+    "low": 116.2,
+    "close": 119.93,
+    "volume": 12938307.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 117.0,
+    "high": 118.45,
+    "low": 112.87,
+    "close": 116.24,
+    "volume": 8093449.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 118.8,
+    "high": 121.5,
+    "low": 117.24,
+    "close": 120.95,
+    "volume": 7367676.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 121.55,
+    "high": 122.79,
+    "low": 117.8,
+    "close": 118.62,
+    "volume": 5573159.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 113.1,
+    "high": 114.75,
+    "low": 108.7,
+    "close": 111.94,
+    "volume": 8355183.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 114.0,
+    "high": 121.49,
+    "low": 112.89,
+    "close": 120.85,
+    "volume": 11812144.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 121.01,
+    "high": 125.8,
+    "low": 120.6,
+    "close": 125.41,
+    "volume": 16449824.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 123.51,
+    "high": 128.48,
+    "low": 120.72,
+    "close": 127.51,
+    "volume": 12157742.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 126.21,
+    "high": 127.74,
+    "low": 119.62,
+    "close": 120.81,
+    "volume": 7643168.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 121.14,
+    "high": 125.61,
+    "low": 116.49,
+    "close": 123.66,
+    "volume": 12077833.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 124.2,
+    "high": 124.2,
+    "low": 119.13,
+    "close": 121.1,
+    "volume": 7246547.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 121.1,
+    "high": 124.49,
+    "low": 120.81,
+    "close": 123.51,
+    "volume": 7321538.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 120.81,
+    "high": 123.22,
+    "low": 117.5,
+    "close": 118.58,
+    "volume": 5399441.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 120.0,
+    "high": 123.7,
+    "low": 118.11,
+    "close": 118.82,
+    "volume": 5729608.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 115.68,
+    "high": 116.31,
+    "low": 108.0,
+    "close": 109.33,
+    "volume": 8331744.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 113.0,
+    "high": 114.83,
+    "low": 111.16,
+    "close": 113.1,
+    "volume": 6462824.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 114.37,
+    "high": 119.7,
+    "low": 114.37,
+    "close": 118.07,
+    "volume": 5012379.0,
+    "symbol": "J&KBANK",
+    "source": "dhan_daily"
+  }
+]

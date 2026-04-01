@@ -1,0 +1,543 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - heading "AlgoPine V1" [level=1] [ref=e6]
+    - paragraph [ref=e7]: TradingView-like local backtesting workspace over your existing India-market data.
+  - generic [ref=e8]:
+    - complementary [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: Strategy
+        - combobox [ref=e12]:
+          - option "EMA Crossover Pine" [selected]
+          - option "EMA Crossover Python"
+        - generic [ref=e69]: pine v4
+      - generic [ref=e13]:
+        - generic [ref=e14]: Source Editor
+        - textbox [ref=e15]: //@version=5 strategy("EMA Crossover", overlay=true) fast = input.int(9, "Fast EMA") slow = input.int(21, "Slow EMA") fast_ma = ta.ema(close, fast) slow_ma = ta.ema(close, slow) longCondition = ta.crossover(fast_ma, slow_ma) shortCondition = ta.crossunder(fast_ma, slow_ma) if longCondition strategy.entry("Long", strategy.long) if shortCondition strategy.entry("Short", strategy.short)
+        - button "Save as New Version" [ref=e16] [cursor=pointer]
+      - generic [ref=e17]:
+        - generic [ref=e18]: Segment
+        - combobox [ref=e19]:
+          - option "Index" [selected]
+          - option "Equity"
+          - option "Options"
+        - generic [ref=e20]: Instrument
+        - combobox [ref=e21]:
+          - option "BANKNIFTY"
+          - option "NIFTY" [selected]
+        - generic [ref=e22]: Timeframe
+        - combobox [ref=e23]:
+          - option "1m"
+          - option "3m"
+          - option "5m" [selected]
+          - option "15m"
+          - option "30m"
+          - option "45m"
+          - option "1h"
+          - option "1d"
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - text: Start
+            - textbox [ref=e26]: 2025-09-08
+          - generic [ref=e27]:
+            - text: End
+            - textbox [ref=e28]: 2025-10-15
+      - generic [ref=e29]:
+        - generic [ref=e30]: Strategy Inputs
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - generic [ref=e72]: Fast EMA
+            - spinbutton "Fast EMA" [ref=e73]: "9"
+          - generic [ref=e74]:
+            - generic [ref=e75]: Slow EMA
+            - spinbutton "Slow EMA" [ref=e76]: "21"
+      - button "Run Backtest" [ref=e31] [cursor=pointer]
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - heading "NIFTY 5m" [level=2] [ref=e35]
+          - paragraph [ref=e36]: Run 8d5c579f-5c3c-4de6-82dd-fa6a71d9baba
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: total pnl amount
+            - strong [ref=e80]: "1108.07"
+          - generic [ref=e81]:
+            - generic [ref=e82]: total pnl percent
+            - strong [ref=e83]: "0.11"
+          - generic [ref=e84]:
+            - generic [ref=e85]: max equity drawdown amount
+            - strong [ref=e86]: "14786.15"
+          - generic [ref=e87]:
+            - generic [ref=e88]: max equity drawdown percent
+            - strong [ref=e89]: "1.48"
+          - generic [ref=e90]:
+            - generic [ref=e91]: total trades
+            - strong [ref=e92]: "43"
+          - generic [ref=e93]:
+            - generic [ref=e94]: profitable trades count
+            - strong [ref=e95]: "14"
+          - generic [ref=e96]:
+            - generic [ref=e97]: profitable trades percent
+            - strong [ref=e98]: "32.56"
+          - generic [ref=e99]:
+            - generic [ref=e100]: profit factor
+            - strong [ref=e101]: "1.033"
+      - table [ref=e39]:
+        - row "Charting by TradingView" [ref=e40]:
+          - cell
+          - cell "Charting by TradingView" [ref=e41]:
+            - link "Charting by TradingView" [ref=e45] [cursor=pointer]:
+              - /url: https://www.tradingview.com/?utm_medium=lwc-link&utm_campaign=lwc-chart&utm_source=127.0.0.1/
+              - img [ref=e46]
+          - cell [ref=e102]
+        - row [ref=e50]:
+          - cell
+          - cell [ref=e51]
+          - cell [ref=e106]
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - button "Overview" [ref=e57] [cursor=pointer]
+          - button "Metrics" [ref=e58] [cursor=pointer]
+          - button "List of trades" [ref=e59] [cursor=pointer]
+        - table [ref=e713]:
+          - rowgroup [ref=e714]:
+            - 'row "Trade # Side Entry Exit Net P&L Fav. Excursion Adv. Excursion Cumulative P&L Bars" [ref=e715]':
+              - 'columnheader "Trade #" [ref=e716]'
+              - columnheader "Side" [ref=e717]
+              - columnheader "Entry" [ref=e718]
+              - columnheader "Exit" [ref=e719]
+              - columnheader "Net P&L" [ref=e720]
+              - columnheader "Fav. Excursion" [ref=e721]
+              - columnheader "Adv. Excursion" [ref=e722]
+              - columnheader "Cumulative P&L" [ref=e723]
+              - columnheader "Bars" [ref=e724]
+          - rowgroup [ref=e725]:
+            - row "1 short 2025-09-08T09:25:00 2025-09-08T09:35:00 -2248 34 2878.02 -2248 3" [ref=e726] [cursor=pointer]:
+              - cell "1" [ref=e727]
+              - cell "short" [ref=e728]
+              - cell "2025-09-08T09:25:00" [ref=e729]
+              - cell "2025-09-08T09:35:00" [ref=e730]
+              - cell "-2248" [ref=e731]
+              - cell "34" [ref=e732]
+              - cell "2878.02" [ref=e733]
+              - cell "-2248" [ref=e734]
+              - cell "3" [ref=e735]
+            - row "2 short 2025-09-08T10:35:00 2025-09-08T11:20:00 -1254 740 1402 -3502 10" [ref=e736] [cursor=pointer]:
+              - cell "2" [ref=e737]
+              - cell "short" [ref=e738]
+              - cell "2025-09-08T10:35:00" [ref=e739]
+              - cell "2025-09-08T11:20:00" [ref=e740]
+              - cell "-1254" [ref=e741]
+              - cell "740" [ref=e742]
+              - cell "1402" [ref=e743]
+              - cell "-3502" [ref=e744]
+              - cell "10" [ref=e745]
+            - row "3 short 2025-09-08T14:50:00 2025-09-09T09:35:00 -2264 1191.97 3908.03 -5766 13" [ref=e746] [cursor=pointer]:
+              - cell "3" [ref=e747]
+              - cell "short" [ref=e748]
+              - cell "2025-09-08T14:50:00" [ref=e749]
+              - cell "2025-09-09T09:35:00" [ref=e750]
+              - cell "-2264" [ref=e751]
+              - cell "1191.97" [ref=e752]
+              - cell "3908.03" [ref=e753]
+              - cell "-5766" [ref=e754]
+              - cell "13" [ref=e755]
+            - row "4 short 2025-09-09T10:30:00 2025-09-09T11:10:00 -480 590.02 706 -6246 9" [ref=e756] [cursor=pointer]:
+              - cell "4" [ref=e757]
+              - cell "short" [ref=e758]
+              - cell "2025-09-09T10:30:00" [ref=e759]
+              - cell "2025-09-09T11:10:00" [ref=e760]
+              - cell "-480" [ref=e761]
+              - cell "590.02" [ref=e762]
+              - cell "706" [ref=e763]
+              - cell "-6246" [ref=e764]
+              - cell "9" [ref=e765]
+            - row "5 short 2025-09-09T12:10:00 2025-09-09T12:15:00 -1034 34 1396 -7280 2" [ref=e766] [cursor=pointer]:
+              - cell "5" [ref=e767]
+              - cell "short" [ref=e768]
+              - cell "2025-09-09T12:10:00" [ref=e769]
+              - cell "2025-09-09T12:15:00" [ref=e770]
+              - cell "-1034" [ref=e771]
+              - cell "34" [ref=e772]
+              - cell "1396" [ref=e773]
+              - cell "-7280" [ref=e774]
+              - cell "2" [ref=e775]
+            - row "6 short 2025-09-10T12:00:00 2025-09-10T12:30:00 -748 262 984 -8028 7" [ref=e776] [cursor=pointer]:
+              - cell "6" [ref=e777]
+              - cell "short" [ref=e778]
+              - cell "2025-09-10T12:00:00" [ref=e779]
+              - cell "2025-09-10T12:30:00" [ref=e780]
+              - cell "-748" [ref=e781]
+              - cell "262" [ref=e782]
+              - cell "984" [ref=e783]
+              - cell "-8028" [ref=e784]
+              - cell "7" [ref=e785]
+            - row "7 short 2025-09-10T12:40:00 2025-09-10T15:15:00 12 2551.97 412 -8016 32" [ref=e786] [cursor=pointer]:
+              - cell "7" [ref=e787]
+              - cell "short" [ref=e788]
+              - cell "2025-09-10T12:40:00" [ref=e789]
+              - cell "2025-09-10T15:15:00" [ref=e790]
+              - cell "12" [ref=e791]
+              - cell "2551.97" [ref=e792]
+              - cell "412" [ref=e793]
+              - cell "-8016" [ref=e794]
+              - cell "32" [ref=e795]
+            - row "8 short 2025-09-11T10:15:00 2025-09-11T10:20:00 -454 28 570 -8470 2" [ref=e796] [cursor=pointer]:
+              - cell "8" [ref=e797]
+              - cell "short" [ref=e798]
+              - cell "2025-09-11T10:15:00" [ref=e799]
+              - cell "2025-09-11T10:20:00" [ref=e800]
+              - cell "-454" [ref=e801]
+              - cell "28" [ref=e802]
+              - cell "570" [ref=e803]
+              - cell "-8470" [ref=e804]
+              - cell "2" [ref=e805]
+            - row "9 short 2025-09-11T11:40:00 2025-09-11T12:15:00 -1018 188 1466 -9488 8" [ref=e806] [cursor=pointer]:
+              - cell "9" [ref=e807]
+              - cell "short" [ref=e808]
+              - cell "2025-09-11T11:40:00" [ref=e809]
+              - cell "2025-09-11T12:15:00" [ref=e810]
+              - cell "-1018" [ref=e811]
+              - cell "188" [ref=e812]
+              - cell "1466" [ref=e813]
+              - cell "-9488" [ref=e814]
+              - cell "8" [ref=e815]
+            - row "10 short 2025-09-11T15:20:00 2025-09-12T09:20:00 -2002.65 436.8 3344.25 -11490.65 4" [ref=e816] [cursor=pointer]:
+              - cell "10" [ref=e817]
+              - cell "short" [ref=e818]
+              - cell "2025-09-11T15:20:00" [ref=e819]
+              - cell "2025-09-12T09:20:00" [ref=e820]
+              - cell "-2002.65" [ref=e821]
+              - cell "436.8" [ref=e822]
+              - cell "3344.25" [ref=e823]
+              - cell "-11490.65" [ref=e824]
+              - cell "4" [ref=e825]
+            - row "11 short 2025-09-12T13:55:00 2025-09-12T14:00:00 -417.3 89.7 592.8 -11907.95 2" [ref=e826] [cursor=pointer]:
+              - cell "11" [ref=e827]
+              - cell "short" [ref=e828]
+              - cell "2025-09-12T13:55:00" [ref=e829]
+              - cell "2025-09-12T14:00:00" [ref=e830]
+              - cell "-417.3" [ref=e831]
+              - cell "89.7" [ref=e832]
+              - cell "592.8" [ref=e833]
+              - cell "-11907.95" [ref=e834]
+              - cell "2" [ref=e835]
+            - row "12 short 2025-09-12T14:40:00 2025-09-15T11:55:00 278.85 1753.03 1125.12 -11629.1 43" [ref=e836] [cursor=pointer]:
+              - cell "12" [ref=e837]
+              - cell "short" [ref=e838]
+              - cell "2025-09-12T14:40:00" [ref=e839]
+              - cell "2025-09-15T11:55:00" [ref=e840]
+              - cell "278.85" [ref=e841]
+              - cell "1753.03" [ref=e842]
+              - cell "1125.12" [ref=e843]
+              - cell "-11629.1" [ref=e844]
+              - cell "43" [ref=e845]
+            - row "13 short 2025-09-15T13:45:00 2025-09-16T09:25:00 -1794 409.5 1981.2 -13423.1 24" [ref=e846] [cursor=pointer]:
+              - cell "13" [ref=e847]
+              - cell "short" [ref=e848]
+              - cell "2025-09-15T13:45:00" [ref=e849]
+              - cell "2025-09-16T09:25:00" [ref=e850]
+              - cell "-1794" [ref=e851]
+              - cell "409.5" [ref=e852]
+              - cell "1981.2" [ref=e853]
+              - cell "-13423.1" [ref=e854]
+              - cell "24" [ref=e855]
+            - row "14 short 2025-09-16T13:50:00 2025-09-16T14:25:00 -891.15 893.1 1398.12 -14314.25 8" [ref=e856] [cursor=pointer]:
+              - cell "14" [ref=e857]
+              - cell "short" [ref=e858]
+              - cell "2025-09-16T13:50:00" [ref=e859]
+              - cell "2025-09-16T14:25:00" [ref=e860]
+              - cell "-891.15" [ref=e861]
+              - cell "893.1" [ref=e862]
+              - cell "1398.12" [ref=e863]
+              - cell "-14314.25" [ref=e864]
+              - cell "8" [ref=e865]
+            - row "15 short 2025-09-17T13:50:00 2025-09-17T15:05:00 -471.9 1462.5 770.25 -14786.15 16" [ref=e866] [cursor=pointer]:
+              - cell "15" [ref=e867]
+              - cell "short" [ref=e868]
+              - cell "2025-09-17T13:50:00" [ref=e869]
+              - cell "2025-09-17T15:05:00" [ref=e870]
+              - cell "-471.9" [ref=e871]
+              - cell "1462.5" [ref=e872]
+              - cell "770.25" [ref=e873]
+              - cell "-14786.15" [ref=e874]
+              - cell "16" [ref=e875]
+            - row "16 short 2025-09-18T12:35:00 2025-09-18T15:00:00 134.55 2689.05 910.65 -14651.6 30" [ref=e876] [cursor=pointer]:
+              - cell "16" [ref=e877]
+              - cell "short" [ref=e878]
+              - cell "2025-09-18T12:35:00" [ref=e879]
+              - cell "2025-09-18T15:00:00" [ref=e880]
+              - cell "134.55" [ref=e881]
+              - cell "2689.05" [ref=e882]
+              - cell "910.65" [ref=e883]
+              - cell "-14651.6" [ref=e884]
+              - cell "30" [ref=e885]
+            - row "17 short 2025-09-19T09:35:00 2025-09-19T13:10:00 666.9 2088.42 294.45 -13984.7 44" [ref=e886] [cursor=pointer]:
+              - cell "17" [ref=e887]
+              - cell "short" [ref=e888]
+              - cell "2025-09-19T09:35:00" [ref=e889]
+              - cell "2025-09-19T13:10:00" [ref=e890]
+              - cell "666.9" [ref=e891]
+              - cell "2088.42" [ref=e892]
+              - cell "294.45" [ref=e893]
+              - cell "-13984.7" [ref=e894]
+              - cell "44" [ref=e895]
+            - row "18 short 2025-09-19T15:10:00 2025-09-22T09:15:00 2874.32 3907.82 1840.8 -11110.38 5" [ref=e896] [cursor=pointer]:
+              - cell "18" [ref=e897]
+              - cell "short" [ref=e898]
+              - cell "2025-09-19T15:10:00" [ref=e899]
+              - cell "2025-09-22T09:15:00" [ref=e900]
+              - cell "2874.32" [ref=e901]
+              - cell "3907.82" [ref=e902]
+              - cell "1840.8" [ref=e903]
+              - cell "-11110.38" [ref=e904]
+              - cell "5" [ref=e905]
+            - row "19 short 2025-09-22T09:20:00 2025-09-22T12:50:00 -1936.35 388.05 2893.77 -13046.73 43" [ref=e906] [cursor=pointer]:
+              - cell "19" [ref=e907]
+              - cell "short" [ref=e908]
+              - cell "2025-09-22T09:20:00" [ref=e909]
+              - cell "2025-09-22T12:50:00" [ref=e910]
+              - cell "-1936.35" [ref=e911]
+              - cell "388.05" [ref=e912]
+              - cell "2893.77" [ref=e913]
+              - cell "-13046.73" [ref=e914]
+              - cell "43" [ref=e915]
+            - row "20 short 2025-09-22T13:25:00 2025-09-23T12:25:00 5543.85 7564.03 454.35 -7502.88 64" [ref=e916] [cursor=pointer]:
+              - cell "20" [ref=e917]
+              - cell "short" [ref=e918]
+              - cell "2025-09-22T13:25:00" [ref=e919]
+              - cell "2025-09-23T12:25:00" [ref=e920]
+              - cell "5543.85" [ref=e921]
+              - cell "7564.03" [ref=e922]
+              - cell "454.35" [ref=e923]
+              - cell "-7502.88" [ref=e924]
+              - cell "64" [ref=e925]
+            - row "21 short 2025-09-23T15:00:00 2025-09-24T12:20:00 3472.95 6111.33 438.75 -4029.93 45" [ref=e926] [cursor=pointer]:
+              - cell "21" [ref=e927]
+              - cell "short" [ref=e928]
+              - cell "2025-09-23T15:00:00" [ref=e929]
+              - cell "2025-09-24T12:20:00" [ref=e930]
+              - cell "3472.95" [ref=e931]
+              - cell "6111.33" [ref=e932]
+              - cell "438.75" [ref=e933]
+              - cell "-4029.93" [ref=e934]
+              - cell "45" [ref=e935]
+            - row "22 short 2025-09-24T14:25:00 2025-09-26T12:55:00 11618.1 13649.97 557.7 7588.17 133" [ref=e936] [cursor=pointer]:
+              - cell "22" [ref=e937]
+              - cell "short" [ref=e938]
+              - cell "2025-09-24T14:25:00" [ref=e939]
+              - cell "2025-09-26T12:55:00" [ref=e940]
+              - cell "11618.1" [ref=e941]
+              - cell "13649.97" [ref=e942]
+              - cell "557.7" [ref=e943]
+              - cell "7588.17" [ref=e944]
+              - cell "133" [ref=e945]
+            - row "23 short 2025-09-26T13:15:00 2025-09-29T09:30:00 1848 5186.03 56 9436.17 31" [ref=e946] [cursor=pointer]:
+              - cell "23" [ref=e947]
+              - cell "short" [ref=e948]
+              - cell "2025-09-26T13:15:00" [ref=e949]
+              - cell "2025-09-29T09:30:00" [ref=e950]
+              - cell "1848" [ref=e951]
+              - cell "5186.03" [ref=e952]
+              - cell "56" [ref=e953]
+              - cell "9436.17" [ref=e954]
+              - cell "31" [ref=e955]
+            - row "24 short 2025-09-29T11:35:00 2025-09-29T13:30:00 234 4010.03 498 9670.17 24" [ref=e956] [cursor=pointer]:
+              - cell "24" [ref=e957]
+              - cell "short" [ref=e958]
+              - cell "2025-09-29T11:35:00" [ref=e959]
+              - cell "2025-09-29T13:30:00" [ref=e960]
+              - cell "234" [ref=e961]
+              - cell "4010.03" [ref=e962]
+              - cell "498" [ref=e963]
+              - cell "9670.17" [ref=e964]
+              - cell "24" [ref=e965]
+            - row "25 short 2025-09-29T15:00:00 2025-09-30T11:20:00 748 3574.03 1940.03 10418.17 32" [ref=e966] [cursor=pointer]:
+              - cell "25" [ref=e967]
+              - cell "short" [ref=e968]
+              - cell "2025-09-29T15:00:00" [ref=e969]
+              - cell "2025-09-30T11:20:00" [ref=e970]
+              - cell "748" [ref=e971]
+              - cell "3574.03" [ref=e972]
+              - cell "1940.03" [ref=e973]
+              - cell "10418.17" [ref=e974]
+              - cell "32" [ref=e975]
+            - row "26 short 2025-09-30T11:30:00 2025-09-30T11:35:00 -380 72 1102 10038.17 2" [ref=e976] [cursor=pointer]:
+              - cell "26" [ref=e977]
+              - cell "short" [ref=e978]
+              - cell "2025-09-30T11:30:00" [ref=e979]
+              - cell "2025-09-30T11:35:00" [ref=e980]
+              - cell "-380" [ref=e981]
+              - cell "72" [ref=e982]
+              - cell "1102" [ref=e983]
+              - cell "10038.17" [ref=e984]
+              - cell "2" [ref=e985]
+            - row "27 short 2025-09-30T11:50:00 2025-09-30T12:20:00 -762 862 1290 9276.17 7" [ref=e986] [cursor=pointer]:
+              - cell "27" [ref=e987]
+              - cell "short" [ref=e988]
+              - cell "2025-09-30T11:50:00" [ref=e989]
+              - cell "2025-09-30T12:20:00" [ref=e990]
+              - cell "-762" [ref=e991]
+              - cell "862" [ref=e992]
+              - cell "1290" [ref=e993]
+              - cell "9276.17" [ref=e994]
+              - cell "7" [ref=e995]
+            - row "28 short 2025-09-30T13:35:00 2025-10-01T09:30:00 -398 2182.03 987.97 8878.17 27" [ref=e996] [cursor=pointer]:
+              - cell "28" [ref=e997]
+              - cell "short" [ref=e998]
+              - cell "2025-09-30T13:35:00" [ref=e999]
+              - cell "2025-10-01T09:30:00" [ref=e1000]
+              - cell "-398" [ref=e1001]
+              - cell "2182.03" [ref=e1002]
+              - cell "987.97" [ref=e1003]
+              - cell "8878.17" [ref=e1004]
+              - cell "27" [ref=e1005]
+            - row "29 short 2025-10-03T09:30:00 2025-10-03T10:40:00 -1428 878 2174 7450.17 15" [ref=e1006] [cursor=pointer]:
+              - cell "29" [ref=e1007]
+              - cell "short" [ref=e1008]
+              - cell "2025-10-03T09:30:00" [ref=e1009]
+              - cell "2025-10-03T10:40:00" [ref=e1010]
+              - cell "-1428" [ref=e1011]
+              - cell "878" [ref=e1012]
+              - cell "2174" [ref=e1013]
+              - cell "7450.17" [ref=e1014]
+              - cell "15" [ref=e1015]
+            - row "30 short 2025-10-03T10:45:00 2025-10-03T11:20:00 -1630 384 2000 5820.17 8" [ref=e1016] [cursor=pointer]:
+              - cell "30" [ref=e1017]
+              - cell "short" [ref=e1018]
+              - cell "2025-10-03T10:45:00" [ref=e1019]
+              - cell "2025-10-03T11:20:00" [ref=e1020]
+              - cell "-1630" [ref=e1021]
+              - cell "384" [ref=e1022]
+              - cell "2000" [ref=e1023]
+              - cell "5820.17" [ref=e1024]
+              - cell "8" [ref=e1025]
+            - row "31 short 2025-10-03T14:15:00 2025-10-03T14:35:00 -1206 0 2371.97 4614.17 5" [ref=e1026] [cursor=pointer]:
+              - cell "31" [ref=e1027]
+              - cell "short" [ref=e1028]
+              - cell "2025-10-03T14:15:00" [ref=e1029]
+              - cell "2025-10-03T14:35:00" [ref=e1030]
+              - cell "-1206" [ref=e1031]
+              - cell "0" [ref=e1032]
+              - cell "2371.97" [ref=e1033]
+              - cell "4614.17" [ref=e1034]
+              - cell "5" [ref=e1035]
+            - row "32 short 2025-10-07T11:25:00 2025-10-07T12:15:00 -2028 157.95 2848.95 2586.17 11" [ref=e1036] [cursor=pointer]:
+              - cell "32" [ref=e1037]
+              - cell "short" [ref=e1038]
+              - cell "2025-10-07T11:25:00" [ref=e1039]
+              - cell "2025-10-07T12:15:00" [ref=e1040]
+              - cell "-2028" [ref=e1041]
+              - cell "157.95" [ref=e1042]
+              - cell "2848.95" [ref=e1043]
+              - cell "2586.17" [ref=e1044]
+              - cell "11" [ref=e1045]
+            - row "33 short 2025-10-07T14:35:00 2025-10-08T09:40:00 -908.7 3038.1 1427.4 1677.47 17" [ref=e1046] [cursor=pointer]:
+              - cell "33" [ref=e1047]
+              - cell "short" [ref=e1048]
+              - cell "2025-10-07T14:35:00" [ref=e1049]
+              - cell "2025-10-08T09:40:00" [ref=e1050]
+              - cell "-908.7" [ref=e1051]
+              - cell "3038.1" [ref=e1052]
+              - cell "1427.4" [ref=e1053]
+              - cell "1677.47" [ref=e1054]
+              - cell "17" [ref=e1055]
+            - row "34 short 2025-10-08T10:25:00 2025-10-08T13:05:00 1425.45 4254.9 1023.75 3102.92 33" [ref=e1056] [cursor=pointer]:
+              - cell "34" [ref=e1057]
+              - cell "short" [ref=e1058]
+              - cell "2025-10-08T10:25:00" [ref=e1059]
+              - cell "2025-10-08T13:05:00" [ref=e1060]
+              - cell "1425.45" [ref=e1061]
+              - cell "4254.9" [ref=e1062]
+              - cell "1023.75" [ref=e1063]
+              - cell "3102.92" [ref=e1064]
+              - cell "33" [ref=e1065]
+            - row "35 short 2025-10-08T14:30:00 2025-10-09T09:30:00 -1753.05 1561.95 2260.03 1349.87 16" [ref=e1066] [cursor=pointer]:
+              - cell "35" [ref=e1067]
+              - cell "short" [ref=e1068]
+              - cell "2025-10-08T14:30:00" [ref=e1069]
+              - cell "2025-10-09T09:30:00" [ref=e1070]
+              - cell "-1753.05" [ref=e1071]
+              - cell "1561.95" [ref=e1072]
+              - cell "2260.03" [ref=e1073]
+              - cell "1349.87" [ref=e1074]
+              - cell "16" [ref=e1075]
+            - row "36 short 2025-10-09T09:55:00 2025-10-09T10:35:00 -1138.8 1370.85 1957.8 211.07 9" [ref=e1076] [cursor=pointer]:
+              - cell "36" [ref=e1077]
+              - cell "short" [ref=e1078]
+              - cell "2025-10-09T09:55:00" [ref=e1079]
+              - cell "2025-10-09T10:35:00" [ref=e1080]
+              - cell "-1138.8" [ref=e1081]
+              - cell "1370.85" [ref=e1082]
+              - cell "1957.8" [ref=e1083]
+              - cell "211.07" [ref=e1084]
+              - cell "9" [ref=e1085]
+            - row "37 short 2025-10-09T14:30:00 2025-10-09T14:45:00 -719.55 273 1173.9 -508.48 4" [ref=e1086] [cursor=pointer]:
+              - cell "37" [ref=e1087]
+              - cell "short" [ref=e1088]
+              - cell "2025-10-09T14:30:00" [ref=e1089]
+              - cell "2025-10-09T14:45:00" [ref=e1090]
+              - cell "-719.55" [ref=e1091]
+              - cell "273" [ref=e1092]
+              - cell "1173.9" [ref=e1093]
+              - cell "-508.48" [ref=e1094]
+              - cell "4" [ref=e1095]
+            - row "38 short 2025-10-09T14:50:00 2025-10-09T14:55:00 -1150.5 216.45 1571.7 -1658.98 2" [ref=e1096] [cursor=pointer]:
+              - cell "38" [ref=e1097]
+              - cell "short" [ref=e1098]
+              - cell "2025-10-09T14:50:00" [ref=e1099]
+              - cell "2025-10-09T14:55:00" [ref=e1100]
+              - cell "-1150.5" [ref=e1101]
+              - cell "216.45" [ref=e1102]
+              - cell "1571.7" [ref=e1103]
+              - cell "-1658.98" [ref=e1104]
+              - cell "2" [ref=e1105]
+            - row "39 short 2025-10-10T14:50:00 2025-10-13T13:00:00 3361.8 5506.77 503.1 1702.82 54" [ref=e1106] [cursor=pointer]:
+              - cell "39" [ref=e1107]
+              - cell "short" [ref=e1108]
+              - cell "2025-10-10T14:50:00" [ref=e1109]
+              - cell "2025-10-13T13:00:00" [ref=e1110]
+              - cell "3361.8" [ref=e1111]
+              - cell "5506.77" [ref=e1112]
+              - cell "503.1" [ref=e1113]
+              - cell "1702.82" [ref=e1114]
+              - cell "54" [ref=e1115]
+            - row "40 short 2025-10-13T13:05:00 2025-10-13T13:15:00 -1478.1 56.55 1825.2 224.72 3" [ref=e1116] [cursor=pointer]:
+              - cell "40" [ref=e1117]
+              - cell "short" [ref=e1118]
+              - cell "2025-10-13T13:05:00" [ref=e1119]
+              - cell "2025-10-13T13:15:00" [ref=e1120]
+              - cell "-1478.1" [ref=e1121]
+              - cell "56.55" [ref=e1122]
+              - cell "1825.2" [ref=e1123]
+              - cell "224.72" [ref=e1124]
+              - cell "3" [ref=e1125]
+            - row "41 short 2025-10-13T13:25:00 2025-10-13T13:40:00 -702 95.55 969.15 -477.28 4" [ref=e1126] [cursor=pointer]:
+              - cell "41" [ref=e1127]
+              - cell "short" [ref=e1128]
+              - cell "2025-10-13T13:25:00" [ref=e1129]
+              - cell "2025-10-13T13:40:00" [ref=e1130]
+              - cell "-702" [ref=e1131]
+              - cell "95.55" [ref=e1132]
+              - cell "969.15" [ref=e1133]
+              - cell "-477.28" [ref=e1134]
+              - cell "4" [ref=e1135]
+            - row "42 short 2025-10-14T10:00:00 2025-10-14T14:05:00 2948.4 5676.45 1331.85 2471.12 50" [ref=e1136] [cursor=pointer]:
+              - cell "42" [ref=e1137]
+              - cell "short" [ref=e1138]
+              - cell "2025-10-14T10:00:00" [ref=e1139]
+              - cell "2025-10-14T14:05:00" [ref=e1140]
+              - cell "2948.4" [ref=e1141]
+              - cell "5676.45" [ref=e1142]
+              - cell "1331.85" [ref=e1143]
+              - cell "2471.12" [ref=e1144]
+              - cell "50" [ref=e1145]
+            - row "43 short 2025-10-15T14:50:00 2025-10-15T15:25:00 -1363.05 425.1 1507.35 1108.07 8" [ref=e1146] [cursor=pointer]:
+              - cell "43" [ref=e1147]
+              - cell "short" [ref=e1148]
+              - cell "2025-10-15T14:50:00" [ref=e1149]
+              - cell "2025-10-15T15:25:00" [ref=e1150]
+              - cell "-1363.05" [ref=e1151]
+              - cell "425.1" [ref=e1152]
+              - cell "1507.35" [ref=e1153]
+              - cell "1108.07" [ref=e1154]
+              - cell "8" [ref=e1155]

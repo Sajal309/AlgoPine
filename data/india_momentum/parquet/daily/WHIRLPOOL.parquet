@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 1299.8,
+    "high": 1323.5,
+    "low": 1286.2,
+    "close": 1316.7,
+    "volume": 73760.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 1317.0,
+    "high": 1349.8,
+    "low": 1302.9,
+    "close": 1333.7,
+    "volume": 149266.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 1340.2,
+    "high": 1359.5,
+    "low": 1332.1,
+    "close": 1344.9,
+    "volume": 58914.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 1390.0,
+    "high": 1399.8,
+    "low": 1340.1,
+    "close": 1349.4,
+    "volume": 143633.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 1351.9,
+    "high": 1380.0,
+    "low": 1336.2,
+    "close": 1357.0,
+    "volume": 102297.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 1357.0,
+    "high": 1382.4,
+    "low": 1351.1,
+    "close": 1363.0,
+    "volume": 71309.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 1363.0,
+    "high": 1380.9,
+    "low": 1345.1,
+    "close": 1371.2,
+    "volume": 67927.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 1339.5,
+    "high": 1375.0,
+    "low": 1329.3,
+    "close": 1369.8,
+    "volume": 292702.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 1371.9,
+    "high": 1385.0,
+    "low": 1326.0,
+    "close": 1330.0,
+    "volume": 69958.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 1332.7,
+    "high": 1358.0,
+    "low": 1321.1,
+    "close": 1351.5,
+    "volume": 237037.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 1357.8,
+    "high": 1362.4,
+    "low": 1331.8,
+    "close": 1343.6,
+    "volume": 225535.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 1351.9,
+    "high": 1374.6,
+    "low": 1340.4,
+    "close": 1361.7,
+    "volume": 147724.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 1369.9,
+    "high": 1374.7,
+    "low": 1334.9,
+    "close": 1341.6,
+    "volume": 100276.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 1370.0,
+    "high": 1380.0,
+    "low": 1325.9,
+    "close": 1335.4,
+    "volume": 127578.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 1345.0,
+    "high": 1345.6,
+    "low": 1325.0,
+    "close": 1337.8,
+    "volume": 155436.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 1341.8,
+    "high": 1354.0,
+    "low": 1322.1,
+    "close": 1329.2,
+    "volume": 79924.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 1337.5,
+    "high": 1341.4,
+    "low": 1314.1,
+    "close": 1320.9,
+    "volume": 81756.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 1307.7,
+    "high": 1329.1,
+    "low": 1290.0,
+    "close": 1296.0,
+    "volume": 124810.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 1305.0,
+    "high": 1305.0,
+    "low": 1244.0,
+    "close": 1249.0,
+    "volume": 186474.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 1249.0,
+    "high": 1263.5,
+    "low": 1228.1,
+    "close": 1232.6,
+    "volume": 53574.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 1232.6,
+    "high": 1236.1,
+    "low": 1189.8,
+    "close": 1200.9,
+    "volume": 138880.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 1205.0,
+    "high": 1211.1,
+    "low": 1170.1,
+    "close": 1191.2,
+    "volume": 163235.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 1191.2,
+    "high": 1194.9,
+    "low": 1163.0,
+    "close": 1172.4,
+    "volume": 804507.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 1170.2,
+    "high": 1185.8,
+    "low": 1165.2,
+    "close": 1179.4,
+    "volume": 102783.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 1180.0,
+    "high": 1190.0,
+    "low": 1167.0,
+    "close": 1183.3,
+    "volume": 114656.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 1191.4,
+    "high": 1245.0,
+    "low": 1180.3,
+    "close": 1193.4,
+    "volume": 409793.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 1197.0,
+    "high": 1198.6,
+    "low": 1160.0,
+    "close": 1164.4,
+    "volume": 121339.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 1168.0,
+    "high": 1168.9,
+    "low": 1134.5,
+    "close": 1144.1,
+    "volume": 432592.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 1152.8,
+    "high": 1202.0,
+    "low": 1152.6,
+    "close": 1169.5,
+    "volume": 346896.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 1170.9,
+    "high": 1178.9,
+    "low": 1154.6,
+    "close": 1164.2,
+    "volume": 97508.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 1170.0,
+    "high": 1177.3,
+    "low": 1142.5,
+    "close": 1154.0,
+    "volume": 177626.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 1154.0,
+    "high": 1190.8,
+    "low": 1141.9,
+    "close": 1183.0,
+    "volume": 215207.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 1192.0,
+    "high": 1242.0,
+    "low": 1179.4,
+    "close": 1237.8,
+    "volume": 668308.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 1252.0,
+    "high": 1400.0,
+    "low": 1252.0,
+    "close": 1384.4,
+    "volume": 13457544.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 1369.9,
+    "high": 1371.8,
+    "low": 1325.1,
+    "close": 1357.9,
+    "volume": 1996019.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 1368.0,
+    "high": 1429.0,
+    "low": 1352.0,
+    "close": 1397.5,
+    "volume": 862136.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 1384.0,
+    "high": 1419.0,
+    "low": 1349.2,
+    "close": 1399.4,
+    "volume": 751639.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 1395.0,
+    "high": 1398.6,
+    "low": 1363.3,
+    "close": 1370.6,
+    "volume": 257528.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 1371.4,
+    "high": 1395.9,
+    "low": 1360.8,
+    "close": 1391.2,
+    "volume": 255792.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 1392.9,
+    "high": 1419.0,
+    "low": 1372.0,
+    "close": 1381.2,
+    "volume": 638163.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 1380.9,
+    "high": 1428.0,
+    "low": 1376.6,
+    "close": 1411.2,
+    "volume": 623929.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 1418.2,
+    "high": 1427.0,
+    "low": 1400.6,
+    "close": 1420.9,
+    "volume": 459995.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 1429.7,
+    "high": 1437.0,
+    "low": 1383.6,
+    "close": 1399.1,
+    "volume": 443208.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 1375.1,
+    "high": 1392.0,
+    "low": 1339.2,
+    "close": 1378.3,
+    "volume": 255456.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 1387.0,
+    "high": 1394.1,
+    "low": 1369.2,
+    "close": 1374.4,
+    "volume": 137466.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 1346.5,
+    "high": 1381.8,
+    "low": 1322.4,
+    "close": 1350.2,
+    "volume": 518957.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 1336.0,
+    "high": 1348.8,
+    "low": 1306.2,
+    "close": 1340.0,
+    "volume": 276370.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 1350.7,
+    "high": 1350.7,
+    "low": 1275.4,
+    "close": 1285.2,
+    "volume": 309930.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 1291.5,
+    "high": 1291.7,
+    "low": 1232.0,
+    "close": 1237.9,
+    "volume": 228201.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 1238.7,
+    "high": 1250.3,
+    "low": 1222.2,
+    "close": 1226.9,
+    "volume": 150585.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 1237.6,
+    "high": 1237.6,
+    "low": 1209.0,
+    "close": 1227.3,
+    "volume": 309099.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 1230.3,
+    "high": 1255.0,
+    "low": 1227.5,
+    "close": 1245.0,
+    "volume": 127195.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 1245.0,
+    "high": 1245.0,
+    "low": 1222.2,
+    "close": 1235.6,
+    "volume": 123991.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 1242.0,
+    "high": 1242.0,
+    "low": 1201.7,
+    "close": 1206.9,
+    "volume": 153828.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 1203.0,
+    "high": 1216.4,
+    "low": 1198.0,
+    "close": 1202.1,
+    "volume": 78970.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 1202.1,
+    "high": 1208.4,
+    "low": 1185.2,
+    "close": 1187.9,
+    "volume": 68264.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 1192.4,
+    "high": 1192.4,
+    "low": 1172.1,
+    "close": 1180.3,
+    "volume": 285426.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 1174.1,
+    "high": 1189.9,
+    "low": 1165.5,
+    "close": 1183.1,
+    "volume": 162347.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 1189.9,
+    "high": 1198.0,
+    "low": 1169.0,
+    "close": 1195.3,
+    "volume": 74534.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 1196.0,
+    "high": 1209.8,
+    "low": 1185.6,
+    "close": 1200.9,
+    "volume": 205071.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 1084.0,
+    "high": 1088.0,
+    "low": 1055.8,
+    "close": 1063.8,
+    "volume": 10857796.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 1070.0,
+    "high": 1085.1,
+    "low": 1062.4,
+    "close": 1072.1,
+    "volume": 2464070.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 1072.0,
+    "high": 1072.0,
+    "low": 982.0,
+    "close": 990.3,
+    "volume": 3819340.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 992.6,
+    "high": 1017.6,
+    "low": 958.0,
+    "close": 1009.9,
+    "volume": 3293492.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 1010.0,
+    "high": 1011.2,
+    "low": 973.0,
+    "close": 982.4,
+    "volume": 857047.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 980.0,
+    "high": 1001.0,
+    "low": 966.0,
+    "close": 979.1,
+    "volume": 877741.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 979.1,
+    "high": 979.1,
+    "low": 947.7,
+    "close": 949.5,
+    "volume": 722420.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 940.8,
+    "high": 948.9,
+    "low": 912.5,
+    "close": 914.6,
+    "volume": 617964.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 914.6,
+    "high": 920.5,
+    "low": 887.7,
+    "close": 911.2,
+    "volume": 1086864.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 917.7,
+    "high": 926.4,
+    "low": 910.2,
+    "close": 923.0,
+    "volume": 445393.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 924.0,
+    "high": 928.0,
+    "low": 912.3,
+    "close": 923.7,
+    "volume": 235501.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 925.4,
+    "high": 946.0,
+    "low": 916.8,
+    "close": 925.4,
+    "volume": 313531.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 925.4,
+    "high": 949.7,
+    "low": 923.6,
+    "close": 940.1,
+    "volume": 349229.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 944.0,
+    "high": 951.6,
+    "low": 939.0,
+    "close": 944.7,
+    "volume": 437801.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 946.0,
+    "high": 948.2,
+    "low": 921.3,
+    "close": 924.0,
+    "volume": 150062.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 924.5,
+    "high": 929.4,
+    "low": 910.0,
+    "close": 925.6,
+    "volume": 131911.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 929.0,
+    "high": 933.0,
+    "low": 916.0,
+    "close": 926.2,
+    "volume": 232776.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 930.0,
+    "high": 963.5,
+    "low": 926.1,
+    "close": 957.6,
+    "volume": 392761.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 960.9,
+    "high": 961.0,
+    "low": 937.9,
+    "close": 942.3,
+    "volume": 253073.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 947.0,
+    "high": 948.1,
+    "low": 922.0,
+    "close": 923.9,
+    "volume": 228989.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 928.6,
+    "high": 929.0,
+    "low": 906.3,
+    "close": 908.8,
+    "volume": 344876.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 909.0,
+    "high": 916.2,
+    "low": 899.0,
+    "close": 910.6,
+    "volume": 295493.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 905.1,
+    "high": 912.0,
+    "low": 885.5,
+    "close": 888.7,
+    "volume": 596698.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 892.9,
+    "high": 908.5,
+    "low": 884.0,
+    "close": 899.1,
+    "volume": 531355.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 904.95,
+    "high": 909.2,
+    "low": 887.45,
+    "close": 890.35,
+    "volume": 137529.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 891.4,
+    "high": 910.8,
+    "low": 884.45,
+    "close": 904.55,
+    "volume": 453052.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 912.95,
+    "high": 920.9,
+    "low": 904.05,
+    "close": 915.55,
+    "volume": 560436.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 915.0,
+    "high": 915.0,
+    "low": 876.5,
+    "close": 878.45,
+    "volume": 463669.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 878.45,
+    "high": 883.25,
+    "low": 868.15,
+    "close": 872.6,
+    "volume": 372201.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 876.85,
+    "high": 881.0,
+    "low": 861.0,
+    "close": 863.3,
+    "volume": 420643.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 866.0,
+    "high": 866.7,
+    "low": 843.0,
+    "close": 845.25,
+    "volume": 442917.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 845.0,
+    "high": 849.9,
+    "low": 825.4,
+    "close": 827.95,
+    "volume": 413240.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 833.35,
+    "high": 833.5,
+    "low": 807.0,
+    "close": 809.65,
+    "volume": 527384.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 811.95,
+    "high": 812.05,
+    "low": 801.0,
+    "close": 802.6,
+    "volume": 269518.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 805.0,
+    "high": 808.3,
+    "low": 798.0,
+    "close": 801.95,
+    "volume": 299374.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 801.0,
+    "high": 803.5,
+    "low": 790.5,
+    "close": 791.85,
+    "volume": 292159.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 791.0,
+    "high": 797.95,
+    "low": 781.95,
+    "close": 784.6,
+    "volume": 516195.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 785.1,
+    "high": 801.8,
+    "low": 771.0,
+    "close": 787.5,
+    "volume": 619063.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 793.9,
+    "high": 807.4,
+    "low": 786.85,
+    "close": 789.95,
+    "volume": 454251.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 790.0,
+    "high": 804.1,
+    "low": 785.55,
+    "close": 796.75,
+    "volume": 323756.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 798.0,
+    "high": 806.55,
+    "low": 775.2,
+    "close": 787.55,
+    "volume": 524329.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 784.0,
+    "high": 787.8,
+    "low": 775.0,
+    "close": 784.85,
+    "volume": 412691.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 782.2,
+    "high": 783.4,
+    "low": 771.0,
+    "close": 773.8,
+    "volume": 250871.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 771.0,
+    "high": 783.2,
+    "low": 761.6,
+    "close": 777.75,
+    "volume": 284713.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 790.05,
+    "high": 809.95,
+    "low": 767.65,
+    "close": 774.65,
+    "volume": 547704.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 774.65,
+    "high": 796.0,
+    "low": 756.85,
+    "close": 785.05,
+    "volume": 514950.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 805.15,
+    "high": 807.8,
+    "low": 787.6,
+    "close": 790.6,
+    "volume": 581096.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 792.95,
+    "high": 804.9,
+    "low": 784.3,
+    "close": 795.35,
+    "volume": 748655.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 799.0,
+    "high": 840.0,
+    "low": 791.5,
+    "close": 832.35,
+    "volume": 1476500.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 830.0,
+    "high": 858.45,
+    "low": 825.2,
+    "close": 854.65,
+    "volume": 591847.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 865.0,
+    "high": 914.1,
+    "low": 855.05,
+    "close": 906.9,
+    "volume": 653496.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 905.95,
+    "high": 922.4,
+    "low": 881.0,
+    "close": 883.4,
+    "volume": 398711.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 890.0,
+    "high": 919.95,
+    "low": 886.95,
+    "close": 915.9,
+    "volume": 778740.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 915.9,
+    "high": 915.9,
+    "low": 884.05,
+    "close": 888.35,
+    "volume": 301436.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 888.0,
+    "high": 906.25,
+    "low": 867.8,
+    "close": 898.4,
+    "volume": 564057.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 898.5,
+    "high": 902.0,
+    "low": 881.0,
+    "close": 898.2,
+    "volume": 201157.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 896.95,
+    "high": 937.0,
+    "low": 896.0,
+    "close": 934.65,
+    "volume": 483981.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 936.95,
+    "high": 945.6,
+    "low": 926.55,
+    "close": 930.65,
+    "volume": 387099.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 939.95,
+    "high": 939.95,
+    "low": 910.05,
+    "close": 913.6,
+    "volume": 297364.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 913.6,
+    "high": 934.35,
+    "low": 909.55,
+    "close": 930.25,
+    "volume": 258574.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 930.25,
+    "high": 935.15,
+    "low": 918.0,
+    "close": 924.9,
+    "volume": 153772.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 916.0,
+    "high": 924.55,
+    "low": 897.05,
+    "close": 904.25,
+    "volume": 221237.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 907.0,
+    "high": 925.0,
+    "low": 907.0,
+    "close": 919.85,
+    "volume": 234355.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 920.0,
+    "high": 936.75,
+    "low": 891.25,
+    "close": 903.15,
+    "volume": 254942.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 910.05,
+    "high": 927.0,
+    "low": 901.3,
+    "close": 921.85,
+    "volume": 381036.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 880.0,
+    "high": 917.0,
+    "low": 880.0,
+    "close": 914.35,
+    "volume": 400316.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 914.35,
+    "high": 914.35,
+    "low": 889.75,
+    "close": 899.95,
+    "volume": 225069.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 901.45,
+    "high": 912.8,
+    "low": 894.65,
+    "close": 908.8,
+    "volume": 188040.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 910.0,
+    "high": 919.8,
+    "low": 893.0,
+    "close": 896.5,
+    "volume": 169587.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 892.0,
+    "high": 892.0,
+    "low": 860.0,
+    "close": 871.85,
+    "volume": 428576.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 884.8,
+    "high": 885.0,
+    "low": 869.0,
+    "close": 877.7,
+    "volume": 167030.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 887.65,
+    "high": 904.35,
+    "low": 872.2,
+    "close": 891.45,
+    "volume": 326502.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 891.0,
+    "high": 891.45,
+    "low": 855.0,
+    "close": 860.85,
+    "volume": 281235.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 860.95,
+    "high": 863.0,
+    "low": 821.0,
+    "close": 837.65,
+    "volume": 353124.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 842.3,
+    "high": 843.4,
+    "low": 810.0,
+    "close": 819.35,
+    "volume": 244515.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 820.0,
+    "high": 828.4,
+    "low": 815.3,
+    "close": 821.15,
+    "volume": 194762.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 824.0,
+    "high": 848.9,
+    "low": 821.95,
+    "close": 840.4,
+    "volume": 140815.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 830.0,
+    "high": 837.25,
+    "low": 806.0,
+    "close": 811.7,
+    "volume": 147541.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 814.5,
+    "high": 854.8,
+    "low": 813.05,
+    "close": 836.35,
+    "volume": 1201228.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 825.0,
+    "high": 825.0,
+    "low": 771.0,
+    "close": 784.25,
+    "volume": 450000.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 791.3,
+    "high": 803.0,
+    "low": 776.5,
+    "close": 798.45,
+    "volume": 366106.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 807.45,
+    "high": 813.75,
+    "low": 796.45,
+    "close": 807.25,
+    "volume": 600361.0,
+    "symbol": "WHIRLPOOL",
+    "source": "dhan_daily"
+  }
+]

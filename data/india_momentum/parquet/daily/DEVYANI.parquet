@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 174.22,
+    "high": 176.8,
+    "low": 173.19,
+    "close": 175.15,
+    "volume": 965323.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 175.49,
+    "high": 178.5,
+    "low": 173.55,
+    "close": 174.89,
+    "volume": 1805891.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 175.5,
+    "high": 177.2,
+    "low": 174.75,
+    "close": 175.22,
+    "volume": 826685.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 176.54,
+    "high": 182.7,
+    "low": 174.75,
+    "close": 179.3,
+    "volume": 8203223.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 180.77,
+    "high": 182.5,
+    "low": 178.5,
+    "close": 179.72,
+    "volume": 2613771.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 180.4,
+    "high": 182.71,
+    "low": 179.0,
+    "close": 180.19,
+    "volume": 1787109.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 180.19,
+    "high": 189.0,
+    "low": 179.0,
+    "close": 186.32,
+    "volume": 7375538.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 189.07,
+    "high": 189.07,
+    "low": 182.44,
+    "close": 185.36,
+    "volume": 4042917.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 186.05,
+    "high": 191.0,
+    "low": 185.59,
+    "close": 188.9,
+    "volume": 5487337.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 188.8,
+    "high": 188.9,
+    "low": 184.37,
+    "close": 187.23,
+    "volume": 2241135.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 186.6,
+    "high": 186.95,
+    "low": 182.9,
+    "close": 183.83,
+    "volume": 1824581.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 183.83,
+    "high": 183.98,
+    "low": 181.11,
+    "close": 182.12,
+    "volume": 1284732.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 181.31,
+    "high": 182.99,
+    "low": 178.49,
+    "close": 179.05,
+    "volume": 1799320.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 179.0,
+    "high": 179.71,
+    "low": 176.27,
+    "close": 177.47,
+    "volume": 844632.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 176.61,
+    "high": 180.8,
+    "low": 174.51,
+    "close": 178.64,
+    "volume": 1886333.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 179.72,
+    "high": 182.8,
+    "low": 175.01,
+    "close": 175.51,
+    "volume": 1398589.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 175.51,
+    "high": 176.89,
+    "low": 174.0,
+    "close": 175.12,
+    "volume": 912027.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 176.0,
+    "high": 181.79,
+    "low": 175.0,
+    "close": 177.01,
+    "volume": 3311357.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 177.01,
+    "high": 178.22,
+    "low": 173.0,
+    "close": 173.22,
+    "volume": 969787.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 173.22,
+    "high": 174.4,
+    "low": 166.5,
+    "close": 169.91,
+    "volume": 2216992.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 170.25,
+    "high": 171.4,
+    "low": 166.0,
+    "close": 169.93,
+    "volume": 4871490.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 171.45,
+    "high": 171.45,
+    "low": 166.16,
+    "close": 168.03,
+    "volume": 723602.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 168.94,
+    "high": 172.74,
+    "low": 166.71,
+    "close": 171.74,
+    "volume": 841028.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 172.4,
+    "high": 172.4,
+    "low": 167.05,
+    "close": 167.35,
+    "volume": 1440105.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 167.73,
+    "high": 168.29,
+    "low": 164.92,
+    "close": 165.31,
+    "volume": 2290761.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 166.0,
+    "high": 167.73,
+    "low": 165.15,
+    "close": 165.56,
+    "volume": 1383616.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 165.6,
+    "high": 166.05,
+    "low": 164.0,
+    "close": 164.97,
+    "volume": 547679.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 164.97,
+    "high": 167.2,
+    "low": 161.22,
+    "close": 165.0,
+    "volume": 1529165.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 165.0,
+    "high": 166.56,
+    "low": 163.03,
+    "close": 163.48,
+    "volume": 690550.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 163.53,
+    "high": 165.31,
+    "low": 162.0,
+    "close": 162.15,
+    "volume": 832867.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 162.99,
+    "high": 165.0,
+    "low": 159.95,
+    "close": 160.15,
+    "volume": 1558967.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 160.99,
+    "high": 165.5,
+    "low": 160.5,
+    "close": 164.61,
+    "volume": 2048182.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 164.5,
+    "high": 168.25,
+    "low": 162.94,
+    "close": 167.74,
+    "volume": 2847949.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 168.0,
+    "high": 169.5,
+    "low": 165.52,
+    "close": 167.58,
+    "volume": 701368.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 167.58,
+    "high": 169.75,
+    "low": 164.75,
+    "close": 165.58,
+    "volume": 941962.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 165.68,
+    "high": 168.51,
+    "low": 165.52,
+    "close": 167.41,
+    "volume": 176632.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 167.4,
+    "high": 167.87,
+    "low": 165.68,
+    "close": 166.51,
+    "volume": 679117.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 166.6,
+    "high": 166.6,
+    "low": 162.05,
+    "close": 162.54,
+    "volume": 2163236.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 163.5,
+    "high": 164.9,
+    "low": 162.35,
+    "close": 162.96,
+    "volume": 849429.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 163.2,
+    "high": 169.4,
+    "low": 163.2,
+    "close": 163.96,
+    "volume": 3416529.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 165.15,
+    "high": 168.74,
+    "low": 163.6,
+    "close": 167.72,
+    "volume": 2714354.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 168.01,
+    "high": 169.26,
+    "low": 165.91,
+    "close": 167.8,
+    "volume": 2444010.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 167.85,
+    "high": 168.04,
+    "low": 160.87,
+    "close": 161.8,
+    "volume": 4416239.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 162.45,
+    "high": 165.0,
+    "low": 160.1,
+    "close": 161.18,
+    "volume": 2474089.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 161.3,
+    "high": 163.01,
+    "low": 159.0,
+    "close": 159.27,
+    "volume": 1334933.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 159.97,
+    "high": 160.7,
+    "low": 155.2,
+    "close": 155.67,
+    "volume": 2803707.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 155.67,
+    "high": 156.05,
+    "low": 146.45,
+    "close": 147.97,
+    "volume": 4956314.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 148.5,
+    "high": 150.75,
+    "low": 146.15,
+    "close": 146.65,
+    "volume": 1580159.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 147.49,
+    "high": 147.99,
+    "low": 140.27,
+    "close": 142.04,
+    "volume": 6324330.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 142.3,
+    "high": 145.01,
+    "low": 141.72,
+    "close": 143.22,
+    "volume": 2653469.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 143.94,
+    "high": 144.44,
+    "low": 138.2,
+    "close": 138.61,
+    "volume": 2283814.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 138.8,
+    "high": 139.0,
+    "low": 135.8,
+    "close": 138.07,
+    "volume": 3408804.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 138.6,
+    "high": 146.0,
+    "low": 138.1,
+    "close": 142.57,
+    "volume": 5833888.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 143.0,
+    "high": 148.83,
+    "low": 140.69,
+    "close": 148.08,
+    "volume": 9373880.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 148.95,
+    "high": 149.1,
+    "low": 144.51,
+    "close": 145.58,
+    "volume": 1737031.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 145.6,
+    "high": 148.6,
+    "low": 144.0,
+    "close": 147.32,
+    "volume": 2261758.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 147.34,
+    "high": 147.5,
+    "low": 143.71,
+    "close": 144.29,
+    "volume": 791589.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 144.0,
+    "high": 145.0,
+    "low": 137.55,
+    "close": 138.83,
+    "volume": 2632115.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 138.83,
+    "high": 141.5,
+    "low": 137.91,
+    "close": 139.7,
+    "volume": 1553991.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 139.5,
+    "high": 142.3,
+    "low": 138.24,
+    "close": 139.2,
+    "volume": 1224646.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 139.5,
+    "high": 140.92,
+    "low": 135.0,
+    "close": 136.33,
+    "volume": 8241724.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 136.33,
+    "high": 139.59,
+    "low": 134.6,
+    "close": 135.64,
+    "volume": 5248607.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 136.0,
+    "high": 136.4,
+    "low": 133.12,
+    "close": 133.72,
+    "volume": 1176798.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 133.7,
+    "high": 134.29,
+    "low": 132.03,
+    "close": 133.16,
+    "volume": 1797594.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 133.16,
+    "high": 137.4,
+    "low": 133.15,
+    "close": 136.93,
+    "volume": 2497340.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 137.6,
+    "high": 141.14,
+    "low": 134.22,
+    "close": 138.92,
+    "volume": 2639519.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 137.88,
+    "high": 137.88,
+    "low": 134.0,
+    "close": 136.75,
+    "volume": 3299895.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 136.5,
+    "high": 136.5,
+    "low": 132.1,
+    "close": 133.96,
+    "volume": 1125883.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 133.5,
+    "high": 135.6,
+    "low": 132.2,
+    "close": 134.84,
+    "volume": 1366687.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 135.05,
+    "high": 135.71,
+    "low": 133.76,
+    "close": 134.86,
+    "volume": 1114285.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 134.86,
+    "high": 135.14,
+    "low": 133.0,
+    "close": 134.48,
+    "volume": 838123.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 134.8,
+    "high": 135.4,
+    "low": 133.75,
+    "close": 134.33,
+    "volume": 911742.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 133.95,
+    "high": 134.73,
+    "low": 132.6,
+    "close": 132.81,
+    "volume": 760180.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 132.88,
+    "high": 132.88,
+    "low": 126.2,
+    "close": 128.02,
+    "volume": 2180349.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 128.9,
+    "high": 129.16,
+    "low": 126.4,
+    "close": 127.18,
+    "volume": 1151012.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 127.0,
+    "high": 127.18,
+    "low": 122.25,
+    "close": 126.11,
+    "volume": 1542029.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 126.39,
+    "high": 131.63,
+    "low": 126.12,
+    "close": 130.86,
+    "volume": 1258340.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 131.71,
+    "high": 140.15,
+    "low": 131.1,
+    "close": 139.27,
+    "volume": 6708519.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 140.07,
+    "high": 142.9,
+    "low": 136.65,
+    "close": 142.06,
+    "volume": 2369260.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 142.0,
+    "high": 147.0,
+    "low": 141.45,
+    "close": 145.17,
+    "volume": 4322434.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 145.0,
+    "high": 145.72,
+    "low": 143.58,
+    "close": 144.84,
+    "volume": 1787491.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 144.1,
+    "high": 144.84,
+    "low": 141.65,
+    "close": 143.33,
+    "volume": 1430467.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 143.33,
+    "high": 145.99,
+    "low": 141.96,
+    "close": 142.22,
+    "volume": 1296115.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 142.32,
+    "high": 152.0,
+    "low": 141.76,
+    "close": 147.95,
+    "volume": 5713471.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 148.0,
+    "high": 149.79,
+    "low": 144.35,
+    "close": 147.43,
+    "volume": 1528295.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 155.0,
+    "high": 159.66,
+    "low": 146.11,
+    "close": 148.07,
+    "volume": 44963986.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 148.1,
+    "high": 149.4,
+    "low": 138.7,
+    "close": 140.04,
+    "volume": 7017099.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 141.0,
+    "high": 141.0,
+    "low": 136.33,
+    "close": 138.72,
+    "volume": 6378740.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 138.8,
+    "high": 140.49,
+    "low": 137.77,
+    "close": 139.15,
+    "volume": 2974845.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 139.8,
+    "high": 140.3,
+    "low": 135.56,
+    "close": 136.62,
+    "volume": 1796720.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 136.3,
+    "high": 138.74,
+    "low": 132.2,
+    "close": 133.13,
+    "volume": 2660806.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 133.13,
+    "high": 136.79,
+    "low": 129.3,
+    "close": 135.74,
+    "volume": 3752509.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 135.74,
+    "high": 135.74,
+    "low": 133.06,
+    "close": 134.92,
+    "volume": 1016959.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 134.9,
+    "high": 136.0,
+    "low": 133.81,
+    "close": 134.79,
+    "volume": 651771.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 135.0,
+    "high": 135.5,
+    "low": 131.49,
+    "close": 132.13,
+    "volume": 2704033.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 131.9,
+    "high": 132.53,
+    "low": 129.0,
+    "close": 129.64,
+    "volume": 1366537.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 129.66,
+    "high": 130.15,
+    "low": 124.4,
+    "close": 124.81,
+    "volume": 2178390.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 124.81,
+    "high": 127.2,
+    "low": 123.3,
+    "close": 125.14,
+    "volume": 1758447.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 126.5,
+    "high": 127.48,
+    "low": 118.51,
+    "close": 120.35,
+    "volume": 3937780.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 121.17,
+    "high": 121.45,
+    "low": 114.0,
+    "close": 114.59,
+    "volume": 2582161.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 115.1,
+    "high": 115.16,
+    "low": 109.62,
+    "close": 111.71,
+    "volume": 4343553.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 111.72,
+    "high": 114.9,
+    "low": 111.11,
+    "close": 114.42,
+    "volume": 4779246.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 114.98,
+    "high": 117.4,
+    "low": 110.65,
+    "close": 112.98,
+    "volume": 1406864.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 112.0,
+    "high": 116.9,
+    "low": 111.0,
+    "close": 116.18,
+    "volume": 3611162.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 116.66,
+    "high": 118.24,
+    "low": 115.0,
+    "close": 117.09,
+    "volume": 883772.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 116.64,
+    "high": 116.97,
+    "low": 113.5,
+    "close": 116.05,
+    "volume": 867588.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 120.0,
+    "high": 120.01,
+    "low": 115.5,
+    "close": 116.04,
+    "volume": 1479572.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 116.6,
+    "high": 128.65,
+    "low": 116.0,
+    "close": 123.26,
+    "volume": 27045788.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 126.62,
+    "high": 135.25,
+    "low": 126.34,
+    "close": 132.19,
+    "volume": 76225450.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 132.19,
+    "high": 132.7,
+    "low": 126.23,
+    "close": 130.19,
+    "volume": 10486772.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 130.84,
+    "high": 133.35,
+    "low": 129.22,
+    "close": 131.96,
+    "volume": 3355870.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 132.05,
+    "high": 137.0,
+    "low": 130.65,
+    "close": 136.75,
+    "volume": 5245369.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 136.75,
+    "high": 137.42,
+    "low": 134.3,
+    "close": 135.52,
+    "volume": 2109266.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 135.71,
+    "high": 135.72,
+    "low": 132.22,
+    "close": 133.89,
+    "volume": 1559705.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 133.23,
+    "high": 133.42,
+    "low": 130.3,
+    "close": 132.02,
+    "volume": 1173135.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 131.5,
+    "high": 131.5,
+    "low": 128.29,
+    "close": 129.02,
+    "volume": 1534126.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 129.1,
+    "high": 132.9,
+    "low": 128.65,
+    "close": 131.59,
+    "volume": 1685556.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 131.59,
+    "high": 133.89,
+    "low": 130.63,
+    "close": 132.98,
+    "volume": 3373740.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 132.7,
+    "high": 133.48,
+    "low": 130.61,
+    "close": 133.07,
+    "volume": 1128347.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 133.07,
+    "high": 133.6,
+    "low": 131.8,
+    "close": 133.0,
+    "volume": 767823.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 133.45,
+    "high": 134.23,
+    "low": 131.99,
+    "close": 133.13,
+    "volume": 678035.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 133.0,
+    "high": 133.0,
+    "low": 128.7,
+    "close": 129.48,
+    "volume": 1195634.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 129.7,
+    "high": 132.09,
+    "low": 128.71,
+    "close": 131.56,
+    "volume": 1066689.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 131.56,
+    "high": 131.97,
+    "low": 128.65,
+    "close": 128.89,
+    "volume": 510547.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 129.29,
+    "high": 129.29,
+    "low": 125.71,
+    "close": 127.44,
+    "volume": 1036880.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 121.0,
+    "high": 124.51,
+    "low": 121.0,
+    "close": 122.55,
+    "volume": 979408.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 120.0,
+    "high": 120.6,
+    "low": 118.2,
+    "close": 118.68,
+    "volume": 763151.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 119.47,
+    "high": 121.5,
+    "low": 114.76,
+    "close": 117.63,
+    "volume": 937997.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 117.63,
+    "high": 119.94,
+    "low": 115.9,
+    "close": 116.83,
+    "volume": 1785799.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 114.6,
+    "high": 114.9,
+    "low": 109.0,
+    "close": 109.98,
+    "volume": 2576417.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 112.0,
+    "high": 113.43,
+    "low": 108.8,
+    "close": 110.59,
+    "volume": 1961698.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 112.0,
+    "high": 113.32,
+    "low": 110.22,
+    "close": 111.98,
+    "volume": 2643496.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 111.78,
+    "high": 120.28,
+    "low": 109.13,
+    "close": 116.96,
+    "volume": 9687233.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 116.93,
+    "high": 116.93,
+    "low": 108.72,
+    "close": 111.94,
+    "volume": 3274966.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 111.0,
+    "high": 111.06,
+    "low": 102.6,
+    "close": 107.66,
+    "volume": 6134894.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 107.42,
+    "high": 111.3,
+    "low": 105.25,
+    "close": 107.85,
+    "volume": 4113757.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 108.38,
+    "high": 111.15,
+    "low": 107.8,
+    "close": 109.09,
+    "volume": 2478673.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 106.95,
+    "high": 107.84,
+    "low": 103.64,
+    "close": 105.57,
+    "volume": 2588719.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 106.0,
+    "high": 107.0,
+    "low": 103.32,
+    "close": 104.17,
+    "volume": 2996565.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 103.0,
+    "high": 103.98,
+    "low": 98.31,
+    "close": 101.16,
+    "volume": 2919189.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 103.18,
+    "high": 104.98,
+    "low": 100.0,
+    "close": 102.18,
+    "volume": 2799141.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 104.9,
+    "high": 106.75,
+    "low": 101.02,
+    "close": 102.0,
+    "volume": 4224586.0,
+    "symbol": "DEVYANI",
+    "source": "dhan_daily"
+  }
+]

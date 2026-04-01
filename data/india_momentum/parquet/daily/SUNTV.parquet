@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 555.0,
+    "high": 556.75,
+    "low": 543.6,
+    "close": 544.85,
+    "volume": 291085.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 549.0,
+    "high": 581.8,
+    "low": 549.0,
+    "close": 567.4,
+    "volume": 1185205.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 567.5,
+    "high": 571.95,
+    "low": 559.35,
+    "close": 561.3,
+    "volume": 128350.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 568.0,
+    "high": 570.6,
+    "low": 557.65,
+    "close": 559.8,
+    "volume": 204718.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 560.0,
+    "high": 561.7,
+    "low": 554.15,
+    "close": 556.3,
+    "volume": 83403.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 556.95,
+    "high": 561.25,
+    "low": 547.85,
+    "close": 552.1,
+    "volume": 116249.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 555.7,
+    "high": 565.4,
+    "low": 552.3,
+    "close": 559.05,
+    "volume": 322800.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 564.0,
+    "high": 572.0,
+    "low": 554.15,
+    "close": 555.7,
+    "volume": 200482.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 557.95,
+    "high": 565.9,
+    "low": 557.95,
+    "close": 560.2,
+    "volume": 367607.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 560.0,
+    "high": 569.8,
+    "low": 555.3,
+    "close": 556.1,
+    "volume": 150687.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 556.0,
+    "high": 562.0,
+    "low": 552.0,
+    "close": 553.35,
+    "volume": 229170.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 554.35,
+    "high": 561.2,
+    "low": 552.2,
+    "close": 556.7,
+    "volume": 261823.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 559.35,
+    "high": 563.35,
+    "low": 555.9,
+    "close": 560.0,
+    "volume": 144490.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 562.0,
+    "high": 563.95,
+    "low": 555.55,
+    "close": 559.7,
+    "volume": 163149.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 559.9,
+    "high": 566.7,
+    "low": 556.35,
+    "close": 557.5,
+    "volume": 159451.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 558.95,
+    "high": 562.3,
+    "low": 552.55,
+    "close": 553.5,
+    "volume": 123208.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 558.35,
+    "high": 558.35,
+    "low": 544.45,
+    "close": 548.0,
+    "volume": 137534.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 549.9,
+    "high": 550.85,
+    "low": 542.15,
+    "close": 543.05,
+    "volume": 110957.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 544.4,
+    "high": 545.6,
+    "low": 531.0,
+    "close": 535.4,
+    "volume": 118771.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 536.0,
+    "high": 536.8,
+    "low": 518.05,
+    "close": 523.75,
+    "volume": 252042.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 524.95,
+    "high": 535.6,
+    "low": 522.15,
+    "close": 527.2,
+    "volume": 923095.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 522.0,
+    "high": 535.4,
+    "low": 518.55,
+    "close": 523.45,
+    "volume": 684817.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 528.6,
+    "high": 616.8,
+    "low": 528.6,
+    "close": 602.9,
+    "volume": 12349850.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 585.5,
+    "high": 587.8,
+    "low": 561.8,
+    "close": 577.8,
+    "volume": 3114952.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 576.75,
+    "high": 581.4,
+    "low": 564.55,
+    "close": 578.7,
+    "volume": 700554.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 576.9,
+    "high": 588.25,
+    "low": 571.25,
+    "close": 583.75,
+    "volume": 341258.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 584.2,
+    "high": 585.0,
+    "low": 568.05,
+    "close": 570.5,
+    "volume": 213111.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 570.5,
+    "high": 580.0,
+    "low": 563.9,
+    "close": 578.3,
+    "volume": 321214.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 575.45,
+    "high": 579.0,
+    "low": 572.5,
+    "close": 577.6,
+    "volume": 207246.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 577.0,
+    "high": 588.15,
+    "low": 570.5,
+    "close": 581.7,
+    "volume": 287683.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 581.7,
+    "high": 585.95,
+    "low": 568.8,
+    "close": 570.95,
+    "volume": 102544.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 570.65,
+    "high": 573.15,
+    "low": 551.2,
+    "close": 562.95,
+    "volume": 472533.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 566.1,
+    "high": 571.0,
+    "low": 560.7,
+    "close": 570.1,
+    "volume": 110803.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 570.0,
+    "high": 571.35,
+    "low": 560.4,
+    "close": 567.75,
+    "volume": 245948.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 572.0,
+    "high": 572.0,
+    "low": 563.2,
+    "close": 564.6,
+    "volume": 65826.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 564.2,
+    "high": 569.05,
+    "low": 564.2,
+    "close": 567.5,
+    "volume": 15154.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 567.5,
+    "high": 577.0,
+    "low": 563.5,
+    "close": 568.7,
+    "volume": 297253.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 569.7,
+    "high": 569.7,
+    "low": 554.1,
+    "close": 559.05,
+    "volume": 272578.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 560.0,
+    "high": 560.0,
+    "low": 551.7,
+    "close": 556.05,
+    "volume": 126165.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 556.05,
+    "high": 561.95,
+    "low": 554.4,
+    "close": 560.0,
+    "volume": 123354.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 560.1,
+    "high": 579.0,
+    "low": 556.2,
+    "close": 576.75,
+    "volume": 431682.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 576.55,
+    "high": 576.55,
+    "low": 563.0,
+    "close": 567.45,
+    "volume": 188559.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 569.0,
+    "high": 569.0,
+    "low": 560.05,
+    "close": 561.8,
+    "volume": 115432.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 561.1,
+    "high": 567.7,
+    "low": 559.05,
+    "close": 564.0,
+    "volume": 71221.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 565.0,
+    "high": 569.95,
+    "low": 557.65,
+    "close": 561.65,
+    "volume": 123369.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 566.1,
+    "high": 570.7,
+    "low": 546.4,
+    "close": 548.9,
+    "volume": 209849.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 548.9,
+    "high": 556.0,
+    "low": 544.05,
+    "close": 554.25,
+    "volume": 142049.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 554.9,
+    "high": 557.9,
+    "low": 550.0,
+    "close": 554.9,
+    "volume": 115596.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 556.0,
+    "high": 559.6,
+    "low": 548.0,
+    "close": 558.8,
+    "volume": 162861.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 558.95,
+    "high": 566.0,
+    "low": 553.9,
+    "close": 564.1,
+    "volume": 185247.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 568.8,
+    "high": 568.95,
+    "low": 560.0,
+    "close": 564.1,
+    "volume": 129387.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 567.05,
+    "high": 567.55,
+    "low": 558.9,
+    "close": 563.05,
+    "volume": 143993.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 574.0,
+    "high": 578.0,
+    "low": 561.9,
+    "close": 571.15,
+    "volume": 370849.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 574.0,
+    "high": 574.0,
+    "low": 556.1,
+    "close": 559.05,
+    "volume": 124180.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 562.6,
+    "high": 562.6,
+    "low": 553.95,
+    "close": 559.95,
+    "volume": 113194.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 556.0,
+    "high": 558.45,
+    "low": 534.65,
+    "close": 537.1,
+    "volume": 559273.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 537.0,
+    "high": 538.8,
+    "low": 533.3,
+    "close": 536.65,
+    "volume": 129658.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 537.0,
+    "high": 543.0,
+    "low": 534.8,
+    "close": 542.15,
+    "volume": 151688.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 540.0,
+    "high": 543.75,
+    "low": 537.15,
+    "close": 542.9,
+    "volume": 96967.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 543.95,
+    "high": 551.0,
+    "low": 539.0,
+    "close": 548.05,
+    "volume": 157509.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 549.7,
+    "high": 569.9,
+    "low": 549.25,
+    "close": 566.85,
+    "volume": 652642.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 567.0,
+    "high": 572.0,
+    "low": 551.95,
+    "close": 555.65,
+    "volume": 316014.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 557.1,
+    "high": 563.8,
+    "low": 551.85,
+    "close": 553.55,
+    "volume": 99100.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 553.05,
+    "high": 573.0,
+    "low": 549.35,
+    "close": 562.8,
+    "volume": 219224.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 557.25,
+    "high": 559.65,
+    "low": 548.0,
+    "close": 551.6,
+    "volume": 112113.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 550.0,
+    "high": 555.0,
+    "low": 548.8,
+    "close": 553.75,
+    "volume": 81556.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 551.1,
+    "high": 553.4,
+    "low": 546.3,
+    "close": 548.6,
+    "volume": 110700.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 549.1,
+    "high": 554.4,
+    "low": 543.1,
+    "close": 546.55,
+    "volume": 170549.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 541.85,
+    "high": 562.35,
+    "low": 533.8,
+    "close": 557.25,
+    "volume": 290080.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 556.45,
+    "high": 557.2,
+    "low": 547.2,
+    "close": 552.85,
+    "volume": 210183.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 549.0,
+    "high": 561.35,
+    "low": 548.95,
+    "close": 559.05,
+    "volume": 177877.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 562.0,
+    "high": 564.9,
+    "low": 558.4,
+    "close": 562.5,
+    "volume": 74822.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 559.75,
+    "high": 577.4,
+    "low": 557.4,
+    "close": 576.25,
+    "volume": 320430.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 579.0,
+    "high": 579.15,
+    "low": 554.75,
+    "close": 557.25,
+    "volume": 209262.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 557.0,
+    "high": 557.7,
+    "low": 550.05,
+    "close": 551.85,
+    "volume": 98087.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 551.1,
+    "high": 554.0,
+    "low": 545.15,
+    "close": 548.15,
+    "volume": 71962.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 551.25,
+    "high": 557.4,
+    "low": 539.6,
+    "close": 543.0,
+    "volume": 313614.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 545.65,
+    "high": 559.5,
+    "low": 544.95,
+    "close": 557.0,
+    "volume": 99577.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 557.0,
+    "high": 568.0,
+    "low": 552.4,
+    "close": 566.25,
+    "volume": 178395.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 567.0,
+    "high": 577.95,
+    "low": 562.55,
+    "close": 576.0,
+    "volume": 328702.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 574.6,
+    "high": 581.9,
+    "low": 570.0,
+    "close": 572.1,
+    "volume": 234280.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 572.1,
+    "high": 585.0,
+    "low": 556.7,
+    "close": 577.35,
+    "volume": 404933.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 572.2,
+    "high": 592.55,
+    "low": 568.35,
+    "close": 575.2,
+    "volume": 873098.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 575.4,
+    "high": 590.4,
+    "low": 575.4,
+    "close": 587.55,
+    "volume": 200689.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 592.6,
+    "high": 602.0,
+    "low": 580.2,
+    "close": 587.15,
+    "volume": 545260.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 587.0,
+    "high": 589.95,
+    "low": 580.05,
+    "close": 582.85,
+    "volume": 130964.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 580.9,
+    "high": 588.0,
+    "low": 580.0,
+    "close": 585.2,
+    "volume": 135915.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 588.0,
+    "high": 588.0,
+    "low": 573.45,
+    "close": 578.8,
+    "volume": 254418.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 578.0,
+    "high": 578.0,
+    "low": 557.0,
+    "close": 558.9,
+    "volume": 331191.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 560.0,
+    "high": 574.9,
+    "low": 559.3,
+    "close": 567.05,
+    "volume": 200488.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 566.0,
+    "high": 566.4,
+    "low": 554.1,
+    "close": 556.9,
+    "volume": 105182.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 551.2,
+    "high": 568.0,
+    "low": 543.2,
+    "close": 558.3,
+    "volume": 166329.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 558.3,
+    "high": 564.0,
+    "low": 554.0,
+    "close": 557.0,
+    "volume": 83318.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 552.0,
+    "high": 557.5,
+    "low": 551.05,
+    "close": 553.5,
+    "volume": 106709.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 551.0,
+    "high": 556.35,
+    "low": 544.05,
+    "close": 548.05,
+    "volume": 92774.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 549.0,
+    "high": 549.0,
+    "low": 533.0,
+    "close": 542.1,
+    "volume": 182665.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 540.0,
+    "high": 554.8,
+    "low": 536.3,
+    "close": 551.45,
+    "volume": 299027.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 550.05,
+    "high": 553.2,
+    "low": 538.55,
+    "close": 544.35,
+    "volume": 258310.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 547.2,
+    "high": 554.05,
+    "low": 545.0,
+    "close": 551.85,
+    "volume": 69785.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 559.7,
+    "high": 576.6,
+    "low": 480.2,
+    "close": 563.95,
+    "volume": 288790.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 555.0,
+    "high": 555.0,
+    "low": 512.95,
+    "close": 529.9,
+    "volume": 928214.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 529.9,
+    "high": 542.0,
+    "low": 526.65,
+    "close": 540.35,
+    "volume": 104785.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 537.05,
+    "high": 539.7,
+    "low": 531.45,
+    "close": 538.75,
+    "volume": 78352.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 533.2,
+    "high": 565.0,
+    "low": 531.0,
+    "close": 555.75,
+    "volume": 246111.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 555.75,
+    "high": 559.0,
+    "low": 543.0,
+    "close": 548.4,
+    "volume": 28539.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 541.0,
+    "high": 554.95,
+    "low": 528.7,
+    "close": 550.05,
+    "volume": 251262.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 552.0,
+    "high": 558.0,
+    "low": 543.25,
+    "close": 545.25,
+    "volume": 133745.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 545.75,
+    "high": 548.5,
+    "low": 540.75,
+    "close": 542.95,
+    "volume": 94163.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 543.9,
+    "high": 544.0,
+    "low": 532.15,
+    "close": 540.35,
+    "volume": 146375.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 544.9,
+    "high": 544.9,
+    "low": 528.3,
+    "close": 537.0,
+    "volume": 238671.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 535.0,
+    "high": 575.0,
+    "low": 535.0,
+    "close": 569.9,
+    "volume": 498414.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 569.7,
+    "high": 618.9,
+    "low": 563.1,
+    "close": 614.35,
+    "volume": 3137958.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 613.05,
+    "high": 616.0,
+    "low": 596.0,
+    "close": 613.15,
+    "volume": 382014.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 608.4,
+    "high": 620.6,
+    "low": 598.85,
+    "close": 601.9,
+    "volume": 199280.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 592.6,
+    "high": 598.9,
+    "low": 572.65,
+    "close": 576.4,
+    "volume": 184928.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 578.8,
+    "high": 580.9,
+    "low": 567.35,
+    "close": 577.5,
+    "volume": 126958.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 577.5,
+    "high": 597.45,
+    "low": 573.5,
+    "close": 589.75,
+    "volume": 218951.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 593.0,
+    "high": 599.35,
+    "low": 584.1,
+    "close": 589.0,
+    "volume": 81524.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 592.0,
+    "high": 593.2,
+    "low": 575.2,
+    "close": 578.6,
+    "volume": 51058.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 578.1,
+    "high": 587.95,
+    "low": 570.0,
+    "close": 584.65,
+    "volume": 178811.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 585.0,
+    "high": 592.25,
+    "low": 580.0,
+    "close": 586.6,
+    "volume": 105569.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 584.0,
+    "high": 595.0,
+    "low": 583.0,
+    "close": 588.65,
+    "volume": 159726.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 594.0,
+    "high": 609.0,
+    "low": 591.15,
+    "close": 603.85,
+    "volume": 284335.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 606.8,
+    "high": 616.0,
+    "low": 598.2,
+    "close": 611.4,
+    "volume": 181100.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 611.0,
+    "high": 655.0,
+    "low": 609.75,
+    "close": 647.65,
+    "volume": 1443998.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 631.0,
+    "high": 640.0,
+    "low": 621.0,
+    "close": 625.55,
+    "volume": 277438.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 612.1,
+    "high": 618.85,
+    "low": 584.95,
+    "close": 593.1,
+    "volume": 345462.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 593.1,
+    "high": 605.25,
+    "low": 586.1,
+    "close": 595.3,
+    "volume": 191085.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 598.4,
+    "high": 607.05,
+    "low": 583.05,
+    "close": 600.05,
+    "volume": 175379.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 590.1,
+    "high": 597.05,
+    "low": 570.6,
+    "close": 578.2,
+    "volume": 144999.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 581.95,
+    "high": 586.2,
+    "low": 572.05,
+    "close": 579.45,
+    "volume": 118865.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 582.5,
+    "high": 591.6,
+    "low": 576.0,
+    "close": 578.0,
+    "volume": 56991.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 572.0,
+    "high": 597.8,
+    "low": 565.6,
+    "close": 593.3,
+    "volume": 220104.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 583.8,
+    "high": 585.6,
+    "low": 560.4,
+    "close": 562.8,
+    "volume": 273766.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 556.1,
+    "high": 563.9,
+    "low": 542.8,
+    "close": 556.75,
+    "volume": 142348.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 559.9,
+    "high": 571.0,
+    "low": 553.2,
+    "close": 567.5,
+    "volume": 140511.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 570.45,
+    "high": 616.0,
+    "low": 567.6,
+    "close": 598.35,
+    "volume": 267971.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 590.0,
+    "high": 618.0,
+    "low": 585.5,
+    "close": 599.35,
+    "volume": 1182829.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 599.0,
+    "high": 605.9,
+    "low": 590.05,
+    "close": 592.95,
+    "volume": 385619.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 592.95,
+    "high": 608.65,
+    "low": 583.2,
+    "close": 599.1,
+    "volume": 4404749.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 600.0,
+    "high": 629.9,
+    "low": 578.0,
+    "close": 616.3,
+    "volume": 392271.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 634.95,
+    "high": 649.35,
+    "low": 602.4,
+    "close": 609.3,
+    "volume": 1355752.0,
+    "symbol": "SUNTV",
+    "source": "dhan_daily"
+  }
+]

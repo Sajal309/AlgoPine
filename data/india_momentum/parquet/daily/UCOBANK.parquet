@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 28.18,
+    "high": 28.68,
+    "low": 27.92,
+    "close": 28.57,
+    "volume": 3813410.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 28.57,
+    "high": 29.2,
+    "low": 28.5,
+    "close": 28.86,
+    "volume": 8619433.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 28.86,
+    "high": 29.04,
+    "low": 28.71,
+    "close": 28.77,
+    "volume": 4055740.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 29.0,
+    "high": 29.1,
+    "low": 28.3,
+    "close": 28.38,
+    "volume": 5929772.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 28.62,
+    "high": 28.8,
+    "low": 28.28,
+    "close": 28.62,
+    "volume": 3957106.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 28.76,
+    "high": 29.1,
+    "low": 28.5,
+    "close": 28.66,
+    "volume": 6147866.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 28.75,
+    "high": 28.84,
+    "low": 28.44,
+    "close": 28.55,
+    "volume": 2712680.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 28.7,
+    "high": 29.34,
+    "low": 28.65,
+    "close": 29.05,
+    "volume": 8534130.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 29.12,
+    "high": 29.84,
+    "low": 29.0,
+    "close": 29.31,
+    "volume": 9470200.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 29.6,
+    "high": 29.6,
+    "low": 28.93,
+    "close": 28.99,
+    "volume": 4757265.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 29.0,
+    "high": 29.58,
+    "low": 28.91,
+    "close": 29.44,
+    "volume": 6143010.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 29.65,
+    "high": 30.15,
+    "low": 29.38,
+    "close": 29.87,
+    "volume": 8357228.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 30.3,
+    "high": 30.81,
+    "low": 30.01,
+    "close": 30.49,
+    "volume": 14439927.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 30.75,
+    "high": 31.0,
+    "low": 30.15,
+    "close": 30.33,
+    "volume": 9787006.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 30.35,
+    "high": 31.39,
+    "low": 30.25,
+    "close": 31.05,
+    "volume": 20452385.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 31.09,
+    "high": 31.37,
+    "low": 30.61,
+    "close": 30.7,
+    "volume": 10347070.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 30.94,
+    "high": 30.94,
+    "low": 30.25,
+    "close": 30.69,
+    "volume": 8419311.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 31.0,
+    "high": 31.52,
+    "low": 30.3,
+    "close": 30.5,
+    "volume": 14485212.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 30.51,
+    "high": 30.62,
+    "low": 30.0,
+    "close": 30.1,
+    "volume": 5294253.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 30.15,
+    "high": 30.16,
+    "low": 29.14,
+    "close": 29.44,
+    "volume": 7182996.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 29.58,
+    "high": 30.38,
+    "low": 29.29,
+    "close": 29.86,
+    "volume": 17734787.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 30.0,
+    "high": 30.63,
+    "low": 29.74,
+    "close": 30.49,
+    "volume": 7961100.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 30.72,
+    "high": 30.85,
+    "low": 30.27,
+    "close": 30.62,
+    "volume": 6646814.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 30.62,
+    "high": 30.99,
+    "low": 30.55,
+    "close": 30.77,
+    "volume": 9227928.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 31.35,
+    "high": 32.02,
+    "low": 31.0,
+    "close": 31.3,
+    "volume": 18250019.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 31.55,
+    "high": 31.59,
+    "low": 31.02,
+    "close": 31.14,
+    "volume": 7060160.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 31.4,
+    "high": 31.4,
+    "low": 30.6,
+    "close": 30.8,
+    "volume": 6942345.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 30.79,
+    "high": 30.9,
+    "low": 30.47,
+    "close": 30.75,
+    "volume": 5856557.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 30.98,
+    "high": 32.25,
+    "low": 30.7,
+    "close": 31.8,
+    "volume": 33582910.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 31.65,
+    "high": 31.86,
+    "low": 31.25,
+    "close": 31.79,
+    "volume": 8268528.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 31.79,
+    "high": 31.85,
+    "low": 30.7,
+    "close": 30.81,
+    "volume": 12367112.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 30.93,
+    "high": 31.89,
+    "low": 30.75,
+    "close": 31.6,
+    "volume": 13782623.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 31.6,
+    "high": 32.2,
+    "low": 31.33,
+    "close": 31.42,
+    "volume": 10735400.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 31.51,
+    "high": 31.54,
+    "low": 30.75,
+    "close": 30.89,
+    "volume": 9658219.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 30.96,
+    "high": 32.6,
+    "low": 30.53,
+    "close": 31.94,
+    "volume": 30708812.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 32.1,
+    "high": 32.5,
+    "low": 32.09,
+    "close": 32.3,
+    "volume": 5513555.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 32.35,
+    "high": 33.25,
+    "low": 32.09,
+    "close": 32.24,
+    "volume": 20195437.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 32.3,
+    "high": 32.34,
+    "low": 31.44,
+    "close": 31.66,
+    "volume": 8568053.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 31.7,
+    "high": 32.55,
+    "low": 31.61,
+    "close": 32.32,
+    "volume": 10543484.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 32.65,
+    "high": 33.13,
+    "low": 32.16,
+    "close": 32.77,
+    "volume": 21593908.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 33.0,
+    "high": 33.15,
+    "low": 32.57,
+    "close": 32.81,
+    "volume": 10169600.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 32.98,
+    "high": 32.98,
+    "low": 32.29,
+    "close": 32.46,
+    "volume": 8330848.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 32.44,
+    "high": 34.2,
+    "low": 32.32,
+    "close": 33.21,
+    "volume": 33662502.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 33.36,
+    "high": 34.19,
+    "low": 33.13,
+    "close": 33.58,
+    "volume": 21079360.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 33.75,
+    "high": 33.82,
+    "low": 32.56,
+    "close": 32.69,
+    "volume": 11863163.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 32.8,
+    "high": 32.9,
+    "low": 31.85,
+    "close": 31.95,
+    "volume": 8510115.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 31.75,
+    "high": 32.72,
+    "low": 31.41,
+    "close": 32.52,
+    "volume": 10784373.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 32.7,
+    "high": 32.7,
+    "low": 32.1,
+    "close": 32.27,
+    "volume": 7593678.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 32.38,
+    "high": 32.38,
+    "low": 31.35,
+    "close": 31.44,
+    "volume": 9061136.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 31.6,
+    "high": 31.84,
+    "low": 31.01,
+    "close": 31.13,
+    "volume": 11153042.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 31.15,
+    "high": 31.35,
+    "low": 30.72,
+    "close": 30.8,
+    "volume": 9670775.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 30.78,
+    "high": 30.98,
+    "low": 30.58,
+    "close": 30.72,
+    "volume": 9430491.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 30.88,
+    "high": 32.0,
+    "low": 30.82,
+    "close": 31.28,
+    "volume": 23483642.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 31.35,
+    "high": 31.76,
+    "low": 31.11,
+    "close": 31.55,
+    "volume": 8700935.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 31.5,
+    "high": 31.98,
+    "low": 31.11,
+    "close": 31.85,
+    "volume": 11982894.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 32.0,
+    "high": 32.12,
+    "low": 30.98,
+    "close": 31.05,
+    "volume": 10738190.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 31.2,
+    "high": 31.3,
+    "low": 30.6,
+    "close": 30.7,
+    "volume": 5919157.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 30.92,
+    "high": 31.22,
+    "low": 30.5,
+    "close": 30.69,
+    "volume": 7155780.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 30.69,
+    "high": 30.95,
+    "low": 30.3,
+    "close": 30.64,
+    "volume": 8698082.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 30.79,
+    "high": 31.75,
+    "low": 30.65,
+    "close": 31.11,
+    "volume": 11251899.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 31.25,
+    "high": 31.41,
+    "low": 30.85,
+    "close": 31.03,
+    "volume": 5295113.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 31.02,
+    "high": 31.06,
+    "low": 30.73,
+    "close": 30.78,
+    "volume": 4201090.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 31.01,
+    "high": 31.2,
+    "low": 30.68,
+    "close": 30.79,
+    "volume": 6410925.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 30.7,
+    "high": 31.16,
+    "low": 30.52,
+    "close": 30.6,
+    "volume": 5947547.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 30.61,
+    "high": 30.67,
+    "low": 29.81,
+    "close": 29.95,
+    "volume": 8082295.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 29.9,
+    "high": 30.14,
+    "low": 29.46,
+    "close": 29.67,
+    "volume": 7189149.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 29.67,
+    "high": 29.74,
+    "low": 29.22,
+    "close": 29.46,
+    "volume": 7608379.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 29.5,
+    "high": 29.56,
+    "low": 28.45,
+    "close": 28.6,
+    "volume": 11483657.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 28.22,
+    "high": 29.2,
+    "low": 27.99,
+    "close": 29.11,
+    "volume": 8735021.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 29.09,
+    "high": 29.47,
+    "low": 28.8,
+    "close": 28.86,
+    "volume": 4450545.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 28.9,
+    "high": 29.24,
+    "low": 28.65,
+    "close": 29.16,
+    "volume": 5229764.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 29.35,
+    "high": 29.47,
+    "low": 28.96,
+    "close": 29.06,
+    "volume": 4578470.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 29.04,
+    "high": 29.16,
+    "low": 28.81,
+    "close": 29.12,
+    "volume": 4266826.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 29.12,
+    "high": 29.18,
+    "low": 28.65,
+    "close": 28.71,
+    "volume": 3527023.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 28.66,
+    "high": 28.92,
+    "low": 28.42,
+    "close": 28.49,
+    "volume": 4285828.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 28.49,
+    "high": 28.7,
+    "low": 28.18,
+    "close": 28.53,
+    "volume": 4315194.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 28.52,
+    "high": 28.74,
+    "low": 28.03,
+    "close": 28.65,
+    "volume": 6755331.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 28.9,
+    "high": 29.06,
+    "low": 28.65,
+    "close": 29.0,
+    "volume": 4762377.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 29.04,
+    "high": 29.1,
+    "low": 28.8,
+    "close": 28.84,
+    "volume": 4364840.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 28.9,
+    "high": 29.04,
+    "low": 28.73,
+    "close": 28.79,
+    "volume": 3267063.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 28.79,
+    "high": 29.0,
+    "low": 28.54,
+    "close": 28.63,
+    "volume": 4361450.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 28.54,
+    "high": 28.84,
+    "low": 28.41,
+    "close": 28.51,
+    "volume": 3865980.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 28.55,
+    "high": 28.99,
+    "low": 28.29,
+    "close": 28.83,
+    "volume": 7011814.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 28.95,
+    "high": 29.74,
+    "low": 28.85,
+    "close": 29.45,
+    "volume": 11875022.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 29.65,
+    "high": 29.93,
+    "low": 29.4,
+    "close": 29.53,
+    "volume": 5479869.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 29.55,
+    "high": 30.7,
+    "low": 29.55,
+    "close": 30.51,
+    "volume": 14230336.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 30.88,
+    "high": 31.25,
+    "low": 29.73,
+    "close": 29.92,
+    "volume": 15027182.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 29.85,
+    "high": 30.42,
+    "low": 29.77,
+    "close": 29.96,
+    "volume": 8418652.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 29.95,
+    "high": 30.23,
+    "low": 29.74,
+    "close": 29.89,
+    "volume": 5539428.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 29.92,
+    "high": 29.99,
+    "low": 29.1,
+    "close": 29.22,
+    "volume": 5876611.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 29.1,
+    "high": 29.47,
+    "low": 28.7,
+    "close": 28.78,
+    "volume": 6831201.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 28.78,
+    "high": 29.0,
+    "low": 28.27,
+    "close": 28.91,
+    "volume": 6113595.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 28.95,
+    "high": 29.19,
+    "low": 28.72,
+    "close": 28.93,
+    "volume": 4810156.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 28.89,
+    "high": 29.6,
+    "low": 28.75,
+    "close": 29.4,
+    "volume": 7993624.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 29.4,
+    "high": 30.12,
+    "low": 29.4,
+    "close": 29.66,
+    "volume": 9710974.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 30.29,
+    "high": 30.38,
+    "low": 29.44,
+    "close": 29.63,
+    "volume": 14799664.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 29.76,
+    "high": 29.8,
+    "low": 28.6,
+    "close": 28.79,
+    "volume": 8318536.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 28.7,
+    "high": 28.97,
+    "low": 28.25,
+    "close": 28.74,
+    "volume": 9563712.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 28.95,
+    "high": 29.5,
+    "low": 28.85,
+    "close": 28.99,
+    "volume": 4308753.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 29.07,
+    "high": 29.13,
+    "low": 28.46,
+    "close": 28.75,
+    "volume": 8583612.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 28.75,
+    "high": 28.82,
+    "low": 28.2,
+    "close": 28.51,
+    "volume": 6673095.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 28.51,
+    "high": 29.2,
+    "low": 28.51,
+    "close": 29.12,
+    "volume": 5588904.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 29.2,
+    "high": 29.42,
+    "low": 28.62,
+    "close": 28.72,
+    "volume": 3959735.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 28.7,
+    "high": 29.29,
+    "low": 28.33,
+    "close": 29.2,
+    "volume": 7594933.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 28.56,
+    "high": 29.17,
+    "low": 28.35,
+    "close": 28.5,
+    "volume": 5833720.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 28.4,
+    "high": 28.54,
+    "low": 27.48,
+    "close": 28.29,
+    "volume": 8336709.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 29.0,
+    "high": 29.3,
+    "low": 28.36,
+    "close": 28.46,
+    "volume": 7047306.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 28.5,
+    "high": 28.88,
+    "low": 28.32,
+    "close": 28.74,
+    "volume": 5091074.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 28.7,
+    "high": 28.95,
+    "low": 28.51,
+    "close": 28.58,
+    "volume": 3546025.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 28.5,
+    "high": 28.7,
+    "low": 28.28,
+    "close": 28.54,
+    "volume": 4419168.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 28.71,
+    "high": 29.3,
+    "low": 28.66,
+    "close": 29.04,
+    "volume": 9069491.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 29.06,
+    "high": 29.29,
+    "low": 28.91,
+    "close": 29.08,
+    "volume": 8337562.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 29.12,
+    "high": 29.14,
+    "low": 28.74,
+    "close": 29.01,
+    "volume": 5641543.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 28.8,
+    "high": 29.02,
+    "low": 28.6,
+    "close": 28.7,
+    "volume": 4762878.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 28.55,
+    "high": 28.55,
+    "low": 28.06,
+    "close": 28.13,
+    "volume": 5766767.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 28.13,
+    "high": 28.41,
+    "low": 27.92,
+    "close": 28.33,
+    "volume": 3952699.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 28.41,
+    "high": 29.55,
+    "low": 28.29,
+    "close": 28.92,
+    "volume": 10550054.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 29.0,
+    "high": 29.65,
+    "low": 29.0,
+    "close": 29.51,
+    "volume": 9976455.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 29.5,
+    "high": 29.77,
+    "low": 28.39,
+    "close": 28.77,
+    "volume": 5917363.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 28.99,
+    "high": 29.17,
+    "low": 28.69,
+    "close": 28.93,
+    "volume": 5206863.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 29.0,
+    "high": 29.53,
+    "low": 28.75,
+    "close": 28.86,
+    "volume": 8250297.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 28.86,
+    "high": 30.13,
+    "low": 28.63,
+    "close": 29.24,
+    "volume": 25161676.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 29.5,
+    "high": 30.27,
+    "low": 29.25,
+    "close": 29.54,
+    "volume": 17790525.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 29.55,
+    "high": 30.12,
+    "low": 29.36,
+    "close": 29.83,
+    "volume": 11538769.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 29.8,
+    "high": 30.15,
+    "low": 29.53,
+    "close": 29.62,
+    "volume": 8812690.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 28.48,
+    "high": 28.93,
+    "low": 28.23,
+    "close": 28.59,
+    "volume": 9492430.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 28.39,
+    "high": 28.39,
+    "low": 27.15,
+    "close": 27.25,
+    "volume": 11990167.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 27.5,
+    "high": 27.69,
+    "low": 27.1,
+    "close": 27.46,
+    "volume": 6984232.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 27.38,
+    "high": 27.55,
+    "low": 27.11,
+    "close": 27.21,
+    "volume": 6391679.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 26.6,
+    "high": 26.74,
+    "low": 25.81,
+    "close": 26.17,
+    "volume": 8524373.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 26.38,
+    "high": 26.97,
+    "low": 26.24,
+    "close": 26.84,
+    "volume": 9121672.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 26.85,
+    "high": 26.99,
+    "low": 26.2,
+    "close": 26.4,
+    "volume": 5424001.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 26.25,
+    "high": 26.84,
+    "low": 25.87,
+    "close": 26.56,
+    "volume": 5606673.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 26.4,
+    "high": 26.43,
+    "low": 25.11,
+    "close": 25.32,
+    "volume": 11315750.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 25.32,
+    "high": 25.39,
+    "low": 24.6,
+    "close": 25.16,
+    "volume": 9005462.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 25.18,
+    "high": 25.28,
+    "low": 24.88,
+    "close": 25.11,
+    "volume": 6560505.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 25.25,
+    "high": 25.77,
+    "low": 25.15,
+    "close": 25.68,
+    "volume": 6773474.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 25.25,
+    "high": 25.32,
+    "low": 24.76,
+    "close": 24.83,
+    "volume": 5246896.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 25.25,
+    "high": 25.68,
+    "low": 24.76,
+    "close": 24.86,
+    "volume": 9234483.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 24.64,
+    "high": 24.64,
+    "low": 23.3,
+    "close": 23.4,
+    "volume": 10622193.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 24.17,
+    "high": 24.23,
+    "low": 23.6,
+    "close": 23.98,
+    "volume": 8796582.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 24.25,
+    "high": 24.74,
+    "low": 24.1,
+    "close": 24.61,
+    "volume": 6337168.0,
+    "symbol": "UCOBANK",
+    "source": "dhan_daily"
+  }
+]

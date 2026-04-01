@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 503.0,
+    "high": 511.5,
+    "low": 502.05,
+    "close": 510.05,
+    "volume": 2632303.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 509.0,
+    "high": 517.45,
+    "low": 506.2,
+    "close": 508.7,
+    "volume": 4309669.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 509.0,
+    "high": 521.4,
+    "low": 509.0,
+    "close": 514.1,
+    "volume": 7851485.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 516.35,
+    "high": 518.1,
+    "low": 500.45,
+    "close": 501.9,
+    "volume": 6322679.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 505.0,
+    "high": 507.7,
+    "low": 498.8,
+    "close": 501.95,
+    "volume": 3099877.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 500.0,
+    "high": 509.95,
+    "low": 500.0,
+    "close": 505.95,
+    "volume": 1576902.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 506.0,
+    "high": 507.45,
+    "low": 496.45,
+    "close": 500.25,
+    "volume": 5338293.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 502.55,
+    "high": 509.0,
+    "low": 499.65,
+    "close": 507.05,
+    "volume": 4098921.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 507.05,
+    "high": 509.0,
+    "low": 502.0,
+    "close": 505.8,
+    "volume": 2482501.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 506.0,
+    "high": 507.8,
+    "low": 502.0,
+    "close": 502.75,
+    "volume": 1231836.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 503.25,
+    "high": 507.0,
+    "low": 502.4,
+    "close": 504.75,
+    "volume": 1386065.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 506.0,
+    "high": 512.8,
+    "low": 503.4,
+    "close": 508.55,
+    "volume": 1957300.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 509.5,
+    "high": 534.9,
+    "low": 505.75,
+    "close": 522.8,
+    "volume": 13974367.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 525.3,
+    "high": 525.75,
+    "low": 512.0,
+    "close": 515.0,
+    "volume": 2750835.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 515.0,
+    "high": 517.5,
+    "low": 510.75,
+    "close": 511.4,
+    "volume": 2544795.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 511.5,
+    "high": 513.75,
+    "low": 504.05,
+    "close": 505.25,
+    "volume": 2318111.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 506.9,
+    "high": 506.9,
+    "low": 494.0,
+    "close": 494.95,
+    "volume": 3515718.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 496.95,
+    "high": 496.95,
+    "low": 476.0,
+    "close": 479.1,
+    "volume": 3388990.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 480.0,
+    "high": 485.1,
+    "low": 460.5,
+    "close": 462.55,
+    "volume": 7815628.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 463.5,
+    "high": 466.2,
+    "low": 448.0,
+    "close": 455.8,
+    "volume": 6220406.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 458.95,
+    "high": 459.15,
+    "low": 442.25,
+    "close": 448.3,
+    "volume": 7231883.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 455.3,
+    "high": 472.1,
+    "low": 447.4,
+    "close": 454.3,
+    "volume": 10172021.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 457.7,
+    "high": 466.25,
+    "low": 455.45,
+    "close": 465.3,
+    "volume": 2860820.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 468.0,
+    "high": 498.25,
+    "low": 462.7,
+    "close": 492.15,
+    "volume": 9945564.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 495.0,
+    "high": 495.65,
+    "low": 479.0,
+    "close": 485.35,
+    "volume": 4548669.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 488.55,
+    "high": 493.2,
+    "low": 480.95,
+    "close": 487.7,
+    "volume": 3252885.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 488.85,
+    "high": 496.4,
+    "low": 480.15,
+    "close": 481.95,
+    "volume": 3503857.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 485.0,
+    "high": 488.55,
+    "low": 481.1,
+    "close": 482.95,
+    "volume": 2192277.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 485.1,
+    "high": 488.9,
+    "low": 482.3,
+    "close": 484.85,
+    "volume": 1546536.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 483.0,
+    "high": 483.55,
+    "low": 473.65,
+    "close": 474.8,
+    "volume": 2122526.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 476.0,
+    "high": 478.2,
+    "low": 468.0,
+    "close": 469.45,
+    "volume": 2006000.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 468.0,
+    "high": 479.9,
+    "low": 467.05,
+    "close": 477.0,
+    "volume": 1519312.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 479.3,
+    "high": 492.3,
+    "low": 476.05,
+    "close": 487.15,
+    "volume": 4326210.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 487.05,
+    "high": 502.5,
+    "low": 485.85,
+    "close": 489.85,
+    "volume": 6416427.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 492.25,
+    "high": 498.8,
+    "low": 489.65,
+    "close": 494.9,
+    "volume": 2212049.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 500.0,
+    "high": 500.0,
+    "low": 490.0,
+    "close": 492.1,
+    "volume": 580370.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 494.95,
+    "high": 505.55,
+    "low": 492.25,
+    "close": 494.15,
+    "volume": 3922147.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 495.0,
+    "high": 500.35,
+    "low": 492.35,
+    "close": 495.3,
+    "volume": 1789782.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 496.75,
+    "high": 506.95,
+    "low": 494.2,
+    "close": 505.85,
+    "volume": 3225633.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 506.4,
+    "high": 514.3,
+    "low": 503.2,
+    "close": 504.9,
+    "volume": 2705182.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 505.0,
+    "high": 515.8,
+    "low": 501.65,
+    "close": 513.2,
+    "volume": 2747376.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 510.95,
+    "high": 520.0,
+    "low": 508.1,
+    "close": 512.9,
+    "volume": 2585955.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 513.1,
+    "high": 516.0,
+    "low": 508.65,
+    "close": 509.7,
+    "volume": 1364332.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 510.55,
+    "high": 518.7,
+    "low": 507.55,
+    "close": 515.85,
+    "volume": 2116978.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 515.0,
+    "high": 528.5,
+    "low": 515.0,
+    "close": 522.6,
+    "volume": 5177171.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 523.7,
+    "high": 525.0,
+    "low": 510.15,
+    "close": 512.85,
+    "volume": 2055368.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 514.9,
+    "high": 515.4,
+    "low": 501.15,
+    "close": 512.8,
+    "volume": 1994042.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 516.8,
+    "high": 526.15,
+    "low": 505.95,
+    "close": 510.4,
+    "volume": 7066021.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 513.0,
+    "high": 513.0,
+    "low": 498.0,
+    "close": 509.4,
+    "volume": 4125402.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 510.25,
+    "high": 515.0,
+    "low": 505.7,
+    "close": 508.75,
+    "volume": 1756494.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 509.75,
+    "high": 511.9,
+    "low": 497.0,
+    "close": 498.75,
+    "volume": 2684487.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 500.0,
+    "high": 501.4,
+    "low": 491.0,
+    "close": 495.5,
+    "volume": 2174899.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 498.7,
+    "high": 499.2,
+    "low": 493.0,
+    "close": 495.45,
+    "volume": 1393599.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 495.0,
+    "high": 495.4,
+    "low": 486.05,
+    "close": 490.65,
+    "volume": 1812929.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 490.0,
+    "high": 502.7,
+    "low": 487.75,
+    "close": 499.6,
+    "volume": 2396175.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 501.0,
+    "high": 514.3,
+    "low": 499.8,
+    "close": 504.1,
+    "volume": 3199562.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 504.1,
+    "high": 505.65,
+    "low": 495.25,
+    "close": 496.45,
+    "volume": 1396093.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 496.45,
+    "high": 499.55,
+    "low": 481.05,
+    "close": 484.4,
+    "volume": 1878992.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 482.35,
+    "high": 485.85,
+    "low": 479.1,
+    "close": 482.8,
+    "volume": 1222062.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 482.8,
+    "high": 498.8,
+    "low": 481.5,
+    "close": 497.55,
+    "volume": 1696869.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 500.0,
+    "high": 500.0,
+    "low": 490.1,
+    "close": 493.9,
+    "volume": 827820.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 495.0,
+    "high": 509.85,
+    "low": 492.05,
+    "close": 505.35,
+    "volume": 2786839.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 507.8,
+    "high": 516.0,
+    "low": 504.55,
+    "close": 506.95,
+    "volume": 2105078.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 506.95,
+    "high": 506.95,
+    "low": 500.3,
+    "close": 501.3,
+    "volume": 1013055.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 500.05,
+    "high": 500.95,
+    "low": 486.85,
+    "close": 490.0,
+    "volume": 2128152.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 491.9,
+    "high": 493.85,
+    "low": 485.8,
+    "close": 490.1,
+    "volume": 1122566.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 490.0,
+    "high": 494.5,
+    "low": 486.5,
+    "close": 492.5,
+    "volume": 1280000.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 492.5,
+    "high": 494.6,
+    "low": 470.25,
+    "close": 475.05,
+    "volume": 2067370.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 470.0,
+    "high": 475.8,
+    "low": 459.05,
+    "close": 473.35,
+    "volume": 2486218.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 475.0,
+    "high": 477.25,
+    "low": 460.0,
+    "close": 460.7,
+    "volume": 4168041.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 463.6,
+    "high": 474.9,
+    "low": 459.9,
+    "close": 470.05,
+    "volume": 1616190.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 473.35,
+    "high": 480.0,
+    "low": 470.1,
+    "close": 479.3,
+    "volume": 1471440.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 477.1,
+    "high": 488.05,
+    "low": 475.0,
+    "close": 480.1,
+    "volume": 1832579.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 479.55,
+    "high": 480.8,
+    "low": 473.05,
+    "close": 479.1,
+    "volume": 1143303.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 478.5,
+    "high": 483.45,
+    "low": 468.0,
+    "close": 474.85,
+    "volume": 2702149.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 470.85,
+    "high": 474.3,
+    "low": 467.25,
+    "close": 470.85,
+    "volume": 2100730.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 470.25,
+    "high": 486.15,
+    "low": 469.0,
+    "close": 484.85,
+    "volume": 2727535.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 484.85,
+    "high": 488.0,
+    "low": 482.0,
+    "close": 485.3,
+    "volume": 1402011.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 485.1,
+    "high": 491.5,
+    "low": 482.25,
+    "close": 488.35,
+    "volume": 1562369.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 488.35,
+    "high": 491.9,
+    "low": 484.5,
+    "close": 487.2,
+    "volume": 1018029.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 485.1,
+    "high": 496.3,
+    "low": 485.0,
+    "close": 491.15,
+    "volume": 1210787.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 488.65,
+    "high": 496.8,
+    "low": 484.1,
+    "close": 486.3,
+    "volume": 1471876.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 486.45,
+    "high": 487.4,
+    "low": 479.5,
+    "close": 481.85,
+    "volume": 1990368.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 485.0,
+    "high": 489.3,
+    "low": 482.7,
+    "close": 485.35,
+    "volume": 1102888.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 486.9,
+    "high": 486.9,
+    "low": 480.75,
+    "close": 484.2,
+    "volume": 718123.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 486.4,
+    "high": 497.7,
+    "low": 484.6,
+    "close": 495.7,
+    "volume": 1727423.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 492.7,
+    "high": 505.9,
+    "low": 488.65,
+    "close": 504.2,
+    "volume": 2659371.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 505.9,
+    "high": 507.3,
+    "low": 496.15,
+    "close": 500.15,
+    "volume": 1989068.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 505.0,
+    "high": 535.0,
+    "low": 502.75,
+    "close": 520.75,
+    "volume": 15853176.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 522.3,
+    "high": 528.25,
+    "low": 508.4,
+    "close": 511.8,
+    "volume": 5202626.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 509.3,
+    "high": 515.45,
+    "low": 502.75,
+    "close": 506.9,
+    "volume": 2355831.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 505.5,
+    "high": 506.85,
+    "low": 490.95,
+    "close": 501.4,
+    "volume": 2717796.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 504.95,
+    "high": 505.55,
+    "low": 490.25,
+    "close": 495.45,
+    "volume": 2450514.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 493.3,
+    "high": 493.35,
+    "low": 475.5,
+    "close": 480.4,
+    "volume": 6837010.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 480.9,
+    "high": 480.9,
+    "low": 463.0,
+    "close": 467.5,
+    "volume": 6281291.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 468.0,
+    "high": 471.85,
+    "low": 446.5,
+    "close": 458.85,
+    "volume": 7650562.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 462.0,
+    "high": 465.4,
+    "low": 449.2,
+    "close": 451.45,
+    "volume": 5444055.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 452.0,
+    "high": 452.0,
+    "low": 389.1,
+    "close": 396.55,
+    "volume": 37639138.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 398.45,
+    "high": 403.85,
+    "low": 369.85,
+    "close": 373.55,
+    "volume": 18017001.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 378.25,
+    "high": 381.8,
+    "low": 365.25,
+    "close": 367.2,
+    "volume": 12299275.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 372.8,
+    "high": 372.8,
+    "low": 347.5,
+    "close": 368.9,
+    "volume": 12098840.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 371.3,
+    "high": 376.75,
+    "low": 363.4,
+    "close": 367.95,
+    "volume": 5245185.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 367.45,
+    "high": 370.0,
+    "low": 357.15,
+    "close": 368.4,
+    "volume": 7529146.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 365.25,
+    "high": 367.8,
+    "low": 359.6,
+    "close": 361.65,
+    "volume": 4146294.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 365.45,
+    "high": 385.3,
+    "low": 351.5,
+    "close": 368.9,
+    "volume": 7677751.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 368.95,
+    "high": 369.85,
+    "low": 355.85,
+    "close": 365.5,
+    "volume": 4349733.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 388.0,
+    "high": 394.05,
+    "low": 379.15,
+    "close": 383.95,
+    "volume": 6481717.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 383.95,
+    "high": 391.4,
+    "low": 380.45,
+    "close": 387.2,
+    "volume": 3861744.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 387.95,
+    "high": 387.95,
+    "low": 371.5,
+    "close": 376.15,
+    "volume": 4060005.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 377.6,
+    "high": 382.0,
+    "low": 364.7,
+    "close": 380.25,
+    "volume": 5108188.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 405.0,
+    "high": 442.95,
+    "low": 395.2,
+    "close": 437.35,
+    "volume": 73673179.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 441.0,
+    "high": 445.0,
+    "low": 429.4,
+    "close": 433.9,
+    "volume": 27651390.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 433.9,
+    "high": 435.35,
+    "low": 423.0,
+    "close": 426.95,
+    "volume": 8218913.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 430.65,
+    "high": 433.85,
+    "low": 423.15,
+    "close": 432.5,
+    "volume": 6967117.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 429.9,
+    "high": 429.9,
+    "low": 415.1,
+    "close": 418.05,
+    "volume": 6604401.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 418.05,
+    "high": 431.75,
+    "low": 415.0,
+    "close": 427.05,
+    "volume": 4983795.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 425.85,
+    "high": 428.25,
+    "low": 419.05,
+    "close": 420.85,
+    "volume": 3627830.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 421.0,
+    "high": 422.85,
+    "low": 410.6,
+    "close": 418.4,
+    "volume": 4686354.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 420.0,
+    "high": 420.65,
+    "low": 402.4,
+    "close": 404.75,
+    "volume": 4337971.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 406.0,
+    "high": 407.2,
+    "low": 400.0,
+    "close": 401.2,
+    "volume": 4504412.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 405.0,
+    "high": 405.9,
+    "low": 398.95,
+    "close": 402.15,
+    "volume": 3419994.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 400.35,
+    "high": 409.7,
+    "low": 399.05,
+    "close": 406.9,
+    "volume": 3592400.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 409.0,
+    "high": 410.3,
+    "low": 402.4,
+    "close": 405.7,
+    "volume": 2124454.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 405.7,
+    "high": 411.0,
+    "low": 402.7,
+    "close": 407.1,
+    "volume": 1975252.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 405.05,
+    "high": 417.5,
+    "low": 405.05,
+    "close": 410.1,
+    "volume": 5995568.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 394.95,
+    "high": 407.95,
+    "low": 390.05,
+    "close": 401.75,
+    "volume": 4803685.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 394.85,
+    "high": 396.3,
+    "low": 387.4,
+    "close": 393.8,
+    "volume": 3256574.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 397.0,
+    "high": 402.7,
+    "low": 389.5,
+    "close": 399.8,
+    "volume": 2655249.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 395.95,
+    "high": 401.1,
+    "low": 394.25,
+    "close": 395.55,
+    "volume": 2237896.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 386.2,
+    "high": 391.9,
+    "low": 382.05,
+    "close": 389.0,
+    "volume": 1994640.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 392.5,
+    "high": 397.8,
+    "low": 387.2,
+    "close": 392.85,
+    "volume": 2143619.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 396.0,
+    "high": 404.8,
+    "low": 388.6,
+    "close": 390.5,
+    "volume": 3034206.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 388.5,
+    "high": 393.65,
+    "low": 378.6,
+    "close": 389.95,
+    "volume": 3218077.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 388.95,
+    "high": 389.45,
+    "low": 377.0,
+    "close": 379.0,
+    "volume": 2576181.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 379.0,
+    "high": 386.7,
+    "low": 373.75,
+    "close": 381.6,
+    "volume": 2535411.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 381.5,
+    "high": 384.5,
+    "low": 375.6,
+    "close": 383.7,
+    "volume": 2113685.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 385.0,
+    "high": 391.1,
+    "low": 382.7,
+    "close": 389.6,
+    "volume": 2318622.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 384.2,
+    "high": 384.2,
+    "low": 370.9,
+    "close": 373.6,
+    "volume": 2846590.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 376.2,
+    "high": 389.6,
+    "low": 376.1,
+    "close": 382.7,
+    "volume": 3043574.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 378.7,
+    "high": 378.7,
+    "low": 361.1,
+    "close": 362.7,
+    "volume": 3830721.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 375.0,
+    "high": 375.2,
+    "low": 364.0,
+    "close": 371.7,
+    "volume": 2901895.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 375.4,
+    "high": 397.25,
+    "low": 374.5,
+    "close": 391.85,
+    "volume": 7261892.0,
+    "symbol": "KALYANKJIL",
+    "source": "dhan_daily"
+  }
+]

@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 543.0,
+    "high": 559.4,
+    "low": 542.1,
+    "close": 554.95,
+    "volume": 6979825.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 558.45,
+    "high": 586.6,
+    "low": 556.4,
+    "close": 560.3,
+    "volume": 7399876.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 562.55,
+    "high": 562.55,
+    "low": 548.2,
+    "close": 553.2,
+    "volume": 3114050.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 573.1,
+    "high": 589.5,
+    "low": 553.0,
+    "close": 555.0,
+    "volume": 9520891.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 557.7,
+    "high": 567.4,
+    "low": 547.2,
+    "close": 554.15,
+    "volume": 3112789.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 558.4,
+    "high": 564.4,
+    "low": 548.8,
+    "close": 551.75,
+    "volume": 1802467.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 554.25,
+    "high": 569.95,
+    "low": 548.25,
+    "close": 566.25,
+    "volume": 3481500.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 565.0,
+    "high": 574.4,
+    "low": 562.1,
+    "close": 572.3,
+    "volume": 2249605.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 572.0,
+    "high": 587.6,
+    "low": 568.8,
+    "close": 570.05,
+    "volume": 3737133.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 572.5,
+    "high": 577.0,
+    "low": 560.65,
+    "close": 569.9,
+    "volume": 2720209.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 572.0,
+    "high": 577.6,
+    "low": 566.0,
+    "close": 573.2,
+    "volume": 1462354.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 574.5,
+    "high": 576.5,
+    "low": 567.0,
+    "close": 569.9,
+    "volume": 1538365.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 572.0,
+    "high": 573.8,
+    "low": 561.5,
+    "close": 569.05,
+    "volume": 1569287.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 571.0,
+    "high": 573.9,
+    "low": 562.5,
+    "close": 567.4,
+    "volume": 978317.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 567.0,
+    "high": 575.0,
+    "low": 563.1,
+    "close": 571.15,
+    "volume": 2656684.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 571.0,
+    "high": 574.1,
+    "low": 558.2,
+    "close": 561.0,
+    "volume": 1894225.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 561.0,
+    "high": 567.0,
+    "low": 555.5,
+    "close": 558.2,
+    "volume": 1180388.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 557.0,
+    "high": 558.95,
+    "low": 539.5,
+    "close": 544.3,
+    "volume": 1498982.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 543.0,
+    "high": 555.85,
+    "low": 537.5,
+    "close": 539.75,
+    "volume": 1204594.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 538.0,
+    "high": 538.5,
+    "low": 512.6,
+    "close": 514.65,
+    "volume": 3988739.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 522.8,
+    "high": 526.15,
+    "low": 496.75,
+    "close": 504.7,
+    "volume": 7061220.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 504.7,
+    "high": 511.2,
+    "low": 498.9,
+    "close": 502.3,
+    "volume": 1931154.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 504.0,
+    "high": 512.6,
+    "low": 502.2,
+    "close": 510.85,
+    "volume": 1372584.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 515.0,
+    "high": 518.0,
+    "low": 508.45,
+    "close": 514.15,
+    "volume": 1731044.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 516.0,
+    "high": 521.0,
+    "low": 503.45,
+    "close": 517.2,
+    "volume": 1905270.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 521.7,
+    "high": 533.65,
+    "low": 519.05,
+    "close": 521.25,
+    "volume": 3337903.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 522.8,
+    "high": 522.8,
+    "low": 509.15,
+    "close": 514.7,
+    "volume": 1965990.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 514.95,
+    "high": 558.7,
+    "low": 514.7,
+    "close": 553.15,
+    "volume": 18898532.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 550.3,
+    "high": 589.9,
+    "low": 548.7,
+    "close": 585.95,
+    "volume": 14062831.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 577.05,
+    "high": 594.9,
+    "low": 577.05,
+    "close": 583.75,
+    "volume": 4863861.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 585.0,
+    "high": 594.4,
+    "low": 565.2,
+    "close": 569.05,
+    "volume": 3325044.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 569.05,
+    "high": 580.0,
+    "low": 564.45,
+    "close": 571.3,
+    "volume": 2600779.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 572.9,
+    "high": 573.95,
+    "low": 562.9,
+    "close": 568.85,
+    "volume": 1681335.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 568.5,
+    "high": 592.95,
+    "low": 567.1,
+    "close": 588.25,
+    "volume": 5038180.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 594.0,
+    "high": 597.9,
+    "low": 582.3,
+    "close": 584.0,
+    "volume": 2775678.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 590.0,
+    "high": 591.5,
+    "low": 580.0,
+    "close": 583.2,
+    "volume": 530774.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 588.0,
+    "high": 588.85,
+    "low": 572.0,
+    "close": 575.75,
+    "volume": 1053676.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 575.0,
+    "high": 581.25,
+    "low": 571.05,
+    "close": 575.95,
+    "volume": 843199.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 575.95,
+    "high": 575.95,
+    "low": 567.2,
+    "close": 571.95,
+    "volume": 957489.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 572.0,
+    "high": 577.0,
+    "low": 563.1,
+    "close": 565.3,
+    "volume": 1082198.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 567.0,
+    "high": 577.0,
+    "low": 564.85,
+    "close": 574.6,
+    "volume": 1259123.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 573.2,
+    "high": 579.85,
+    "low": 571.5,
+    "close": 573.8,
+    "volume": 575389.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 573.0,
+    "high": 582.8,
+    "low": 568.0,
+    "close": 570.95,
+    "volume": 1172710.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 569.95,
+    "high": 581.0,
+    "low": 569.5,
+    "close": 575.95,
+    "volume": 708068.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 575.95,
+    "high": 577.45,
+    "low": 564.0,
+    "close": 568.75,
+    "volume": 1006850.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 569.9,
+    "high": 572.45,
+    "low": 547.1,
+    "close": 550.1,
+    "volume": 1529475.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 542.0,
+    "high": 542.0,
+    "low": 516.25,
+    "close": 528.3,
+    "volume": 5118663.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 530.0,
+    "high": 537.3,
+    "low": 523.0,
+    "close": 532.3,
+    "volume": 1187879.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 533.0,
+    "high": 536.9,
+    "low": 524.45,
+    "close": 529.2,
+    "volume": 1294251.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 534.0,
+    "high": 536.05,
+    "low": 519.55,
+    "close": 528.0,
+    "volume": 1917942.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 532.0,
+    "high": 567.9,
+    "low": 528.0,
+    "close": 559.45,
+    "volume": 12142780.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 540.0,
+    "high": 582.0,
+    "low": 537.05,
+    "close": 578.1,
+    "volume": 15358796.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 578.85,
+    "high": 586.5,
+    "low": 560.0,
+    "close": 580.35,
+    "volume": 4389402.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 580.0,
+    "high": 593.0,
+    "low": 573.05,
+    "close": 582.9,
+    "volume": 3329546.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 582.0,
+    "high": 586.3,
+    "low": 574.05,
+    "close": 579.8,
+    "volume": 1766917.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 581.1,
+    "high": 596.75,
+    "low": 578.2,
+    "close": 590.55,
+    "volume": 3184478.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 588.2,
+    "high": 607.35,
+    "low": 585.95,
+    "close": 591.4,
+    "volume": 6802438.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 593.45,
+    "high": 598.0,
+    "low": 569.15,
+    "close": 573.9,
+    "volume": 2468095.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 570.1,
+    "high": 577.5,
+    "low": 566.85,
+    "close": 570.35,
+    "volume": 1189469.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 575.0,
+    "high": 607.1,
+    "low": 569.3,
+    "close": 604.2,
+    "volume": 5281182.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 606.0,
+    "high": 607.35,
+    "low": 584.0,
+    "close": 585.5,
+    "volume": 1803899.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 585.5,
+    "high": 598.3,
+    "low": 582.85,
+    "close": 590.9,
+    "volume": 2063578.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 590.0,
+    "high": 597.65,
+    "low": 586.55,
+    "close": 592.5,
+    "volume": 930540.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 591.0,
+    "high": 597.2,
+    "low": 582.7,
+    "close": 587.2,
+    "volume": 1274027.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 584.0,
+    "high": 584.8,
+    "low": 569.35,
+    "close": 572.1,
+    "volume": 1584179.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 572.1,
+    "high": 589.85,
+    "low": 569.15,
+    "close": 579.05,
+    "volume": 2158733.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 578.5,
+    "high": 579.05,
+    "low": 544.3,
+    "close": 553.9,
+    "volume": 2324872.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 546.0,
+    "high": 554.75,
+    "low": 521.5,
+    "close": 529.6,
+    "volume": 4622542.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 529.65,
+    "high": 566.5,
+    "low": 521.25,
+    "close": 556.45,
+    "volume": 9378408.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 554.0,
+    "high": 558.4,
+    "low": 536.2,
+    "close": 540.15,
+    "volume": 3278593.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 541.7,
+    "high": 553.9,
+    "low": 539.3,
+    "close": 548.2,
+    "volume": 2186130.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 552.0,
+    "high": 575.95,
+    "low": 544.2,
+    "close": 567.1,
+    "volume": 4093056.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 566.0,
+    "high": 577.0,
+    "low": 561.3,
+    "close": 564.75,
+    "volume": 1825949.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 563.05,
+    "high": 575.3,
+    "low": 551.6,
+    "close": 570.95,
+    "volume": 2664479.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 567.4,
+    "high": 569.9,
+    "low": 557.1,
+    "close": 563.75,
+    "volume": 1337525.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 562.0,
+    "high": 570.7,
+    "low": 559.5,
+    "close": 566.35,
+    "volume": 1065670.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 569.0,
+    "high": 584.0,
+    "low": 568.0,
+    "close": 582.0,
+    "volume": 1478823.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 584.9,
+    "high": 588.8,
+    "low": 576.0,
+    "close": 579.55,
+    "volume": 1087361.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 579.55,
+    "high": 580.9,
+    "low": 572.85,
+    "close": 576.0,
+    "volume": 887580.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 578.0,
+    "high": 590.35,
+    "low": 574.95,
+    "close": 581.6,
+    "volume": 1768059.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 578.0,
+    "high": 593.35,
+    "low": 577.05,
+    "close": 581.05,
+    "volume": 1499899.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 583.9,
+    "high": 583.9,
+    "low": 567.25,
+    "close": 574.05,
+    "volume": 1204808.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 571.0,
+    "high": 576.0,
+    "low": 559.65,
+    "close": 562.05,
+    "volume": 3297672.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 560.15,
+    "high": 582.45,
+    "low": 560.15,
+    "close": 575.3,
+    "volume": 2081910.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 577.9,
+    "high": 580.55,
+    "low": 571.35,
+    "close": 578.95,
+    "volume": 590083.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 578.5,
+    "high": 612.0,
+    "low": 577.15,
+    "close": 602.7,
+    "volume": 4817198.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 605.0,
+    "high": 644.4,
+    "low": 600.9,
+    "close": 630.6,
+    "volume": 8409335.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 633.85,
+    "high": 633.85,
+    "low": 618.2,
+    "close": 626.6,
+    "volume": 1942234.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 624.7,
+    "high": 633.75,
+    "low": 619.3,
+    "close": 622.4,
+    "volume": 1165883.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 622.0,
+    "high": 626.35,
+    "low": 605.35,
+    "close": 608.4,
+    "volume": 1145477.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 605.65,
+    "high": 615.0,
+    "low": 592.15,
+    "close": 595.7,
+    "volume": 1222869.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 595.7,
+    "high": 601.05,
+    "low": 581.75,
+    "close": 595.55,
+    "volume": 2179270.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 597.55,
+    "high": 600.8,
+    "low": 580.35,
+    "close": 591.7,
+    "volume": 1327548.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 588.0,
+    "high": 599.65,
+    "low": 584.6,
+    "close": 587.3,
+    "volume": 1129651.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 587.3,
+    "high": 600.4,
+    "low": 582.6,
+    "close": 585.75,
+    "volume": 1647042.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 582.0,
+    "high": 586.7,
+    "low": 567.65,
+    "close": 575.45,
+    "volume": 1266180.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 570.5,
+    "high": 572.95,
+    "low": 549.1,
+    "close": 551.4,
+    "volume": 2281119.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 549.5,
+    "high": 551.5,
+    "low": 524.25,
+    "close": 533.0,
+    "volume": 2879058.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 540.0,
+    "high": 549.0,
+    "low": 525.6,
+    "close": 530.4,
+    "volume": 1330291.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 527.0,
+    "high": 545.85,
+    "low": 507.65,
+    "close": 510.35,
+    "volume": 1960594.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 520.0,
+    "high": 524.85,
+    "low": 506.4,
+    "close": 518.55,
+    "volume": 2259696.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 518.65,
+    "high": 544.0,
+    "low": 518.65,
+    "close": 540.05,
+    "volume": 1407305.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 542.0,
+    "high": 548.0,
+    "low": 523.05,
+    "close": 528.8,
+    "volume": 2244657.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 525.0,
+    "high": 564.2,
+    "low": 520.75,
+    "close": 547.7,
+    "volume": 4531512.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 547.7,
+    "high": 566.9,
+    "low": 532.7,
+    "close": 541.5,
+    "volume": 1252272.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 541.5,
+    "high": 566.0,
+    "low": 526.25,
+    "close": 562.8,
+    "volume": 3502398.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 588.05,
+    "high": 609.2,
+    "low": 543.5,
+    "close": 562.1,
+    "volume": 13130434.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 561.3,
+    "high": 595.5,
+    "low": 560.7,
+    "close": 591.35,
+    "volume": 4632840.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 595.0,
+    "high": 595.0,
+    "low": 579.3,
+    "close": 584.95,
+    "volume": 1278505.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 579.7,
+    "high": 588.0,
+    "low": 562.35,
+    "close": 584.9,
+    "volume": 2196786.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 590.0,
+    "high": 604.65,
+    "low": 585.95,
+    "close": 593.15,
+    "volume": 2974053.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 599.0,
+    "high": 615.6,
+    "low": 595.5,
+    "close": 601.8,
+    "volume": 3360946.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 604.0,
+    "high": 624.95,
+    "low": 597.0,
+    "close": 617.75,
+    "volume": 2672676.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 616.95,
+    "high": 628.4,
+    "low": 608.8,
+    "close": 623.65,
+    "volume": 1671768.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 615.0,
+    "high": 622.45,
+    "low": 601.9,
+    "close": 615.45,
+    "volume": 1419692.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 613.3,
+    "high": 626.25,
+    "low": 608.5,
+    "close": 619.6,
+    "volume": 1595054.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 615.2,
+    "high": 628.9,
+    "low": 612.05,
+    "close": 626.55,
+    "volume": 1111161.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 630.95,
+    "high": 632.0,
+    "low": 618.3,
+    "close": 627.3,
+    "volume": 1059584.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 625.8,
+    "high": 630.6,
+    "low": 604.2,
+    "close": 606.8,
+    "volume": 850389.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 603.0,
+    "high": 620.0,
+    "low": 603.0,
+    "close": 614.2,
+    "volume": 1026314.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 614.2,
+    "high": 622.95,
+    "low": 600.6,
+    "close": 607.15,
+    "volume": 1354151.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 602.1,
+    "high": 619.9,
+    "low": 602.1,
+    "close": 613.35,
+    "volume": 1369357.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 614.95,
+    "high": 626.3,
+    "low": 609.5,
+    "close": 621.7,
+    "volume": 1578456.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 621.7,
+    "high": 631.7,
+    "low": 619.0,
+    "close": 624.65,
+    "volume": 1039233.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 621.0,
+    "high": 634.65,
+    "low": 616.55,
+    "close": 627.9,
+    "volume": 1612812.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 595.05,
+    "high": 620.35,
+    "low": 595.05,
+    "close": 617.3,
+    "volume": 1893193.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 600.0,
+    "high": 606.95,
+    "low": 576.3,
+    "close": 592.95,
+    "volume": 2730154.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 597.0,
+    "high": 617.8,
+    "low": 583.1,
+    "close": 614.45,
+    "volume": 2091798.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 610.0,
+    "high": 620.75,
+    "low": 606.05,
+    "close": 609.25,
+    "volume": 1329197.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 599.0,
+    "high": 599.0,
+    "low": 517.5,
+    "close": 522.35,
+    "volume": 11304952.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 532.0,
+    "high": 552.0,
+    "low": 517.0,
+    "close": 544.1,
+    "volume": 10824110.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 553.0,
+    "high": 564.4,
+    "low": 544.75,
+    "close": 550.1,
+    "volume": 4609367.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 544.95,
+    "high": 546.8,
+    "low": 527.0,
+    "close": 532.2,
+    "volume": 3360029.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 530.0,
+    "high": 534.4,
+    "low": 490.65,
+    "close": 502.2,
+    "volume": 10933102.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 504.15,
+    "high": 510.95,
+    "low": 486.0,
+    "close": 507.35,
+    "volume": 4784689.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 513.3,
+    "high": 529.0,
+    "low": 511.6,
+    "close": 523.85,
+    "volume": 5305764.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 529.75,
+    "high": 542.55,
+    "low": 525.4,
+    "close": 536.85,
+    "volume": 2950926.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 519.85,
+    "high": 526.45,
+    "low": 502.2,
+    "close": 504.6,
+    "volume": 3658602.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 511.95,
+    "high": 520.95,
+    "low": 507.4,
+    "close": 512.75,
+    "volume": 3262832.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 500.0,
+    "high": 500.0,
+    "low": 481.2,
+    "close": 494.7,
+    "volume": 4164822.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 506.0,
+    "high": 506.0,
+    "low": 485.65,
+    "close": 501.7,
+    "volume": 3915828.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 515.0,
+    "high": 546.9,
+    "low": 513.65,
+    "close": 517.2,
+    "volume": 8024061.0,
+    "symbol": "PGEL",
+    "source": "dhan_daily"
+  }
+]

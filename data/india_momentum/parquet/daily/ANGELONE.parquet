@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 222.6,
+    "high": 227.6,
+    "low": 219.5,
+    "close": 226.66,
+    "volume": 1115501.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 228.7,
+    "high": 232.41,
+    "low": 224.3,
+    "close": 227.64,
+    "volume": 983624.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 228.9,
+    "high": 228.9,
+    "low": 225.1,
+    "close": 227.22,
+    "volume": 824181.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 229.9,
+    "high": 234.0,
+    "low": 224.96,
+    "close": 225.71,
+    "volume": 686876.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 226.99,
+    "high": 230.45,
+    "low": 225.28,
+    "close": 229.68,
+    "volume": 837315.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 232.07,
+    "high": 234.9,
+    "low": 230.51,
+    "close": 234.1,
+    "volume": 786620.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 235.0,
+    "high": 235.6,
+    "low": 232.31,
+    "close": 233.6,
+    "volume": 338579.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 235.0,
+    "high": 237.5,
+    "low": 227.32,
+    "close": 233.66,
+    "volume": 814113.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 233.8,
+    "high": 233.9,
+    "low": 220.82,
+    "close": 221.6,
+    "volume": 2185343.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 223.0,
+    "high": 225.1,
+    "low": 221.0,
+    "close": 222.23,
+    "volume": 999466.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 223.5,
+    "high": 227.4,
+    "low": 221.26,
+    "close": 225.2,
+    "volume": 1432290.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 225.6,
+    "high": 225.6,
+    "low": 221.5,
+    "close": 223.04,
+    "volume": 628221.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 224.0,
+    "high": 226.6,
+    "low": 222.99,
+    "close": 224.85,
+    "volume": 599592.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 225.83,
+    "high": 228.2,
+    "low": 225.08,
+    "close": 226.56,
+    "volume": 508314.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 225.26,
+    "high": 227.8,
+    "low": 223.5,
+    "close": 226.66,
+    "volume": 494144.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 226.0,
+    "high": 226.5,
+    "low": 223.01,
+    "close": 224.8,
+    "volume": 371998.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 224.0,
+    "high": 225.6,
+    "low": 218.21,
+    "close": 222.79,
+    "volume": 806750.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 222.8,
+    "high": 226.72,
+    "low": 218.28,
+    "close": 220.24,
+    "volume": 616548.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 219.5,
+    "high": 223.0,
+    "low": 218.8,
+    "close": 219.49,
+    "volume": 548073.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 219.0,
+    "high": 220.1,
+    "low": 212.0,
+    "close": 213.64,
+    "volume": 647903.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 213.8,
+    "high": 215.25,
+    "low": 210.21,
+    "close": 212.49,
+    "volume": 1341520.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 213.9,
+    "high": 213.9,
+    "low": 210.1,
+    "close": 213.25,
+    "volume": 662023.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 214.0,
+    "high": 218.29,
+    "low": 211.76,
+    "close": 217.35,
+    "volume": 518648.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 218.5,
+    "high": 221.87,
+    "low": 217.18,
+    "close": 220.13,
+    "volume": 429291.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 221.1,
+    "high": 227.16,
+    "low": 217.27,
+    "close": 226.52,
+    "volume": 1059917.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 227.7,
+    "high": 230.9,
+    "low": 223.04,
+    "close": 225.05,
+    "volume": 1137247.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 224.2,
+    "high": 225.9,
+    "low": 221.02,
+    "close": 221.75,
+    "volume": 555881.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 222.5,
+    "high": 227.9,
+    "low": 221.3,
+    "close": 226.46,
+    "volume": 723562.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 226.45,
+    "high": 231.94,
+    "low": 225.3,
+    "close": 230.33,
+    "volume": 1026736.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 228.93,
+    "high": 236.6,
+    "low": 225.54,
+    "close": 234.07,
+    "volume": 1209214.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 236.39,
+    "high": 243.5,
+    "low": 234.74,
+    "close": 240.46,
+    "volume": 3116178.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 240.69,
+    "high": 246.07,
+    "low": 238.1,
+    "close": 244.52,
+    "volume": 1343403.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 244.0,
+    "high": 253.03,
+    "low": 243.31,
+    "close": 248.26,
+    "volume": 3242812.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 246.81,
+    "high": 255.9,
+    "low": 246.07,
+    "close": 249.65,
+    "volume": 1585685.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 250.88,
+    "high": 252.5,
+    "low": 249.25,
+    "close": 249.96,
+    "volume": 583078.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 250.9,
+    "high": 251.38,
+    "low": 248.6,
+    "close": 249.78,
+    "volume": 109769.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 250.59,
+    "high": 253.34,
+    "low": 248.05,
+    "close": 251.1,
+    "volume": 525144.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 250.8,
+    "high": 251.9,
+    "low": 248.65,
+    "close": 251.45,
+    "volume": 397482.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 251.4,
+    "high": 258.51,
+    "low": 250.81,
+    "close": 257.7,
+    "volume": 736854.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 258.0,
+    "high": 258.8,
+    "low": 251.31,
+    "close": 253.79,
+    "volume": 535221.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 249.1,
+    "high": 252.18,
+    "low": 245.04,
+    "close": 251.17,
+    "volume": 716950.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 251.3,
+    "high": 253.29,
+    "low": 249.51,
+    "close": 251.31,
+    "volume": 324753.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 251.31,
+    "high": 253.6,
+    "low": 240.9,
+    "close": 249.24,
+    "volume": 1011363.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 249.24,
+    "high": 256.98,
+    "low": 248.62,
+    "close": 256.38,
+    "volume": 623626.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 256.0,
+    "high": 258.42,
+    "low": 250.99,
+    "close": 251.84,
+    "volume": 621997.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 253.0,
+    "high": 255.98,
+    "low": 248.0,
+    "close": 248.65,
+    "volume": 721587.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 248.0,
+    "high": 262.5,
+    "low": 244.6,
+    "close": 261.64,
+    "volume": 1865591.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 262.2,
+    "high": 267.33,
+    "low": 260.0,
+    "close": 260.64,
+    "volume": 1230066.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 260.64,
+    "high": 265.69,
+    "low": 260.2,
+    "close": 264.14,
+    "volume": 750372.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 266.3,
+    "high": 271.0,
+    "low": 263.78,
+    "close": 267.95,
+    "volume": 1783272.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 268.0,
+    "high": 276.83,
+    "low": 266.64,
+    "close": 271.35,
+    "volume": 1167192.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 271.35,
+    "high": 275.7,
+    "low": 271.07,
+    "close": 274.53,
+    "volume": 536041.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 275.9,
+    "high": 286.49,
+    "low": 275.51,
+    "close": 284.74,
+    "volume": 1513166.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 283.9,
+    "high": 286.7,
+    "low": 278.5,
+    "close": 279.34,
+    "volume": 744032.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 279.4,
+    "high": 285.0,
+    "low": 277.9,
+    "close": 281.39,
+    "volume": 714090.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 281.39,
+    "high": 285.0,
+    "low": 279.33,
+    "close": 281.43,
+    "volume": 700861.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 281.2,
+    "high": 281.9,
+    "low": 274.1,
+    "close": 274.81,
+    "volume": 554218.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 275.3,
+    "high": 276.54,
+    "low": 267.39,
+    "close": 267.85,
+    "volume": 487775.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 266.5,
+    "high": 270.69,
+    "low": 266.1,
+    "close": 268.77,
+    "volume": 427865.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 269.4,
+    "high": 276.0,
+    "low": 268.25,
+    "close": 274.95,
+    "volume": 456508.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 275.99,
+    "high": 277.0,
+    "low": 273.28,
+    "close": 276.42,
+    "volume": 444280.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 276.39,
+    "high": 276.39,
+    "low": 267.6,
+    "close": 270.38,
+    "volume": 733603.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 270.9,
+    "high": 277.6,
+    "low": 270.78,
+    "close": 276.34,
+    "volume": 658606.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 275.27,
+    "high": 282.5,
+    "low": 274.69,
+    "close": 281.42,
+    "volume": 1167875.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 277.5,
+    "high": 277.5,
+    "low": 264.41,
+    "close": 267.02,
+    "volume": 2600046.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 266.03,
+    "high": 268.5,
+    "low": 261.8,
+    "close": 262.5,
+    "volume": 1042860.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 262.21,
+    "high": 265.3,
+    "low": 260.01,
+    "close": 264.17,
+    "volume": 511846.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 262.6,
+    "high": 265.5,
+    "low": 252.15,
+    "close": 254.26,
+    "volume": 662965.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 253.3,
+    "high": 254.04,
+    "low": 245.92,
+    "close": 253.35,
+    "volume": 506923.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 253.49,
+    "high": 255.0,
+    "low": 246.0,
+    "close": 247.83,
+    "volume": 507470.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 249.0,
+    "high": 258.39,
+    "low": 246.45,
+    "close": 257.74,
+    "volume": 638720.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 258.8,
+    "high": 260.46,
+    "low": 256.0,
+    "close": 259.53,
+    "volume": 425175.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 258.0,
+    "high": 260.8,
+    "low": 256.0,
+    "close": 258.25,
+    "volume": 311330.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 257.79,
+    "high": 258.11,
+    "low": 252.21,
+    "close": 253.24,
+    "volume": 366458.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 254.3,
+    "high": 255.0,
+    "low": 249.1,
+    "close": 250.46,
+    "volume": 311711.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 251.0,
+    "high": 255.49,
+    "low": 246.85,
+    "close": 247.91,
+    "volume": 694593.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 249.0,
+    "high": 252.49,
+    "low": 244.91,
+    "close": 251.81,
+    "volume": 588239.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 251.83,
+    "high": 259.24,
+    "low": 251.48,
+    "close": 258.16,
+    "volume": 520494.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 258.19,
+    "high": 258.53,
+    "low": 253.97,
+    "close": 255.71,
+    "volume": 298077.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 255.0,
+    "high": 257.6,
+    "low": 252.01,
+    "close": 252.38,
+    "volume": 410374.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 252.18,
+    "high": 254.71,
+    "low": 248.47,
+    "close": 249.58,
+    "volume": 454602.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 249.42,
+    "high": 249.87,
+    "low": 240.3,
+    "close": 241.02,
+    "volume": 774828.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 240.67,
+    "high": 241.59,
+    "low": 232.5,
+    "close": 234.71,
+    "volume": 2650632.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 237.48,
+    "high": 239.5,
+    "low": 233.1,
+    "close": 234.4,
+    "volume": 923550.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 235.2,
+    "high": 237.5,
+    "low": 232.07,
+    "close": 236.28,
+    "volume": 474163.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 237.5,
+    "high": 240.27,
+    "low": 235.7,
+    "close": 238.79,
+    "volume": 1052817.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 238.01,
+    "high": 242.7,
+    "low": 236.64,
+    "close": 240.2,
+    "volume": 871363.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 240.7,
+    "high": 245.47,
+    "low": 239.03,
+    "close": 241.13,
+    "volume": 462973.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 240.0,
+    "high": 248.19,
+    "low": 239.13,
+    "close": 247.06,
+    "volume": 553833.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 251.0,
+    "high": 251.74,
+    "low": 239.81,
+    "close": 241.26,
+    "volume": 1538452.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 242.43,
+    "high": 242.92,
+    "low": 231.3,
+    "close": 233.35,
+    "volume": 807688.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 233.5,
+    "high": 237.5,
+    "low": 229.76,
+    "close": 236.85,
+    "volume": 1008249.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 237.8,
+    "high": 245.5,
+    "low": 237.5,
+    "close": 243.93,
+    "volume": 1328986.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 244.51,
+    "high": 253.2,
+    "low": 243.5,
+    "close": 252.54,
+    "volume": 1313670.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 258.8,
+    "high": 276.67,
+    "low": 258.0,
+    "close": 275.22,
+    "volume": 5582743.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 276.5,
+    "high": 277.86,
+    "low": 268.04,
+    "close": 269.51,
+    "volume": 1172964.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 269.4,
+    "high": 269.41,
+    "low": 262.4,
+    "close": 263.58,
+    "volume": 910266.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 260.9,
+    "high": 262.96,
+    "low": 251.8,
+    "close": 253.19,
+    "volume": 1116127.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 255.72,
+    "high": 260.69,
+    "low": 254.1,
+    "close": 256.66,
+    "volume": 588128.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 256.66,
+    "high": 260.49,
+    "low": 250.12,
+    "close": 251.51,
+    "volume": 522156.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 251.52,
+    "high": 256.0,
+    "low": 249.2,
+    "close": 254.31,
+    "volume": 442718.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 255.98,
+    "high": 262.18,
+    "low": 255.66,
+    "close": 261.51,
+    "volume": 572526.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 261.51,
+    "high": 263.8,
+    "low": 256.39,
+    "close": 258.84,
+    "volume": 299541.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 257.5,
+    "high": 259.84,
+    "low": 251.1,
+    "close": 254.09,
+    "volume": 486693.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 251.8,
+    "high": 252.21,
+    "low": 219.95,
+    "close": 231.3,
+    "volume": 4203788.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 231.3,
+    "high": 241.75,
+    "low": 225.61,
+    "close": 240.13,
+    "volume": 1816812.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 250.0,
+    "high": 266.39,
+    "low": 250.0,
+    "close": 258.78,
+    "volume": 2816376.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 259.0,
+    "high": 269.5,
+    "low": 256.67,
+    "close": 268.67,
+    "volume": 1390887.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 266.5,
+    "high": 268.23,
+    "low": 262.61,
+    "close": 264.5,
+    "volume": 604584.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 261.81,
+    "high": 264.85,
+    "low": 256.52,
+    "close": 264.2,
+    "volume": 469671.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 265.2,
+    "high": 272.46,
+    "low": 264.99,
+    "close": 271.55,
+    "volume": 704225.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 272.4,
+    "high": 280.87,
+    "low": 271.62,
+    "close": 278.3,
+    "volume": 870730.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 278.0,
+    "high": 280.0,
+    "low": 276.41,
+    "close": 278.11,
+    "volume": 485122.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 276.8,
+    "high": 276.8,
+    "low": 270.53,
+    "close": 275.2,
+    "volume": 458423.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 270.9,
+    "high": 273.34,
+    "low": 266.98,
+    "close": 269.83,
+    "volume": 603593.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 252.99,
+    "high": 260.0,
+    "low": 244.1,
+    "close": 257.28,
+    "volume": 1996002.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 256.51,
+    "high": 260.99,
+    "low": 254.14,
+    "close": 257.02,
+    "volume": 882255.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 258.3,
+    "high": 265.48,
+    "low": 257.59,
+    "close": 259.18,
+    "volume": 907111.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 260.9,
+    "high": 262.5,
+    "low": 250.22,
+    "close": 250.96,
+    "volume": 853537.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 250.9,
+    "high": 254.39,
+    "low": 248.25,
+    "close": 249.63,
+    "volume": 674949.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 252.4,
+    "high": 253.0,
+    "low": 246.8,
+    "close": 249.13,
+    "volume": 526335.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 249.11,
+    "high": 249.53,
+    "low": 245.4,
+    "close": 246.02,
+    "volume": 568449.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 247.4,
+    "high": 250.4,
+    "low": 241.5,
+    "close": 248.99,
+    "volume": 947656.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 251.0,
+    "high": 254.9,
+    "low": 241.4,
+    "close": 246.5,
+    "volume": 7992020.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 242.1,
+    "high": 244.2,
+    "low": 229.9,
+    "close": 233.2,
+    "volume": 8282159.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 220.1,
+    "high": 231.62,
+    "low": 220.0,
+    "close": 226.32,
+    "volume": 7012943.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 222.2,
+    "high": 223.25,
+    "low": 217.52,
+    "close": 221.75,
+    "volume": 5600383.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 223.8,
+    "high": 225.88,
+    "low": 220.74,
+    "close": 224.68,
+    "volume": 4622589.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 226.5,
+    "high": 230.51,
+    "low": 218.2,
+    "close": 219.56,
+    "volume": 9633447.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 215.0,
+    "high": 219.99,
+    "low": 209.0,
+    "close": 218.96,
+    "volume": 8704812.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 222.99,
+    "high": 226.5,
+    "low": 220.25,
+    "close": 225.31,
+    "volume": 4421152.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 226.05,
+    "high": 227.7,
+    "low": 217.8,
+    "close": 218.53,
+    "volume": 4391522.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 216.0,
+    "high": 217.5,
+    "low": 212.36,
+    "close": 213.07,
+    "volume": 10674079.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 212.82,
+    "high": 218.38,
+    "low": 208.63,
+    "close": 215.58,
+    "volume": 10402529.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 215.58,
+    "high": 217.9,
+    "low": 210.62,
+    "close": 216.63,
+    "volume": 9982288.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 218.0,
+    "high": 221.2,
+    "low": 214.5,
+    "close": 216.98,
+    "volume": 10682186.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 217.9,
+    "high": 237.9,
+    "low": 217.16,
+    "close": 236.21,
+    "volume": 25414506.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 230.0,
+    "high": 234.91,
+    "low": 228.01,
+    "close": 232.42,
+    "volume": 9785627.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 235.9,
+    "high": 237.8,
+    "low": 230.0,
+    "close": 231.32,
+    "volume": 6007983.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 227.0,
+    "high": 228.6,
+    "low": 218.8,
+    "close": 220.91,
+    "volume": 6295384.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 226.99,
+    "high": 231.49,
+    "low": 223.15,
+    "close": 230.44,
+    "volume": 6207473.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 233.5,
+    "high": 243.8,
+    "low": 233.1,
+    "close": 241.67,
+    "volume": 8880739.0,
+    "symbol": "ANGELONE",
+    "source": "dhan_daily"
+  }
+]

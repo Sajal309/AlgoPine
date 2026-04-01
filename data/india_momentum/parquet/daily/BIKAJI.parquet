@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 794.3,
+    "high": 809.0,
+    "low": 787.2,
+    "close": 797.1,
+    "volume": 467464.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 797.1,
+    "high": 815.0,
+    "low": 783.2,
+    "close": 789.2,
+    "volume": 666457.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 789.2,
+    "high": 793.7,
+    "low": 777.1,
+    "close": 784.9,
+    "volume": 234286.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 818.0,
+    "high": 818.7,
+    "low": 795.0,
+    "close": 801.35,
+    "volume": 1374062.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 802.5,
+    "high": 806.5,
+    "low": 792.55,
+    "close": 800.05,
+    "volume": 758397.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 798.0,
+    "high": 798.0,
+    "low": 775.4,
+    "close": 786.05,
+    "volume": 302557.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 791.0,
+    "high": 793.45,
+    "low": 757.6,
+    "close": 769.65,
+    "volume": 509121.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 773.25,
+    "high": 779.95,
+    "low": 767.0,
+    "close": 774.3,
+    "volume": 434346.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 776.0,
+    "high": 777.2,
+    "low": 770.0,
+    "close": 774.9,
+    "volume": 110427.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 774.9,
+    "high": 779.95,
+    "low": 767.35,
+    "close": 776.25,
+    "volume": 206331.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 776.25,
+    "high": 794.8,
+    "low": 773.0,
+    "close": 791.6,
+    "volume": 178010.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 793.85,
+    "high": 800.0,
+    "low": 790.85,
+    "close": 797.4,
+    "volume": 228506.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 799.8,
+    "high": 801.3,
+    "low": 786.1,
+    "close": 788.4,
+    "volume": 114045.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 788.7,
+    "high": 790.0,
+    "low": 775.0,
+    "close": 777.0,
+    "volume": 130957.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 782.0,
+    "high": 794.1,
+    "low": 776.0,
+    "close": 788.25,
+    "volume": 131383.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 787.9,
+    "high": 790.0,
+    "low": 771.0,
+    "close": 773.65,
+    "volume": 175146.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 770.0,
+    "high": 775.0,
+    "low": 765.0,
+    "close": 768.0,
+    "volume": 105005.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 765.0,
+    "high": 768.0,
+    "low": 757.6,
+    "close": 759.25,
+    "volume": 74731.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 764.7,
+    "high": 764.7,
+    "low": 741.0,
+    "close": 745.95,
+    "volume": 89077.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 745.0,
+    "high": 745.9,
+    "low": 725.15,
+    "close": 731.15,
+    "volume": 130416.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 728.45,
+    "high": 729.8,
+    "low": 713.25,
+    "close": 725.8,
+    "volume": 493129.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 716.0,
+    "high": 748.5,
+    "low": 716.0,
+    "close": 744.15,
+    "volume": 254299.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 745.0,
+    "high": 749.6,
+    "low": 726.3,
+    "close": 732.1,
+    "volume": 185871.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 735.0,
+    "high": 735.0,
+    "low": 723.75,
+    "close": 729.25,
+    "volume": 459859.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 725.95,
+    "high": 735.8,
+    "low": 725.0,
+    "close": 728.25,
+    "volume": 136457.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 728.25,
+    "high": 737.0,
+    "low": 721.0,
+    "close": 730.6,
+    "volume": 244279.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 730.8,
+    "high": 736.8,
+    "low": 722.3,
+    "close": 725.55,
+    "volume": 80082.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 725.55,
+    "high": 735.0,
+    "low": 722.1,
+    "close": 733.0,
+    "volume": 104842.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 733.2,
+    "high": 737.0,
+    "low": 724.0,
+    "close": 729.2,
+    "volume": 112218.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 725.0,
+    "high": 741.85,
+    "low": 720.0,
+    "close": 730.7,
+    "volume": 281277.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 732.0,
+    "high": 765.0,
+    "low": 723.0,
+    "close": 752.65,
+    "volume": 236389.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 759.7,
+    "high": 759.7,
+    "low": 729.2,
+    "close": 732.35,
+    "volume": 256094.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 737.0,
+    "high": 743.85,
+    "low": 731.75,
+    "close": 734.25,
+    "volume": 114411.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 734.8,
+    "high": 738.9,
+    "low": 729.05,
+    "close": 734.2,
+    "volume": 92152.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 735.05,
+    "high": 737.0,
+    "low": 729.35,
+    "close": 733.35,
+    "volume": 75753.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 732.2,
+    "high": 737.35,
+    "low": 731.1,
+    "close": 733.6,
+    "volume": 17504.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 735.0,
+    "high": 737.0,
+    "low": 725.0,
+    "close": 727.35,
+    "volume": 99361.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 727.35,
+    "high": 737.65,
+    "low": 724.55,
+    "close": 732.65,
+    "volume": 125118.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 736.45,
+    "high": 736.45,
+    "low": 726.35,
+    "close": 730.3,
+    "volume": 119828.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 733.1,
+    "high": 736.5,
+    "low": 726.3,
+    "close": 731.2,
+    "volume": 99953.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 735.1,
+    "high": 735.1,
+    "low": 727.55,
+    "close": 732.85,
+    "volume": 65032.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 732.85,
+    "high": 737.85,
+    "low": 729.65,
+    "close": 736.35,
+    "volume": 98475.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 736.35,
+    "high": 739.5,
+    "low": 726.4,
+    "close": 730.6,
+    "volume": 92287.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 730.6,
+    "high": 732.4,
+    "low": 725.6,
+    "close": 726.55,
+    "volume": 65154.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 725.0,
+    "high": 734.0,
+    "low": 724.15,
+    "close": 730.65,
+    "volume": 96488.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 730.65,
+    "high": 732.65,
+    "low": 721.8,
+    "close": 726.45,
+    "volume": 98382.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 720.9,
+    "high": 722.2,
+    "low": 713.15,
+    "close": 717.45,
+    "volume": 205432.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 720.0,
+    "high": 720.0,
+    "low": 701.35,
+    "close": 707.4,
+    "volume": 177858.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 705.2,
+    "high": 732.25,
+    "low": 702.8,
+    "close": 722.3,
+    "volume": 225969.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 730.0,
+    "high": 735.9,
+    "low": 710.15,
+    "close": 716.25,
+    "volume": 469014.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 725.0,
+    "high": 725.0,
+    "low": 707.0,
+    "close": 707.5,
+    "volume": 408112.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 706.0,
+    "high": 716.8,
+    "low": 705.05,
+    "close": 711.95,
+    "volume": 400702.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 711.95,
+    "high": 716.5,
+    "low": 707.45,
+    "close": 714.5,
+    "volume": 144979.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 715.8,
+    "high": 728.0,
+    "low": 708.3,
+    "close": 721.6,
+    "volume": 282482.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 719.0,
+    "high": 722.35,
+    "low": 711.0,
+    "close": 719.85,
+    "volume": 183801.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 721.0,
+    "high": 729.7,
+    "low": 717.0,
+    "close": 721.05,
+    "volume": 162950.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 721.0,
+    "high": 721.65,
+    "low": 709.35,
+    "close": 712.0,
+    "volume": 118880.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 714.9,
+    "high": 715.35,
+    "low": 704.65,
+    "close": 707.45,
+    "volume": 94463.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 707.0,
+    "high": 711.75,
+    "low": 703.1,
+    "close": 705.5,
+    "volume": 65998.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 708.2,
+    "high": 713.75,
+    "low": 703.95,
+    "close": 710.5,
+    "volume": 54177.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 711.95,
+    "high": 716.45,
+    "low": 708.1,
+    "close": 713.45,
+    "volume": 81244.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 716.0,
+    "high": 719.5,
+    "low": 709.2,
+    "close": 717.15,
+    "volume": 256256.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 718.9,
+    "high": 721.0,
+    "low": 707.0,
+    "close": 715.35,
+    "volume": 231653.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 718.3,
+    "high": 718.3,
+    "low": 695.6,
+    "close": 700.65,
+    "volume": 649856.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 701.0,
+    "high": 711.65,
+    "low": 691.1,
+    "close": 697.8,
+    "volume": 198844.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 694.0,
+    "high": 720.7,
+    "low": 694.0,
+    "close": 712.4,
+    "volume": 241293.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 708.25,
+    "high": 720.0,
+    "low": 707.0,
+    "close": 716.8,
+    "volume": 125402.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 716.8,
+    "high": 717.95,
+    "low": 699.85,
+    "close": 708.25,
+    "volume": 162723.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 702.45,
+    "high": 707.2,
+    "low": 693.4,
+    "close": 705.0,
+    "volume": 170669.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 703.95,
+    "high": 731.15,
+    "low": 703.9,
+    "close": 727.45,
+    "volume": 393135.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 728.0,
+    "high": 729.0,
+    "low": 711.0,
+    "close": 722.55,
+    "volume": 183532.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 722.3,
+    "high": 731.9,
+    "low": 720.0,
+    "close": 729.2,
+    "volume": 123423.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 729.45,
+    "high": 745.5,
+    "low": 725.55,
+    "close": 741.0,
+    "volume": 309527.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 739.5,
+    "high": 755.2,
+    "low": 731.8,
+    "close": 747.0,
+    "volume": 325257.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 744.0,
+    "high": 748.05,
+    "low": 738.0,
+    "close": 742.35,
+    "volume": 110931.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 738.25,
+    "high": 750.65,
+    "low": 732.05,
+    "close": 743.2,
+    "volume": 103422.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 744.3,
+    "high": 751.45,
+    "low": 740.05,
+    "close": 749.2,
+    "volume": 105640.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 749.2,
+    "high": 751.85,
+    "low": 742.0,
+    "close": 750.35,
+    "volume": 87280.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 749.5,
+    "high": 755.05,
+    "low": 744.1,
+    "close": 746.9,
+    "volume": 76862.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 746.9,
+    "high": 748.1,
+    "low": 735.0,
+    "close": 741.6,
+    "volume": 83483.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 735.0,
+    "high": 750.9,
+    "low": 735.0,
+    "close": 749.4,
+    "volume": 96664.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 749.4,
+    "high": 768.5,
+    "low": 744.45,
+    "close": 758.6,
+    "volume": 293162.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 761.9,
+    "high": 767.0,
+    "low": 751.0,
+    "close": 759.45,
+    "volume": 135759.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 758.45,
+    "high": 759.45,
+    "low": 747.2,
+    "close": 749.8,
+    "volume": 111035.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 751.9,
+    "high": 754.7,
+    "low": 733.5,
+    "close": 738.4,
+    "volume": 85886.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 741.9,
+    "high": 744.4,
+    "low": 732.5,
+    "close": 735.6,
+    "volume": 83609.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 735.6,
+    "high": 739.95,
+    "low": 713.55,
+    "close": 718.05,
+    "volume": 171642.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 722.7,
+    "high": 722.7,
+    "low": 710.2,
+    "close": 711.7,
+    "volume": 54327.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 713.2,
+    "high": 727.3,
+    "low": 713.2,
+    "close": 720.05,
+    "volume": 700400.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 721.7,
+    "high": 726.0,
+    "low": 705.0,
+    "close": 710.65,
+    "volume": 75382.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 710.65,
+    "high": 710.65,
+    "low": 700.0,
+    "close": 702.1,
+    "volume": 108172.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 702.15,
+    "high": 722.4,
+    "low": 694.15,
+    "close": 702.55,
+    "volume": 234947.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 702.55,
+    "high": 712.0,
+    "low": 700.0,
+    "close": 701.5,
+    "volume": 45050.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 701.4,
+    "high": 701.95,
+    "low": 691.5,
+    "close": 699.25,
+    "volume": 103185.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 702.15,
+    "high": 704.4,
+    "low": 695.1,
+    "close": 699.7,
+    "volume": 63897.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 699.7,
+    "high": 704.6,
+    "low": 686.0,
+    "close": 696.7,
+    "volume": 108149.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 699.1,
+    "high": 703.05,
+    "low": 600.0,
+    "close": 693.4,
+    "volume": 134775.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 685.0,
+    "high": 688.3,
+    "low": 657.9,
+    "close": 661.5,
+    "volume": 387797.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 664.45,
+    "high": 675.0,
+    "low": 662.85,
+    "close": 672.7,
+    "volume": 55932.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 672.7,
+    "high": 672.75,
+    "low": 649.5,
+    "close": 650.9,
+    "volume": 150561.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 650.9,
+    "high": 657.85,
+    "low": 637.75,
+    "close": 647.5,
+    "volume": 141443.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 665.0,
+    "high": 687.95,
+    "low": 653.35,
+    "close": 661.8,
+    "volume": 1157719.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 664.0,
+    "high": 664.0,
+    "low": 647.9,
+    "close": 660.0,
+    "volume": 449303.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 653.65,
+    "high": 669.65,
+    "low": 651.5,
+    "close": 657.85,
+    "volume": 253187.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 657.85,
+    "high": 675.0,
+    "low": 653.35,
+    "close": 661.6,
+    "volume": 95792.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 658.1,
+    "high": 658.85,
+    "low": 642.65,
+    "close": 655.65,
+    "volume": 93311.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 670.0,
+    "high": 670.0,
+    "low": 658.05,
+    "close": 664.25,
+    "volume": 94822.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 660.55,
+    "high": 663.55,
+    "low": 656.3,
+    "close": 657.65,
+    "volume": 48499.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 657.15,
+    "high": 658.0,
+    "low": 650.3,
+    "close": 653.65,
+    "volume": 54882.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 651.4,
+    "high": 655.0,
+    "low": 642.2,
+    "close": 649.75,
+    "volume": 63167.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 651.0,
+    "high": 673.9,
+    "low": 649.75,
+    "close": 670.75,
+    "volume": 109214.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 673.5,
+    "high": 680.0,
+    "low": 664.7,
+    "close": 674.15,
+    "volume": 190379.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 676.9,
+    "high": 678.95,
+    "low": 661.0,
+    "close": 666.5,
+    "volume": 256875.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 666.45,
+    "high": 668.05,
+    "low": 651.7,
+    "close": 654.3,
+    "volume": 119995.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 651.0,
+    "high": 654.35,
+    "low": 636.85,
+    "close": 639.75,
+    "volume": 109313.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 639.0,
+    "high": 641.85,
+    "low": 630.0,
+    "close": 634.05,
+    "volume": 153678.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 630.0,
+    "high": 646.7,
+    "low": 630.0,
+    "close": 643.7,
+    "volume": 122771.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 643.55,
+    "high": 644.85,
+    "low": 636.3,
+    "close": 637.7,
+    "volume": 74850.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 638.55,
+    "high": 644.0,
+    "low": 632.35,
+    "close": 639.8,
+    "volume": 249808.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 639.8,
+    "high": 641.7,
+    "low": 633.0,
+    "close": 635.35,
+    "volume": 123345.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 635.4,
+    "high": 638.6,
+    "low": 626.5,
+    "close": 628.8,
+    "volume": 142924.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 629.35,
+    "high": 633.95,
+    "low": 626.0,
+    "close": 628.9,
+    "volume": 116134.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 628.0,
+    "high": 631.6,
+    "low": 619.5,
+    "close": 624.7,
+    "volume": 137880.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 624.7,
+    "high": 633.9,
+    "low": 624.55,
+    "close": 631.1,
+    "volume": 168380.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 628.0,
+    "high": 642.3,
+    "low": 625.6,
+    "close": 638.15,
+    "volume": 161268.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 609.1,
+    "high": 636.95,
+    "low": 609.1,
+    "close": 631.15,
+    "volume": 121852.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 630.0,
+    "high": 634.8,
+    "low": 620.2,
+    "close": 630.45,
+    "volume": 124273.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 630.45,
+    "high": 637.5,
+    "low": 624.45,
+    "close": 630.4,
+    "volume": 106533.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 629.25,
+    "high": 629.25,
+    "low": 609.25,
+    "close": 614.35,
+    "volume": 156703.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 600.0,
+    "high": 608.1,
+    "low": 594.5,
+    "close": 605.85,
+    "volume": 122019.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 612.85,
+    "high": 619.2,
+    "low": 610.05,
+    "close": 615.6,
+    "volume": 74783.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 617.9,
+    "high": 646.0,
+    "low": 611.15,
+    "close": 619.9,
+    "volume": 302701.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 618.55,
+    "high": 624.25,
+    "low": 608.15,
+    "close": 619.0,
+    "volume": 74350.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 618.15,
+    "high": 618.35,
+    "low": 601.0,
+    "close": 603.45,
+    "volume": 93557.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 604.5,
+    "high": 624.95,
+    "low": 592.55,
+    "close": 623.35,
+    "volume": 192089.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 622.3,
+    "high": 627.25,
+    "low": 613.5,
+    "close": 616.4,
+    "volume": 75824.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 616.05,
+    "high": 623.2,
+    "low": 611.45,
+    "close": 618.35,
+    "volume": 90793.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 615.0,
+    "high": 616.9,
+    "low": 606.2,
+    "close": 610.1,
+    "volume": 83922.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 620.0,
+    "high": 633.55,
+    "low": 602.6,
+    "close": 629.7,
+    "volume": 207899.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 622.1,
+    "high": 622.1,
+    "low": 603.25,
+    "close": 610.2,
+    "volume": 275586.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 614.7,
+    "high": 628.2,
+    "low": 603.3,
+    "close": 616.55,
+    "volume": 136505.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 619.5,
+    "high": 633.55,
+    "low": 616.1,
+    "close": 628.2,
+    "volume": 163337.0,
+    "symbol": "BIKAJI",
+    "source": "dhan_daily"
+  }
+]

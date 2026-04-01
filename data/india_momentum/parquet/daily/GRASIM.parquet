@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 2778.0,
+    "high": 2816.8,
+    "low": 2773.4,
+    "close": 2803.9,
+    "volume": 499161.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 2815.0,
+    "high": 2820.0,
+    "low": 2773.7,
+    "close": 2779.8,
+    "volume": 468533.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 2789.0,
+    "high": 2809.2,
+    "low": 2770.5,
+    "close": 2781.4,
+    "volume": 500510.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 2801.0,
+    "high": 2865.2,
+    "low": 2801.0,
+    "close": 2809.8,
+    "volume": 1177036.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 2810.0,
+    "high": 2837.5,
+    "low": 2786.1,
+    "close": 2804.0,
+    "volume": 495200.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 2795.1,
+    "high": 2823.9,
+    "low": 2795.1,
+    "close": 2804.1,
+    "volume": 229922.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 2804.1,
+    "high": 2823.7,
+    "low": 2786.5,
+    "close": 2795.9,
+    "volume": 388718.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 2795.9,
+    "high": 2818.0,
+    "low": 2775.6,
+    "close": 2785.8,
+    "volume": 421783.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 2782.4,
+    "high": 2806.4,
+    "low": 2771.0,
+    "close": 2799.0,
+    "volume": 217951.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 2799.0,
+    "high": 2818.0,
+    "low": 2789.1,
+    "close": 2802.0,
+    "volume": 168095.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 2795.0,
+    "high": 2819.8,
+    "low": 2785.0,
+    "close": 2802.4,
+    "volume": 291664.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 2811.9,
+    "high": 2848.5,
+    "low": 2804.0,
+    "close": 2843.0,
+    "volume": 546549.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 2855.0,
+    "high": 2881.0,
+    "low": 2850.0,
+    "close": 2865.4,
+    "volume": 785107.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 2878.0,
+    "high": 2883.0,
+    "low": 2852.0,
+    "close": 2878.8,
+    "volume": 513800.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 2876.1,
+    "high": 2891.3,
+    "low": 2848.3,
+    "close": 2877.9,
+    "volume": 790137.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 2860.0,
+    "high": 2911.0,
+    "low": 2848.8,
+    "close": 2854.1,
+    "volume": 751168.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 2858.9,
+    "high": 2873.8,
+    "low": 2808.1,
+    "close": 2813.5,
+    "volume": 702680.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 2813.5,
+    "high": 2838.7,
+    "low": 2797.9,
+    "close": 2807.4,
+    "volume": 316532.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 2810.0,
+    "high": 2833.2,
+    "low": 2771.2,
+    "close": 2778.6,
+    "volume": 723479.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 2775.0,
+    "high": 2810.0,
+    "low": 2736.2,
+    "close": 2746.8,
+    "volume": 523045.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 2740.1,
+    "high": 2765.7,
+    "low": 2700.5,
+    "close": 2746.9,
+    "volume": 541455.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 2747.0,
+    "high": 2769.0,
+    "low": 2746.1,
+    "close": 2756.9,
+    "volume": 440278.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 2767.9,
+    "high": 2796.2,
+    "low": 2732.0,
+    "close": 2789.7,
+    "volume": 353196.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 2800.0,
+    "high": 2806.8,
+    "low": 2766.0,
+    "close": 2791.4,
+    "volume": 708063.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 2765.1,
+    "high": 2814.1,
+    "low": 2765.1,
+    "close": 2807.4,
+    "volume": 298274.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 2800.0,
+    "high": 2825.0,
+    "low": 2790.3,
+    "close": 2808.0,
+    "volume": 245369.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 2819.0,
+    "high": 2823.4,
+    "low": 2764.7,
+    "close": 2778.2,
+    "volume": 339604.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 2781.4,
+    "high": 2817.3,
+    "low": 2778.2,
+    "close": 2810.6,
+    "volume": 404859.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 2810.6,
+    "high": 2832.8,
+    "low": 2788.3,
+    "close": 2811.0,
+    "volume": 582587.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 2791.1,
+    "high": 2812.0,
+    "low": 2778.5,
+    "close": 2798.0,
+    "volume": 280622.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 2798.0,
+    "high": 2808.0,
+    "low": 2757.9,
+    "close": 2775.8,
+    "volume": 316183.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 2780.0,
+    "high": 2824.9,
+    "low": 2774.2,
+    "close": 2816.8,
+    "volume": 459912.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 2825.7,
+    "high": 2875.0,
+    "low": 2817.1,
+    "close": 2859.8,
+    "volume": 517682.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 2862.0,
+    "high": 2886.0,
+    "low": 2826.3,
+    "close": 2836.2,
+    "volume": 334522.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 2849.0,
+    "high": 2874.0,
+    "low": 2838.0,
+    "close": 2854.0,
+    "volume": 374581.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 2875.9,
+    "high": 2875.9,
+    "low": 2861.5,
+    "close": 2870.7,
+    "volume": 48792.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 2884.0,
+    "high": 2914.5,
+    "low": 2856.0,
+    "close": 2864.6,
+    "volume": 511585.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 2864.6,
+    "high": 2877.0,
+    "low": 2823.0,
+    "close": 2841.3,
+    "volume": 456226.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 2859.0,
+    "high": 2934.0,
+    "low": 2847.6,
+    "close": 2923.9,
+    "volume": 764132.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 2932.7,
+    "high": 2959.6,
+    "low": 2914.1,
+    "close": 2932.9,
+    "volume": 1056504.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 2945.9,
+    "high": 2977.8,
+    "low": 2940.0,
+    "close": 2958.7,
+    "volume": 711559.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 2960.0,
+    "high": 2965.9,
+    "low": 2922.6,
+    "close": 2950.4,
+    "volume": 446894.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 2950.4,
+    "high": 2954.4,
+    "low": 2880.0,
+    "close": 2891.7,
+    "volume": 576935.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 2896.0,
+    "high": 2919.9,
+    "low": 2872.5,
+    "close": 2899.9,
+    "volume": 297012.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 2908.9,
+    "high": 2909.9,
+    "low": 2872.0,
+    "close": 2882.0,
+    "volume": 229856.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 2797.1,
+    "high": 2800.0,
+    "low": 2692.0,
+    "close": 2700.1,
+    "volume": 1986853.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 2700.0,
+    "high": 2738.0,
+    "low": 2675.7,
+    "close": 2724.6,
+    "volume": 1101889.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 2738.0,
+    "high": 2789.0,
+    "low": 2728.7,
+    "close": 2762.9,
+    "volume": 489522.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 2775.0,
+    "high": 2780.1,
+    "low": 2737.5,
+    "close": 2775.8,
+    "volume": 399693.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 2788.4,
+    "high": 2793.7,
+    "low": 2755.0,
+    "close": 2767.4,
+    "volume": 531304.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 2766.6,
+    "high": 2785.0,
+    "low": 2746.2,
+    "close": 2777.8,
+    "volume": 687031.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 2777.2,
+    "high": 2790.0,
+    "low": 2761.0,
+    "close": 2783.4,
+    "volume": 510972.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 2790.0,
+    "high": 2799.0,
+    "low": 2771.1,
+    "close": 2790.3,
+    "volume": 459047.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 2788.0,
+    "high": 2790.3,
+    "low": 2750.0,
+    "close": 2762.0,
+    "volume": 437943.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 2770.0,
+    "high": 2774.0,
+    "low": 2739.1,
+    "close": 2744.7,
+    "volume": 468941.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 2760.0,
+    "high": 2764.3,
+    "low": 2745.0,
+    "close": 2748.6,
+    "volume": 519341.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 2750.0,
+    "high": 2756.9,
+    "low": 2723.0,
+    "close": 2734.8,
+    "volume": 471626.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 2734.9,
+    "high": 2740.3,
+    "low": 2679.4,
+    "close": 2688.7,
+    "volume": 917195.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 2688.1,
+    "high": 2712.0,
+    "low": 2680.0,
+    "close": 2686.8,
+    "volume": 558631.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 2686.8,
+    "high": 2746.6,
+    "low": 2686.8,
+    "close": 2744.0,
+    "volume": 444974.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 2748.0,
+    "high": 2748.5,
+    "low": 2712.0,
+    "close": 2740.0,
+    "volume": 399328.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 2747.2,
+    "high": 2748.0,
+    "low": 2727.5,
+    "close": 2739.4,
+    "volume": 297155.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 2750.0,
+    "high": 2753.1,
+    "low": 2700.0,
+    "close": 2731.5,
+    "volume": 288096.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 2717.1,
+    "high": 2741.1,
+    "low": 2717.1,
+    "close": 2735.0,
+    "volume": 388195.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 2744.0,
+    "high": 2744.0,
+    "low": 2707.2,
+    "close": 2720.3,
+    "volume": 435124.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 2720.3,
+    "high": 2742.5,
+    "low": 2710.0,
+    "close": 2730.4,
+    "volume": 276879.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 2730.5,
+    "high": 2750.4,
+    "low": 2716.9,
+    "close": 2747.0,
+    "volume": 173909.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 2747.0,
+    "high": 2769.9,
+    "low": 2730.0,
+    "close": 2744.2,
+    "volume": 715725.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 2740.0,
+    "high": 2779.6,
+    "low": 2726.5,
+    "close": 2746.0,
+    "volume": 419760.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 2770.9,
+    "high": 2779.8,
+    "low": 2740.9,
+    "close": 2746.8,
+    "volume": 344470.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 2757.0,
+    "high": 2802.7,
+    "low": 2742.7,
+    "close": 2797.8,
+    "volume": 453706.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 2814.0,
+    "high": 2845.2,
+    "low": 2796.6,
+    "close": 2836.7,
+    "volume": 927504.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 2836.7,
+    "high": 2849.9,
+    "low": 2817.0,
+    "close": 2821.0,
+    "volume": 736238.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 2822.0,
+    "high": 2832.7,
+    "low": 2786.2,
+    "close": 2799.1,
+    "volume": 545921.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 2785.2,
+    "high": 2814.9,
+    "low": 2780.0,
+    "close": 2806.6,
+    "volume": 420053.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 2810.0,
+    "high": 2820.0,
+    "low": 2786.9,
+    "close": 2807.6,
+    "volume": 252763.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 2800.0,
+    "high": 2831.1,
+    "low": 2790.1,
+    "close": 2812.5,
+    "volume": 546550.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 2812.7,
+    "high": 2858.0,
+    "low": 2798.1,
+    "close": 2809.7,
+    "volume": 796031.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 2811.0,
+    "high": 2842.7,
+    "low": 2811.0,
+    "close": 2829.8,
+    "volume": 399009.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 2830.8,
+    "high": 2862.9,
+    "low": 2820.0,
+    "close": 2826.9,
+    "volume": 444617.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 2828.0,
+    "high": 2840.4,
+    "low": 2809.3,
+    "close": 2817.7,
+    "volume": 506240.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 2821.0,
+    "high": 2850.0,
+    "low": 2812.5,
+    "close": 2842.4,
+    "volume": 607462.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 2847.0,
+    "high": 2857.1,
+    "low": 2827.2,
+    "close": 2841.7,
+    "volume": 729640.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 2844.5,
+    "high": 2864.0,
+    "low": 2803.5,
+    "close": 2829.0,
+    "volume": 327956.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 2833.0,
+    "high": 2854.9,
+    "low": 2822.3,
+    "close": 2851.7,
+    "volume": 449775.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 2856.9,
+    "high": 2882.0,
+    "low": 2845.1,
+    "close": 2856.4,
+    "volume": 698682.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 2871.0,
+    "high": 2893.0,
+    "low": 2842.5,
+    "close": 2848.9,
+    "volume": 861522.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 2860.0,
+    "high": 2880.0,
+    "low": 2845.5,
+    "close": 2865.3,
+    "volume": 720656.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 2880.0,
+    "high": 2880.0,
+    "low": 2829.1,
+    "close": 2837.1,
+    "volume": 287536.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 2821.0,
+    "high": 2831.9,
+    "low": 2787.1,
+    "close": 2792.0,
+    "volume": 437229.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 2799.8,
+    "high": 2807.9,
+    "low": 2766.7,
+    "close": 2776.9,
+    "volume": 556140.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 2763.0,
+    "high": 2821.6,
+    "low": 2738.3,
+    "close": 2806.7,
+    "volume": 476367.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 2799.0,
+    "high": 2814.8,
+    "low": 2759.1,
+    "close": 2774.2,
+    "volume": 875758.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 2774.0,
+    "high": 2821.1,
+    "low": 2755.1,
+    "close": 2795.8,
+    "volume": 452326.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 2810.8,
+    "high": 2827.3,
+    "low": 2791.0,
+    "close": 2809.6,
+    "volume": 678922.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 2796.0,
+    "high": 2821.6,
+    "low": 2768.8,
+    "close": 2780.0,
+    "volume": 586951.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 2783.0,
+    "high": 2790.8,
+    "low": 2706.0,
+    "close": 2713.6,
+    "volume": 411054.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 2718.9,
+    "high": 2752.0,
+    "low": 2708.3,
+    "close": 2735.6,
+    "volume": 939481.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 2742.5,
+    "high": 2799.0,
+    "low": 2742.5,
+    "close": 2787.6,
+    "volume": 870158.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 2789.9,
+    "high": 2805.0,
+    "low": 2752.5,
+    "close": 2759.0,
+    "volume": 606097.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 2798.0,
+    "high": 2866.9,
+    "low": 2773.0,
+    "close": 2856.2,
+    "volume": 1521231.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 2870.1,
+    "high": 2891.2,
+    "low": 2831.1,
+    "close": 2839.1,
+    "volume": 508906.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 2826.6,
+    "high": 2852.9,
+    "low": 2808.7,
+    "close": 2831.7,
+    "volume": 680590.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 2837.5,
+    "high": 2839.6,
+    "low": 2807.9,
+    "close": 2819.0,
+    "volume": 1083570.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 2820.0,
+    "high": 2821.0,
+    "low": 2716.2,
+    "close": 2737.6,
+    "volume": 190200.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 2740.0,
+    "high": 2781.9,
+    "low": 2713.0,
+    "close": 2774.6,
+    "volume": 929579.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 2869.0,
+    "high": 2869.0,
+    "low": 2801.1,
+    "close": 2808.9,
+    "volume": 1232908.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 2808.9,
+    "high": 2863.8,
+    "low": 2808.9,
+    "close": 2844.9,
+    "volume": 566105.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 2830.1,
+    "high": 2877.3,
+    "low": 2825.0,
+    "close": 2863.9,
+    "volume": 762775.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 2864.0,
+    "high": 2879.0,
+    "low": 2820.7,
+    "close": 2836.9,
+    "volume": 361882.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 2859.9,
+    "high": 2939.8,
+    "low": 2846.5,
+    "close": 2926.3,
+    "volume": 681768.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 2943.0,
+    "high": 2962.0,
+    "low": 2919.2,
+    "close": 2953.9,
+    "volume": 624992.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 2979.0,
+    "high": 2979.0,
+    "low": 2894.9,
+    "close": 2932.6,
+    "volume": 1015218.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 2940.4,
+    "high": 2940.5,
+    "low": 2907.6,
+    "close": 2925.5,
+    "volume": 420088.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 2929.3,
+    "high": 2934.0,
+    "low": 2877.4,
+    "close": 2888.0,
+    "volume": 419620.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 2870.0,
+    "high": 2918.0,
+    "low": 2861.3,
+    "close": 2912.7,
+    "volume": 285131.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 2902.1,
+    "high": 2917.0,
+    "low": 2880.2,
+    "close": 2900.4,
+    "volume": 458126.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 2900.0,
+    "high": 2938.9,
+    "low": 2900.0,
+    "close": 2933.8,
+    "volume": 350421.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 2928.1,
+    "high": 2960.0,
+    "low": 2846.9,
+    "close": 2864.3,
+    "volume": 388104.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 2864.9,
+    "high": 2890.0,
+    "low": 2822.7,
+    "close": 2832.8,
+    "volume": 597887.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 2844.0,
+    "high": 2883.7,
+    "low": 2839.7,
+    "close": 2873.4,
+    "volume": 593878.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 2850.2,
+    "high": 2886.7,
+    "low": 2847.4,
+    "close": 2879.3,
+    "volume": 593814.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 2892.0,
+    "high": 2910.7,
+    "low": 2867.1,
+    "close": 2878.4,
+    "volume": 595400.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 2881.5,
+    "high": 2889.9,
+    "low": 2846.6,
+    "close": 2863.5,
+    "volume": 662746.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 2845.0,
+    "high": 2864.6,
+    "low": 2784.0,
+    "close": 2799.8,
+    "volume": 1153378.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 2729.8,
+    "high": 2786.3,
+    "low": 2696.4,
+    "close": 2777.3,
+    "volume": 900872.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 2727.0,
+    "high": 2742.2,
+    "low": 2645.0,
+    "close": 2683.2,
+    "volume": 928520.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 2685.0,
+    "high": 2731.9,
+    "low": 2656.8,
+    "close": 2724.1,
+    "volume": 1101224.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 2701.5,
+    "high": 2759.4,
+    "low": 2687.2,
+    "close": 2718.4,
+    "volume": 1457401.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 2659.0,
+    "high": 2692.8,
+    "low": 2631.0,
+    "close": 2681.2,
+    "volume": 1019315.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 2701.0,
+    "high": 2753.0,
+    "low": 2694.2,
+    "close": 2743.9,
+    "volume": 1035360.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 2726.6,
+    "high": 2762.8,
+    "low": 2714.8,
+    "close": 2735.6,
+    "volume": 1492588.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 2711.2,
+    "high": 2727.4,
+    "low": 2660.6,
+    "close": 2673.1,
+    "volume": 952036.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 2655.0,
+    "high": 2664.0,
+    "low": 2563.1,
+    "close": 2568.6,
+    "volume": 1309585.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 2570.0,
+    "high": 2661.4,
+    "low": 2565.0,
+    "close": 2654.4,
+    "volume": 1531881.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 2655.1,
+    "high": 2699.0,
+    "low": 2650.0,
+    "close": 2683.3,
+    "volume": 603520.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 2699.0,
+    "high": 2732.9,
+    "low": 2686.7,
+    "close": 2723.1,
+    "volume": 933801.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 2700.0,
+    "high": 2700.0,
+    "low": 2600.1,
+    "close": 2607.9,
+    "volume": 1270396.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 2622.1,
+    "high": 2662.7,
+    "low": 2608.3,
+    "close": 2616.3,
+    "volume": 1510096.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 2591.0,
+    "high": 2598.0,
+    "low": 2502.5,
+    "close": 2531.1,
+    "volume": 1936926.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 2565.5,
+    "high": 2600.7,
+    "low": 2523.0,
+    "close": 2549.4,
+    "volume": 2303237.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 2561.8,
+    "high": 2668.4,
+    "low": 2561.8,
+    "close": 2647.8,
+    "volume": 1656810.0,
+    "symbol": "GRASIM",
+    "source": "dhan_daily"
+  }
+]

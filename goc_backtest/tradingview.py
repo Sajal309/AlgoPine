@@ -34,7 +34,7 @@ def parse_tradingview_csv(path: Path, underlying: str) -> list[NormalizedTrade]:
         if len(bucket) != 2:
             raise ValueError(f"Trade #{trade_no} expected 2 rows, found {len(bucket)}")
         entry, exit_ = _split_entry_exit(bucket)
-        direction = "LONG" if entry.signal.upper() == "LONG" else "SHORT"
+        direction = _infer_direction(entry)
         option_side = "CE" if direction == "LONG" else "PE"
         normalized.append(
             NormalizedTrade(
@@ -90,3 +90,19 @@ def _split_entry_exit(rows: list[TradingViewRow]) -> tuple[TradingViewRow, Tradi
     if not entry or not exit_:
         raise ValueError(f"Expected entry and exit rows, found {[row.type for row in rows]}")
     return entry, exit_
+
+
+def _infer_direction(entry: TradingViewRow) -> str:
+    entry_type = entry.type.strip().lower()
+    if "long" in entry_type:
+        return "LONG"
+    if "short" in entry_type:
+        return "SHORT"
+    signal = entry.signal.strip().upper()
+    if signal == "LONG":
+        return "LONG"
+    if signal == "SHORT":
+        return "SHORT"
+    raise ValueError(
+        f"Unable to infer direction for trade #{entry.trade_no} from type={entry.type!r} signal={entry.signal!r}"
+    )

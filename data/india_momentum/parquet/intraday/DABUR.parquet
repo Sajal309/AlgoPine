@@ -1,0 +1,7502 @@
+[
+  {
+    "timestamp": "2026-01-23T09:15:00",
+    "open": 525.35,
+    "high": 525.9,
+    "low": 522.6,
+    "close": 523.75,
+    "volume": 18188.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:16:00",
+    "open": 523.55,
+    "high": 523.95,
+    "low": 522.35,
+    "close": 522.85,
+    "volume": 6664.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:17:00",
+    "open": 522.85,
+    "high": 522.85,
+    "low": 522.25,
+    "close": 522.55,
+    "volume": 2382.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:18:00",
+    "open": 522.6,
+    "high": 523.1,
+    "low": 522.3,
+    "close": 523.1,
+    "volume": 799.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:19:00",
+    "open": 523.4,
+    "high": 523.85,
+    "low": 523.4,
+    "close": 523.85,
+    "volume": 593.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:20:00",
+    "open": 523.8,
+    "high": 523.95,
+    "low": 523.2,
+    "close": 523.2,
+    "volume": 773.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:21:00",
+    "open": 523.1,
+    "high": 523.35,
+    "low": 522.9,
+    "close": 522.95,
+    "volume": 654.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:22:00",
+    "open": 523.0,
+    "high": 523.85,
+    "low": 523.0,
+    "close": 523.85,
+    "volume": 1432.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:23:00",
+    "open": 523.85,
+    "high": 524.3,
+    "low": 523.8,
+    "close": 524.15,
+    "volume": 1034.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:24:00",
+    "open": 523.9,
+    "high": 524.9,
+    "low": 523.9,
+    "close": 524.1,
+    "volume": 2626.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:25:00",
+    "open": 524.5,
+    "high": 525.65,
+    "low": 524.4,
+    "close": 525.6,
+    "volume": 1461.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:26:00",
+    "open": 525.65,
+    "high": 525.75,
+    "low": 525.05,
+    "close": 525.5,
+    "volume": 1831.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:27:00",
+    "open": 525.1,
+    "high": 525.3,
+    "low": 524.2,
+    "close": 524.55,
+    "volume": 1983.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:28:00",
+    "open": 524.5,
+    "high": 524.9,
+    "low": 524.4,
+    "close": 524.9,
+    "volume": 627.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:29:00",
+    "open": 524.65,
+    "high": 524.9,
+    "low": 524.65,
+    "close": 524.85,
+    "volume": 103.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:30:00",
+    "open": 524.9,
+    "high": 525.25,
+    "low": 524.75,
+    "close": 524.85,
+    "volume": 1386.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:31:00",
+    "open": 525.35,
+    "high": 525.5,
+    "low": 525.1,
+    "close": 525.2,
+    "volume": 539.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:32:00",
+    "open": 525.5,
+    "high": 526.45,
+    "low": 525.5,
+    "close": 526.1,
+    "volume": 1395.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:33:00",
+    "open": 526.45,
+    "high": 527.55,
+    "low": 526.45,
+    "close": 526.9,
+    "volume": 8384.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:34:00",
+    "open": 526.55,
+    "high": 526.55,
+    "low": 525.8,
+    "close": 526.45,
+    "volume": 1275.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:35:00",
+    "open": 526.6,
+    "high": 526.95,
+    "low": 526.45,
+    "close": 526.75,
+    "volume": 16300.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:36:00",
+    "open": 526.9,
+    "high": 527.25,
+    "low": 526.8,
+    "close": 526.9,
+    "volume": 1628.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:37:00",
+    "open": 527.0,
+    "high": 527.7,
+    "low": 527.0,
+    "close": 527.7,
+    "volume": 2244.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:38:00",
+    "open": 527.85,
+    "high": 528.5,
+    "low": 527.6,
+    "close": 528.15,
+    "volume": 10076.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:39:00",
+    "open": 527.75,
+    "high": 528.0,
+    "low": 527.7,
+    "close": 528.0,
+    "volume": 3723.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:40:00",
+    "open": 528.0,
+    "high": 528.6,
+    "low": 528.0,
+    "close": 528.4,
+    "volume": 15383.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:41:00",
+    "open": 528.45,
+    "high": 529.5,
+    "low": 528.15,
+    "close": 529.5,
+    "volume": 1009623.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:42:00",
+    "open": 529.5,
+    "high": 529.95,
+    "low": 529.3,
+    "close": 529.95,
+    "volume": 5237.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:43:00",
+    "open": 529.7,
+    "high": 531.55,
+    "low": 529.7,
+    "close": 531.55,
+    "volume": 35186.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:44:00",
+    "open": 531.2,
+    "high": 532.1,
+    "low": 531.05,
+    "close": 532.0,
+    "volume": 19528.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:45:00",
+    "open": 531.55,
+    "high": 531.75,
+    "low": 531.2,
+    "close": 531.35,
+    "volume": 7610.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:46:00",
+    "open": 531.05,
+    "high": 532.95,
+    "low": 531.05,
+    "close": 532.9,
+    "volume": 24756.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:47:00",
+    "open": 532.6,
+    "high": 533.0,
+    "low": 531.6,
+    "close": 532.3,
+    "volume": 48800.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:48:00",
+    "open": 532.3,
+    "high": 532.65,
+    "low": 532.15,
+    "close": 532.6,
+    "volume": 12878.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:49:00",
+    "open": 532.6,
+    "high": 532.6,
+    "low": 532.05,
+    "close": 532.05,
+    "volume": 13137.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:50:00",
+    "open": 532.05,
+    "high": 532.5,
+    "low": 532.0,
+    "close": 532.05,
+    "volume": 12260.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:51:00",
+    "open": 532.0,
+    "high": 532.5,
+    "low": 531.55,
+    "close": 531.75,
+    "volume": 16089.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:52:00",
+    "open": 531.8,
+    "high": 531.85,
+    "low": 530.55,
+    "close": 530.8,
+    "volume": 14149.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:53:00",
+    "open": 531.1,
+    "high": 531.4,
+    "low": 531.1,
+    "close": 531.3,
+    "volume": 2426.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:54:00",
+    "open": 531.05,
+    "high": 531.45,
+    "low": 530.85,
+    "close": 531.3,
+    "volume": 4590.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:55:00",
+    "open": 531.3,
+    "high": 531.7,
+    "low": 531.15,
+    "close": 531.4,
+    "volume": 4138.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:56:00",
+    "open": 531.5,
+    "high": 531.55,
+    "low": 531.15,
+    "close": 531.45,
+    "volume": 1635.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:57:00",
+    "open": 531.5,
+    "high": 532.0,
+    "low": 531.25,
+    "close": 531.65,
+    "volume": 5690.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:58:00",
+    "open": 531.8,
+    "high": 531.9,
+    "low": 531.15,
+    "close": 531.65,
+    "volume": 4331.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:59:00",
+    "open": 531.35,
+    "high": 531.9,
+    "low": 531.2,
+    "close": 531.9,
+    "volume": 8766.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:00:00",
+    "open": 531.7,
+    "high": 531.9,
+    "low": 531.55,
+    "close": 531.75,
+    "volume": 2089.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:01:00",
+    "open": 531.7,
+    "high": 531.95,
+    "low": 531.3,
+    "close": 531.9,
+    "volume": 5356.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:02:00",
+    "open": 531.6,
+    "high": 532.0,
+    "low": 531.3,
+    "close": 531.9,
+    "volume": 7750.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:03:00",
+    "open": 531.7,
+    "high": 531.8,
+    "low": 531.3,
+    "close": 531.4,
+    "volume": 3526.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:04:00",
+    "open": 531.4,
+    "high": 531.75,
+    "low": 531.2,
+    "close": 531.6,
+    "volume": 4573.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:05:00",
+    "open": 531.6,
+    "high": 532.0,
+    "low": 531.45,
+    "close": 531.65,
+    "volume": 4261.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:06:00",
+    "open": 531.95,
+    "high": 531.95,
+    "low": 531.35,
+    "close": 531.75,
+    "volume": 2245.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:07:00",
+    "open": 531.35,
+    "high": 531.45,
+    "low": 531.0,
+    "close": 531.3,
+    "volume": 2042.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:08:00",
+    "open": 531.4,
+    "high": 531.5,
+    "low": 531.15,
+    "close": 531.15,
+    "volume": 2772.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:09:00",
+    "open": 531.5,
+    "high": 531.5,
+    "low": 531.05,
+    "close": 531.25,
+    "volume": 1699.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:10:00",
+    "open": 531.25,
+    "high": 531.8,
+    "low": 531.15,
+    "close": 531.5,
+    "volume": 2843.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:11:00",
+    "open": 531.5,
+    "high": 531.8,
+    "low": 531.15,
+    "close": 531.5,
+    "volume": 752.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:12:00",
+    "open": 531.2,
+    "high": 531.5,
+    "low": 531.2,
+    "close": 531.2,
+    "volume": 330.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:13:00",
+    "open": 531.2,
+    "high": 531.45,
+    "low": 531.05,
+    "close": 531.2,
+    "volume": 2435.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:14:00",
+    "open": 531.3,
+    "high": 531.45,
+    "low": 531.05,
+    "close": 531.05,
+    "volume": 3746.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:15:00",
+    "open": 531.05,
+    "high": 531.4,
+    "low": 531.0,
+    "close": 531.25,
+    "volume": 2595.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:16:00",
+    "open": 531.15,
+    "high": 531.4,
+    "low": 531.0,
+    "close": 531.05,
+    "volume": 979.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:17:00",
+    "open": 530.65,
+    "high": 531.3,
+    "low": 530.65,
+    "close": 531.0,
+    "volume": 6014.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:18:00",
+    "open": 530.55,
+    "high": 530.75,
+    "low": 530.0,
+    "close": 530.05,
+    "volume": 8563.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:19:00",
+    "open": 530.05,
+    "high": 530.45,
+    "low": 529.75,
+    "close": 529.95,
+    "volume": 10003.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:20:00",
+    "open": 529.95,
+    "high": 530.95,
+    "low": 529.9,
+    "close": 530.95,
+    "volume": 17081.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:21:00",
+    "open": 530.95,
+    "high": 531.9,
+    "low": 530.65,
+    "close": 531.65,
+    "volume": 18397.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:22:00",
+    "open": 531.7,
+    "high": 531.7,
+    "low": 530.8,
+    "close": 531.35,
+    "volume": 4689.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:23:00",
+    "open": 531.4,
+    "high": 531.5,
+    "low": 530.95,
+    "close": 531.15,
+    "volume": 6974.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:24:00",
+    "open": 531.15,
+    "high": 531.5,
+    "low": 531.15,
+    "close": 531.15,
+    "volume": 3405.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:25:00",
+    "open": 531.4,
+    "high": 531.5,
+    "low": 531.15,
+    "close": 531.5,
+    "volume": 1655.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:26:00",
+    "open": 531.5,
+    "high": 531.55,
+    "low": 531.35,
+    "close": 531.5,
+    "volume": 1946.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:27:00",
+    "open": 531.6,
+    "high": 531.65,
+    "low": 531.45,
+    "close": 531.45,
+    "volume": 978.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:28:00",
+    "open": 531.45,
+    "high": 531.5,
+    "low": 531.05,
+    "close": 531.25,
+    "volume": 12104.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:29:00",
+    "open": 531.3,
+    "high": 532.35,
+    "low": 531.25,
+    "close": 532.35,
+    "volume": 10369.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:30:00",
+    "open": 532.0,
+    "high": 532.5,
+    "low": 531.8,
+    "close": 532.05,
+    "volume": 9980.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:31:00",
+    "open": 531.8,
+    "high": 532.1,
+    "low": 531.3,
+    "close": 531.7,
+    "volume": 7981.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:32:00",
+    "open": 531.4,
+    "high": 531.9,
+    "low": 531.25,
+    "close": 531.55,
+    "volume": 4316.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:33:00",
+    "open": 531.55,
+    "high": 531.55,
+    "low": 531.0,
+    "close": 531.0,
+    "volume": 2306.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:34:00",
+    "open": 531.0,
+    "high": 531.35,
+    "low": 530.9,
+    "close": 531.3,
+    "volume": 2370.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:35:00",
+    "open": 531.2,
+    "high": 531.3,
+    "low": 530.75,
+    "close": 531.25,
+    "volume": 3155.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:36:00",
+    "open": 531.0,
+    "high": 531.35,
+    "low": 530.9,
+    "close": 530.9,
+    "volume": 1672.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:37:00",
+    "open": 530.85,
+    "high": 531.3,
+    "low": 530.8,
+    "close": 530.8,
+    "volume": 4448.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:38:00",
+    "open": 530.85,
+    "high": 531.15,
+    "low": 530.8,
+    "close": 530.8,
+    "volume": 229.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:39:00",
+    "open": 530.85,
+    "high": 531.1,
+    "low": 530.45,
+    "close": 530.45,
+    "volume": 24301.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:40:00",
+    "open": 530.45,
+    "high": 530.55,
+    "low": 529.9,
+    "close": 530.25,
+    "volume": 75223.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:41:00",
+    "open": 530.25,
+    "high": 530.75,
+    "low": 530.0,
+    "close": 530.05,
+    "volume": 11604.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:42:00",
+    "open": 530.4,
+    "high": 530.4,
+    "low": 530.05,
+    "close": 530.1,
+    "volume": 2636.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:43:00",
+    "open": 530.1,
+    "high": 530.35,
+    "low": 529.9,
+    "close": 530.15,
+    "volume": 947.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:44:00",
+    "open": 530.15,
+    "high": 531.35,
+    "low": 530.15,
+    "close": 531.1,
+    "volume": 5959.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:45:00",
+    "open": 531.45,
+    "high": 531.5,
+    "low": 531.15,
+    "close": 531.35,
+    "volume": 1604.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:46:00",
+    "open": 531.2,
+    "high": 531.55,
+    "low": 530.75,
+    "close": 531.5,
+    "volume": 2474.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:47:00",
+    "open": 531.25,
+    "high": 531.5,
+    "low": 530.65,
+    "close": 530.65,
+    "volume": 2294.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:48:00",
+    "open": 530.95,
+    "high": 530.95,
+    "low": 530.75,
+    "close": 530.95,
+    "volume": 177.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:49:00",
+    "open": 530.75,
+    "high": 531.0,
+    "low": 530.7,
+    "close": 530.9,
+    "volume": 427.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:50:00",
+    "open": 530.9,
+    "high": 530.95,
+    "low": 530.65,
+    "close": 530.65,
+    "volume": 1557.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:51:00",
+    "open": 530.95,
+    "high": 530.95,
+    "low": 530.6,
+    "close": 530.6,
+    "volume": 389.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:52:00",
+    "open": 530.65,
+    "high": 530.95,
+    "low": 530.5,
+    "close": 530.7,
+    "volume": 842.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:53:00",
+    "open": 530.5,
+    "high": 530.9,
+    "low": 530.5,
+    "close": 530.6,
+    "volume": 1396.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:54:00",
+    "open": 530.9,
+    "high": 530.95,
+    "low": 530.4,
+    "close": 530.7,
+    "volume": 2360.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:55:00",
+    "open": 530.8,
+    "high": 530.95,
+    "low": 530.45,
+    "close": 530.95,
+    "volume": 1309.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:56:00",
+    "open": 530.7,
+    "high": 530.95,
+    "low": 530.6,
+    "close": 530.8,
+    "volume": 544.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:57:00",
+    "open": 531.1,
+    "high": 531.45,
+    "low": 531.05,
+    "close": 531.05,
+    "volume": 8231.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:58:00",
+    "open": 531.35,
+    "high": 531.35,
+    "low": 530.85,
+    "close": 531.0,
+    "volume": 2189.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:59:00",
+    "open": 531.0,
+    "high": 531.25,
+    "low": 530.8,
+    "close": 531.1,
+    "volume": 5132.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:00:00",
+    "open": 531.0,
+    "high": 531.35,
+    "low": 531.0,
+    "close": 531.1,
+    "volume": 2733.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:01:00",
+    "open": 531.1,
+    "high": 531.25,
+    "low": 530.8,
+    "close": 531.0,
+    "volume": 1448.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:02:00",
+    "open": 530.85,
+    "high": 531.0,
+    "low": 530.65,
+    "close": 530.8,
+    "volume": 1232.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:03:00",
+    "open": 530.85,
+    "high": 531.0,
+    "low": 530.6,
+    "close": 530.75,
+    "volume": 1435.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:04:00",
+    "open": 530.95,
+    "high": 530.95,
+    "low": 530.65,
+    "close": 530.7,
+    "volume": 246.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:05:00",
+    "open": 530.7,
+    "high": 530.9,
+    "low": 530.65,
+    "close": 530.7,
+    "volume": 216.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:06:00",
+    "open": 531.0,
+    "high": 531.1,
+    "low": 530.85,
+    "close": 530.9,
+    "volume": 1451.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:07:00",
+    "open": 530.9,
+    "high": 531.0,
+    "low": 530.65,
+    "close": 530.65,
+    "volume": 2088.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:08:00",
+    "open": 530.8,
+    "high": 531.15,
+    "low": 530.7,
+    "close": 531.0,
+    "volume": 3856.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:09:00",
+    "open": 531.1,
+    "high": 531.15,
+    "low": 530.75,
+    "close": 531.0,
+    "volume": 2153.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:10:00",
+    "open": 531.0,
+    "high": 531.0,
+    "low": 530.7,
+    "close": 531.0,
+    "volume": 264.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:11:00",
+    "open": 530.75,
+    "high": 531.1,
+    "low": 530.75,
+    "close": 530.95,
+    "volume": 1305.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:12:00",
+    "open": 530.95,
+    "high": 530.95,
+    "low": 530.2,
+    "close": 530.8,
+    "volume": 11269.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:13:00",
+    "open": 530.65,
+    "high": 530.85,
+    "low": 530.65,
+    "close": 530.85,
+    "volume": 1001.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:14:00",
+    "open": 530.85,
+    "high": 530.85,
+    "low": 530.5,
+    "close": 530.7,
+    "volume": 3330.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:15:00",
+    "open": 530.9,
+    "high": 531.1,
+    "low": 530.8,
+    "close": 530.85,
+    "volume": 1493.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:16:00",
+    "open": 531.1,
+    "high": 531.15,
+    "low": 531.0,
+    "close": 531.0,
+    "volume": 1242.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:17:00",
+    "open": 531.0,
+    "high": 531.05,
+    "low": 530.85,
+    "close": 531.0,
+    "volume": 698.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:18:00",
+    "open": 531.0,
+    "high": 531.2,
+    "low": 531.0,
+    "close": 531.15,
+    "volume": 1057.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:19:00",
+    "open": 531.15,
+    "high": 531.15,
+    "low": 531.0,
+    "close": 531.0,
+    "volume": 248.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:20:00",
+    "open": 531.0,
+    "high": 531.15,
+    "low": 531.0,
+    "close": 531.0,
+    "volume": 331.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:21:00",
+    "open": 531.0,
+    "high": 531.1,
+    "low": 530.7,
+    "close": 530.75,
+    "volume": 1215.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:22:00",
+    "open": 531.0,
+    "high": 531.0,
+    "low": 530.7,
+    "close": 530.7,
+    "volume": 341.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:23:00",
+    "open": 530.55,
+    "high": 530.7,
+    "low": 530.5,
+    "close": 530.7,
+    "volume": 608.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:24:00",
+    "open": 530.6,
+    "high": 531.25,
+    "low": 530.6,
+    "close": 531.15,
+    "volume": 4872.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:25:00",
+    "open": 531.0,
+    "high": 531.15,
+    "low": 530.8,
+    "close": 531.0,
+    "volume": 2677.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:26:00",
+    "open": 531.0,
+    "high": 531.1,
+    "low": 530.85,
+    "close": 531.0,
+    "volume": 1815.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:27:00",
+    "open": 530.8,
+    "high": 531.15,
+    "low": 530.8,
+    "close": 531.1,
+    "volume": 1960.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:28:00",
+    "open": 531.1,
+    "high": 531.3,
+    "low": 530.8,
+    "close": 530.8,
+    "volume": 1325.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:29:00",
+    "open": 530.8,
+    "high": 531.1,
+    "low": 530.75,
+    "close": 531.05,
+    "volume": 296.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:30:00",
+    "open": 531.05,
+    "high": 531.05,
+    "low": 530.75,
+    "close": 530.75,
+    "volume": 700.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:31:00",
+    "open": 530.75,
+    "high": 531.1,
+    "low": 530.5,
+    "close": 530.55,
+    "volume": 2318.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:32:00",
+    "open": 530.6,
+    "high": 530.9,
+    "low": 530.6,
+    "close": 530.6,
+    "volume": 493.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:33:00",
+    "open": 530.7,
+    "high": 530.85,
+    "low": 530.55,
+    "close": 530.85,
+    "volume": 849.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:34:00",
+    "open": 530.65,
+    "high": 530.85,
+    "low": 530.6,
+    "close": 530.85,
+    "volume": 227.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:35:00",
+    "open": 530.65,
+    "high": 530.9,
+    "low": 530.6,
+    "close": 530.6,
+    "volume": 1356.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:36:00",
+    "open": 530.6,
+    "high": 530.6,
+    "low": 530.6,
+    "close": 530.6,
+    "volume": 435.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:37:00",
+    "open": 530.65,
+    "high": 530.8,
+    "low": 530.65,
+    "close": 530.65,
+    "volume": 278.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:38:00",
+    "open": 530.65,
+    "high": 530.8,
+    "low": 530.4,
+    "close": 530.7,
+    "volume": 1973.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:39:00",
+    "open": 530.45,
+    "high": 530.75,
+    "low": 530.45,
+    "close": 530.5,
+    "volume": 1529.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:40:00",
+    "open": 530.5,
+    "high": 530.7,
+    "low": 530.5,
+    "close": 530.7,
+    "volume": 142.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:41:00",
+    "open": 530.55,
+    "high": 531.15,
+    "low": 530.55,
+    "close": 531.0,
+    "volume": 5640.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:42:00",
+    "open": 531.0,
+    "high": 531.0,
+    "low": 530.6,
+    "close": 530.6,
+    "volume": 260.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:43:00",
+    "open": 530.85,
+    "high": 530.85,
+    "low": 530.6,
+    "close": 530.6,
+    "volume": 1057.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:44:00",
+    "open": 530.6,
+    "high": 531.0,
+    "low": 530.6,
+    "close": 530.7,
+    "volume": 3850.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:45:00",
+    "open": 530.7,
+    "high": 530.9,
+    "low": 530.65,
+    "close": 530.65,
+    "volume": 330.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:46:00",
+    "open": 530.85,
+    "high": 531.05,
+    "low": 530.65,
+    "close": 531.05,
+    "volume": 5493.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:47:00",
+    "open": 531.0,
+    "high": 531.35,
+    "low": 530.95,
+    "close": 531.0,
+    "volume": 2383.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:48:00",
+    "open": 531.0,
+    "high": 531.15,
+    "low": 530.85,
+    "close": 531.15,
+    "volume": 1552.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:49:00",
+    "open": 531.15,
+    "high": 531.25,
+    "low": 530.85,
+    "close": 531.1,
+    "volume": 1617.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:50:00",
+    "open": 531.1,
+    "high": 531.2,
+    "low": 530.8,
+    "close": 530.8,
+    "volume": 1429.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:51:00",
+    "open": 530.85,
+    "high": 531.25,
+    "low": 530.85,
+    "close": 530.85,
+    "volume": 2707.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:52:00",
+    "open": 530.85,
+    "high": 531.4,
+    "low": 530.85,
+    "close": 531.05,
+    "volume": 1849.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:53:00",
+    "open": 531.05,
+    "high": 531.1,
+    "low": 531.0,
+    "close": 531.0,
+    "volume": 372.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:54:00",
+    "open": 531.05,
+    "high": 531.25,
+    "low": 530.85,
+    "close": 530.85,
+    "volume": 2277.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:55:00",
+    "open": 531.1,
+    "high": 531.1,
+    "low": 530.7,
+    "close": 531.0,
+    "volume": 2859.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:56:00",
+    "open": 530.75,
+    "high": 531.0,
+    "low": 530.7,
+    "close": 530.95,
+    "volume": 598.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:57:00",
+    "open": 531.0,
+    "high": 531.0,
+    "low": 530.75,
+    "close": 530.9,
+    "volume": 326.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:58:00",
+    "open": 530.9,
+    "high": 531.0,
+    "low": 530.9,
+    "close": 531.0,
+    "volume": 154.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:59:00",
+    "open": 530.75,
+    "high": 531.05,
+    "low": 530.6,
+    "close": 530.75,
+    "volume": 2902.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:00:00",
+    "open": 530.75,
+    "high": 531.0,
+    "low": 530.6,
+    "close": 530.6,
+    "volume": 1905.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:01:00",
+    "open": 530.8,
+    "high": 530.8,
+    "low": 530.0,
+    "close": 530.05,
+    "volume": 9064.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:02:00",
+    "open": 530.05,
+    "high": 530.15,
+    "low": 529.8,
+    "close": 529.8,
+    "volume": 9890.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:03:00",
+    "open": 529.8,
+    "high": 530.0,
+    "low": 529.7,
+    "close": 529.8,
+    "volume": 942.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:04:00",
+    "open": 529.75,
+    "high": 530.0,
+    "low": 529.7,
+    "close": 530.0,
+    "volume": 1426.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:05:00",
+    "open": 529.65,
+    "high": 529.9,
+    "low": 529.55,
+    "close": 529.9,
+    "volume": 715.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:06:00",
+    "open": 529.85,
+    "high": 529.85,
+    "low": 528.6,
+    "close": 528.6,
+    "volume": 5785.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:07:00",
+    "open": 528.6,
+    "high": 528.9,
+    "low": 527.65,
+    "close": 528.35,
+    "volume": 11027.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:08:00",
+    "open": 528.35,
+    "high": 528.35,
+    "low": 527.6,
+    "close": 527.9,
+    "volume": 2138.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:09:00",
+    "open": 527.6,
+    "high": 527.6,
+    "low": 526.9,
+    "close": 527.2,
+    "volume": 5385.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:10:00",
+    "open": 527.2,
+    "high": 527.6,
+    "low": 527.05,
+    "close": 527.45,
+    "volume": 2697.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:11:00",
+    "open": 527.5,
+    "high": 527.8,
+    "low": 527.4,
+    "close": 527.5,
+    "volume": 2679.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:12:00",
+    "open": 527.4,
+    "high": 527.8,
+    "low": 527.4,
+    "close": 527.7,
+    "volume": 782.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:13:00",
+    "open": 527.4,
+    "high": 527.7,
+    "low": 527.4,
+    "close": 527.7,
+    "volume": 214.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:14:00",
+    "open": 527.7,
+    "high": 527.7,
+    "low": 527.4,
+    "close": 527.4,
+    "volume": 261.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:15:00",
+    "open": 527.4,
+    "high": 527.5,
+    "low": 527.4,
+    "close": 527.45,
+    "volume": 1075.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:16:00",
+    "open": 527.45,
+    "high": 527.45,
+    "low": 527.0,
+    "close": 527.0,
+    "volume": 3751.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:17:00",
+    "open": 527.0,
+    "high": 528.1,
+    "low": 526.7,
+    "close": 527.75,
+    "volume": 11472.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:18:00",
+    "open": 528.0,
+    "high": 528.2,
+    "low": 528.0,
+    "close": 528.05,
+    "volume": 456.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:19:00",
+    "open": 528.65,
+    "high": 528.7,
+    "low": 528.5,
+    "close": 528.5,
+    "volume": 4715.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:20:00",
+    "open": 528.6,
+    "high": 528.85,
+    "low": 528.5,
+    "close": 528.6,
+    "volume": 1361.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:21:00",
+    "open": 528.6,
+    "high": 528.8,
+    "low": 528.5,
+    "close": 528.5,
+    "volume": 1312.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:22:00",
+    "open": 528.8,
+    "high": 528.85,
+    "low": 528.5,
+    "close": 528.5,
+    "volume": 667.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:23:00",
+    "open": 528.55,
+    "high": 528.65,
+    "low": 528.5,
+    "close": 528.5,
+    "volume": 653.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:24:00",
+    "open": 528.5,
+    "high": 528.7,
+    "low": 528.5,
+    "close": 528.5,
+    "volume": 729.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:25:00",
+    "open": 528.5,
+    "high": 528.7,
+    "low": 528.5,
+    "close": 528.5,
+    "volume": 139.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:26:00",
+    "open": 528.55,
+    "high": 528.7,
+    "low": 528.5,
+    "close": 528.7,
+    "volume": 1696.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:27:00",
+    "open": 528.5,
+    "high": 528.7,
+    "low": 528.5,
+    "close": 528.5,
+    "volume": 109.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:28:00",
+    "open": 528.5,
+    "high": 528.7,
+    "low": 528.5,
+    "close": 528.55,
+    "volume": 1640.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:29:00",
+    "open": 528.8,
+    "high": 528.8,
+    "low": 528.55,
+    "close": 528.55,
+    "volume": 36.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:30:00",
+    "open": 528.55,
+    "high": 528.65,
+    "low": 528.5,
+    "close": 528.65,
+    "volume": 184.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:31:00",
+    "open": 528.5,
+    "high": 528.65,
+    "low": 528.5,
+    "close": 528.5,
+    "volume": 778.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:32:00",
+    "open": 528.5,
+    "high": 528.75,
+    "low": 528.5,
+    "close": 528.6,
+    "volume": 116.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:33:00",
+    "open": 528.5,
+    "high": 528.75,
+    "low": 527.6,
+    "close": 527.6,
+    "volume": 30459.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:34:00",
+    "open": 527.4,
+    "high": 527.6,
+    "low": 527.0,
+    "close": 527.0,
+    "volume": 5537.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:35:00",
+    "open": 526.85,
+    "high": 526.9,
+    "low": 526.55,
+    "close": 526.6,
+    "volume": 498.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:36:00",
+    "open": 526.35,
+    "high": 526.6,
+    "low": 526.0,
+    "close": 526.2,
+    "volume": 6505.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:37:00",
+    "open": 526.5,
+    "high": 526.65,
+    "low": 526.3,
+    "close": 526.3,
+    "volume": 511.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:38:00",
+    "open": 526.65,
+    "high": 526.65,
+    "low": 526.25,
+    "close": 526.25,
+    "volume": 1439.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:39:00",
+    "open": 526.25,
+    "high": 526.3,
+    "low": 526.1,
+    "close": 526.25,
+    "volume": 925.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:40:00",
+    "open": 526.2,
+    "high": 526.25,
+    "low": 526.05,
+    "close": 526.2,
+    "volume": 86.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:41:00",
+    "open": 526.1,
+    "high": 526.2,
+    "low": 526.05,
+    "close": 526.05,
+    "volume": 536.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:42:00",
+    "open": 526.1,
+    "high": 526.9,
+    "low": 526.1,
+    "close": 526.7,
+    "volume": 1785.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:43:00",
+    "open": 526.7,
+    "high": 527.2,
+    "low": 526.7,
+    "close": 527.2,
+    "volume": 538.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:44:00",
+    "open": 526.9,
+    "high": 527.0,
+    "low": 526.85,
+    "close": 526.85,
+    "volume": 313.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:45:00",
+    "open": 527.0,
+    "high": 527.45,
+    "low": 526.9,
+    "close": 527.0,
+    "volume": 3639.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:46:00",
+    "open": 527.1,
+    "high": 527.3,
+    "low": 526.85,
+    "close": 526.85,
+    "volume": 1017.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:47:00",
+    "open": 527.0,
+    "high": 527.4,
+    "low": 527.0,
+    "close": 527.3,
+    "volume": 2702.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:48:00",
+    "open": 527.3,
+    "high": 527.3,
+    "low": 527.05,
+    "close": 527.1,
+    "volume": 405.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:49:00",
+    "open": 527.1,
+    "high": 527.25,
+    "low": 527.05,
+    "close": 527.05,
+    "volume": 498.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:50:00",
+    "open": 527.1,
+    "high": 527.1,
+    "low": 527.0,
+    "close": 527.0,
+    "volume": 156.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:51:00",
+    "open": 527.0,
+    "high": 527.0,
+    "low": 526.85,
+    "close": 526.95,
+    "volume": 125.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:52:00",
+    "open": 526.95,
+    "high": 527.0,
+    "low": 526.9,
+    "close": 526.9,
+    "volume": 96.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:53:00",
+    "open": 527.0,
+    "high": 527.0,
+    "low": 526.8,
+    "close": 527.0,
+    "volume": 619.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:54:00",
+    "open": 527.1,
+    "high": 527.1,
+    "low": 526.8,
+    "close": 526.85,
+    "volume": 1296.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:55:00",
+    "open": 527.0,
+    "high": 527.0,
+    "low": 526.9,
+    "close": 526.9,
+    "volume": 12.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:56:00",
+    "open": 527.0,
+    "high": 527.0,
+    "low": 526.9,
+    "close": 526.9,
+    "volume": 158.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:57:00",
+    "open": 527.0,
+    "high": 527.1,
+    "low": 526.95,
+    "close": 527.0,
+    "volume": 1693.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:58:00",
+    "open": 527.0,
+    "high": 527.0,
+    "low": 526.9,
+    "close": 527.0,
+    "volume": 302.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:59:00",
+    "open": 527.0,
+    "high": 527.0,
+    "low": 526.9,
+    "close": 526.9,
+    "volume": 241.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:00:00",
+    "open": 526.8,
+    "high": 526.85,
+    "low": 526.55,
+    "close": 526.55,
+    "volume": 810.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:01:00",
+    "open": 526.5,
+    "high": 526.7,
+    "low": 526.35,
+    "close": 526.5,
+    "volume": 1057.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:02:00",
+    "open": 526.5,
+    "high": 526.85,
+    "low": 526.35,
+    "close": 526.8,
+    "volume": 2140.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:03:00",
+    "open": 526.5,
+    "high": 526.8,
+    "low": 526.5,
+    "close": 526.7,
+    "volume": 364.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:04:00",
+    "open": 526.45,
+    "high": 526.75,
+    "low": 526.3,
+    "close": 526.3,
+    "volume": 1074.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:05:00",
+    "open": 526.15,
+    "high": 526.45,
+    "low": 526.05,
+    "close": 526.05,
+    "volume": 125.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:06:00",
+    "open": 526.45,
+    "high": 526.45,
+    "low": 525.8,
+    "close": 525.8,
+    "volume": 814.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:07:00",
+    "open": 525.9,
+    "high": 525.95,
+    "low": 525.65,
+    "close": 525.65,
+    "volume": 853.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:08:00",
+    "open": 525.75,
+    "high": 526.0,
+    "low": 525.65,
+    "close": 525.95,
+    "volume": 526.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:09:00",
+    "open": 526.0,
+    "high": 526.0,
+    "low": 525.7,
+    "close": 525.9,
+    "volume": 107.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:10:00",
+    "open": 525.7,
+    "high": 526.0,
+    "low": 524.55,
+    "close": 525.2,
+    "volume": 13263.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:11:00",
+    "open": 525.1,
+    "high": 525.5,
+    "low": 524.95,
+    "close": 525.3,
+    "volume": 7621.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:12:00",
+    "open": 525.3,
+    "high": 525.3,
+    "low": 524.35,
+    "close": 524.75,
+    "volume": 7890.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:13:00",
+    "open": 524.75,
+    "high": 524.8,
+    "low": 524.2,
+    "close": 524.2,
+    "volume": 5560.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:14:00",
+    "open": 524.2,
+    "high": 524.5,
+    "low": 524.1,
+    "close": 524.1,
+    "volume": 743.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:15:00",
+    "open": 524.1,
+    "high": 524.35,
+    "low": 523.5,
+    "close": 523.5,
+    "volume": 5672.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:16:00",
+    "open": 523.55,
+    "high": 524.1,
+    "low": 523.3,
+    "close": 523.9,
+    "volume": 1869.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:17:00",
+    "open": 523.85,
+    "high": 523.85,
+    "low": 523.35,
+    "close": 523.6,
+    "volume": 95.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:18:00",
+    "open": 523.8,
+    "high": 523.8,
+    "low": 523.4,
+    "close": 523.4,
+    "volume": 408.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:19:00",
+    "open": 523.4,
+    "high": 523.75,
+    "low": 523.4,
+    "close": 523.75,
+    "volume": 105.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:20:00",
+    "open": 523.75,
+    "high": 523.75,
+    "low": 523.45,
+    "close": 523.75,
+    "volume": 673.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:21:00",
+    "open": 523.75,
+    "high": 523.75,
+    "low": 523.45,
+    "close": 523.45,
+    "volume": 237.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:22:00",
+    "open": 523.45,
+    "high": 523.5,
+    "low": 523.4,
+    "close": 523.45,
+    "volume": 1025.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:23:00",
+    "open": 523.35,
+    "high": 523.75,
+    "low": 523.35,
+    "close": 523.7,
+    "volume": 563.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:24:00",
+    "open": 523.7,
+    "high": 523.7,
+    "low": 523.55,
+    "close": 523.55,
+    "volume": 201.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:25:00",
+    "open": 523.65,
+    "high": 524.0,
+    "low": 523.5,
+    "close": 523.7,
+    "volume": 4337.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:26:00",
+    "open": 523.85,
+    "high": 524.0,
+    "low": 523.75,
+    "close": 523.9,
+    "volume": 1246.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:27:00",
+    "open": 523.7,
+    "high": 523.9,
+    "low": 523.5,
+    "close": 523.9,
+    "volume": 261.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:28:00",
+    "open": 523.85,
+    "high": 524.0,
+    "low": 523.7,
+    "close": 524.0,
+    "volume": 1779.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:29:00",
+    "open": 523.9,
+    "high": 524.0,
+    "low": 523.7,
+    "close": 523.9,
+    "volume": 244.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:30:00",
+    "open": 523.85,
+    "high": 523.85,
+    "low": 523.5,
+    "close": 523.5,
+    "volume": 354.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:31:00",
+    "open": 523.5,
+    "high": 523.7,
+    "low": 523.45,
+    "close": 523.65,
+    "volume": 348.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:32:00",
+    "open": 523.5,
+    "high": 523.65,
+    "low": 523.5,
+    "close": 523.65,
+    "volume": 79.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:33:00",
+    "open": 523.65,
+    "high": 523.65,
+    "low": 523.5,
+    "close": 523.6,
+    "volume": 953.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:34:00",
+    "open": 523.5,
+    "high": 523.65,
+    "low": 523.45,
+    "close": 523.65,
+    "volume": 510.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:35:00",
+    "open": 523.8,
+    "high": 523.9,
+    "low": 523.55,
+    "close": 523.6,
+    "volume": 204.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:36:00",
+    "open": 523.55,
+    "high": 523.95,
+    "low": 523.5,
+    "close": 523.5,
+    "volume": 414.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:37:00",
+    "open": 523.85,
+    "high": 523.85,
+    "low": 523.4,
+    "close": 523.55,
+    "volume": 1735.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:38:00",
+    "open": 523.55,
+    "high": 523.85,
+    "low": 523.55,
+    "close": 523.85,
+    "volume": 307.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:39:00",
+    "open": 523.95,
+    "high": 523.95,
+    "low": 523.7,
+    "close": 523.7,
+    "volume": 1555.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:40:00",
+    "open": 524.1,
+    "high": 524.15,
+    "low": 523.75,
+    "close": 524.1,
+    "volume": 984.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:41:00",
+    "open": 524.05,
+    "high": 524.1,
+    "low": 524.0,
+    "close": 524.1,
+    "volume": 1466.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:42:00",
+    "open": 524.0,
+    "high": 524.0,
+    "low": 523.75,
+    "close": 523.75,
+    "volume": 883.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:43:00",
+    "open": 523.65,
+    "high": 523.75,
+    "low": 523.65,
+    "close": 523.65,
+    "volume": 56.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:44:00",
+    "open": 523.65,
+    "high": 523.75,
+    "low": 523.5,
+    "close": 523.5,
+    "volume": 949.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:45:00",
+    "open": 523.65,
+    "high": 523.65,
+    "low": 523.35,
+    "close": 523.35,
+    "volume": 652.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:46:00",
+    "open": 523.5,
+    "high": 523.5,
+    "low": 523.05,
+    "close": 523.1,
+    "volume": 2125.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:47:00",
+    "open": 523.1,
+    "high": 523.35,
+    "low": 523.05,
+    "close": 523.05,
+    "volume": 1420.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:48:00",
+    "open": 523.0,
+    "high": 523.25,
+    "low": 523.0,
+    "close": 523.0,
+    "volume": 1262.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:49:00",
+    "open": 523.0,
+    "high": 523.2,
+    "low": 522.35,
+    "close": 522.65,
+    "volume": 7931.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:50:00",
+    "open": 522.2,
+    "high": 522.4,
+    "low": 522.1,
+    "close": 522.1,
+    "volume": 2063.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:51:00",
+    "open": 522.15,
+    "high": 522.45,
+    "low": 522.15,
+    "close": 522.3,
+    "volume": 1420.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:52:00",
+    "open": 522.3,
+    "high": 522.45,
+    "low": 522.15,
+    "close": 522.35,
+    "volume": 1048.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:53:00",
+    "open": 522.35,
+    "high": 522.4,
+    "low": 522.1,
+    "close": 522.15,
+    "volume": 372.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:54:00",
+    "open": 523.4,
+    "high": 523.4,
+    "low": 522.45,
+    "close": 522.7,
+    "volume": 7316.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:55:00",
+    "open": 522.5,
+    "high": 522.7,
+    "low": 522.35,
+    "close": 522.35,
+    "volume": 1271.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:56:00",
+    "open": 522.35,
+    "high": 522.35,
+    "low": 522.2,
+    "close": 522.35,
+    "volume": 312.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:57:00",
+    "open": 522.3,
+    "high": 522.35,
+    "low": 521.0,
+    "close": 521.25,
+    "volume": 27032.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:58:00",
+    "open": 521.05,
+    "high": 521.45,
+    "low": 520.95,
+    "close": 520.95,
+    "volume": 3006.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:59:00",
+    "open": 520.95,
+    "high": 521.15,
+    "low": 520.95,
+    "close": 521.15,
+    "volume": 452.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:00:00",
+    "open": 521.15,
+    "high": 521.6,
+    "low": 520.9,
+    "close": 521.3,
+    "volume": 2745.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:01:00",
+    "open": 520.85,
+    "high": 521.15,
+    "low": 520.65,
+    "close": 520.7,
+    "volume": 2538.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:02:00",
+    "open": 520.95,
+    "high": 521.15,
+    "low": 520.95,
+    "close": 521.05,
+    "volume": 635.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:03:00",
+    "open": 520.9,
+    "high": 521.8,
+    "low": 520.9,
+    "close": 521.65,
+    "volume": 5990.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:04:00",
+    "open": 521.5,
+    "high": 521.5,
+    "low": 521.45,
+    "close": 521.45,
+    "volume": 121.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:05:00",
+    "open": 521.45,
+    "high": 521.45,
+    "low": 521.0,
+    "close": 521.0,
+    "volume": 3074.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:06:00",
+    "open": 521.15,
+    "high": 521.15,
+    "low": 520.95,
+    "close": 520.95,
+    "volume": 611.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:07:00",
+    "open": 521.1,
+    "high": 521.1,
+    "low": 520.8,
+    "close": 520.95,
+    "volume": 1042.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:08:00",
+    "open": 520.8,
+    "high": 520.95,
+    "low": 520.8,
+    "close": 520.95,
+    "volume": 408.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:09:00",
+    "open": 520.95,
+    "high": 520.95,
+    "low": 520.7,
+    "close": 520.9,
+    "volume": 92.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:10:00",
+    "open": 520.8,
+    "high": 520.9,
+    "low": 520.6,
+    "close": 520.6,
+    "volume": 487.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:11:00",
+    "open": 520.85,
+    "high": 520.85,
+    "low": 520.6,
+    "close": 520.6,
+    "volume": 240.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:12:00",
+    "open": 520.6,
+    "high": 520.7,
+    "low": 520.3,
+    "close": 520.3,
+    "volume": 1127.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:13:00",
+    "open": 520.2,
+    "high": 520.85,
+    "low": 520.0,
+    "close": 520.8,
+    "volume": 4554.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:14:00",
+    "open": 520.95,
+    "high": 520.95,
+    "low": 519.15,
+    "close": 519.8,
+    "volume": 16909.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:15:00",
+    "open": 520.0,
+    "high": 520.0,
+    "low": 519.5,
+    "close": 519.65,
+    "volume": 3730.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:16:00",
+    "open": 519.65,
+    "high": 519.9,
+    "low": 519.55,
+    "close": 519.6,
+    "volume": 3181.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:17:00",
+    "open": 519.65,
+    "high": 519.65,
+    "low": 519.35,
+    "close": 519.5,
+    "volume": 650.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:18:00",
+    "open": 519.5,
+    "high": 519.5,
+    "low": 519.0,
+    "close": 519.45,
+    "volume": 1369.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:19:00",
+    "open": 519.4,
+    "high": 519.8,
+    "low": 519.4,
+    "close": 519.5,
+    "volume": 2853.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:20:00",
+    "open": 519.15,
+    "high": 519.85,
+    "low": 519.05,
+    "close": 519.4,
+    "volume": 1284.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:21:00",
+    "open": 519.3,
+    "high": 519.3,
+    "low": 518.85,
+    "close": 518.85,
+    "volume": 1048.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:22:00",
+    "open": 518.65,
+    "high": 519.3,
+    "low": 518.55,
+    "close": 519.3,
+    "volume": 2316.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:23:00",
+    "open": 518.95,
+    "high": 519.2,
+    "low": 518.95,
+    "close": 519.2,
+    "volume": 835.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:24:00",
+    "open": 518.95,
+    "high": 519.15,
+    "low": 518.6,
+    "close": 518.6,
+    "volume": 931.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:25:00",
+    "open": 518.8,
+    "high": 518.95,
+    "low": 518.6,
+    "close": 518.95,
+    "volume": 613.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:26:00",
+    "open": 518.9,
+    "high": 519.3,
+    "low": 518.7,
+    "close": 519.25,
+    "volume": 3902.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:27:00",
+    "open": 518.9,
+    "high": 520.35,
+    "low": 518.8,
+    "close": 520.25,
+    "volume": 5624.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:28:00",
+    "open": 520.4,
+    "high": 520.4,
+    "low": 520.05,
+    "close": 520.4,
+    "volume": 895.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:29:00",
+    "open": 520.4,
+    "high": 520.4,
+    "low": 520.15,
+    "close": 520.4,
+    "volume": 1115.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:30:00",
+    "open": 520.3,
+    "high": 520.45,
+    "low": 520.3,
+    "close": 520.3,
+    "volume": 104.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:31:00",
+    "open": 520.2,
+    "high": 520.6,
+    "low": 520.2,
+    "close": 520.6,
+    "volume": 556.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:32:00",
+    "open": 520.6,
+    "high": 520.6,
+    "low": 520.35,
+    "close": 520.35,
+    "volume": 76.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:33:00",
+    "open": 520.6,
+    "high": 520.65,
+    "low": 519.5,
+    "close": 519.7,
+    "volume": 7621.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:34:00",
+    "open": 519.4,
+    "high": 519.7,
+    "low": 519.4,
+    "close": 519.5,
+    "volume": 194.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:35:00",
+    "open": 519.65,
+    "high": 519.75,
+    "low": 519.6,
+    "close": 519.75,
+    "volume": 960.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:36:00",
+    "open": 519.75,
+    "high": 519.8,
+    "low": 519.55,
+    "close": 519.8,
+    "volume": 2852.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:37:00",
+    "open": 519.7,
+    "high": 519.8,
+    "low": 519.55,
+    "close": 519.55,
+    "volume": 321.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:38:00",
+    "open": 519.5,
+    "high": 519.7,
+    "low": 519.4,
+    "close": 519.4,
+    "volume": 725.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:39:00",
+    "open": 519.5,
+    "high": 519.55,
+    "low": 519.3,
+    "close": 519.35,
+    "volume": 360.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:40:00",
+    "open": 519.35,
+    "high": 519.55,
+    "low": 519.25,
+    "close": 519.55,
+    "volume": 341.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:41:00",
+    "open": 519.45,
+    "high": 519.8,
+    "low": 519.2,
+    "close": 519.8,
+    "volume": 3458.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:42:00",
+    "open": 519.7,
+    "high": 519.7,
+    "low": 519.35,
+    "close": 519.35,
+    "volume": 705.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:43:00",
+    "open": 519.55,
+    "high": 519.55,
+    "low": 519.35,
+    "close": 519.5,
+    "volume": 4.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:44:00",
+    "open": 519.4,
+    "high": 519.5,
+    "low": 519.3,
+    "close": 519.3,
+    "volume": 595.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:45:00",
+    "open": 519.35,
+    "high": 519.35,
+    "low": 519.2,
+    "close": 519.35,
+    "volume": 157.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:46:00",
+    "open": 519.35,
+    "high": 519.5,
+    "low": 519.2,
+    "close": 519.5,
+    "volume": 452.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:47:00",
+    "open": 519.45,
+    "high": 519.7,
+    "low": 519.45,
+    "close": 519.7,
+    "volume": 357.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:48:00",
+    "open": 519.65,
+    "high": 519.7,
+    "low": 519.2,
+    "close": 519.2,
+    "volume": 1361.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:49:00",
+    "open": 519.2,
+    "high": 519.3,
+    "low": 518.6,
+    "close": 518.6,
+    "volume": 7228.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:50:00",
+    "open": 518.6,
+    "high": 518.75,
+    "low": 518.45,
+    "close": 518.45,
+    "volume": 1294.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:51:00",
+    "open": 518.5,
+    "high": 519.5,
+    "low": 518.4,
+    "close": 519.5,
+    "volume": 1029.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:52:00",
+    "open": 519.55,
+    "high": 521.0,
+    "low": 519.4,
+    "close": 521.0,
+    "volume": 2075.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:53:00",
+    "open": 520.5,
+    "high": 520.55,
+    "low": 520.15,
+    "close": 520.4,
+    "volume": 1525.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:54:00",
+    "open": 520.45,
+    "high": 520.7,
+    "low": 520.15,
+    "close": 520.5,
+    "volume": 128.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:55:00",
+    "open": 520.4,
+    "high": 520.95,
+    "low": 520.4,
+    "close": 520.8,
+    "volume": 685.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:56:00",
+    "open": 520.8,
+    "high": 521.25,
+    "low": 520.6,
+    "close": 521.25,
+    "volume": 1870.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:57:00",
+    "open": 521.0,
+    "high": 521.1,
+    "low": 520.75,
+    "close": 521.1,
+    "volume": 568.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:58:00",
+    "open": 521.05,
+    "high": 521.05,
+    "low": 520.8,
+    "close": 521.0,
+    "volume": 1430.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:59:00",
+    "open": 520.8,
+    "high": 521.0,
+    "low": 520.7,
+    "close": 520.7,
+    "volume": 220.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:00:00",
+    "open": 520.4,
+    "high": 520.8,
+    "low": 519.9,
+    "close": 519.9,
+    "volume": 8629.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:01:00",
+    "open": 520.0,
+    "high": 520.0,
+    "low": 519.45,
+    "close": 519.65,
+    "volume": 4217.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:02:00",
+    "open": 519.5,
+    "high": 519.55,
+    "low": 519.35,
+    "close": 519.35,
+    "volume": 2713.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:03:00",
+    "open": 519.45,
+    "high": 520.25,
+    "low": 519.45,
+    "close": 520.25,
+    "volume": 4748.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:04:00",
+    "open": 520.25,
+    "high": 520.25,
+    "low": 520.05,
+    "close": 520.05,
+    "volume": 1459.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:05:00",
+    "open": 520.2,
+    "high": 520.2,
+    "low": 519.85,
+    "close": 519.95,
+    "volume": 3285.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:06:00",
+    "open": 519.95,
+    "high": 519.95,
+    "low": 519.25,
+    "close": 519.45,
+    "volume": 4742.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:07:00",
+    "open": 519.45,
+    "high": 519.45,
+    "low": 519.15,
+    "close": 519.15,
+    "volume": 2879.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:08:00",
+    "open": 519.35,
+    "high": 519.35,
+    "low": 519.1,
+    "close": 519.35,
+    "volume": 3130.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:09:00",
+    "open": 519.4,
+    "high": 519.4,
+    "low": 519.25,
+    "close": 519.35,
+    "volume": 2871.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:10:00",
+    "open": 519.35,
+    "high": 519.35,
+    "low": 518.7,
+    "close": 518.75,
+    "volume": 6401.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:11:00",
+    "open": 518.85,
+    "high": 518.85,
+    "low": 518.65,
+    "close": 518.85,
+    "volume": 1843.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:12:00",
+    "open": 518.85,
+    "high": 518.85,
+    "low": 518.6,
+    "close": 518.6,
+    "volume": 2378.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:13:00",
+    "open": 518.75,
+    "high": 518.9,
+    "low": 518.45,
+    "close": 518.9,
+    "volume": 10080.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:14:00",
+    "open": 518.6,
+    "high": 518.9,
+    "low": 518.55,
+    "close": 518.6,
+    "volume": 1865.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:15:00",
+    "open": 518.8,
+    "high": 518.8,
+    "low": 517.9,
+    "close": 518.25,
+    "volume": 9529.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:16:00",
+    "open": 518.25,
+    "high": 518.75,
+    "low": 517.9,
+    "close": 518.7,
+    "volume": 11012.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:17:00",
+    "open": 518.7,
+    "high": 518.7,
+    "low": 518.15,
+    "close": 518.2,
+    "volume": 3111.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:18:00",
+    "open": 518.2,
+    "high": 518.45,
+    "low": 518.05,
+    "close": 518.3,
+    "volume": 3284.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:19:00",
+    "open": 518.3,
+    "high": 518.4,
+    "low": 518.05,
+    "close": 518.35,
+    "volume": 4072.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:20:00",
+    "open": 518.3,
+    "high": 518.45,
+    "low": 518.1,
+    "close": 518.1,
+    "volume": 7850.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:21:00",
+    "open": 518.4,
+    "high": 518.4,
+    "low": 518.15,
+    "close": 518.35,
+    "volume": 3418.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:22:00",
+    "open": 518.35,
+    "high": 518.4,
+    "low": 518.3,
+    "close": 518.3,
+    "volume": 2759.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:23:00",
+    "open": 518.4,
+    "high": 519.25,
+    "low": 518.3,
+    "close": 519.25,
+    "volume": 17548.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:24:00",
+    "open": 519.25,
+    "high": 519.95,
+    "low": 518.9,
+    "close": 519.25,
+    "volume": 17643.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:25:00",
+    "open": 519.25,
+    "high": 519.25,
+    "low": 518.7,
+    "close": 518.7,
+    "volume": 5270.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:26:00",
+    "open": 518.7,
+    "high": 518.8,
+    "low": 518.65,
+    "close": 518.65,
+    "volume": 6127.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:27:00",
+    "open": 518.75,
+    "high": 519.15,
+    "low": 518.65,
+    "close": 518.95,
+    "volume": 6763.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:28:00",
+    "open": 519.3,
+    "high": 519.3,
+    "low": 518.95,
+    "close": 519.0,
+    "volume": 4113.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:29:00",
+    "open": 519.0,
+    "high": 519.5,
+    "low": 519.0,
+    "close": 519.5,
+    "volume": 1748.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:15:00",
+    "open": 520.5,
+    "high": 521.0,
+    "low": 518.85,
+    "close": 520.65,
+    "volume": 19190.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:16:00",
+    "open": 520.25,
+    "high": 520.5,
+    "low": 519.45,
+    "close": 520.25,
+    "volume": 19535.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:17:00",
+    "open": 520.3,
+    "high": 520.65,
+    "low": 518.85,
+    "close": 519.0,
+    "volume": 7261.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:18:00",
+    "open": 519.0,
+    "high": 520.2,
+    "low": 518.9,
+    "close": 518.9,
+    "volume": 2729.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:19:00",
+    "open": 518.9,
+    "high": 519.5,
+    "low": 518.05,
+    "close": 518.4,
+    "volume": 6153.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:20:00",
+    "open": 518.3,
+    "high": 518.3,
+    "low": 517.2,
+    "close": 517.25,
+    "volume": 12205.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:21:00",
+    "open": 517.0,
+    "high": 517.15,
+    "low": 514.65,
+    "close": 515.0,
+    "volume": 9772.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:22:00",
+    "open": 514.55,
+    "high": 516.2,
+    "low": 514.35,
+    "close": 515.55,
+    "volume": 10822.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:23:00",
+    "open": 515.55,
+    "high": 515.95,
+    "low": 515.15,
+    "close": 515.5,
+    "volume": 2530.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:24:00",
+    "open": 515.3,
+    "high": 515.75,
+    "low": 515.0,
+    "close": 515.75,
+    "volume": 375.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:25:00",
+    "open": 515.95,
+    "high": 516.85,
+    "low": 515.75,
+    "close": 516.45,
+    "volume": 1730.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:26:00",
+    "open": 516.45,
+    "high": 518.0,
+    "low": 516.45,
+    "close": 518.0,
+    "volume": 7721.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:27:00",
+    "open": 517.85,
+    "high": 519.2,
+    "low": 517.85,
+    "close": 519.0,
+    "volume": 2821.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:28:00",
+    "open": 519.2,
+    "high": 519.2,
+    "low": 518.35,
+    "close": 518.85,
+    "volume": 3153.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:29:00",
+    "open": 518.6,
+    "high": 519.5,
+    "low": 518.5,
+    "close": 519.5,
+    "volume": 3095.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:30:00",
+    "open": 519.25,
+    "high": 519.55,
+    "low": 518.7,
+    "close": 518.7,
+    "volume": 4051.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:31:00",
+    "open": 518.6,
+    "high": 518.8,
+    "low": 518.6,
+    "close": 518.7,
+    "volume": 4657.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:32:00",
+    "open": 519.0,
+    "high": 519.0,
+    "low": 518.0,
+    "close": 518.1,
+    "volume": 3815.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:33:00",
+    "open": 517.5,
+    "high": 518.0,
+    "low": 517.05,
+    "close": 517.55,
+    "volume": 1765.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:34:00",
+    "open": 517.25,
+    "high": 517.55,
+    "low": 517.1,
+    "close": 517.1,
+    "volume": 1652.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:35:00",
+    "open": 517.05,
+    "high": 517.5,
+    "low": 516.9,
+    "close": 517.5,
+    "volume": 2472.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:36:00",
+    "open": 517.3,
+    "high": 517.35,
+    "low": 516.9,
+    "close": 516.95,
+    "volume": 1574.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:37:00",
+    "open": 517.0,
+    "high": 518.4,
+    "low": 517.0,
+    "close": 518.15,
+    "volume": 1634.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:38:00",
+    "open": 518.15,
+    "high": 518.75,
+    "low": 518.05,
+    "close": 518.55,
+    "volume": 2723.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:39:00",
+    "open": 518.5,
+    "high": 518.95,
+    "low": 518.25,
+    "close": 518.25,
+    "volume": 1158.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:40:00",
+    "open": 517.95,
+    "high": 518.4,
+    "low": 517.9,
+    "close": 517.9,
+    "volume": 1112.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:41:00",
+    "open": 517.9,
+    "high": 518.0,
+    "low": 517.6,
+    "close": 517.85,
+    "volume": 1509.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:42:00",
+    "open": 517.7,
+    "high": 517.85,
+    "low": 517.35,
+    "close": 517.7,
+    "volume": 3833.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:43:00",
+    "open": 517.7,
+    "high": 517.9,
+    "low": 517.3,
+    "close": 517.35,
+    "volume": 3510.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:44:00",
+    "open": 517.6,
+    "high": 518.5,
+    "low": 517.5,
+    "close": 518.5,
+    "volume": 2015.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:45:00",
+    "open": 518.25,
+    "high": 518.65,
+    "low": 518.0,
+    "close": 518.2,
+    "volume": 9266.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:46:00",
+    "open": 518.4,
+    "high": 518.65,
+    "low": 518.1,
+    "close": 518.35,
+    "volume": 13769.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:47:00",
+    "open": 518.35,
+    "high": 520.0,
+    "low": 518.35,
+    "close": 520.0,
+    "volume": 16654.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:48:00",
+    "open": 519.95,
+    "high": 521.0,
+    "low": 519.9,
+    "close": 520.45,
+    "volume": 6785.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:49:00",
+    "open": 520.8,
+    "high": 520.8,
+    "low": 520.2,
+    "close": 520.8,
+    "volume": 2253.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:50:00",
+    "open": 520.65,
+    "high": 520.75,
+    "low": 520.4,
+    "close": 520.4,
+    "volume": 2799.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:51:00",
+    "open": 520.4,
+    "high": 520.6,
+    "low": 519.35,
+    "close": 519.45,
+    "volume": 3581.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:52:00",
+    "open": 519.7,
+    "high": 519.75,
+    "low": 519.15,
+    "close": 519.15,
+    "volume": 2162.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:53:00",
+    "open": 519.05,
+    "high": 519.1,
+    "low": 518.7,
+    "close": 519.1,
+    "volume": 5317.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:54:00",
+    "open": 518.75,
+    "high": 519.1,
+    "low": 518.05,
+    "close": 518.45,
+    "volume": 1948.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:55:00",
+    "open": 518.45,
+    "high": 518.75,
+    "low": 518.4,
+    "close": 518.7,
+    "volume": 600.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:56:00",
+    "open": 518.45,
+    "high": 518.7,
+    "low": 518.45,
+    "close": 518.45,
+    "volume": 731.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:57:00",
+    "open": 518.45,
+    "high": 518.6,
+    "low": 518.45,
+    "close": 518.5,
+    "volume": 112.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:58:00",
+    "open": 518.5,
+    "high": 518.85,
+    "low": 518.5,
+    "close": 518.55,
+    "volume": 1283.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:59:00",
+    "open": 518.9,
+    "high": 519.0,
+    "low": 518.55,
+    "close": 518.6,
+    "volume": 2676.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:00:00",
+    "open": 518.6,
+    "high": 519.5,
+    "low": 518.6,
+    "close": 519.2,
+    "volume": 2084.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:01:00",
+    "open": 519.1,
+    "high": 519.55,
+    "low": 519.1,
+    "close": 519.2,
+    "volume": 1249.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:02:00",
+    "open": 519.25,
+    "high": 519.35,
+    "low": 518.85,
+    "close": 519.1,
+    "volume": 3195.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:03:00",
+    "open": 519.1,
+    "high": 519.2,
+    "low": 519.1,
+    "close": 519.1,
+    "volume": 1222.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:04:00",
+    "open": 519.0,
+    "high": 519.15,
+    "low": 518.5,
+    "close": 519.0,
+    "volume": 5791.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:05:00",
+    "open": 519.0,
+    "high": 519.2,
+    "low": 519.0,
+    "close": 519.0,
+    "volume": 523.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:06:00",
+    "open": 519.0,
+    "high": 519.25,
+    "low": 519.0,
+    "close": 519.0,
+    "volume": 63.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:07:00",
+    "open": 519.0,
+    "high": 519.2,
+    "low": 518.2,
+    "close": 518.25,
+    "volume": 7570.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:08:00",
+    "open": 518.25,
+    "high": 518.8,
+    "low": 518.25,
+    "close": 518.35,
+    "volume": 630.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:09:00",
+    "open": 518.7,
+    "high": 518.7,
+    "low": 518.15,
+    "close": 518.35,
+    "volume": 1550.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:10:00",
+    "open": 518.15,
+    "high": 518.45,
+    "low": 518.05,
+    "close": 518.05,
+    "volume": 1804.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:11:00",
+    "open": 518.05,
+    "high": 518.45,
+    "low": 518.05,
+    "close": 518.35,
+    "volume": 209.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:12:00",
+    "open": 518.45,
+    "high": 518.8,
+    "low": 518.2,
+    "close": 518.55,
+    "volume": 1290.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:13:00",
+    "open": 518.7,
+    "high": 518.75,
+    "low": 518.25,
+    "close": 518.25,
+    "volume": 2365.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:14:00",
+    "open": 518.25,
+    "high": 518.25,
+    "low": 517.9,
+    "close": 518.0,
+    "volume": 2047.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:15:00",
+    "open": 518.4,
+    "high": 518.55,
+    "low": 518.15,
+    "close": 518.55,
+    "volume": 820.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:16:00",
+    "open": 518.55,
+    "high": 518.55,
+    "low": 518.3,
+    "close": 518.55,
+    "volume": 363.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:17:00",
+    "open": 518.55,
+    "high": 519.5,
+    "low": 518.4,
+    "close": 518.7,
+    "volume": 3872.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:18:00",
+    "open": 519.25,
+    "high": 519.5,
+    "low": 519.1,
+    "close": 519.3,
+    "volume": 3076.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:19:00",
+    "open": 519.5,
+    "high": 519.7,
+    "low": 519.25,
+    "close": 519.6,
+    "volume": 1380.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:20:00",
+    "open": 519.55,
+    "high": 519.7,
+    "low": 519.05,
+    "close": 519.05,
+    "volume": 2759.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:21:00",
+    "open": 519.25,
+    "high": 519.6,
+    "low": 518.6,
+    "close": 519.35,
+    "volume": 1719.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:22:00",
+    "open": 519.55,
+    "high": 519.55,
+    "low": 519.05,
+    "close": 519.1,
+    "volume": 1119.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:23:00",
+    "open": 518.85,
+    "high": 518.95,
+    "low": 518.6,
+    "close": 518.9,
+    "volume": 1862.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:24:00",
+    "open": 518.9,
+    "high": 518.9,
+    "low": 517.8,
+    "close": 517.8,
+    "volume": 3800.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:25:00",
+    "open": 518.15,
+    "high": 518.15,
+    "low": 517.8,
+    "close": 517.85,
+    "volume": 1085.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:26:00",
+    "open": 518.0,
+    "high": 518.1,
+    "low": 517.75,
+    "close": 518.0,
+    "volume": 1250.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:27:00",
+    "open": 518.0,
+    "high": 518.0,
+    "low": 517.8,
+    "close": 517.95,
+    "volume": 1556.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:28:00",
+    "open": 518.2,
+    "high": 518.2,
+    "low": 517.9,
+    "close": 518.2,
+    "volume": 1513.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:29:00",
+    "open": 518.0,
+    "high": 518.2,
+    "low": 517.0,
+    "close": 517.0,
+    "volume": 2742.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:30:00",
+    "open": 517.35,
+    "high": 517.75,
+    "low": 517.1,
+    "close": 517.45,
+    "volume": 1545.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:31:00",
+    "open": 517.65,
+    "high": 517.65,
+    "low": 516.75,
+    "close": 516.75,
+    "volume": 6103.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:32:00",
+    "open": 516.8,
+    "high": 517.2,
+    "low": 516.6,
+    "close": 517.0,
+    "volume": 2236.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:33:00",
+    "open": 517.2,
+    "high": 517.2,
+    "low": 516.85,
+    "close": 516.85,
+    "volume": 2155.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:34:00",
+    "open": 517.0,
+    "high": 517.35,
+    "low": 516.85,
+    "close": 517.2,
+    "volume": 717.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:35:00",
+    "open": 517.3,
+    "high": 517.3,
+    "low": 517.2,
+    "close": 517.2,
+    "volume": 733.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:36:00",
+    "open": 517.25,
+    "high": 517.25,
+    "low": 517.05,
+    "close": 517.2,
+    "volume": 1893.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:37:00",
+    "open": 517.2,
+    "high": 517.2,
+    "low": 517.05,
+    "close": 517.05,
+    "volume": 1150.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:38:00",
+    "open": 517.15,
+    "high": 517.15,
+    "low": 516.85,
+    "close": 516.9,
+    "volume": 2501.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:39:00",
+    "open": 516.85,
+    "high": 517.25,
+    "low": 516.75,
+    "close": 517.0,
+    "volume": 4574.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:40:00",
+    "open": 517.1,
+    "high": 517.1,
+    "low": 516.55,
+    "close": 516.75,
+    "volume": 2790.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:41:00",
+    "open": 516.85,
+    "high": 516.85,
+    "low": 516.45,
+    "close": 516.6,
+    "volume": 1676.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:42:00",
+    "open": 516.6,
+    "high": 516.6,
+    "low": 516.4,
+    "close": 516.4,
+    "volume": 885.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:43:00",
+    "open": 516.35,
+    "high": 516.55,
+    "low": 516.2,
+    "close": 516.2,
+    "volume": 1869.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:44:00",
+    "open": 516.3,
+    "high": 516.3,
+    "low": 516.05,
+    "close": 516.3,
+    "volume": 1766.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:45:00",
+    "open": 516.3,
+    "high": 516.3,
+    "low": 516.0,
+    "close": 516.05,
+    "volume": 1391.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:46:00",
+    "open": 516.25,
+    "high": 516.65,
+    "low": 515.75,
+    "close": 516.3,
+    "volume": 2815.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:47:00",
+    "open": 516.6,
+    "high": 516.6,
+    "low": 515.85,
+    "close": 515.9,
+    "volume": 1785.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:48:00",
+    "open": 516.2,
+    "high": 516.3,
+    "low": 515.8,
+    "close": 515.8,
+    "volume": 1335.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:49:00",
+    "open": 516.15,
+    "high": 516.3,
+    "low": 515.75,
+    "close": 516.1,
+    "volume": 720.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:50:00",
+    "open": 515.85,
+    "high": 516.25,
+    "low": 515.85,
+    "close": 515.9,
+    "volume": 781.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:51:00",
+    "open": 516.1,
+    "high": 516.1,
+    "low": 515.75,
+    "close": 515.75,
+    "volume": 990.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:52:00",
+    "open": 515.9,
+    "high": 515.9,
+    "low": 515.7,
+    "close": 515.75,
+    "volume": 765.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:53:00",
+    "open": 515.75,
+    "high": 515.9,
+    "low": 515.55,
+    "close": 515.55,
+    "volume": 561.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:54:00",
+    "open": 515.7,
+    "high": 515.7,
+    "low": 515.3,
+    "close": 515.65,
+    "volume": 1649.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:55:00",
+    "open": 515.65,
+    "high": 516.15,
+    "low": 515.65,
+    "close": 516.05,
+    "volume": 1235.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:56:00",
+    "open": 516.05,
+    "high": 516.05,
+    "low": 515.85,
+    "close": 515.85,
+    "volume": 495.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:57:00",
+    "open": 515.95,
+    "high": 516.15,
+    "low": 515.85,
+    "close": 516.15,
+    "volume": 710.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:58:00",
+    "open": 516.15,
+    "high": 516.15,
+    "low": 515.85,
+    "close": 515.85,
+    "volume": 2990.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:59:00",
+    "open": 515.85,
+    "high": 515.95,
+    "low": 515.5,
+    "close": 515.5,
+    "volume": 2145.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:00:00",
+    "open": 515.65,
+    "high": 515.65,
+    "low": 515.5,
+    "close": 515.6,
+    "volume": 809.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:01:00",
+    "open": 515.55,
+    "high": 515.95,
+    "low": 515.45,
+    "close": 515.85,
+    "volume": 1590.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:02:00",
+    "open": 515.7,
+    "high": 516.4,
+    "low": 515.7,
+    "close": 516.1,
+    "volume": 1334.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:03:00",
+    "open": 516.1,
+    "high": 516.1,
+    "low": 515.45,
+    "close": 515.6,
+    "volume": 1606.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:04:00",
+    "open": 515.85,
+    "high": 515.85,
+    "low": 515.6,
+    "close": 515.75,
+    "volume": 818.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:05:00",
+    "open": 515.75,
+    "high": 515.9,
+    "low": 515.65,
+    "close": 515.85,
+    "volume": 1128.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:06:00",
+    "open": 515.85,
+    "high": 515.85,
+    "low": 515.7,
+    "close": 515.8,
+    "volume": 880.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:07:00",
+    "open": 515.8,
+    "high": 515.85,
+    "low": 515.4,
+    "close": 515.4,
+    "volume": 3151.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:08:00",
+    "open": 515.6,
+    "high": 515.6,
+    "low": 515.4,
+    "close": 515.4,
+    "volume": 482.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:09:00",
+    "open": 515.7,
+    "high": 516.1,
+    "low": 515.35,
+    "close": 515.85,
+    "volume": 3860.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:10:00",
+    "open": 516.05,
+    "high": 516.05,
+    "low": 515.55,
+    "close": 515.65,
+    "volume": 1512.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:11:00",
+    "open": 515.65,
+    "high": 515.75,
+    "low": 515.2,
+    "close": 515.75,
+    "volume": 1812.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:12:00",
+    "open": 515.45,
+    "high": 515.85,
+    "low": 515.45,
+    "close": 515.6,
+    "volume": 562.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:13:00",
+    "open": 515.8,
+    "high": 516.0,
+    "low": 515.25,
+    "close": 515.8,
+    "volume": 2183.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:14:00",
+    "open": 515.8,
+    "high": 516.25,
+    "low": 515.6,
+    "close": 515.8,
+    "volume": 1650.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:15:00",
+    "open": 516.1,
+    "high": 516.3,
+    "low": 515.75,
+    "close": 515.95,
+    "volume": 1372.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:16:00",
+    "open": 516.0,
+    "high": 516.7,
+    "low": 515.95,
+    "close": 516.55,
+    "volume": 1073.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:17:00",
+    "open": 516.7,
+    "high": 516.95,
+    "low": 516.55,
+    "close": 516.95,
+    "volume": 2949.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:18:00",
+    "open": 516.65,
+    "high": 516.9,
+    "low": 516.3,
+    "close": 516.3,
+    "volume": 1975.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:19:00",
+    "open": 516.5,
+    "high": 516.5,
+    "low": 516.3,
+    "close": 516.4,
+    "volume": 897.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:20:00",
+    "open": 516.45,
+    "high": 516.65,
+    "low": 516.3,
+    "close": 516.65,
+    "volume": 1703.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:21:00",
+    "open": 516.65,
+    "high": 516.9,
+    "low": 516.45,
+    "close": 516.45,
+    "volume": 2691.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:22:00",
+    "open": 516.55,
+    "high": 516.55,
+    "low": 516.0,
+    "close": 516.45,
+    "volume": 3454.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:23:00",
+    "open": 516.45,
+    "high": 516.8,
+    "low": 516.45,
+    "close": 516.8,
+    "volume": 1559.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:24:00",
+    "open": 516.8,
+    "high": 516.8,
+    "low": 516.25,
+    "close": 516.25,
+    "volume": 1793.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:25:00",
+    "open": 516.1,
+    "high": 516.55,
+    "low": 516.05,
+    "close": 516.35,
+    "volume": 877.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:26:00",
+    "open": 516.55,
+    "high": 516.9,
+    "low": 516.35,
+    "close": 516.9,
+    "volume": 1560.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:27:00",
+    "open": 516.9,
+    "high": 516.9,
+    "low": 516.4,
+    "close": 516.45,
+    "volume": 834.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:28:00",
+    "open": 516.6,
+    "high": 517.2,
+    "low": 516.45,
+    "close": 516.95,
+    "volume": 2090.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:29:00",
+    "open": 516.9,
+    "high": 517.1,
+    "low": 516.9,
+    "close": 517.0,
+    "volume": 500.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:30:00",
+    "open": 517.1,
+    "high": 517.6,
+    "low": 517.0,
+    "close": 517.05,
+    "volume": 2261.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:31:00",
+    "open": 517.4,
+    "high": 517.45,
+    "low": 517.1,
+    "close": 517.15,
+    "volume": 724.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:32:00",
+    "open": 517.25,
+    "high": 517.3,
+    "low": 516.4,
+    "close": 516.65,
+    "volume": 2557.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:33:00",
+    "open": 516.65,
+    "high": 516.65,
+    "low": 516.35,
+    "close": 516.5,
+    "volume": 431.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:34:00",
+    "open": 516.4,
+    "high": 516.5,
+    "low": 516.2,
+    "close": 516.4,
+    "volume": 969.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:35:00",
+    "open": 516.2,
+    "high": 516.4,
+    "low": 516.2,
+    "close": 516.25,
+    "volume": 629.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:36:00",
+    "open": 516.4,
+    "high": 516.4,
+    "low": 515.75,
+    "close": 515.75,
+    "volume": 2837.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:37:00",
+    "open": 516.05,
+    "high": 516.4,
+    "low": 516.0,
+    "close": 516.15,
+    "volume": 1006.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:38:00",
+    "open": 516.15,
+    "high": 516.25,
+    "low": 516.0,
+    "close": 516.1,
+    "volume": 1160.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:39:00",
+    "open": 516.1,
+    "high": 516.4,
+    "low": 516.1,
+    "close": 516.35,
+    "volume": 1279.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:40:00",
+    "open": 516.35,
+    "high": 516.5,
+    "low": 516.25,
+    "close": 516.45,
+    "volume": 1933.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:41:00",
+    "open": 516.3,
+    "high": 516.95,
+    "low": 516.3,
+    "close": 516.95,
+    "volume": 1162.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:42:00",
+    "open": 516.95,
+    "high": 517.0,
+    "low": 516.75,
+    "close": 516.8,
+    "volume": 1229.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:43:00",
+    "open": 516.95,
+    "high": 516.95,
+    "low": 516.8,
+    "close": 516.95,
+    "volume": 539.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:44:00",
+    "open": 516.95,
+    "high": 516.95,
+    "low": 516.8,
+    "close": 516.8,
+    "volume": 489.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:45:00",
+    "open": 516.95,
+    "high": 516.95,
+    "low": 516.75,
+    "close": 516.9,
+    "volume": 5022.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:46:00",
+    "open": 516.9,
+    "high": 516.9,
+    "low": 516.55,
+    "close": 516.65,
+    "volume": 1329.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:47:00",
+    "open": 516.65,
+    "high": 516.65,
+    "low": 516.4,
+    "close": 516.65,
+    "volume": 1066.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:48:00",
+    "open": 516.65,
+    "high": 516.65,
+    "low": 515.4,
+    "close": 515.75,
+    "volume": 2037.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:49:00",
+    "open": 515.5,
+    "high": 516.45,
+    "low": 515.5,
+    "close": 516.2,
+    "volume": 1956.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:50:00",
+    "open": 516.45,
+    "high": 516.45,
+    "low": 516.2,
+    "close": 516.2,
+    "volume": 388.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:51:00",
+    "open": 516.2,
+    "high": 516.4,
+    "low": 515.85,
+    "close": 515.95,
+    "volume": 1824.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:52:00",
+    "open": 516.1,
+    "high": 516.25,
+    "low": 515.95,
+    "close": 516.25,
+    "volume": 754.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:53:00",
+    "open": 516.4,
+    "high": 516.4,
+    "low": 515.65,
+    "close": 515.65,
+    "volume": 1746.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:54:00",
+    "open": 515.65,
+    "high": 515.8,
+    "low": 515.65,
+    "close": 515.65,
+    "volume": 849.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:55:00",
+    "open": 515.75,
+    "high": 515.75,
+    "low": 515.2,
+    "close": 515.2,
+    "volume": 1973.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:56:00",
+    "open": 515.25,
+    "high": 515.8,
+    "low": 515.1,
+    "close": 515.4,
+    "volume": 3858.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:57:00",
+    "open": 515.4,
+    "high": 515.65,
+    "low": 515.2,
+    "close": 515.5,
+    "volume": 747.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:58:00",
+    "open": 515.6,
+    "high": 515.6,
+    "low": 515.3,
+    "close": 515.45,
+    "volume": 2524.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:59:00",
+    "open": 515.45,
+    "high": 515.6,
+    "low": 515.45,
+    "close": 515.6,
+    "volume": 1223.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:00:00",
+    "open": 515.6,
+    "high": 515.6,
+    "low": 515.0,
+    "close": 515.0,
+    "volume": 6097.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:01:00",
+    "open": 515.35,
+    "high": 515.45,
+    "low": 515.0,
+    "close": 515.45,
+    "volume": 2321.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:02:00",
+    "open": 515.25,
+    "high": 516.15,
+    "low": 515.25,
+    "close": 516.15,
+    "volume": 9636.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:03:00",
+    "open": 516.15,
+    "high": 516.15,
+    "low": 515.85,
+    "close": 515.85,
+    "volume": 243.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:04:00",
+    "open": 516.05,
+    "high": 516.05,
+    "low": 515.65,
+    "close": 515.65,
+    "volume": 3932.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:05:00",
+    "open": 515.65,
+    "high": 515.65,
+    "low": 515.5,
+    "close": 515.65,
+    "volume": 851.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:06:00",
+    "open": 515.65,
+    "high": 515.7,
+    "low": 515.5,
+    "close": 515.55,
+    "volume": 672.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:07:00",
+    "open": 515.65,
+    "high": 515.7,
+    "low": 515.45,
+    "close": 515.65,
+    "volume": 696.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:08:00",
+    "open": 515.4,
+    "high": 515.65,
+    "low": 515.4,
+    "close": 515.55,
+    "volume": 754.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:09:00",
+    "open": 515.55,
+    "high": 515.8,
+    "low": 515.45,
+    "close": 515.55,
+    "volume": 730.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:10:00",
+    "open": 515.75,
+    "high": 515.75,
+    "low": 515.55,
+    "close": 515.75,
+    "volume": 613.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:11:00",
+    "open": 515.7,
+    "high": 515.7,
+    "low": 515.5,
+    "close": 515.5,
+    "volume": 1586.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:12:00",
+    "open": 515.65,
+    "high": 515.65,
+    "low": 515.1,
+    "close": 515.1,
+    "volume": 3458.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:13:00",
+    "open": 515.35,
+    "high": 515.65,
+    "low": 515.15,
+    "close": 515.45,
+    "volume": 1155.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:14:00",
+    "open": 515.45,
+    "high": 515.65,
+    "low": 515.2,
+    "close": 515.2,
+    "volume": 1313.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:15:00",
+    "open": 515.55,
+    "high": 515.55,
+    "low": 515.25,
+    "close": 515.3,
+    "volume": 2482.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:16:00",
+    "open": 515.25,
+    "high": 515.55,
+    "low": 515.2,
+    "close": 515.55,
+    "volume": 816.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:17:00",
+    "open": 515.3,
+    "high": 515.55,
+    "low": 515.3,
+    "close": 515.55,
+    "volume": 1370.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:18:00",
+    "open": 515.55,
+    "high": 515.55,
+    "low": 515.2,
+    "close": 515.2,
+    "volume": 3406.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:19:00",
+    "open": 515.35,
+    "high": 515.35,
+    "low": 514.7,
+    "close": 514.7,
+    "volume": 6397.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:20:00",
+    "open": 514.7,
+    "high": 515.35,
+    "low": 514.6,
+    "close": 515.35,
+    "volume": 3316.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:21:00",
+    "open": 515.35,
+    "high": 515.4,
+    "low": 515.05,
+    "close": 515.2,
+    "volume": 2227.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:22:00",
+    "open": 515.4,
+    "high": 515.4,
+    "low": 514.85,
+    "close": 514.85,
+    "volume": 1478.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:23:00",
+    "open": 515.15,
+    "high": 515.35,
+    "low": 514.9,
+    "close": 515.35,
+    "volume": 1250.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:24:00",
+    "open": 515.35,
+    "high": 515.9,
+    "low": 515.05,
+    "close": 515.65,
+    "volume": 889.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:25:00",
+    "open": 515.8,
+    "high": 516.35,
+    "low": 515.65,
+    "close": 516.25,
+    "volume": 1329.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:26:00",
+    "open": 516.25,
+    "high": 516.25,
+    "low": 515.65,
+    "close": 515.65,
+    "volume": 3170.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:27:00",
+    "open": 515.8,
+    "high": 516.0,
+    "low": 515.4,
+    "close": 515.4,
+    "volume": 3620.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:28:00",
+    "open": 515.5,
+    "high": 515.6,
+    "low": 515.05,
+    "close": 515.2,
+    "volume": 5601.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:29:00",
+    "open": 515.2,
+    "high": 515.3,
+    "low": 515.1,
+    "close": 515.1,
+    "volume": 1092.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:30:00",
+    "open": 515.05,
+    "high": 515.3,
+    "low": 514.75,
+    "close": 515.3,
+    "volume": 3336.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:31:00",
+    "open": 515.05,
+    "high": 515.45,
+    "low": 515.0,
+    "close": 515.3,
+    "volume": 8815.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:32:00",
+    "open": 515.25,
+    "high": 515.25,
+    "low": 515.05,
+    "close": 515.15,
+    "volume": 1514.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:33:00",
+    "open": 515.15,
+    "high": 515.5,
+    "low": 514.55,
+    "close": 514.55,
+    "volume": 3324.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:34:00",
+    "open": 514.75,
+    "high": 514.8,
+    "low": 514.5,
+    "close": 514.75,
+    "volume": 3328.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:35:00",
+    "open": 514.8,
+    "high": 515.0,
+    "low": 514.7,
+    "close": 514.9,
+    "volume": 3469.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:36:00",
+    "open": 514.9,
+    "high": 514.9,
+    "low": 514.75,
+    "close": 514.9,
+    "volume": 1292.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:37:00",
+    "open": 514.7,
+    "high": 514.8,
+    "low": 514.25,
+    "close": 514.25,
+    "volume": 2786.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:38:00",
+    "open": 514.25,
+    "high": 514.5,
+    "low": 513.8,
+    "close": 513.8,
+    "volume": 4065.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:39:00",
+    "open": 513.95,
+    "high": 514.55,
+    "low": 513.95,
+    "close": 514.3,
+    "volume": 3526.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:40:00",
+    "open": 514.4,
+    "high": 514.4,
+    "low": 514.3,
+    "close": 514.4,
+    "volume": 791.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:41:00",
+    "open": 514.4,
+    "high": 514.4,
+    "low": 514.25,
+    "close": 514.4,
+    "volume": 1696.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:42:00",
+    "open": 514.4,
+    "high": 514.4,
+    "low": 514.0,
+    "close": 514.15,
+    "volume": 1671.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:43:00",
+    "open": 514.15,
+    "high": 514.15,
+    "low": 513.95,
+    "close": 514.1,
+    "volume": 628.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:44:00",
+    "open": 513.95,
+    "high": 514.1,
+    "low": 513.8,
+    "close": 513.9,
+    "volume": 2379.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:45:00",
+    "open": 513.9,
+    "high": 513.95,
+    "low": 513.2,
+    "close": 513.95,
+    "volume": 4373.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:46:00",
+    "open": 514.2,
+    "high": 514.2,
+    "low": 514.0,
+    "close": 514.1,
+    "volume": 979.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:47:00",
+    "open": 514.0,
+    "high": 514.2,
+    "low": 514.0,
+    "close": 514.05,
+    "volume": 1622.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:48:00",
+    "open": 514.05,
+    "high": 514.05,
+    "low": 513.05,
+    "close": 513.1,
+    "volume": 3085.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:49:00",
+    "open": 513.25,
+    "high": 513.35,
+    "low": 512.9,
+    "close": 513.0,
+    "volume": 4442.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:50:00",
+    "open": 513.0,
+    "high": 513.3,
+    "low": 513.0,
+    "close": 513.2,
+    "volume": 2762.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:51:00",
+    "open": 513.25,
+    "high": 513.7,
+    "low": 513.2,
+    "close": 513.4,
+    "volume": 1958.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:52:00",
+    "open": 513.4,
+    "high": 513.65,
+    "low": 513.05,
+    "close": 513.65,
+    "volume": 2559.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:53:00",
+    "open": 513.6,
+    "high": 513.85,
+    "low": 513.3,
+    "close": 513.8,
+    "volume": 1532.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:54:00",
+    "open": 513.8,
+    "high": 513.8,
+    "low": 513.55,
+    "close": 513.65,
+    "volume": 321.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:55:00",
+    "open": 513.8,
+    "high": 513.8,
+    "low": 513.15,
+    "close": 513.55,
+    "volume": 6243.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:56:00",
+    "open": 513.5,
+    "high": 513.65,
+    "low": 513.0,
+    "close": 513.35,
+    "volume": 1555.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:57:00",
+    "open": 513.55,
+    "high": 513.55,
+    "low": 513.1,
+    "close": 513.1,
+    "volume": 625.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:58:00",
+    "open": 513.0,
+    "high": 513.5,
+    "low": 513.0,
+    "close": 513.45,
+    "volume": 1053.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:59:00",
+    "open": 513.45,
+    "high": 513.45,
+    "low": 513.3,
+    "close": 513.3,
+    "volume": 660.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:00:00",
+    "open": 513.4,
+    "high": 513.4,
+    "low": 513.3,
+    "close": 513.3,
+    "volume": 938.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:01:00",
+    "open": 513.4,
+    "high": 513.4,
+    "low": 512.6,
+    "close": 512.65,
+    "volume": 3183.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:02:00",
+    "open": 512.85,
+    "high": 512.85,
+    "low": 512.45,
+    "close": 512.7,
+    "volume": 2148.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:03:00",
+    "open": 512.6,
+    "high": 512.65,
+    "low": 512.3,
+    "close": 512.3,
+    "volume": 588.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:04:00",
+    "open": 512.25,
+    "high": 513.0,
+    "low": 512.25,
+    "close": 512.75,
+    "volume": 1972.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:05:00",
+    "open": 512.85,
+    "high": 513.15,
+    "low": 512.85,
+    "close": 513.05,
+    "volume": 844.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:06:00",
+    "open": 513.05,
+    "high": 513.2,
+    "low": 512.85,
+    "close": 513.0,
+    "volume": 475.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:07:00",
+    "open": 513.15,
+    "high": 513.15,
+    "low": 512.95,
+    "close": 512.95,
+    "volume": 677.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:08:00",
+    "open": 513.15,
+    "high": 513.5,
+    "low": 513.0,
+    "close": 513.3,
+    "volume": 1612.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:09:00",
+    "open": 513.4,
+    "high": 513.4,
+    "low": 513.1,
+    "close": 513.1,
+    "volume": 3987.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:10:00",
+    "open": 513.25,
+    "high": 513.25,
+    "low": 513.1,
+    "close": 513.25,
+    "volume": 1063.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:11:00",
+    "open": 513.25,
+    "high": 513.25,
+    "low": 512.65,
+    "close": 512.7,
+    "volume": 4330.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:12:00",
+    "open": 512.95,
+    "high": 513.15,
+    "low": 512.6,
+    "close": 513.15,
+    "volume": 3966.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:13:00",
+    "open": 513.15,
+    "high": 513.45,
+    "low": 512.95,
+    "close": 513.25,
+    "volume": 3222.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:14:00",
+    "open": 513.2,
+    "high": 513.55,
+    "low": 513.2,
+    "close": 513.4,
+    "volume": 2750.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:15:00",
+    "open": 513.4,
+    "high": 513.5,
+    "low": 512.9,
+    "close": 513.3,
+    "volume": 5562.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:16:00",
+    "open": 513.55,
+    "high": 513.9,
+    "low": 513.15,
+    "close": 513.9,
+    "volume": 5615.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:17:00",
+    "open": 513.7,
+    "high": 513.95,
+    "low": 513.1,
+    "close": 513.1,
+    "volume": 7764.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:18:00",
+    "open": 513.3,
+    "high": 513.3,
+    "low": 513.0,
+    "close": 513.1,
+    "volume": 2937.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:19:00",
+    "open": 513.15,
+    "high": 513.25,
+    "low": 513.1,
+    "close": 513.25,
+    "volume": 2367.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:20:00",
+    "open": 513.3,
+    "high": 513.4,
+    "low": 512.9,
+    "close": 512.9,
+    "volume": 2287.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:21:00",
+    "open": 512.75,
+    "high": 512.85,
+    "low": 512.5,
+    "close": 512.5,
+    "volume": 2180.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:22:00",
+    "open": 512.75,
+    "high": 513.9,
+    "low": 512.75,
+    "close": 513.7,
+    "volume": 11344.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:23:00",
+    "open": 513.9,
+    "high": 514.6,
+    "low": 513.65,
+    "close": 514.6,
+    "volume": 10190.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:24:00",
+    "open": 514.6,
+    "high": 515.15,
+    "low": 514.5,
+    "close": 515.15,
+    "volume": 4680.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:25:00",
+    "open": 515.0,
+    "high": 515.1,
+    "low": 514.85,
+    "close": 515.0,
+    "volume": 1325.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:26:00",
+    "open": 515.0,
+    "high": 515.0,
+    "low": 514.3,
+    "close": 514.65,
+    "volume": 3448.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:27:00",
+    "open": 515.25,
+    "high": 515.5,
+    "low": 515.0,
+    "close": 515.5,
+    "volume": 3746.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:28:00",
+    "open": 515.75,
+    "high": 516.3,
+    "low": 515.7,
+    "close": 516.1,
+    "volume": 3763.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:29:00",
+    "open": 516.1,
+    "high": 516.2,
+    "low": 515.85,
+    "close": 516.2,
+    "volume": 900.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:30:00",
+    "open": 516.5,
+    "high": 516.75,
+    "low": 515.9,
+    "close": 515.9,
+    "volume": 3089.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:31:00",
+    "open": 515.95,
+    "high": 516.5,
+    "low": 515.8,
+    "close": 516.45,
+    "volume": 1650.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:32:00",
+    "open": 516.45,
+    "high": 516.5,
+    "low": 516.25,
+    "close": 516.35,
+    "volume": 2100.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:33:00",
+    "open": 516.35,
+    "high": 516.45,
+    "low": 516.35,
+    "close": 516.4,
+    "volume": 370.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:34:00",
+    "open": 516.45,
+    "high": 516.45,
+    "low": 516.15,
+    "close": 516.25,
+    "volume": 1654.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:35:00",
+    "open": 516.25,
+    "high": 516.25,
+    "low": 515.7,
+    "close": 515.8,
+    "volume": 1309.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:36:00",
+    "open": 515.95,
+    "high": 516.25,
+    "low": 515.95,
+    "close": 516.05,
+    "volume": 1096.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:37:00",
+    "open": 516.2,
+    "high": 516.2,
+    "low": 516.05,
+    "close": 516.2,
+    "volume": 2208.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:38:00",
+    "open": 516.15,
+    "high": 516.15,
+    "low": 515.7,
+    "close": 515.7,
+    "volume": 1294.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:39:00",
+    "open": 515.9,
+    "high": 515.9,
+    "low": 515.2,
+    "close": 515.2,
+    "volume": 1922.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:40:00",
+    "open": 515.5,
+    "high": 515.5,
+    "low": 515.05,
+    "close": 515.5,
+    "volume": 1881.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:41:00",
+    "open": 515.75,
+    "high": 515.75,
+    "low": 515.35,
+    "close": 515.35,
+    "volume": 527.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:42:00",
+    "open": 515.5,
+    "high": 515.5,
+    "low": 515.0,
+    "close": 515.05,
+    "volume": 825.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:43:00",
+    "open": 515.2,
+    "high": 515.2,
+    "low": 515.05,
+    "close": 515.05,
+    "volume": 774.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:44:00",
+    "open": 515.2,
+    "high": 515.2,
+    "low": 514.8,
+    "close": 514.8,
+    "volume": 2135.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:45:00",
+    "open": 515.05,
+    "high": 515.05,
+    "low": 514.8,
+    "close": 514.85,
+    "volume": 1319.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:46:00",
+    "open": 514.85,
+    "high": 515.15,
+    "low": 514.85,
+    "close": 514.9,
+    "volume": 697.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:47:00",
+    "open": 514.95,
+    "high": 515.55,
+    "low": 514.95,
+    "close": 515.2,
+    "volume": 2106.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:48:00",
+    "open": 515.55,
+    "high": 515.55,
+    "low": 515.25,
+    "close": 515.5,
+    "volume": 752.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:49:00",
+    "open": 515.6,
+    "high": 515.7,
+    "low": 515.35,
+    "close": 515.35,
+    "volume": 5465.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:50:00",
+    "open": 515.55,
+    "high": 515.55,
+    "low": 515.15,
+    "close": 515.2,
+    "volume": 1409.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:51:00",
+    "open": 515.3,
+    "high": 515.3,
+    "low": 514.4,
+    "close": 514.4,
+    "volume": 1699.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:52:00",
+    "open": 514.65,
+    "high": 514.65,
+    "low": 514.25,
+    "close": 514.3,
+    "volume": 907.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:53:00",
+    "open": 514.3,
+    "high": 514.7,
+    "low": 514.25,
+    "close": 514.7,
+    "volume": 1598.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:54:00",
+    "open": 514.8,
+    "high": 514.85,
+    "low": 514.3,
+    "close": 514.3,
+    "volume": 1952.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:55:00",
+    "open": 514.55,
+    "high": 514.55,
+    "low": 514.05,
+    "close": 514.3,
+    "volume": 1703.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:56:00",
+    "open": 514.3,
+    "high": 514.45,
+    "low": 514.25,
+    "close": 514.45,
+    "volume": 1402.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:57:00",
+    "open": 514.75,
+    "high": 514.75,
+    "low": 514.5,
+    "close": 514.55,
+    "volume": 1281.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:58:00",
+    "open": 514.75,
+    "high": 514.75,
+    "low": 514.5,
+    "close": 514.6,
+    "volume": 2283.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:59:00",
+    "open": 514.85,
+    "high": 514.85,
+    "low": 514.5,
+    "close": 514.55,
+    "volume": 1044.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:00:00",
+    "open": 514.75,
+    "high": 514.75,
+    "low": 514.5,
+    "close": 514.5,
+    "volume": 1111.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:01:00",
+    "open": 514.7,
+    "high": 514.7,
+    "low": 514.45,
+    "close": 514.45,
+    "volume": 3781.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:02:00",
+    "open": 514.55,
+    "high": 514.55,
+    "low": 513.8,
+    "close": 513.8,
+    "volume": 1529.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:03:00",
+    "open": 513.8,
+    "high": 514.0,
+    "low": 513.65,
+    "close": 513.65,
+    "volume": 4004.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:04:00",
+    "open": 513.65,
+    "high": 513.8,
+    "low": 513.05,
+    "close": 513.05,
+    "volume": 2061.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:05:00",
+    "open": 513.35,
+    "high": 513.35,
+    "low": 512.75,
+    "close": 513.05,
+    "volume": 1402.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:06:00",
+    "open": 513.05,
+    "high": 513.25,
+    "low": 512.7,
+    "close": 512.7,
+    "volume": 1444.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:07:00",
+    "open": 512.9,
+    "high": 513.45,
+    "low": 512.7,
+    "close": 513.45,
+    "volume": 1415.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:08:00",
+    "open": 513.25,
+    "high": 513.5,
+    "low": 513.05,
+    "close": 513.1,
+    "volume": 1622.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:09:00",
+    "open": 513.4,
+    "high": 513.5,
+    "low": 512.75,
+    "close": 513.0,
+    "volume": 3445.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:10:00",
+    "open": 513.25,
+    "high": 513.25,
+    "low": 513.0,
+    "close": 513.25,
+    "volume": 1183.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:11:00",
+    "open": 513.25,
+    "high": 513.7,
+    "low": 513.2,
+    "close": 513.25,
+    "volume": 1193.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:12:00",
+    "open": 513.45,
+    "high": 513.8,
+    "low": 513.2,
+    "close": 513.8,
+    "volume": 1514.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:13:00",
+    "open": 513.55,
+    "high": 513.55,
+    "low": 513.3,
+    "close": 513.3,
+    "volume": 817.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:14:00",
+    "open": 513.5,
+    "high": 513.5,
+    "low": 513.05,
+    "close": 513.05,
+    "volume": 1810.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:15:00",
+    "open": 513.25,
+    "high": 513.25,
+    "low": 512.95,
+    "close": 512.95,
+    "volume": 1875.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:16:00",
+    "open": 512.95,
+    "high": 513.1,
+    "low": 512.85,
+    "close": 512.85,
+    "volume": 1487.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:17:00",
+    "open": 512.95,
+    "high": 513.1,
+    "low": 512.8,
+    "close": 512.95,
+    "volume": 1646.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:18:00",
+    "open": 513.1,
+    "high": 513.4,
+    "low": 512.95,
+    "close": 513.25,
+    "volume": 1363.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:19:00",
+    "open": 513.4,
+    "high": 513.4,
+    "low": 513.05,
+    "close": 513.05,
+    "volume": 2401.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:20:00",
+    "open": 513.3,
+    "high": 513.3,
+    "low": 513.0,
+    "close": 513.05,
+    "volume": 913.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:21:00",
+    "open": 513.15,
+    "high": 513.15,
+    "low": 513.05,
+    "close": 513.05,
+    "volume": 963.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:22:00",
+    "open": 513.15,
+    "high": 513.15,
+    "low": 513.05,
+    "close": 513.05,
+    "volume": 695.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:23:00",
+    "open": 513.15,
+    "high": 513.15,
+    "low": 512.85,
+    "close": 512.85,
+    "volume": 2546.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:24:00",
+    "open": 512.9,
+    "high": 512.9,
+    "low": 512.8,
+    "close": 512.8,
+    "volume": 923.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:25:00",
+    "open": 512.85,
+    "high": 512.85,
+    "low": 512.8,
+    "close": 512.8,
+    "volume": 1343.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:26:00",
+    "open": 512.8,
+    "high": 512.9,
+    "low": 512.8,
+    "close": 512.9,
+    "volume": 1706.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:27:00",
+    "open": 512.9,
+    "high": 513.5,
+    "low": 512.8,
+    "close": 513.45,
+    "volume": 4645.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:28:00",
+    "open": 513.5,
+    "high": 513.5,
+    "low": 513.05,
+    "close": 513.15,
+    "volume": 2518.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:29:00",
+    "open": 513.25,
+    "high": 513.55,
+    "low": 513.25,
+    "close": 513.35,
+    "volume": 1021.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:30:00",
+    "open": 513.45,
+    "high": 513.45,
+    "low": 513.1,
+    "close": 513.1,
+    "volume": 1847.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:31:00",
+    "open": 513.15,
+    "high": 513.35,
+    "low": 513.15,
+    "close": 513.2,
+    "volume": 1643.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:32:00",
+    "open": 513.2,
+    "high": 513.35,
+    "low": 513.2,
+    "close": 513.25,
+    "volume": 885.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:33:00",
+    "open": 513.3,
+    "high": 513.5,
+    "low": 513.05,
+    "close": 513.3,
+    "volume": 4814.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:34:00",
+    "open": 513.45,
+    "high": 513.85,
+    "low": 513.45,
+    "close": 513.5,
+    "volume": 3972.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:35:00",
+    "open": 513.65,
+    "high": 513.65,
+    "low": 513.3,
+    "close": 513.5,
+    "volume": 1795.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:36:00",
+    "open": 513.65,
+    "high": 513.65,
+    "low": 513.25,
+    "close": 513.3,
+    "volume": 5676.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:37:00",
+    "open": 513.45,
+    "high": 513.65,
+    "low": 512.75,
+    "close": 513.6,
+    "volume": 13491.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:38:00",
+    "open": 513.5,
+    "high": 514.15,
+    "low": 513.5,
+    "close": 513.95,
+    "volume": 3935.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:39:00",
+    "open": 514.05,
+    "high": 514.15,
+    "low": 513.95,
+    "close": 514.1,
+    "volume": 2149.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:40:00",
+    "open": 514.1,
+    "high": 514.75,
+    "low": 514.1,
+    "close": 514.75,
+    "volume": 3464.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:41:00",
+    "open": 514.65,
+    "high": 514.8,
+    "low": 514.65,
+    "close": 514.8,
+    "volume": 3211.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:42:00",
+    "open": 514.8,
+    "high": 515.15,
+    "low": 514.7,
+    "close": 515.0,
+    "volume": 4064.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:43:00",
+    "open": 515.05,
+    "high": 515.3,
+    "low": 515.0,
+    "close": 515.2,
+    "volume": 3369.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:44:00",
+    "open": 515.2,
+    "high": 515.25,
+    "low": 514.75,
+    "close": 514.9,
+    "volume": 5150.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:45:00",
+    "open": 514.9,
+    "high": 515.1,
+    "low": 514.8,
+    "close": 514.85,
+    "volume": 2690.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:46:00",
+    "open": 514.95,
+    "high": 515.05,
+    "low": 514.85,
+    "close": 514.9,
+    "volume": 1265.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:47:00",
+    "open": 514.9,
+    "high": 515.05,
+    "low": 514.3,
+    "close": 514.3,
+    "volume": 4566.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:48:00",
+    "open": 514.6,
+    "high": 514.8,
+    "low": 514.45,
+    "close": 514.65,
+    "volume": 2350.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:49:00",
+    "open": 514.8,
+    "high": 514.8,
+    "low": 514.65,
+    "close": 514.65,
+    "volume": 1438.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:50:00",
+    "open": 514.65,
+    "high": 514.9,
+    "low": 514.45,
+    "close": 514.5,
+    "volume": 6585.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:51:00",
+    "open": 514.65,
+    "high": 514.7,
+    "low": 514.5,
+    "close": 514.55,
+    "volume": 2391.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:52:00",
+    "open": 514.55,
+    "high": 514.55,
+    "low": 514.5,
+    "close": 514.5,
+    "volume": 1355.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:53:00",
+    "open": 514.5,
+    "high": 514.95,
+    "low": 513.9,
+    "close": 513.9,
+    "volume": 29167.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:54:00",
+    "open": 513.95,
+    "high": 514.15,
+    "low": 513.85,
+    "close": 513.9,
+    "volume": 3756.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:55:00",
+    "open": 514.0,
+    "high": 514.6,
+    "low": 513.95,
+    "close": 514.3,
+    "volume": 27434.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:56:00",
+    "open": 514.45,
+    "high": 514.7,
+    "low": 514.05,
+    "close": 514.05,
+    "volume": 7133.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:57:00",
+    "open": 514.3,
+    "high": 514.35,
+    "low": 513.9,
+    "close": 513.9,
+    "volume": 4694.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:58:00",
+    "open": 514.15,
+    "high": 514.3,
+    "low": 513.95,
+    "close": 514.0,
+    "volume": 2068.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:59:00",
+    "open": 514.0,
+    "high": 514.2,
+    "low": 514.0,
+    "close": 514.15,
+    "volume": 1175.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:00:00",
+    "open": 514.15,
+    "high": 514.25,
+    "low": 513.15,
+    "close": 513.4,
+    "volume": 15179.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:01:00",
+    "open": 513.5,
+    "high": 513.5,
+    "low": 513.0,
+    "close": 513.45,
+    "volume": 14398.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:02:00",
+    "open": 513.5,
+    "high": 513.5,
+    "low": 513.2,
+    "close": 513.35,
+    "volume": 11108.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:03:00",
+    "open": 513.35,
+    "high": 513.5,
+    "low": 513.2,
+    "close": 513.5,
+    "volume": 8670.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:04:00",
+    "open": 513.4,
+    "high": 513.5,
+    "low": 513.2,
+    "close": 513.2,
+    "volume": 10396.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:05:00",
+    "open": 513.3,
+    "high": 513.35,
+    "low": 513.2,
+    "close": 513.3,
+    "volume": 5637.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:06:00",
+    "open": 513.25,
+    "high": 513.4,
+    "low": 513.05,
+    "close": 513.25,
+    "volume": 56955.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:07:00",
+    "open": 513.25,
+    "high": 513.25,
+    "low": 513.2,
+    "close": 513.2,
+    "volume": 20517.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:08:00",
+    "open": 513.2,
+    "high": 513.25,
+    "low": 513.05,
+    "close": 513.15,
+    "volume": 9174.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:09:00",
+    "open": 513.15,
+    "high": 513.2,
+    "low": 512.9,
+    "close": 513.0,
+    "volume": 9766.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:10:00",
+    "open": 512.75,
+    "high": 513.25,
+    "low": 512.6,
+    "close": 512.9,
+    "volume": 90990.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:11:00",
+    "open": 512.95,
+    "high": 512.95,
+    "low": 512.25,
+    "close": 512.25,
+    "volume": 22867.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:12:00",
+    "open": 512.2,
+    "high": 513.2,
+    "low": 512.1,
+    "close": 513.0,
+    "volume": 66908.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:13:00",
+    "open": 513.0,
+    "high": 513.6,
+    "low": 512.8,
+    "close": 513.3,
+    "volume": 11550.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:14:00",
+    "open": 513.3,
+    "high": 513.65,
+    "low": 513.3,
+    "close": 513.55,
+    "volume": 7556.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:15:00",
+    "open": 513.65,
+    "high": 513.8,
+    "low": 513.05,
+    "close": 513.1,
+    "volume": 12108.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:16:00",
+    "open": 513.15,
+    "high": 513.4,
+    "low": 512.95,
+    "close": 513.05,
+    "volume": 11024.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:17:00",
+    "open": 513.05,
+    "high": 513.15,
+    "low": 512.8,
+    "close": 513.0,
+    "volume": 20321.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:18:00",
+    "open": 513.0,
+    "high": 513.0,
+    "low": 512.65,
+    "close": 513.0,
+    "volume": 6758.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:19:00",
+    "open": 513.0,
+    "high": 513.4,
+    "low": 513.0,
+    "close": 513.2,
+    "volume": 14769.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:20:00",
+    "open": 513.25,
+    "high": 513.25,
+    "low": 513.05,
+    "close": 513.05,
+    "volume": 9586.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:21:00",
+    "open": 513.05,
+    "high": 514.5,
+    "low": 512.95,
+    "close": 514.4,
+    "volume": 15450.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:22:00",
+    "open": 514.6,
+    "high": 514.65,
+    "low": 514.55,
+    "close": 514.65,
+    "volume": 7461.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:23:00",
+    "open": 514.5,
+    "high": 514.8,
+    "low": 514.5,
+    "close": 514.8,
+    "volume": 10851.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:24:00",
+    "open": 514.8,
+    "high": 515.2,
+    "low": 514.65,
+    "close": 515.2,
+    "volume": 6019.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:25:00",
+    "open": 515.15,
+    "high": 515.75,
+    "low": 515.15,
+    "close": 515.75,
+    "volume": 15044.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:26:00",
+    "open": 515.75,
+    "high": 516.1,
+    "low": 515.7,
+    "close": 516.05,
+    "volume": 9329.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:27:00",
+    "open": 516.15,
+    "high": 516.35,
+    "low": 514.85,
+    "close": 515.2,
+    "volume": 14186.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:28:00",
+    "open": 515.15,
+    "high": 515.15,
+    "low": 513.3,
+    "close": 514.55,
+    "volume": 16608.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:29:00",
+    "open": 514.55,
+    "high": 515.9,
+    "low": 513.05,
+    "close": 515.9,
+    "volume": 6766.0,
+    "symbol": "DABUR",
+    "source": "dhan_intraday_1m"
+  }
+]

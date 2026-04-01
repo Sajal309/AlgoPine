@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 918.8,
+    "high": 928.0,
+    "low": 914.3,
+    "close": 924.65,
+    "volume": 1081763.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 934.0,
+    "high": 940.0,
+    "low": 920.6,
+    "close": 929.75,
+    "volume": 1061729.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 934.2,
+    "high": 959.0,
+    "low": 931.8,
+    "close": 956.6,
+    "volume": 1737341.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 960.0,
+    "high": 960.0,
+    "low": 944.55,
+    "close": 949.8,
+    "volume": 1204974.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 955.0,
+    "high": 958.9,
+    "low": 941.5,
+    "close": 947.85,
+    "volume": 851085.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 949.05,
+    "high": 950.0,
+    "low": 930.1,
+    "close": 942.9,
+    "volume": 1072123.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 942.0,
+    "high": 954.9,
+    "low": 937.0,
+    "close": 949.6,
+    "volume": 911020.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 956.6,
+    "high": 968.9,
+    "low": 948.05,
+    "close": 967.15,
+    "volume": 1786226.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 973.3,
+    "high": 977.0,
+    "low": 958.9,
+    "close": 965.95,
+    "volume": 1846188.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 969.0,
+    "high": 974.95,
+    "low": 962.0,
+    "close": 970.0,
+    "volume": 836103.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 969.0,
+    "high": 979.0,
+    "low": 960.0,
+    "close": 977.65,
+    "volume": 817441.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 980.0,
+    "high": 983.2,
+    "low": 965.0,
+    "close": 966.65,
+    "volume": 763410.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 967.0,
+    "high": 970.2,
+    "low": 952.05,
+    "close": 962.6,
+    "volume": 1596331.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 966.0,
+    "high": 970.8,
+    "low": 953.25,
+    "close": 968.4,
+    "volume": 970002.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 967.6,
+    "high": 968.5,
+    "low": 950.35,
+    "close": 953.95,
+    "volume": 2694235.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 950.0,
+    "high": 972.25,
+    "low": 950.0,
+    "close": 966.25,
+    "volume": 975105.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 969.0,
+    "high": 979.3,
+    "low": 962.7,
+    "close": 967.7,
+    "volume": 1333250.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 969.0,
+    "high": 972.15,
+    "low": 952.85,
+    "close": 960.4,
+    "volume": 1197147.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 960.4,
+    "high": 965.0,
+    "low": 942.5,
+    "close": 944.6,
+    "volume": 1486815.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 939.0,
+    "high": 944.6,
+    "low": 929.35,
+    "close": 932.75,
+    "volume": 1580604.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 938.0,
+    "high": 974.9,
+    "low": 933.9,
+    "close": 970.75,
+    "volume": 4072382.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 972.0,
+    "high": 973.5,
+    "low": 958.4,
+    "close": 969.8,
+    "volume": 2065028.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 971.0,
+    "high": 996.9,
+    "low": 967.5,
+    "close": 989.65,
+    "volume": 2567566.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 996.1,
+    "high": 1004.7,
+    "low": 970.85,
+    "close": 980.4,
+    "volume": 3470330.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 994.0,
+    "high": 1060.1,
+    "low": 987.1,
+    "close": 1053.9,
+    "volume": 10745414.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 1053.9,
+    "high": 1055.5,
+    "low": 1035.05,
+    "close": 1041.8,
+    "volume": 3101947.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 1041.8,
+    "high": 1059.95,
+    "low": 1041.3,
+    "close": 1055.35,
+    "volume": 2109565.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 1061.0,
+    "high": 1072.55,
+    "low": 1050.0,
+    "close": 1068.85,
+    "volume": 2248117.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 1062.0,
+    "high": 1067.85,
+    "low": 1047.25,
+    "close": 1060.3,
+    "volume": 2321964.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 1062.0,
+    "high": 1103.15,
+    "low": 1060.3,
+    "close": 1095.15,
+    "volume": 4683912.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 1095.15,
+    "high": 1102.4,
+    "low": 1079.8,
+    "close": 1081.4,
+    "volume": 1549189.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 1085.75,
+    "high": 1096.75,
+    "low": 1077.05,
+    "close": 1087.6,
+    "volume": 1749228.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 1095.0,
+    "high": 1097.95,
+    "low": 1078.05,
+    "close": 1095.25,
+    "volume": 1855480.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 1095.0,
+    "high": 1104.3,
+    "low": 1082.0,
+    "close": 1084.9,
+    "volume": 2088011.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 1087.0,
+    "high": 1097.3,
+    "low": 1080.0,
+    "close": 1093.0,
+    "volume": 1010720.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 1095.05,
+    "high": 1101.4,
+    "low": 1094.0,
+    "close": 1097.9,
+    "volume": 87444.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 1098.15,
+    "high": 1104.0,
+    "low": 1045.1,
+    "close": 1049.45,
+    "volume": 4103160.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 1054.2,
+    "high": 1065.7,
+    "low": 1034.9,
+    "close": 1037.3,
+    "volume": 2426439.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 1045.0,
+    "high": 1056.35,
+    "low": 1036.05,
+    "close": 1052.55,
+    "volume": 1544690.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 1059.8,
+    "high": 1067.7,
+    "low": 1050.8,
+    "close": 1057.0,
+    "volume": 1342739.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 1061.0,
+    "high": 1064.5,
+    "low": 1051.85,
+    "close": 1055.45,
+    "volume": 1208644.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 1054.55,
+    "high": 1057.45,
+    "low": 1039.8,
+    "close": 1044.6,
+    "volume": 1010326.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 1044.45,
+    "high": 1048.9,
+    "low": 1020.3,
+    "close": 1023.05,
+    "volume": 2027450.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 1024.0,
+    "high": 1040.5,
+    "low": 1018.3,
+    "close": 1030.7,
+    "volume": 1501905.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 1031.0,
+    "high": 1034.5,
+    "low": 1016.0,
+    "close": 1019.1,
+    "volume": 1773694.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 1025.0,
+    "high": 1029.9,
+    "low": 995.1,
+    "close": 1009.9,
+    "volume": 2298960.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 1007.0,
+    "high": 1022.5,
+    "low": 1000.8,
+    "close": 1020.0,
+    "volume": 1719538.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 1020.0,
+    "high": 1020.3,
+    "low": 984.5,
+    "close": 992.7,
+    "volume": 4626269.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 999.0,
+    "high": 999.0,
+    "low": 980.0,
+    "close": 986.9,
+    "volume": 3524034.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 1004.1,
+    "high": 1007.5,
+    "low": 949.6,
+    "close": 969.4,
+    "volume": 6846735.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 971.0,
+    "high": 977.9,
+    "low": 948.4,
+    "close": 953.0,
+    "volume": 3239284.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 950.0,
+    "high": 951.0,
+    "low": 930.3,
+    "close": 937.7,
+    "volume": 3268449.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 943.0,
+    "high": 953.2,
+    "low": 931.2,
+    "close": 944.1,
+    "volume": 3466951.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 946.4,
+    "high": 946.4,
+    "low": 922.0,
+    "close": 928.1,
+    "volume": 2325318.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 932.0,
+    "high": 935.5,
+    "low": 912.5,
+    "close": 922.9,
+    "volume": 3031991.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 925.0,
+    "high": 940.5,
+    "low": 921.0,
+    "close": 935.4,
+    "volume": 2621786.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 937.7,
+    "high": 938.0,
+    "low": 914.4,
+    "close": 921.0,
+    "volume": 2145127.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 926.5,
+    "high": 932.8,
+    "low": 915.7,
+    "close": 922.2,
+    "volume": 59357806.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 920.0,
+    "high": 929.0,
+    "low": 915.6,
+    "close": 920.4,
+    "volume": 2226236.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 925.7,
+    "high": 935.4,
+    "low": 921.0,
+    "close": 932.9,
+    "volume": 1562116.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 932.9,
+    "high": 935.0,
+    "low": 916.2,
+    "close": 922.1,
+    "volume": 1594941.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 929.0,
+    "high": 929.0,
+    "low": 906.7,
+    "close": 919.1,
+    "volume": 2836398.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 919.1,
+    "high": 921.8,
+    "low": 899.65,
+    "close": 904.85,
+    "volume": 2757915.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 904.2,
+    "high": 918.4,
+    "low": 893.55,
+    "close": 915.75,
+    "volume": 3998767.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 916.05,
+    "high": 920.85,
+    "low": 895.15,
+    "close": 898.25,
+    "volume": 2120959.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 895.0,
+    "high": 900.65,
+    "low": 884.5,
+    "close": 888.55,
+    "volume": 2075176.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 890.0,
+    "high": 896.4,
+    "low": 882.0,
+    "close": 888.55,
+    "volume": 1895397.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 882.55,
+    "high": 888.55,
+    "low": 854.4,
+    "close": 860.8,
+    "volume": 2161483.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 860.7,
+    "high": 867.4,
+    "low": 845.4,
+    "close": 863.85,
+    "volume": 2095907.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 868.9,
+    "high": 868.9,
+    "low": 850.2,
+    "close": 852.95,
+    "volume": 3041856.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 853.0,
+    "high": 862.5,
+    "low": 848.95,
+    "close": 855.85,
+    "volume": 1367549.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 860.45,
+    "high": 877.0,
+    "low": 858.25,
+    "close": 874.05,
+    "volume": 2286632.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 875.0,
+    "high": 876.85,
+    "low": 858.0,
+    "close": 869.8,
+    "volume": 834186.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 873.9,
+    "high": 882.0,
+    "low": 867.6,
+    "close": 875.0,
+    "volume": 2131839.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 879.05,
+    "high": 879.8,
+    "low": 865.2,
+    "close": 870.95,
+    "volume": 1608846.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 868.0,
+    "high": 868.85,
+    "low": 855.5,
+    "close": 866.35,
+    "volume": 1836638.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 866.35,
+    "high": 894.0,
+    "low": 866.35,
+    "close": 890.9,
+    "volume": 4605427.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 898.9,
+    "high": 915.8,
+    "low": 892.3,
+    "close": 914.15,
+    "volume": 2450822.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 915.0,
+    "high": 916.95,
+    "low": 895.1,
+    "close": 901.6,
+    "volume": 961078.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 901.6,
+    "high": 910.0,
+    "low": 898.55,
+    "close": 902.7,
+    "volume": 1221735.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 903.0,
+    "high": 909.2,
+    "low": 896.4,
+    "close": 902.4,
+    "volume": 1130940.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 903.0,
+    "high": 903.0,
+    "low": 882.0,
+    "close": 883.8,
+    "volume": 992064.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 883.8,
+    "high": 888.3,
+    "low": 875.8,
+    "close": 878.8,
+    "volume": 4043040.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 880.05,
+    "high": 888.85,
+    "low": 875.3,
+    "close": 884.0,
+    "volume": 929120.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 885.0,
+    "high": 903.0,
+    "low": 878.0,
+    "close": 900.55,
+    "volume": 910259.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 906.3,
+    "high": 923.55,
+    "low": 896.3,
+    "close": 914.75,
+    "volume": 1811265.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 919.3,
+    "high": 920.0,
+    "low": 904.1,
+    "close": 915.45,
+    "volume": 1482946.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 915.45,
+    "high": 950.45,
+    "low": 914.0,
+    "close": 945.0,
+    "volume": 3869929.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 950.0,
+    "high": 950.05,
+    "low": 935.2,
+    "close": 940.85,
+    "volume": 2034953.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 939.65,
+    "high": 940.95,
+    "low": 912.75,
+    "close": 917.05,
+    "volume": 1678214.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 913.35,
+    "high": 928.2,
+    "low": 901.3,
+    "close": 903.05,
+    "volume": 1355905.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 903.05,
+    "high": 905.0,
+    "low": 878.35,
+    "close": 893.3,
+    "volume": 1629908.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 893.5,
+    "high": 911.0,
+    "low": 887.4,
+    "close": 908.0,
+    "volume": 978014.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 908.0,
+    "high": 917.05,
+    "low": 903.0,
+    "close": 909.95,
+    "volume": 2425030.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 910.6,
+    "high": 915.0,
+    "low": 893.7,
+    "close": 896.45,
+    "volume": 2171062.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 895.0,
+    "high": 898.95,
+    "low": 888.6,
+    "close": 892.05,
+    "volume": 1173321.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 890.0,
+    "high": 892.7,
+    "low": 851.1,
+    "close": 856.45,
+    "volume": 2644957.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 850.25,
+    "high": 857.45,
+    "low": 832.0,
+    "close": 844.15,
+    "volume": 2537960.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 846.0,
+    "high": 859.75,
+    "low": 832.4,
+    "close": 841.45,
+    "volume": 2982573.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 851.95,
+    "high": 864.45,
+    "low": 839.3,
+    "close": 844.0,
+    "volume": 2332499.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 846.0,
+    "high": 851.95,
+    "low": 826.15,
+    "close": 838.45,
+    "volume": 1363842.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 843.85,
+    "high": 853.2,
+    "low": 839.45,
+    "close": 849.05,
+    "volume": 1089769.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 845.5,
+    "high": 849.55,
+    "low": 837.55,
+    "close": 842.25,
+    "volume": 1813385.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 838.0,
+    "high": 858.15,
+    "low": 838.0,
+    "close": 851.5,
+    "volume": 2077023.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 857.0,
+    "high": 868.3,
+    "low": 827.8,
+    "close": 832.8,
+    "volume": 364148.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 828.0,
+    "high": 842.9,
+    "low": 812.6,
+    "close": 837.95,
+    "volume": 1205946.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 855.0,
+    "high": 870.95,
+    "low": 852.15,
+    "close": 863.1,
+    "volume": 1995886.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 859.5,
+    "high": 869.65,
+    "low": 855.1,
+    "close": 859.85,
+    "volume": 1371869.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 858.0,
+    "high": 872.45,
+    "low": 850.4,
+    "close": 857.2,
+    "volume": 749831.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 854.1,
+    "high": 857.6,
+    "low": 844.05,
+    "close": 855.7,
+    "volume": 908963.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 859.0,
+    "high": 895.05,
+    "low": 853.2,
+    "close": 891.3,
+    "volume": 1297869.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 892.0,
+    "high": 897.85,
+    "low": 885.4,
+    "close": 891.85,
+    "volume": 1062353.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 891.85,
+    "high": 930.9,
+    "low": 890.2,
+    "close": 918.85,
+    "volume": 3865582.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 924.7,
+    "high": 943.0,
+    "low": 921.05,
+    "close": 928.55,
+    "volume": 2457834.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 928.15,
+    "high": 930.9,
+    "low": 914.3,
+    "close": 916.75,
+    "volume": 1221319.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 916.7,
+    "high": 923.8,
+    "low": 896.8,
+    "close": 915.75,
+    "volume": 2094816.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 921.9,
+    "high": 930.0,
+    "low": 902.65,
+    "close": 907.15,
+    "volume": 912616.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 909.5,
+    "high": 918.15,
+    "low": 902.65,
+    "close": 914.95,
+    "volume": 557147.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 917.0,
+    "high": 922.75,
+    "low": 904.6,
+    "close": 906.6,
+    "volume": 660537.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 906.6,
+    "high": 926.9,
+    "low": 906.55,
+    "close": 921.0,
+    "volume": 1306102.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 921.0,
+    "high": 932.15,
+    "low": 914.9,
+    "close": 919.7,
+    "volume": 1580750.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 916.0,
+    "high": 923.5,
+    "low": 910.05,
+    "close": 919.55,
+    "volume": 609597.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 924.3,
+    "high": 935.0,
+    "low": 917.6,
+    "close": 930.75,
+    "volume": 1678874.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 935.15,
+    "high": 965.5,
+    "low": 935.15,
+    "close": 963.65,
+    "volume": 2899022.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 968.8,
+    "high": 977.4,
+    "low": 938.35,
+    "close": 942.65,
+    "volume": 3208469.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 903.75,
+    "high": 939.25,
+    "low": 903.75,
+    "close": 932.5,
+    "volume": 1177977.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 920.0,
+    "high": 925.0,
+    "low": 901.6,
+    "close": 910.9,
+    "volume": 2075902.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 916.8,
+    "high": 923.65,
+    "low": 905.6,
+    "close": 920.95,
+    "volume": 964390.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 920.95,
+    "high": 927.85,
+    "low": 890.15,
+    "close": 892.55,
+    "volume": 1309652.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 869.5,
+    "high": 899.8,
+    "low": 856.2,
+    "close": 878.45,
+    "volume": 1416619.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 885.0,
+    "high": 890.0,
+    "low": 878.2,
+    "close": 881.8,
+    "volume": 867711.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 884.0,
+    "high": 887.75,
+    "low": 873.6,
+    "close": 881.2,
+    "volume": 1346013.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 874.0,
+    "high": 875.05,
+    "low": 852.0,
+    "close": 859.5,
+    "volume": 2366155.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 859.0,
+    "high": 863.6,
+    "low": 837.95,
+    "close": 839.75,
+    "volume": 1002669.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 838.3,
+    "high": 848.9,
+    "low": 802.7,
+    "close": 807.9,
+    "volume": 2163738.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 811.95,
+    "high": 825.6,
+    "low": 795.0,
+    "close": 820.2,
+    "volume": 2355341.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 824.45,
+    "high": 850.9,
+    "low": 823.35,
+    "close": 846.0,
+    "volume": 2184958.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 832.1,
+    "high": 836.0,
+    "low": 811.75,
+    "close": 818.35,
+    "volume": 2169139.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 821.15,
+    "high": 834.55,
+    "low": 814.35,
+    "close": 822.05,
+    "volume": 1580046.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 812.75,
+    "high": 814.3,
+    "low": 779.55,
+    "close": 799.2,
+    "volume": 2080433.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 818.0,
+    "high": 819.5,
+    "low": 795.7,
+    "close": 811.4,
+    "volume": 2503169.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 815.0,
+    "high": 833.0,
+    "low": 813.05,
+    "close": 830.1,
+    "volume": 1758122.0,
+    "symbol": "FORTIS",
+    "source": "dhan_daily"
+  }
+]

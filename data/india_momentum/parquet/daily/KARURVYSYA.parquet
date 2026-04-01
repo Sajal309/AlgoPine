@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 214.4,
+    "high": 216.65,
+    "low": 207.56,
+    "close": 209.1,
+    "volume": 2063825.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 209.5,
+    "high": 210.77,
+    "low": 208.5,
+    "close": 210.01,
+    "volume": 1468476.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 211.05,
+    "high": 211.99,
+    "low": 207.5,
+    "close": 208.31,
+    "volume": 1288427.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 209.95,
+    "high": 209.95,
+    "low": 201.82,
+    "close": 202.96,
+    "volume": 2476664.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 203.0,
+    "high": 206.8,
+    "low": 202.59,
+    "close": 206.1,
+    "volume": 848146.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 206.09,
+    "high": 207.39,
+    "low": 203.6,
+    "close": 205.65,
+    "volume": 648410.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 207.0,
+    "high": 207.0,
+    "low": 203.91,
+    "close": 204.82,
+    "volume": 919795.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 205.25,
+    "high": 209.35,
+    "low": 203.92,
+    "close": 206.49,
+    "volume": 1271356.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 206.98,
+    "high": 211.5,
+    "low": 206.98,
+    "close": 209.61,
+    "volume": 1310123.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 210.5,
+    "high": 212.2,
+    "low": 207.8,
+    "close": 210.76,
+    "volume": 3021020.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 212.0,
+    "high": 212.4,
+    "low": 208.0,
+    "close": 209.21,
+    "volume": 1124612.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 209.55,
+    "high": 212.1,
+    "low": 208.15,
+    "close": 211.59,
+    "volume": 1074587.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 211.64,
+    "high": 217.37,
+    "low": 211.32,
+    "close": 215.91,
+    "volume": 1867006.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 217.09,
+    "high": 220.29,
+    "low": 215.0,
+    "close": 218.93,
+    "volume": 1579384.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 218.93,
+    "high": 218.93,
+    "low": 215.37,
+    "close": 217.18,
+    "volume": 1248987.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 216.9,
+    "high": 217.17,
+    "low": 212.2,
+    "close": 212.85,
+    "volume": 999292.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 212.76,
+    "high": 215.0,
+    "low": 212.0,
+    "close": 213.43,
+    "volume": 618439.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 213.0,
+    "high": 216.9,
+    "low": 211.6,
+    "close": 212.29,
+    "volume": 895504.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 212.9,
+    "high": 213.97,
+    "low": 209.0,
+    "close": 209.88,
+    "volume": 1175237.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 209.88,
+    "high": 211.48,
+    "low": 205.0,
+    "close": 205.64,
+    "volume": 1297799.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 206.65,
+    "high": 218.0,
+    "low": 204.8,
+    "close": 213.88,
+    "volume": 3280654.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 213.89,
+    "high": 213.99,
+    "low": 208.1,
+    "close": 210.91,
+    "volume": 2350518.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 210.85,
+    "high": 211.19,
+    "low": 208.25,
+    "close": 210.61,
+    "volume": 1323526.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 211.5,
+    "high": 212.66,
+    "low": 208.5,
+    "close": 209.18,
+    "volume": 2191073.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 209.51,
+    "high": 220.2,
+    "low": 209.51,
+    "close": 217.32,
+    "volume": 4869087.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 217.0,
+    "high": 219.9,
+    "low": 215.41,
+    "close": 218.57,
+    "volume": 924047.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 218.99,
+    "high": 229.0,
+    "low": 218.99,
+    "close": 225.11,
+    "volume": 10915802.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 224.0,
+    "high": 224.84,
+    "low": 220.6,
+    "close": 222.36,
+    "volume": 2430567.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 223.47,
+    "high": 227.62,
+    "low": 221.57,
+    "close": 226.59,
+    "volume": 1526770.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 226.59,
+    "high": 229.15,
+    "low": 225.62,
+    "close": 225.95,
+    "volume": 2613062.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 226.39,
+    "high": 226.39,
+    "low": 220.8,
+    "close": 221.18,
+    "volume": 5367634.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 221.25,
+    "high": 225.3,
+    "low": 220.25,
+    "close": 222.52,
+    "volume": 1760827.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 223.63,
+    "high": 229.32,
+    "low": 222.79,
+    "close": 226.5,
+    "volume": 2482272.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 227.98,
+    "high": 232.2,
+    "low": 225.01,
+    "close": 227.39,
+    "volume": 2851754.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 230.13,
+    "high": 243.9,
+    "low": 225.79,
+    "close": 241.31,
+    "volume": 12986559.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 241.31,
+    "high": 247.5,
+    "low": 241.08,
+    "close": 244.84,
+    "volume": 771922.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 245.5,
+    "high": 247.97,
+    "low": 243.28,
+    "close": 246.17,
+    "volume": 3524365.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 245.0,
+    "high": 246.25,
+    "low": 241.09,
+    "close": 243.05,
+    "volume": 1296650.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 243.8,
+    "high": 251.0,
+    "low": 242.48,
+    "close": 249.75,
+    "volume": 2971897.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 249.75,
+    "high": 251.95,
+    "low": 247.2,
+    "close": 248.97,
+    "volume": 2039259.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 249.9,
+    "high": 249.98,
+    "low": 246.5,
+    "close": 248.67,
+    "volume": 808242.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 250.47,
+    "high": 250.47,
+    "low": 244.29,
+    "close": 245.0,
+    "volume": 750158.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 245.3,
+    "high": 247.11,
+    "low": 242.8,
+    "close": 243.15,
+    "volume": 1206199.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 245.12,
+    "high": 258.5,
+    "low": 245.12,
+    "close": 251.8,
+    "volume": 7312500.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 252.2,
+    "high": 253.6,
+    "low": 248.3,
+    "close": 250.96,
+    "volume": 1853604.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 252.5,
+    "high": 252.5,
+    "low": 245.83,
+    "close": 246.71,
+    "volume": 2176433.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 245.8,
+    "high": 250.6,
+    "low": 243.45,
+    "close": 249.12,
+    "volume": 1861581.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 249.12,
+    "high": 249.85,
+    "low": 245.05,
+    "close": 247.64,
+    "volume": 917381.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 247.6,
+    "high": 248.35,
+    "low": 243.81,
+    "close": 245.81,
+    "volume": 857552.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 245.82,
+    "high": 250.5,
+    "low": 244.78,
+    "close": 250.02,
+    "volume": 2008573.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 251.9,
+    "high": 254.04,
+    "low": 248.6,
+    "close": 251.84,
+    "volume": 2420281.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 250.11,
+    "high": 252.4,
+    "low": 249.1,
+    "close": 249.6,
+    "volume": 817728.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 250.0,
+    "high": 256.95,
+    "low": 249.44,
+    "close": 252.78,
+    "volume": 1104229.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 252.99,
+    "high": 253.92,
+    "low": 250.06,
+    "close": 253.39,
+    "volume": 1025495.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 253.31,
+    "high": 254.0,
+    "low": 250.7,
+    "close": 253.7,
+    "volume": 994533.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 253.7,
+    "high": 256.98,
+    "low": 247.23,
+    "close": 248.03,
+    "volume": 1546347.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 248.26,
+    "high": 252.8,
+    "low": 244.91,
+    "close": 247.07,
+    "volume": 1853142.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 247.08,
+    "high": 249.66,
+    "low": 242.0,
+    "close": 243.52,
+    "volume": 2042739.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 243.51,
+    "high": 249.87,
+    "low": 243.51,
+    "close": 247.95,
+    "volume": 1192578.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 248.0,
+    "high": 252.6,
+    "low": 247.36,
+    "close": 251.84,
+    "volume": 1752587.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 252.0,
+    "high": 253.39,
+    "low": 248.55,
+    "close": 251.33,
+    "volume": 1535938.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 252.0,
+    "high": 252.0,
+    "low": 246.5,
+    "close": 247.97,
+    "volume": 1210282.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 248.0,
+    "high": 256.6,
+    "low": 248.0,
+    "close": 253.83,
+    "volume": 3382291.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 253.83,
+    "high": 255.75,
+    "low": 249.4,
+    "close": 250.74,
+    "volume": 1446788.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 252.9,
+    "high": 253.8,
+    "low": 243.0,
+    "close": 249.3,
+    "volume": 2854376.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 249.0,
+    "high": 251.49,
+    "low": 245.53,
+    "close": 247.03,
+    "volume": 1518498.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 246.8,
+    "high": 251.04,
+    "low": 244.56,
+    "close": 248.15,
+    "volume": 2422488.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 249.39,
+    "high": 250.39,
+    "low": 241.1,
+    "close": 242.3,
+    "volume": 1327144.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 241.0,
+    "high": 243.6,
+    "low": 236.63,
+    "close": 243.01,
+    "volume": 1286990.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 242.71,
+    "high": 244.99,
+    "low": 240.4,
+    "close": 241.12,
+    "volume": 686134.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 241.15,
+    "high": 242.19,
+    "low": 239.5,
+    "close": 241.69,
+    "volume": 428660.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 242.8,
+    "high": 245.85,
+    "low": 242.4,
+    "close": 245.36,
+    "volume": 905409.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 245.36,
+    "high": 246.9,
+    "low": 243.51,
+    "close": 245.1,
+    "volume": 723937.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 245.2,
+    "high": 248.24,
+    "low": 244.05,
+    "close": 245.25,
+    "volume": 771212.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 246.25,
+    "high": 251.0,
+    "low": 245.26,
+    "close": 250.13,
+    "volume": 1842879.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 250.4,
+    "high": 250.7,
+    "low": 245.7,
+    "close": 247.86,
+    "volume": 823434.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 248.0,
+    "high": 253.5,
+    "low": 246.89,
+    "close": 252.39,
+    "volume": 1505834.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 252.6,
+    "high": 253.24,
+    "low": 250.73,
+    "close": 252.58,
+    "volume": 1067827.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 253.6,
+    "high": 255.0,
+    "low": 249.5,
+    "close": 250.86,
+    "volume": 1393944.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 250.86,
+    "high": 251.25,
+    "low": 247.62,
+    "close": 250.1,
+    "volume": 1384920.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 250.1,
+    "high": 271.78,
+    "low": 249.24,
+    "close": 262.81,
+    "volume": 15108791.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 264.85,
+    "high": 264.91,
+    "low": 253.1,
+    "close": 254.61,
+    "volume": 3067441.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 254.61,
+    "high": 260.98,
+    "low": 253.47,
+    "close": 259.17,
+    "volume": 4486380.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 259.17,
+    "high": 264.9,
+    "low": 257.0,
+    "close": 263.83,
+    "volume": 2467835.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 261.8,
+    "high": 273.8,
+    "low": 260.5,
+    "close": 269.4,
+    "volume": 4178850.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 269.4,
+    "high": 275.9,
+    "low": 266.55,
+    "close": 272.5,
+    "volume": 3689152.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 270.05,
+    "high": 278.75,
+    "low": 269.35,
+    "close": 277.4,
+    "volume": 3359346.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 278.0,
+    "high": 280.45,
+    "low": 273.6,
+    "close": 274.95,
+    "volume": 1894907.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 276.0,
+    "high": 276.2,
+    "low": 269.4,
+    "close": 270.1,
+    "volume": 786806.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 272.1,
+    "high": 275.45,
+    "low": 267.75,
+    "close": 274.6,
+    "volume": 2213761.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 274.45,
+    "high": 278.4,
+    "low": 261.5,
+    "close": 263.65,
+    "volume": 3444918.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 262.05,
+    "high": 267.0,
+    "low": 257.5,
+    "close": 263.6,
+    "volume": 2267267.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 265.95,
+    "high": 266.25,
+    "low": 262.55,
+    "close": 264.8,
+    "volume": 941439.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 265.35,
+    "high": 271.0,
+    "low": 259.7,
+    "close": 266.85,
+    "volume": 2808389.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 268.9,
+    "high": 270.9,
+    "low": 265.0,
+    "close": 267.5,
+    "volume": 2535414.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 268.5,
+    "high": 269.75,
+    "low": 264.3,
+    "close": 266.7,
+    "volume": 1872401.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 266.7,
+    "high": 267.95,
+    "low": 257.5,
+    "close": 259.1,
+    "volume": 1964180.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 255.1,
+    "high": 260.0,
+    "low": 250.7,
+    "close": 254.75,
+    "volume": 3618340.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 259.0,
+    "high": 264.9,
+    "low": 257.3,
+    "close": 263.65,
+    "volume": 2774355.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 264.0,
+    "high": 275.75,
+    "low": 258.5,
+    "close": 265.5,
+    "volume": 8556664.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 272.0,
+    "high": 298.95,
+    "low": 272.0,
+    "close": 292.55,
+    "volume": 55630641.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 292.55,
+    "high": 296.0,
+    "low": 286.5,
+    "close": 293.8,
+    "volume": 8151638.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 293.95,
+    "high": 304.65,
+    "low": 293.0,
+    "close": 302.45,
+    "volume": 7873171.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 303.0,
+    "high": 306.0,
+    "low": 297.0,
+    "close": 301.4,
+    "volume": 3766181.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 298.0,
+    "high": 298.7,
+    "low": 282.0,
+    "close": 286.05,
+    "volume": 6053860.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 288.5,
+    "high": 297.5,
+    "low": 285.0,
+    "close": 295.75,
+    "volume": 5627388.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 314.0,
+    "high": 323.0,
+    "low": 298.4,
+    "close": 304.65,
+    "volume": 4569863.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 305.0,
+    "high": 318.15,
+    "low": 302.5,
+    "close": 317.25,
+    "volume": 5075228.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 315.7,
+    "high": 321.95,
+    "low": 312.6,
+    "close": 314.15,
+    "volume": 3178941.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 312.95,
+    "high": 320.7,
+    "low": 310.0,
+    "close": 318.1,
+    "volume": 2751537.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 321.0,
+    "high": 327.9,
+    "low": 317.45,
+    "close": 326.55,
+    "volume": 3554844.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 326.0,
+    "high": 326.9,
+    "low": 318.3,
+    "close": 325.5,
+    "volume": 3536711.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 326.7,
+    "high": 327.75,
+    "low": 318.0,
+    "close": 319.0,
+    "volume": 1887341.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 318.95,
+    "high": 321.4,
+    "low": 316.05,
+    "close": 318.85,
+    "volume": 2098633.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 315.0,
+    "high": 320.95,
+    "low": 313.1,
+    "close": 316.0,
+    "volume": 1923872.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 315.95,
+    "high": 318.5,
+    "low": 312.2,
+    "close": 316.35,
+    "volume": 1094040.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 316.35,
+    "high": 329.0,
+    "low": 314.7,
+    "close": 324.95,
+    "volume": 3281500.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 325.0,
+    "high": 327.9,
+    "low": 322.0,
+    "close": 326.0,
+    "volume": 1393604.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 326.0,
+    "high": 326.0,
+    "low": 317.3,
+    "close": 319.5,
+    "volume": 1478394.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 319.5,
+    "high": 325.0,
+    "low": 316.05,
+    "close": 322.6,
+    "volume": 2039556.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 323.95,
+    "high": 326.5,
+    "low": 318.35,
+    "close": 325.55,
+    "volume": 1624347.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 325.55,
+    "high": 339.0,
+    "low": 322.75,
+    "close": 336.05,
+    "volume": 6851485.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 337.05,
+    "high": 343.45,
+    "low": 332.95,
+    "close": 336.85,
+    "volume": 2981986.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 336.85,
+    "high": 340.9,
+    "low": 334.2,
+    "close": 336.25,
+    "volume": 2908884.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 337.0,
+    "high": 338.0,
+    "low": 320.65,
+    "close": 326.2,
+    "volume": 4308225.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 315.0,
+    "high": 325.9,
+    "low": 311.2,
+    "close": 315.3,
+    "volume": 2872633.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 313.35,
+    "high": 320.75,
+    "low": 309.1,
+    "close": 310.0,
+    "volume": 5839128.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 312.95,
+    "high": 317.55,
+    "low": 312.25,
+    "close": 316.75,
+    "volume": 2223502.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 318.0,
+    "high": 319.0,
+    "low": 312.0,
+    "close": 312.55,
+    "volume": 1141309.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 301.1,
+    "high": 304.7,
+    "low": 290.55,
+    "close": 292.35,
+    "volume": 3138502.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 296.9,
+    "high": 303.05,
+    "low": 294.95,
+    "close": 301.6,
+    "volume": 1973131.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 305.0,
+    "high": 309.9,
+    "low": 301.55,
+    "close": 304.95,
+    "volume": 2463884.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 304.0,
+    "high": 304.8,
+    "low": 295.0,
+    "close": 295.7,
+    "volume": 1286897.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 294.0,
+    "high": 294.9,
+    "low": 281.3,
+    "close": 282.1,
+    "volume": 2162829.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 277.55,
+    "high": 286.65,
+    "low": 272.35,
+    "close": 284.6,
+    "volume": 4025825.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 287.95,
+    "high": 287.95,
+    "low": 280.55,
+    "close": 284.0,
+    "volume": 1757922.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 284.0,
+    "high": 287.75,
+    "low": 283.15,
+    "close": 284.7,
+    "volume": 2602051.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 281.7,
+    "high": 282.2,
+    "low": 270.45,
+    "close": 271.8,
+    "volume": 2449845.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 273.95,
+    "high": 274.8,
+    "low": 262.8,
+    "close": 263.9,
+    "volume": 3584979.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 259.0,
+    "high": 263.5,
+    "low": 255.55,
+    "close": 261.15,
+    "volume": 3652466.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 271.05,
+    "high": 276.25,
+    "low": 260.35,
+    "close": 272.3,
+    "volume": 6110472.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 275.0,
+    "high": 291.95,
+    "low": 274.3,
+    "close": 284.8,
+    "volume": 5303601.0,
+    "symbol": "KARURVYSYA",
+    "source": "dhan_daily"
+  }
+]

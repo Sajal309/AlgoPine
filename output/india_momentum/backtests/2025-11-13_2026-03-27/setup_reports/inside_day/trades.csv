@@ -1,0 +1,9 @@
+symbol,company_name,industry,setup_type,entry_time,exit_time,entry_price,exit_price,quantity,partial_exit_price,partial_exit_quantity,gross_pnl,transaction_costs,realized_pnl,realized_r,actual_risk_amount,risk_utilization,reason
+SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,inside_day,2025-12-12 09:37:00,2025-12-16 15:29:00,850.6,845.1,140,,0,-770.0,263.8605,-1033.8605,-0.4956,2086.0,0.4199,close_below_ema9
+FEDERALBNK,Federal Bank Ltd.,Financial Services,inside_day,2025-12-18 10:17:00,2025-12-24 15:29:00,265.25,261.25,444,,0,-1776.0,259.9,-2035.9,-1.1184,1820.4,0.3704,close_below_ema9
+SUNDARMFIN,Sundaram Finance Ltd.,Financial Services,inside_day,2025-12-29 09:33:00,2025-12-30 15:15:00,5181.4,5047.6,22,,0,-2943.6,250.2889,-3193.8889,-1.1176,2857.8,0.585,hard_stop
+VEDL,Vedanta Ltd.,Metals & Mining,inside_day,2025-12-24 09:31:00,2026-01-08 09:25:00,593.35,608.7244740995288,197,619.45,49,3554.3222,263.4654,3290.8568,1.9091,1723.75,0.3515,hard_stop
+IIFL,IIFL Finance Ltd.,Financial Services,inside_day,2026-01-06 09:31:00,2026-01-12 11:06:00,656.9,636.9,178,,0,-3560.0,256.1784,-3816.1784,-1.1434,3337.5,0.683,hard_stop
+BALKRISIND,Balkrishna Industries Ltd.,Automobile and Auto Components,inside_day,2026-02-10 09:31:00,2026-02-12 10:29:00,2734.0,2644.9,27,,0,-2405.7,161.5641,-2567.2641,-1.0672,2405.7,0.9803,hard_stop
+ASHOKLEY,Ashok Leyland Ltd.,Capital Goods,inside_day,2026-02-13 09:31:00,2026-02-13 12:20:00,212.35,204.6,316,,0,-2449.0,146.5945,-2595.5945,-1.064,2439.52,0.9981,hard_stop
+ACUTAAS,Acutaas Chemicals Ltd.,Healthcare,inside_day,2026-02-10 09:31:00,2026-02-20 09:16:00,2019.5,2067.3539461519026,57,2148.5,14,3863.7197,259.8335,3603.8862,1.4704,2451.0,0.9988,hard_stop

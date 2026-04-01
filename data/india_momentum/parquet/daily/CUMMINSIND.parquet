@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 3826.0,
+    "high": 3907.1,
+    "low": 3814.6,
+    "close": 3880.1,
+    "volume": 322056.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 3900.0,
+    "high": 3911.9,
+    "low": 3820.8,
+    "close": 3826.4,
+    "volume": 426290.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 3877.0,
+    "high": 3899.0,
+    "low": 3792.0,
+    "close": 3885.2,
+    "volume": 495601.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 3908.9,
+    "high": 3959.5,
+    "low": 3871.6,
+    "close": 3935.6,
+    "volume": 554427.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 3949.0,
+    "high": 3974.4,
+    "low": 3902.1,
+    "close": 3936.8,
+    "volume": 273518.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 3957.5,
+    "high": 3993.5,
+    "low": 3928.4,
+    "close": 3966.6,
+    "volume": 353699.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 3970.0,
+    "high": 4028.8,
+    "low": 3952.2,
+    "close": 4012.0,
+    "volume": 680881.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 4064.0,
+    "high": 4095.0,
+    "low": 4012.0,
+    "close": 4021.3,
+    "volume": 600890.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 4016.0,
+    "high": 4058.9,
+    "low": 3997.0,
+    "close": 4039.7,
+    "volume": 438738.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 4046.0,
+    "high": 4057.3,
+    "low": 4017.3,
+    "close": 4030.4,
+    "volume": 362283.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 4059.9,
+    "high": 4079.0,
+    "low": 4040.0,
+    "close": 4050.8,
+    "volume": 339900.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 4060.0,
+    "high": 4118.7,
+    "low": 4035.3,
+    "close": 4111.0,
+    "volume": 485082.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 4115.0,
+    "high": 4140.0,
+    "low": 4075.0,
+    "close": 4125.4,
+    "volume": 362468.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 4137.0,
+    "high": 4168.7,
+    "low": 4092.6,
+    "close": 4101.0,
+    "volume": 258901.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 4105.0,
+    "high": 4122.0,
+    "low": 4065.4,
+    "close": 4080.4,
+    "volume": 421987.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 4092.0,
+    "high": 4114.5,
+    "low": 3982.5,
+    "close": 3990.1,
+    "volume": 274057.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 3990.0,
+    "high": 4027.7,
+    "low": 3981.4,
+    "close": 4005.2,
+    "volume": 203423.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 4005.2,
+    "high": 4027.5,
+    "low": 3980.1,
+    "close": 3988.9,
+    "volume": 160301.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 3990.1,
+    "high": 4044.9,
+    "low": 3967.8,
+    "close": 3976.9,
+    "volume": 209955.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 3981.0,
+    "high": 4006.0,
+    "low": 3926.7,
+    "close": 3947.6,
+    "volume": 245108.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 3947.6,
+    "high": 4010.3,
+    "low": 3930.0,
+    "close": 3994.2,
+    "volume": 355702.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 4000.7,
+    "high": 4000.7,
+    "low": 3874.8,
+    "close": 3926.5,
+    "volume": 669486.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 3926.0,
+    "high": 3936.0,
+    "low": 3845.0,
+    "close": 3849.0,
+    "volume": 331424.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 3849.4,
+    "high": 3950.7,
+    "low": 3833.0,
+    "close": 3932.7,
+    "volume": 432544.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 3934.0,
+    "high": 3967.2,
+    "low": 3921.1,
+    "close": 3943.0,
+    "volume": 289896.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 3944.0,
+    "high": 3980.0,
+    "low": 3902.8,
+    "close": 3967.4,
+    "volume": 186948.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 3956.5,
+    "high": 3964.6,
+    "low": 3882.5,
+    "close": 3912.5,
+    "volume": 255169.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 3910.2,
+    "high": 3979.0,
+    "low": 3903.2,
+    "close": 3957.2,
+    "volume": 189514.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 3961.8,
+    "high": 4030.0,
+    "low": 3900.1,
+    "close": 3966.0,
+    "volume": 532967.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 3948.0,
+    "high": 3970.0,
+    "low": 3917.0,
+    "close": 3957.0,
+    "volume": 217474.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 3957.0,
+    "high": 3974.2,
+    "low": 3927.7,
+    "close": 3945.2,
+    "volume": 132397.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 3945.2,
+    "high": 3992.0,
+    "low": 3940.2,
+    "close": 3957.4,
+    "volume": 136188.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 3960.0,
+    "high": 4007.5,
+    "low": 3932.1,
+    "close": 3940.6,
+    "volume": 299762.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 3952.5,
+    "high": 4019.0,
+    "low": 3947.7,
+    "close": 3974.9,
+    "volume": 249277.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 3994.9,
+    "high": 4033.6,
+    "low": 3975.3,
+    "close": 4006.4,
+    "volume": 447858.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 4030.0,
+    "high": 4030.0,
+    "low": 3975.0,
+    "close": 4000.9,
+    "volume": 19931.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 4020.0,
+    "high": 4100.0,
+    "low": 4001.0,
+    "close": 4073.9,
+    "volume": 656348.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 4079.9,
+    "high": 4205.6,
+    "low": 4055.3,
+    "close": 4183.2,
+    "volume": 953394.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 4220.0,
+    "high": 4324.0,
+    "low": 4195.5,
+    "close": 4311.5,
+    "volume": 784380.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 4309.4,
+    "high": 4328.7,
+    "low": 4269.4,
+    "close": 4285.6,
+    "volume": 579342.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 4293.0,
+    "high": 4366.2,
+    "low": 4271.1,
+    "close": 4357.9,
+    "volume": 410367.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 4357.9,
+    "high": 4398.4,
+    "low": 4310.0,
+    "close": 4384.2,
+    "volume": 444822.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 4392.0,
+    "high": 4399.7,
+    "low": 4333.0,
+    "close": 4344.1,
+    "volume": 677463.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 4346.0,
+    "high": 4402.9,
+    "low": 4344.4,
+    "close": 4379.7,
+    "volume": 599569.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 4360.3,
+    "high": 4362.4,
+    "low": 4290.7,
+    "close": 4316.8,
+    "volume": 379236.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 4309.1,
+    "high": 4364.8,
+    "low": 4244.2,
+    "close": 4316.1,
+    "volume": 693125.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 4399.9,
+    "high": 4495.0,
+    "low": 4251.0,
+    "close": 4291.8,
+    "volume": 1894670.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 4300.1,
+    "high": 4375.0,
+    "low": 4256.7,
+    "close": 4349.2,
+    "volume": 754664.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 4349.1,
+    "high": 4420.0,
+    "low": 4290.9,
+    "close": 4414.2,
+    "volume": 395014.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 4420.0,
+    "high": 4423.9,
+    "low": 4370.0,
+    "close": 4395.4,
+    "volume": 617858.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 4367.5,
+    "high": 4450.0,
+    "low": 4350.0,
+    "close": 4366.2,
+    "volume": 405072.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 4363.3,
+    "high": 4363.3,
+    "low": 4263.0,
+    "close": 4283.2,
+    "volume": 484468.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 4289.9,
+    "high": 4389.8,
+    "low": 4287.9,
+    "close": 4381.2,
+    "volume": 525370.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 4381.7,
+    "high": 4386.0,
+    "low": 4245.0,
+    "close": 4252.4,
+    "volume": 463826.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 4260.0,
+    "high": 4266.7,
+    "low": 4183.3,
+    "close": 4261.3,
+    "volume": 445363.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 4290.0,
+    "high": 4394.7,
+    "low": 4278.0,
+    "close": 4375.7,
+    "volume": 941176.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 4375.7,
+    "high": 4384.9,
+    "low": 4315.6,
+    "close": 4333.8,
+    "volume": 408438.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 4349.8,
+    "high": 4389.9,
+    "low": 4278.9,
+    "close": 4299.0,
+    "volume": 1095485.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 4300.0,
+    "high": 4336.5,
+    "low": 4286.8,
+    "close": 4311.3,
+    "volume": 311670.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 4325.5,
+    "high": 4420.0,
+    "low": 4311.5,
+    "close": 4408.2,
+    "volume": 393579.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 4418.0,
+    "high": 4463.8,
+    "low": 4358.0,
+    "close": 4449.4,
+    "volume": 797775.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 4450.0,
+    "high": 4518.6,
+    "low": 4401.1,
+    "close": 4479.3,
+    "volume": 764869.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 4490.0,
+    "high": 4553.2,
+    "low": 4480.1,
+    "close": 4544.2,
+    "volume": 421940.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 4544.2,
+    "high": 4574.0,
+    "low": 4500.0,
+    "close": 4514.5,
+    "volume": 448981.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 4515.0,
+    "high": 4527.0,
+    "low": 4450.3,
+    "close": 4514.1,
+    "volume": 410207.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 4525.0,
+    "high": 4552.5,
+    "low": 4430.0,
+    "close": 4459.3,
+    "volume": 339985.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 4459.3,
+    "high": 4491.3,
+    "low": 4437.7,
+    "close": 4468.9,
+    "volume": 560759.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 4471.0,
+    "high": 4535.0,
+    "low": 4439.3,
+    "close": 4467.0,
+    "volume": 451510.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 4460.1,
+    "high": 4496.0,
+    "low": 4412.1,
+    "close": 4479.1,
+    "volume": 405777.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 4490.0,
+    "high": 4568.9,
+    "low": 4477.0,
+    "close": 4535.7,
+    "volume": 520273.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 4535.7,
+    "high": 4588.3,
+    "low": 4511.0,
+    "close": 4531.9,
+    "volume": 485927.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 4549.0,
+    "high": 4615.0,
+    "low": 4530.0,
+    "close": 4600.2,
+    "volume": 465150.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 4545.0,
+    "high": 4598.5,
+    "low": 4512.3,
+    "close": 4539.9,
+    "volume": 326631.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 4550.0,
+    "high": 4551.5,
+    "low": 4470.3,
+    "close": 4494.3,
+    "volume": 286429.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 4498.0,
+    "high": 4532.9,
+    "low": 4480.7,
+    "close": 4512.7,
+    "volume": 259526.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 4515.0,
+    "high": 4515.0,
+    "low": 4353.0,
+    "close": 4385.4,
+    "volume": 518494.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 4380.0,
+    "high": 4426.6,
+    "low": 4338.6,
+    "close": 4410.4,
+    "volume": 507355.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 4425.7,
+    "high": 4532.9,
+    "low": 4405.1,
+    "close": 4519.9,
+    "volume": 306066.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 4539.9,
+    "high": 4541.4,
+    "low": 4484.1,
+    "close": 4503.2,
+    "volume": 282637.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 4480.0,
+    "high": 4537.2,
+    "low": 4391.1,
+    "close": 4417.4,
+    "volume": 259926.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 4400.6,
+    "high": 4433.6,
+    "low": 4339.1,
+    "close": 4346.4,
+    "volume": 388141.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 4340.0,
+    "high": 4453.3,
+    "low": 4316.0,
+    "close": 4402.2,
+    "volume": 477997.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 4402.0,
+    "high": 4471.3,
+    "low": 4360.0,
+    "close": 4389.9,
+    "volume": 2372971.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 4365.0,
+    "high": 4459.9,
+    "low": 4365.0,
+    "close": 4434.4,
+    "volume": 288657.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 4439.0,
+    "high": 4504.9,
+    "low": 4420.3,
+    "close": 4470.6,
+    "volume": 289174.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 4484.0,
+    "high": 4493.4,
+    "low": 4441.1,
+    "close": 4482.1,
+    "volume": 269527.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 4488.0,
+    "high": 4515.8,
+    "low": 4286.2,
+    "close": 4309.8,
+    "volume": 492433.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 4309.8,
+    "high": 4326.2,
+    "low": 4117.0,
+    "close": 4130.3,
+    "volume": 1031214.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 4130.3,
+    "high": 4173.0,
+    "low": 4120.4,
+    "close": 4147.9,
+    "volume": 778593.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 4148.0,
+    "high": 4235.0,
+    "low": 4096.0,
+    "close": 4118.0,
+    "volume": 1117650.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 4120.1,
+    "high": 4193.5,
+    "low": 4100.4,
+    "close": 4116.7,
+    "volume": 929594.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 4032.3,
+    "high": 4091.3,
+    "low": 3893.0,
+    "close": 3974.7,
+    "volume": 1559613.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 3970.0,
+    "high": 4008.5,
+    "low": 3929.1,
+    "close": 3977.8,
+    "volume": 693509.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 3970.0,
+    "high": 4038.4,
+    "low": 3946.0,
+    "close": 4029.2,
+    "volume": 853871.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 3975.0,
+    "high": 4076.4,
+    "low": 3970.1,
+    "close": 4062.0,
+    "volume": 404603.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 4061.9,
+    "high": 4061.9,
+    "low": 4001.0,
+    "close": 4031.3,
+    "volume": 341836.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 4034.0,
+    "high": 4062.0,
+    "low": 4000.0,
+    "close": 4020.9,
+    "volume": 440629.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 4020.9,
+    "high": 4034.2,
+    "low": 3931.9,
+    "close": 4000.7,
+    "volume": 385165.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 4015.0,
+    "high": 4079.8,
+    "low": 3997.5,
+    "close": 4067.8,
+    "volume": 454883.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 4108.0,
+    "high": 4108.0,
+    "low": 3917.8,
+    "close": 3930.4,
+    "volume": 441947.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 3933.2,
+    "high": 3974.9,
+    "low": 3883.1,
+    "close": 3928.3,
+    "volume": 473955.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 3929.0,
+    "high": 4037.3,
+    "low": 3929.0,
+    "close": 4024.0,
+    "volume": 494698.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 4038.9,
+    "high": 4069.9,
+    "low": 3982.2,
+    "close": 4045.8,
+    "volume": 680888.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 4040.1,
+    "high": 4125.0,
+    "low": 4020.3,
+    "close": 4112.5,
+    "volume": 718670.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 4110.2,
+    "high": 4172.6,
+    "low": 3980.7,
+    "close": 4020.9,
+    "volume": 337902.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 4020.0,
+    "high": 4102.1,
+    "low": 3975.2,
+    "close": 4092.3,
+    "volume": 498551.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 4185.0,
+    "high": 4368.0,
+    "low": 4146.8,
+    "close": 4165.8,
+    "volume": 689244.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 4170.0,
+    "high": 4231.0,
+    "low": 4041.4,
+    "close": 4202.3,
+    "volume": 415811.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 4088.0,
+    "high": 4418.0,
+    "low": 4032.0,
+    "close": 4391.4,
+    "volume": 1692136.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 4319.1,
+    "high": 4384.4,
+    "low": 4231.7,
+    "close": 4368.4,
+    "volume": 575249.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 4371.8,
+    "high": 4439.5,
+    "low": 4368.4,
+    "close": 4427.5,
+    "volume": 531637.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 4416.1,
+    "high": 4427.7,
+    "low": 4328.4,
+    "close": 4418.3,
+    "volume": 660042.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 4418.0,
+    "high": 4469.9,
+    "low": 4349.6,
+    "close": 4363.2,
+    "volume": 291346.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 4384.0,
+    "high": 4441.7,
+    "low": 4342.6,
+    "close": 4429.3,
+    "volume": 360796.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 4425.0,
+    "high": 4491.9,
+    "low": 4395.2,
+    "close": 4412.4,
+    "volume": 512643.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 4412.4,
+    "high": 4540.0,
+    "low": 4378.2,
+    "close": 4524.8,
+    "volume": 346855.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 4548.1,
+    "high": 4610.3,
+    "low": 4495.7,
+    "close": 4597.8,
+    "volume": 482521.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 4610.0,
+    "high": 4786.4,
+    "low": 4604.1,
+    "close": 4725.8,
+    "volume": 1146625.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 4702.4,
+    "high": 4765.0,
+    "low": 4628.0,
+    "close": 4646.0,
+    "volume": 455504.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 4640.0,
+    "high": 4774.8,
+    "low": 4619.5,
+    "close": 4733.9,
+    "volume": 779559.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 4797.9,
+    "high": 4900.0,
+    "low": 4769.9,
+    "close": 4884.3,
+    "volume": 1570603.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 4860.0,
+    "high": 4941.9,
+    "low": 4830.2,
+    "close": 4910.4,
+    "volume": 672139.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 4930.0,
+    "high": 4957.0,
+    "low": 4872.7,
+    "close": 4918.5,
+    "volume": 708623.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 4944.0,
+    "high": 4975.0,
+    "low": 4916.3,
+    "close": 4962.8,
+    "volume": 346327.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 4982.0,
+    "high": 4987.0,
+    "low": 4869.0,
+    "close": 4898.3,
+    "volume": 944558.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 4753.0,
+    "high": 4895.0,
+    "low": 4753.0,
+    "close": 4816.8,
+    "volume": 499980.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 4661.1,
+    "high": 4757.7,
+    "low": 4563.5,
+    "close": 4584.8,
+    "volume": 899617.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 4629.0,
+    "high": 4806.9,
+    "low": 4620.0,
+    "close": 4791.4,
+    "volume": 957444.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 4791.4,
+    "high": 4924.4,
+    "low": 4755.6,
+    "close": 4800.7,
+    "volume": 892005.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 4740.0,
+    "high": 4750.0,
+    "low": 4621.8,
+    "close": 4691.3,
+    "volume": 360922.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 4780.0,
+    "high": 4909.5,
+    "low": 4655.2,
+    "close": 4718.0,
+    "volume": 557032.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 4718.0,
+    "high": 4818.7,
+    "low": 4613.6,
+    "close": 4630.7,
+    "volume": 457625.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 4626.0,
+    "high": 4781.3,
+    "low": 4518.0,
+    "close": 4753.6,
+    "volume": 962205.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 4710.0,
+    "high": 4732.8,
+    "low": 4621.5,
+    "close": 4649.7,
+    "volume": 1324555.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 4631.0,
+    "high": 4691.5,
+    "low": 4478.1,
+    "close": 4589.7,
+    "volume": 1003879.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 4633.0,
+    "high": 4656.0,
+    "low": 4565.0,
+    "close": 4596.4,
+    "volume": 610452.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 4599.9,
+    "high": 4764.0,
+    "low": 4597.1,
+    "close": 4717.6,
+    "volume": 796065.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 4660.0,
+    "high": 4669.9,
+    "low": 4486.7,
+    "close": 4505.7,
+    "volume": 580101.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 4526.0,
+    "high": 4654.9,
+    "low": 4525.0,
+    "close": 4615.3,
+    "volume": 878443.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 4581.0,
+    "high": 4583.9,
+    "low": 4394.0,
+    "close": 4518.0,
+    "volume": 972428.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 4525.0,
+    "high": 4670.8,
+    "low": 4525.0,
+    "close": 4619.6,
+    "volume": 911230.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 4635.0,
+    "high": 4775.0,
+    "low": 4635.0,
+    "close": 4738.6,
+    "volume": 664695.0,
+    "symbol": "CUMMINSIND",
+    "source": "dhan_daily"
+  }
+]

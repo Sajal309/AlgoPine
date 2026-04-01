@@ -1,0 +1,32 @@
+{
+  "from": "2025-11-13",
+  "to": "2026-03-27",
+  "trades": 20,
+  "signals": 207,
+  "candidates": 447,
+  "strategy": "india_momentum",
+  "performance_summary": {
+    "total_trades": 20,
+    "wins": 5,
+    "losses": 15,
+    "win_rate": 0.25,
+    "gross_pnl": -17526.1458,
+    "net_pnl": -22094.7516,
+    "total_transaction_costs": 4568.6058,
+    "gross_profit": 18192.8294,
+    "gross_loss": -40287.581,
+    "average_trade_pnl": -1104.7376,
+    "expectancy_r": -0.407,
+    "weighted_expectancy_r": -0.4382,
+    "average_actual_risk": 2521.2895,
+    "average_risk_utilization_pct": 65.2305,
+    "average_win": 3638.5659,
+    "average_loss": 2685.8387,
+    "profit_factor": 0.4516,
+    "start_equity": 1000000.0,
+    "end_equity": 977905.2483,
+    "return_pct": -2.2095,
+    "max_drawdown": 24500.2664,
+    "max_drawdown_pct": 2.45
+  }
+}

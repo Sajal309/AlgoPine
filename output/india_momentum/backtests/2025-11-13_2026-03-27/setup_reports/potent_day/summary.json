@@ -1,0 +1,16 @@
+{
+  "setup_type": "potent_day",
+  "trades": 9,
+  "wins": 3,
+  "losses": 6,
+  "win_rate": 0.3333,
+  "gross_pnl": -1486.3377,
+  "net_pnl": -3438.2854,
+  "transaction_costs": 1951.9477,
+  "average_pnl": -382.0317,
+  "expectancy_r": -0.2477,
+  "weighted_expectancy_r": -0.1571,
+  "average_risk_utilization_pct": 64.0767,
+  "best_trade_pnl": 4906.3954,
+  "worst_trade_pnl": -3845.887
+}

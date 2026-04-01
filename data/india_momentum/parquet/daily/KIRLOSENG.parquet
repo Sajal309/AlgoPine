@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 896.0,
+    "high": 919.0,
+    "low": 892.4,
+    "close": 916.4,
+    "volume": 193547.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 919.95,
+    "high": 940.25,
+    "low": 912.05,
+    "close": 916.4,
+    "volume": 205933.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 910.0,
+    "high": 911.85,
+    "low": 870.95,
+    "close": 893.5,
+    "volume": 713647.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 905.1,
+    "high": 905.3,
+    "low": 871.65,
+    "close": 880.2,
+    "volume": 296194.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 885.0,
+    "high": 885.0,
+    "low": 862.0,
+    "close": 866.5,
+    "volume": 261630.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 866.5,
+    "high": 871.3,
+    "low": 855.8,
+    "close": 863.1,
+    "volume": 166512.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 863.1,
+    "high": 878.35,
+    "low": 861.0,
+    "close": 863.0,
+    "volume": 131302.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 870.0,
+    "high": 897.0,
+    "low": 864.65,
+    "close": 888.1,
+    "volume": 346801.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 891.0,
+    "high": 894.95,
+    "low": 880.0,
+    "close": 881.95,
+    "volume": 119226.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 890.0,
+    "high": 891.45,
+    "low": 879.35,
+    "close": 886.3,
+    "volume": 130621.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 891.55,
+    "high": 899.95,
+    "low": 887.0,
+    "close": 889.35,
+    "volume": 85959.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 888.45,
+    "high": 970.0,
+    "low": 888.45,
+    "close": 931.2,
+    "volume": 3812274.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 938.4,
+    "high": 954.9,
+    "low": 930.95,
+    "close": 950.2,
+    "volume": 375712.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 951.4,
+    "high": 958.0,
+    "low": 935.5,
+    "close": 941.3,
+    "volume": 170712.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 939.0,
+    "high": 970.0,
+    "low": 938.25,
+    "close": 964.65,
+    "volume": 352026.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 975.0,
+    "high": 976.8,
+    "low": 954.0,
+    "close": 965.0,
+    "volume": 199617.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 969.15,
+    "high": 971.1,
+    "low": 950.95,
+    "close": 953.5,
+    "volume": 101433.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 953.0,
+    "high": 984.2,
+    "low": 950.0,
+    "close": 973.0,
+    "volume": 377022.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 973.0,
+    "high": 973.95,
+    "low": 939.0,
+    "close": 944.75,
+    "volume": 162349.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 938.0,
+    "high": 950.0,
+    "low": 913.4,
+    "close": 915.2,
+    "volume": 175745.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 915.2,
+    "high": 933.5,
+    "low": 906.35,
+    "close": 920.3,
+    "volume": 321860.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 921.8,
+    "high": 927.0,
+    "low": 904.4,
+    "close": 918.8,
+    "volume": 100187.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 914.6,
+    "high": 933.05,
+    "low": 914.6,
+    "close": 925.95,
+    "volume": 240461.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 928.0,
+    "high": 928.5,
+    "low": 893.15,
+    "close": 901.75,
+    "volume": 227785.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 904.95,
+    "high": 905.7,
+    "low": 890.2,
+    "close": 893.05,
+    "volume": 146227.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 897.45,
+    "high": 900.05,
+    "low": 877.5,
+    "close": 881.1,
+    "volume": 183836.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 885.35,
+    "high": 896.0,
+    "low": 880.95,
+    "close": 883.15,
+    "volume": 133804.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 887.45,
+    "high": 888.8,
+    "low": 875.05,
+    "close": 880.35,
+    "volume": 71214.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 881.95,
+    "high": 897.65,
+    "low": 877.0,
+    "close": 891.1,
+    "volume": 123463.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 889.85,
+    "high": 892.0,
+    "low": 876.5,
+    "close": 884.3,
+    "volume": 80514.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 884.3,
+    "high": 886.75,
+    "low": 865.55,
+    "close": 869.55,
+    "volume": 85619.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 876.0,
+    "high": 879.0,
+    "low": 867.0,
+    "close": 875.8,
+    "volume": 56570.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 876.0,
+    "high": 902.95,
+    "low": 876.0,
+    "close": 881.2,
+    "volume": 156530.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 881.1,
+    "high": 897.65,
+    "low": 873.2,
+    "close": 890.1,
+    "volume": 170823.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 893.55,
+    "high": 894.1,
+    "low": 878.45,
+    "close": 882.65,
+    "volume": 142541.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 882.8,
+    "high": 898.0,
+    "low": 882.0,
+    "close": 894.95,
+    "volume": 32917.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 896.0,
+    "high": 903.85,
+    "low": 883.4,
+    "close": 895.55,
+    "volume": 145970.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 896.5,
+    "high": 913.5,
+    "low": 893.8,
+    "close": 899.3,
+    "volume": 177895.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 905.95,
+    "high": 946.75,
+    "low": 890.9,
+    "close": 941.35,
+    "volume": 325433.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 941.35,
+    "high": 1014.9,
+    "low": 938.05,
+    "close": 1005.7,
+    "volume": 3995688.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 1005.0,
+    "high": 1025.0,
+    "low": 986.0,
+    "close": 1018.1,
+    "volume": 782781.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 1015.0,
+    "high": 1029.0,
+    "low": 1005.0,
+    "close": 1016.6,
+    "volume": 336016.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 1018.0,
+    "high": 1023.0,
+    "low": 997.4,
+    "close": 999.9,
+    "volume": 200692.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 990.1,
+    "high": 1023.0,
+    "low": 990.1,
+    "close": 1018.95,
+    "volume": 346406.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 1018.35,
+    "high": 1039.85,
+    "low": 1001.9,
+    "close": 1015.2,
+    "volume": 533970.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 1012.7,
+    "high": 1029.0,
+    "low": 968.85,
+    "close": 988.55,
+    "volume": 285222.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 980.0,
+    "high": 981.35,
+    "low": 955.0,
+    "close": 964.35,
+    "volume": 187723.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 961.0,
+    "high": 966.15,
+    "low": 945.0,
+    "close": 954.5,
+    "volume": 162165.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 950.0,
+    "high": 960.65,
+    "low": 933.2,
+    "close": 945.4,
+    "volume": 101811.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 1010.0,
+    "high": 1100.0,
+    "low": 1010.0,
+    "close": 1058.65,
+    "volume": 11370557.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 1060.0,
+    "high": 1094.35,
+    "low": 1054.75,
+    "close": 1084.9,
+    "volume": 1490971.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 1070.0,
+    "high": 1099.4,
+    "low": 1064.25,
+    "close": 1092.05,
+    "volume": 1008020.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 1102.45,
+    "high": 1122.4,
+    "low": 1091.45,
+    "close": 1109.9,
+    "volume": 639184.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 1114.0,
+    "high": 1148.0,
+    "low": 1101.45,
+    "close": 1141.6,
+    "volume": 727156.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 1145.0,
+    "high": 1185.5,
+    "low": 1136.6,
+    "close": 1177.2,
+    "volume": 1203236.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 1177.0,
+    "high": 1194.95,
+    "low": 1160.0,
+    "close": 1181.45,
+    "volume": 578678.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 1179.05,
+    "high": 1180.15,
+    "low": 1151.05,
+    "close": 1163.2,
+    "volume": 235733.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 1163.9,
+    "high": 1172.0,
+    "low": 1123.1,
+    "close": 1130.0,
+    "volume": 290689.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 1129.0,
+    "high": 1163.85,
+    "low": 1120.1,
+    "close": 1157.5,
+    "volume": 178174.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 1157.95,
+    "high": 1167.1,
+    "low": 1142.15,
+    "close": 1147.85,
+    "volume": 114689.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 1147.75,
+    "high": 1162.55,
+    "low": 1128.15,
+    "close": 1141.7,
+    "volume": 124251.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 1147.25,
+    "high": 1156.85,
+    "low": 1114.65,
+    "close": 1124.85,
+    "volume": 113233.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 1138.5,
+    "high": 1155.8,
+    "low": 1114.3,
+    "close": 1118.1,
+    "volume": 205892.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 1123.6,
+    "high": 1127.5,
+    "low": 1105.0,
+    "close": 1113.6,
+    "volume": 84817.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 1119.2,
+    "high": 1172.0,
+    "low": 1068.3,
+    "close": 1085.2,
+    "volume": 1021637.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 1085.8,
+    "high": 1180.0,
+    "low": 1083.3,
+    "close": 1165.1,
+    "volume": 3030054.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 1159.0,
+    "high": 1162.4,
+    "low": 1116.3,
+    "close": 1130.8,
+    "volume": 474065.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 1130.0,
+    "high": 1154.0,
+    "low": 1091.5,
+    "close": 1096.8,
+    "volume": 450111.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 1098.8,
+    "high": 1140.0,
+    "low": 1078.1,
+    "close": 1123.4,
+    "volume": 456314.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 1124.9,
+    "high": 1144.7,
+    "low": 1102.3,
+    "close": 1112.5,
+    "volume": 171757.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 1112.4,
+    "high": 1126.5,
+    "low": 1097.4,
+    "close": 1116.3,
+    "volume": 80137.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 1110.0,
+    "high": 1148.9,
+    "low": 1109.6,
+    "close": 1144.6,
+    "volume": 165950.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 1144.6,
+    "high": 1163.0,
+    "low": 1125.6,
+    "close": 1136.1,
+    "volume": 133584.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 1136.1,
+    "high": 1263.7,
+    "low": 1136.1,
+    "close": 1227.1,
+    "volume": 4788476.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 1237.0,
+    "high": 1290.0,
+    "low": 1212.9,
+    "close": 1281.4,
+    "volume": 4793330.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 1254.9,
+    "high": 1303.3,
+    "low": 1214.7,
+    "close": 1285.4,
+    "volume": 1626968.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 1280.0,
+    "high": 1294.2,
+    "low": 1240.0,
+    "close": 1244.8,
+    "volume": 606280.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 1258.3,
+    "high": 1329.0,
+    "low": 1255.4,
+    "close": 1311.9,
+    "volume": 1856879.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 1309.0,
+    "high": 1327.6,
+    "low": 1281.1,
+    "close": 1298.3,
+    "volume": 492681.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 1290.1,
+    "high": 1296.0,
+    "low": 1259.0,
+    "close": 1263.6,
+    "volume": 194350.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 1263.6,
+    "high": 1275.0,
+    "low": 1243.3,
+    "close": 1269.8,
+    "volume": 231331.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 1269.8,
+    "high": 1269.8,
+    "low": 1203.1,
+    "close": 1222.4,
+    "volume": 513192.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 1216.1,
+    "high": 1231.1,
+    "low": 1201.0,
+    "close": 1224.3,
+    "volume": 239156.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 1221.1,
+    "high": 1226.0,
+    "low": 1203.2,
+    "close": 1218.8,
+    "volume": 150581.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 1224.0,
+    "high": 1257.6,
+    "low": 1206.3,
+    "close": 1230.5,
+    "volume": 372204.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 1237.4,
+    "high": 1269.0,
+    "low": 1215.2,
+    "close": 1261.1,
+    "volume": 711370.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 1260.0,
+    "high": 1278.5,
+    "low": 1240.0,
+    "close": 1254.3,
+    "volume": 271889.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 1254.0,
+    "high": 1273.8,
+    "low": 1242.0,
+    "close": 1246.7,
+    "volume": 196543.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 1247.0,
+    "high": 1265.3,
+    "low": 1209.4,
+    "close": 1221.5,
+    "volume": 365285.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 1221.5,
+    "high": 1238.0,
+    "low": 1172.1,
+    "close": 1181.3,
+    "volume": 234112.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 1173.2,
+    "high": 1204.5,
+    "low": 1150.1,
+    "close": 1156.9,
+    "volume": 185389.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 1140.0,
+    "high": 1140.0,
+    "low": 1104.1,
+    "close": 1125.9,
+    "volume": 414171.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 1135.5,
+    "high": 1160.1,
+    "low": 1124.5,
+    "close": 1150.7,
+    "volume": 163316.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 1150.0,
+    "high": 1172.1,
+    "low": 1138.9,
+    "close": 1166.7,
+    "volume": 154265.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 1171.8,
+    "high": 1192.0,
+    "low": 1160.0,
+    "close": 1170.3,
+    "volume": 142761.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 1162.0,
+    "high": 1162.8,
+    "low": 1123.5,
+    "close": 1131.8,
+    "volume": 144038.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 1132.0,
+    "high": 1133.3,
+    "low": 1086.8,
+    "close": 1099.0,
+    "volume": 259823.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 1085.0,
+    "high": 1118.9,
+    "low": 1058.5,
+    "close": 1103.0,
+    "volume": 253919.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 1115.0,
+    "high": 1128.9,
+    "low": 1095.5,
+    "close": 1113.1,
+    "volume": 92210.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 1117.7,
+    "high": 1127.5,
+    "low": 1090.6,
+    "close": 1094.2,
+    "volume": 108071.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 1100.0,
+    "high": 1114.0,
+    "low": 1073.5,
+    "close": 1098.0,
+    "volume": 198648.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 1102.0,
+    "high": 1118.0,
+    "low": 1094.4,
+    "close": 1113.2,
+    "volume": 114170.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 1117.8,
+    "high": 1131.5,
+    "low": 1077.5,
+    "close": 1118.5,
+    "volume": 169953.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 1118.0,
+    "high": 1180.0,
+    "low": 1107.1,
+    "close": 1174.0,
+    "volume": 345263.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 1179.8,
+    "high": 1179.9,
+    "low": 1105.0,
+    "close": 1140.4,
+    "volume": 79810.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 1140.4,
+    "high": 1156.3,
+    "low": 1101.3,
+    "close": 1152.3,
+    "volume": 113724.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 1213.6,
+    "high": 1213.6,
+    "low": 1142.0,
+    "close": 1181.0,
+    "volume": 519583.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 1186.3,
+    "high": 1249.0,
+    "low": 1162.3,
+    "close": 1229.3,
+    "volume": 209441.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 1229.3,
+    "high": 1234.2,
+    "low": 1193.1,
+    "close": 1197.8,
+    "volume": 93526.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 1190.9,
+    "high": 1194.8,
+    "low": 1153.0,
+    "close": 1170.6,
+    "volume": 176666.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 1177.9,
+    "high": 1223.5,
+    "low": 1177.9,
+    "close": 1218.5,
+    "volume": 192335.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 1233.0,
+    "high": 1272.8,
+    "low": 1205.0,
+    "close": 1264.7,
+    "volume": 290173.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 1276.0,
+    "high": 1328.9,
+    "low": 1242.3,
+    "close": 1324.6,
+    "volume": 700220.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 1350.0,
+    "high": 1434.9,
+    "low": 1285.0,
+    "close": 1337.0,
+    "volume": 5063114.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 1340.0,
+    "high": 1394.4,
+    "low": 1330.2,
+    "close": 1379.9,
+    "volume": 1586476.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 1386.7,
+    "high": 1421.7,
+    "low": 1378.8,
+    "close": 1412.0,
+    "volume": 997949.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 1415.3,
+    "high": 1475.5,
+    "low": 1406.1,
+    "close": 1427.9,
+    "volume": 1177260.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 1430.5,
+    "high": 1441.4,
+    "low": 1392.0,
+    "close": 1417.0,
+    "volume": 531126.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 1417.0,
+    "high": 1433.8,
+    "low": 1407.1,
+    "close": 1422.3,
+    "volume": 377330.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 1418.1,
+    "high": 1433.5,
+    "low": 1407.1,
+    "close": 1418.5,
+    "volume": 398662.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 1420.0,
+    "high": 1429.3,
+    "low": 1372.3,
+    "close": 1397.6,
+    "volume": 226740.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 1403.0,
+    "high": 1417.2,
+    "low": 1361.0,
+    "close": 1392.8,
+    "volume": 150058.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 1385.0,
+    "high": 1425.0,
+    "low": 1385.0,
+    "close": 1407.9,
+    "volume": 206060.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 1407.9,
+    "high": 1427.9,
+    "low": 1380.1,
+    "close": 1396.3,
+    "volume": 138193.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 1396.3,
+    "high": 1400.0,
+    "low": 1363.3,
+    "close": 1393.2,
+    "volume": 217691.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 1320.0,
+    "high": 1420.6,
+    "low": 1265.0,
+    "close": 1405.5,
+    "volume": 361536.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 1376.9,
+    "high": 1423.8,
+    "low": 1351.9,
+    "close": 1416.5,
+    "volume": 293025.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 1410.0,
+    "high": 1474.6,
+    "low": 1409.8,
+    "close": 1468.0,
+    "volume": 722345.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 1476.0,
+    "high": 1530.0,
+    "low": 1476.0,
+    "close": 1510.5,
+    "volume": 1228733.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 1515.0,
+    "high": 1519.5,
+    "low": 1437.9,
+    "close": 1454.8,
+    "volume": 551382.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 1469.0,
+    "high": 1471.6,
+    "low": 1419.0,
+    "close": 1437.2,
+    "volume": 326954.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 1449.0,
+    "high": 1478.1,
+    "low": 1423.2,
+    "close": 1450.4,
+    "volume": 262547.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 1449.1,
+    "high": 1494.7,
+    "low": 1404.9,
+    "close": 1468.9,
+    "volume": 375909.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 1464.0,
+    "high": 1500.5,
+    "low": 1427.5,
+    "close": 1451.3,
+    "volume": 455691.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 1449.0,
+    "high": 1509.0,
+    "low": 1421.5,
+    "close": 1470.2,
+    "volume": 625938.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 1468.0,
+    "high": 1468.0,
+    "low": 1431.4,
+    "close": 1441.6,
+    "volume": 232020.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 1447.8,
+    "high": 1467.9,
+    "low": 1434.0,
+    "close": 1435.6,
+    "volume": 225472.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 1424.4,
+    "high": 1442.9,
+    "low": 1401.4,
+    "close": 1421.3,
+    "volume": 144769.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 1424.8,
+    "high": 1442.5,
+    "low": 1360.0,
+    "close": 1376.7,
+    "volume": 284824.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 1366.2,
+    "high": 1371.0,
+    "low": 1275.2,
+    "close": 1287.7,
+    "volume": 228162.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 1309.9,
+    "high": 1335.0,
+    "low": 1254.9,
+    "close": 1327.9,
+    "volume": 386078.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 1330.0,
+    "high": 1400.9,
+    "low": 1330.0,
+    "close": 1392.4,
+    "volume": 221144.0,
+    "symbol": "KIRLOSENG",
+    "source": "dhan_daily"
+  }
+]

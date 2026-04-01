@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 626.0,
+    "high": 633.7,
+    "low": 625.7,
+    "close": 630.9,
+    "volume": 639421.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 635.0,
+    "high": 638.5,
+    "low": 626.6,
+    "close": 635.6,
+    "volume": 916379.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 638.4,
+    "high": 639.2,
+    "low": 633.3,
+    "close": 634.85,
+    "volume": 593520.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 646.9,
+    "high": 664.05,
+    "low": 640.0,
+    "close": 654.2,
+    "volume": 2541357.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 654.9,
+    "high": 661.2,
+    "low": 650.7,
+    "close": 656.0,
+    "volume": 1227777.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 654.0,
+    "high": 665.45,
+    "low": 653.95,
+    "close": 659.8,
+    "volume": 1032570.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 659.8,
+    "high": 666.0,
+    "low": 657.5,
+    "close": 663.8,
+    "volume": 748419.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 666.3,
+    "high": 667.75,
+    "low": 653.2,
+    "close": 657.05,
+    "volume": 1023567.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 657.05,
+    "high": 658.0,
+    "low": 650.65,
+    "close": 651.65,
+    "volume": 353574.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 653.7,
+    "high": 653.95,
+    "low": 631.5,
+    "close": 635.15,
+    "volume": 1509984.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 635.5,
+    "high": 636.0,
+    "low": 627.75,
+    "close": 631.8,
+    "volume": 861349.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 632.75,
+    "high": 637.3,
+    "low": 629.9,
+    "close": 632.95,
+    "volume": 1342924.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 634.0,
+    "high": 636.0,
+    "low": 623.3,
+    "close": 627.7,
+    "volume": 1451523.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 632.0,
+    "high": 632.05,
+    "low": 620.05,
+    "close": 626.45,
+    "volume": 2197144.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 629.95,
+    "high": 631.35,
+    "low": 624.7,
+    "close": 626.4,
+    "volume": 1518691.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 626.0,
+    "high": 631.6,
+    "low": 621.05,
+    "close": 622.8,
+    "volume": 1381355.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 624.6,
+    "high": 625.65,
+    "low": 614.5,
+    "close": 616.7,
+    "volume": 1702093.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 616.7,
+    "high": 632.6,
+    "low": 611.55,
+    "close": 630.4,
+    "volume": 3120429.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 629.0,
+    "high": 634.9,
+    "low": 618.2,
+    "close": 621.7,
+    "volume": 1675879.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 622.9,
+    "high": 623.95,
+    "low": 604.4,
+    "close": 606.9,
+    "volume": 2045929.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 610.0,
+    "high": 618.65,
+    "low": 604.15,
+    "close": 607.05,
+    "volume": 3154893.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 610.8,
+    "high": 620.85,
+    "low": 609.0,
+    "close": 617.4,
+    "volume": 1991845.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 617.4,
+    "high": 624.9,
+    "low": 614.35,
+    "close": 619.4,
+    "volume": 983213.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 619.6,
+    "high": 630.0,
+    "low": 619.4,
+    "close": 628.45,
+    "volume": 580209.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 629.0,
+    "high": 635.0,
+    "low": 618.0,
+    "close": 623.35,
+    "volume": 1531490.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 624.5,
+    "high": 628.95,
+    "low": 611.25,
+    "close": 613.9,
+    "volume": 2065698.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 613.9,
+    "high": 616.15,
+    "low": 602.1,
+    "close": 603.0,
+    "volume": 1674676.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 604.9,
+    "high": 605.75,
+    "low": 597.5,
+    "close": 599.15,
+    "volume": 1733574.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 599.15,
+    "high": 603.0,
+    "low": 597.4,
+    "close": 602.3,
+    "volume": 1355094.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 602.3,
+    "high": 603.7,
+    "low": 593.6,
+    "close": 597.1,
+    "volume": 1610741.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 602.0,
+    "high": 602.0,
+    "low": 582.15,
+    "close": 583.65,
+    "volume": 3465924.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 588.0,
+    "high": 588.0,
+    "low": 581.5,
+    "close": 584.7,
+    "volume": 879705.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 584.7,
+    "high": 597.0,
+    "low": 584.55,
+    "close": 595.3,
+    "volume": 1285374.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 597.0,
+    "high": 600.0,
+    "low": 590.2,
+    "close": 592.65,
+    "volume": 705171.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 595.05,
+    "high": 595.5,
+    "low": 589.45,
+    "close": 590.75,
+    "volume": 408741.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 592.0,
+    "high": 595.55,
+    "low": 588.25,
+    "close": 590.7,
+    "volume": 117879.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 593.5,
+    "high": 601.6,
+    "low": 589.25,
+    "close": 599.4,
+    "volume": 777837.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 601.75,
+    "high": 602.2,
+    "low": 586.5,
+    "close": 590.55,
+    "volume": 863280.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 591.55,
+    "high": 596.2,
+    "low": 587.6,
+    "close": 595.7,
+    "volume": 804991.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 595.7,
+    "high": 601.65,
+    "low": 592.1,
+    "close": 600.75,
+    "volume": 1169233.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 604.0,
+    "high": 614.9,
+    "low": 598.0,
+    "close": 613.05,
+    "volume": 2442944.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 613.05,
+    "high": 615.15,
+    "low": 607.2,
+    "close": 613.25,
+    "volume": 842569.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 616.25,
+    "high": 618.75,
+    "low": 595.5,
+    "close": 597.85,
+    "volume": 1402478.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 597.85,
+    "high": 601.3,
+    "low": 593.55,
+    "close": 600.4,
+    "volume": 681584.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 600.4,
+    "high": 603.3,
+    "low": 588.6,
+    "close": 593.45,
+    "volume": 1126048.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 592.0,
+    "high": 593.4,
+    "low": 581.5,
+    "close": 583.25,
+    "volume": 950388.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 581.9,
+    "high": 581.9,
+    "low": 564.95,
+    "close": 576.5,
+    "volume": 1703407.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 577.95,
+    "high": 588.9,
+    "low": 575.5,
+    "close": 584.35,
+    "volume": 866793.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 584.35,
+    "high": 590.6,
+    "low": 576.05,
+    "close": 580.05,
+    "volume": 2599968.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 581.05,
+    "high": 586.65,
+    "low": 578.0,
+    "close": 585.3,
+    "volume": 1226844.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 585.5,
+    "high": 588.75,
+    "low": 570.95,
+    "close": 573.5,
+    "volume": 2703484.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 604.95,
+    "high": 622.95,
+    "low": 599.3,
+    "close": 615.3,
+    "volume": 15681619.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 615.6,
+    "high": 619.0,
+    "low": 601.15,
+    "close": 603.2,
+    "volume": 2846271.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 605.9,
+    "high": 605.9,
+    "low": 595.1,
+    "close": 600.35,
+    "volume": 1729923.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 600.35,
+    "high": 603.25,
+    "low": 593.5,
+    "close": 595.15,
+    "volume": 1189327.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 594.2,
+    "high": 595.8,
+    "low": 587.8,
+    "close": 591.15,
+    "volume": 2658325.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 591.15,
+    "high": 597.0,
+    "low": 587.0,
+    "close": 589.05,
+    "volume": 1887192.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 589.05,
+    "high": 593.25,
+    "low": 582.05,
+    "close": 589.05,
+    "volume": 3314692.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 589.05,
+    "high": 596.5,
+    "low": 586.5,
+    "close": 593.05,
+    "volume": 1338159.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 593.0,
+    "high": 609.4,
+    "low": 592.1,
+    "close": 605.0,
+    "volume": 1896432.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 605.0,
+    "high": 612.9,
+    "low": 602.75,
+    "close": 606.65,
+    "volume": 922708.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 606.65,
+    "high": 608.65,
+    "low": 596.1,
+    "close": 601.5,
+    "volume": 923045.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 601.5,
+    "high": 610.5,
+    "low": 600.15,
+    "close": 609.35,
+    "volume": 1073603.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 610.0,
+    "high": 610.0,
+    "low": 599.0,
+    "close": 603.45,
+    "volume": 1067276.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 602.5,
+    "high": 602.95,
+    "low": 588.0,
+    "close": 589.2,
+    "volume": 1130814.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 589.2,
+    "high": 592.0,
+    "low": 585.75,
+    "close": 590.9,
+    "volume": 838723.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 590.0,
+    "high": 594.9,
+    "low": 583.95,
+    "close": 593.2,
+    "volume": 1155927.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 593.0,
+    "high": 595.6,
+    "low": 580.75,
+    "close": 584.2,
+    "volume": 921220.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 580.0,
+    "high": 588.45,
+    "low": 575.0,
+    "close": 583.5,
+    "volume": 740390.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 584.5,
+    "high": 588.6,
+    "low": 581.55,
+    "close": 583.1,
+    "volume": 860357.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 583.75,
+    "high": 599.2,
+    "low": 581.35,
+    "close": 597.9,
+    "volume": 1047488.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 599.0,
+    "high": 606.35,
+    "low": 577.35,
+    "close": 583.55,
+    "volume": 2413068.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 581.95,
+    "high": 581.95,
+    "low": 570.55,
+    "close": 577.45,
+    "volume": 1661085.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 577.5,
+    "high": 577.85,
+    "low": 559.25,
+    "close": 560.2,
+    "volume": 4616765.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 560.2,
+    "high": 562.95,
+    "low": 548.4,
+    "close": 554.05,
+    "volume": 1554041.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 557.0,
+    "high": 561.35,
+    "low": 550.55,
+    "close": 558.7,
+    "volume": 1224222.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 558.7,
+    "high": 566.4,
+    "low": 557.0,
+    "close": 563.7,
+    "volume": 1860282.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 567.0,
+    "high": 570.4,
+    "low": 562.1,
+    "close": 568.5,
+    "volume": 1672475.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 568.5,
+    "high": 570.1,
+    "low": 563.1,
+    "close": 566.35,
+    "volume": 1539279.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 568.0,
+    "high": 568.0,
+    "low": 560.3,
+    "close": 563.65,
+    "volume": 2850948.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 563.65,
+    "high": 565.95,
+    "low": 555.0,
+    "close": 559.8,
+    "volume": 2395184.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 559.8,
+    "high": 564.9,
+    "low": 558.3,
+    "close": 563.6,
+    "volume": 1658716.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 563.6,
+    "high": 577.45,
+    "low": 555.4,
+    "close": 558.3,
+    "volume": 4282934.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 562.0,
+    "high": 562.0,
+    "low": 555.6,
+    "close": 558.6,
+    "volume": 1176977.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 558.6,
+    "high": 559.3,
+    "low": 551.55,
+    "close": 553.15,
+    "volume": 826911.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 553.6,
+    "high": 557.4,
+    "low": 549.0,
+    "close": 552.95,
+    "volume": 2603875.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 552.95,
+    "high": 554.3,
+    "low": 532.75,
+    "close": 539.05,
+    "volume": 2594502.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 539.05,
+    "high": 550.85,
+    "low": 532.85,
+    "close": 546.5,
+    "volume": 2208300.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 547.8,
+    "high": 556.15,
+    "low": 535.05,
+    "close": 537.4,
+    "volume": 3508452.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 534.95,
+    "high": 536.45,
+    "low": 523.25,
+    "close": 525.95,
+    "volume": 2400767.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 525.95,
+    "high": 530.35,
+    "low": 519.7,
+    "close": 521.75,
+    "volume": 2238658.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 521.75,
+    "high": 525.4,
+    "low": 512.1,
+    "close": 523.6,
+    "volume": 1704055.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 526.5,
+    "high": 528.6,
+    "low": 520.5,
+    "close": 528.0,
+    "volume": 784250.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 528.0,
+    "high": 530.8,
+    "low": 523.2,
+    "close": 529.3,
+    "volume": 1434389.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 526.3,
+    "high": 531.8,
+    "low": 524.35,
+    "close": 527.8,
+    "volume": 3065491.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 524.6,
+    "high": 530.5,
+    "low": 515.95,
+    "close": 517.3,
+    "volume": 1822460.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 517.3,
+    "high": 519.35,
+    "low": 503.8,
+    "close": 506.8,
+    "volume": 2031428.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 505.0,
+    "high": 511.2,
+    "low": 499.05,
+    "close": 507.5,
+    "volume": 2067208.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 510.0,
+    "high": 513.75,
+    "low": 498.3,
+    "close": 501.0,
+    "volume": 3527811.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 505.0,
+    "high": 505.95,
+    "low": 490.0,
+    "close": 492.6,
+    "volume": 1831633.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 495.0,
+    "high": 495.05,
+    "low": 481.1,
+    "close": 488.3,
+    "volume": 3228069.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 488.0,
+    "high": 495.3,
+    "low": 485.3,
+    "close": 493.65,
+    "volume": 1030723.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 493.55,
+    "high": 497.4,
+    "low": 485.3,
+    "close": 488.4,
+    "volume": 1099442.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 487.0,
+    "high": 500.2,
+    "low": 483.05,
+    "close": 497.05,
+    "volume": 3196265.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 499.95,
+    "high": 509.95,
+    "low": 490.45,
+    "close": 492.3,
+    "volume": 803933.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 493.9,
+    "high": 497.8,
+    "low": 488.45,
+    "close": 496.45,
+    "volume": 779665.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 520.0,
+    "high": 520.0,
+    "low": 501.6,
+    "close": 506.5,
+    "volume": 1605604.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 503.75,
+    "high": 520.0,
+    "low": 501.3,
+    "close": 516.6,
+    "volume": 818446.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 516.0,
+    "high": 547.5,
+    "low": 515.95,
+    "close": 545.1,
+    "volume": 6629518.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 540.5,
+    "high": 545.5,
+    "low": 533.0,
+    "close": 544.25,
+    "volume": 1345771.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 544.25,
+    "high": 550.95,
+    "low": 544.05,
+    "close": 548.35,
+    "volume": 788188.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 548.0,
+    "high": 559.9,
+    "low": 547.35,
+    "close": 554.45,
+    "volume": 1906312.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 570.0,
+    "high": 575.0,
+    "low": 538.75,
+    "close": 547.0,
+    "volume": 10490938.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 544.35,
+    "high": 545.35,
+    "low": 534.0,
+    "close": 540.75,
+    "volume": 1901959.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 540.75,
+    "high": 543.65,
+    "low": 525.25,
+    "close": 533.1,
+    "volume": 1514289.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 532.95,
+    "high": 536.0,
+    "low": 526.1,
+    "close": 534.55,
+    "volume": 541328.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 533.1,
+    "high": 536.4,
+    "low": 528.2,
+    "close": 530.95,
+    "volume": 661200.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 531.0,
+    "high": 533.4,
+    "low": 522.3,
+    "close": 524.05,
+    "volume": 986314.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 523.05,
+    "high": 528.1,
+    "low": 522.05,
+    "close": 524.75,
+    "volume": 834188.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 523.0,
+    "high": 540.4,
+    "low": 523.0,
+    "close": 532.4,
+    "volume": 1977021.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 532.4,
+    "high": 537.65,
+    "low": 529.55,
+    "close": 536.1,
+    "volume": 1456796.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 535.0,
+    "high": 535.05,
+    "low": 513.65,
+    "close": 518.9,
+    "volume": 3283010.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 518.9,
+    "high": 525.55,
+    "low": 510.45,
+    "close": 517.95,
+    "volume": 1325873.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 520.5,
+    "high": 525.0,
+    "low": 510.65,
+    "close": 516.15,
+    "volume": 1033265.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 514.0,
+    "high": 536.8,
+    "low": 508.0,
+    "close": 519.9,
+    "volume": 8947909.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 500.0,
+    "high": 509.8,
+    "low": 500.0,
+    "close": 505.65,
+    "volume": 1497360.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 497.85,
+    "high": 510.0,
+    "low": 495.0,
+    "close": 499.5,
+    "volume": 3801903.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 500.0,
+    "high": 506.9,
+    "low": 492.55,
+    "close": 500.5,
+    "volume": 1708258.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 500.0,
+    "high": 503.0,
+    "low": 490.25,
+    "close": 492.0,
+    "volume": 1716661.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 481.0,
+    "high": 491.6,
+    "low": 477.3,
+    "close": 488.65,
+    "volume": 1841013.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 488.65,
+    "high": 493.95,
+    "low": 478.05,
+    "close": 482.35,
+    "volume": 3219335.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 480.1,
+    "high": 483.15,
+    "low": 471.2,
+    "close": 473.25,
+    "volume": 2520552.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 470.0,
+    "high": 470.0,
+    "low": 452.0,
+    "close": 461.75,
+    "volume": 4042856.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 462.4,
+    "high": 467.05,
+    "low": 453.0,
+    "close": 458.15,
+    "volume": 1906381.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 460.0,
+    "high": 472.2,
+    "low": 448.35,
+    "close": 467.8,
+    "volume": 2085255.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 467.8,
+    "high": 471.55,
+    "low": 460.1,
+    "close": 465.75,
+    "volume": 1940585.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 465.95,
+    "high": 479.85,
+    "low": 462.9,
+    "close": 477.95,
+    "volume": 823728.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 469.8,
+    "high": 469.8,
+    "low": 451.9,
+    "close": 454.2,
+    "volume": 1710479.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 456.4,
+    "high": 462.85,
+    "low": 449.9,
+    "close": 451.55,
+    "volume": 1623484.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 448.0,
+    "high": 448.0,
+    "low": 436.2,
+    "close": 438.05,
+    "volume": 960419.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 445.9,
+    "high": 455.5,
+    "low": 441.1,
+    "close": 448.6,
+    "volume": 2152093.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 450.0,
+    "high": 470.05,
+    "low": 448.6,
+    "close": 462.35,
+    "volume": 3256950.0,
+    "symbol": "JUBLFOOD",
+    "source": "dhan_daily"
+  }
+]

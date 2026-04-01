@@ -1,0 +1,56 @@
+{
+  "full_span": {
+    "trade_count": 213,
+    "wins": 88,
+    "losses": 125,
+    "win_rate_pct": 41.31,
+    "gross_profit_inr": 13181.23,
+    "gross_loss_inr": 10202.94,
+    "profit_factor": 1.2919,
+    "net_pnl_inr": 2978.29,
+    "starting_capital_inr": 100000.0,
+    "ending_capital_inr": 102978.29,
+    "return_pct": 2.98,
+    "max_closed_trade_drawdown_inr": 2041.88
+  },
+  "subperiod_2025-09-08_to_2026-03-27": {
+    "trade_count": 19,
+    "wins": 12,
+    "losses": 7,
+    "win_rate_pct": 63.16,
+    "gross_profit_inr": 1783.1,
+    "gross_loss_inr": 374.16,
+    "profit_factor": 4.7656,
+    "net_pnl_inr": 1408.94,
+    "starting_capital_inr": 100000.0,
+    "ending_capital_inr": 101408.94,
+    "return_pct": 1.41,
+    "max_closed_trade_drawdown_inr": 134.82
+  },
+  "fixed_notional_reference": {
+    "full_span": {
+      "trade_count": 213,
+      "wins": 88,
+      "losses": 125,
+      "win_rate_pct": 41.31,
+      "gross_profit_inr": 13158.07,
+      "gross_loss_inr": 10208.89,
+      "profit_factor": 1.2889,
+      "net_pnl_inr": 2949.18,
+      "ending_capital_inr": 102949.18,
+      "return_pct": 2.95
+    },
+    "subperiod_2025-09-08_to_2026-03-27": {
+      "trade_count": 19,
+      "wins": 12,
+      "losses": 7,
+      "win_rate_pct": 63.16,
+      "gross_profit_inr": 1782.62,
+      "gross_loss_inr": 371.18,
+      "profit_factor": 4.8026,
+      "net_pnl_inr": 1411.45,
+      "ending_capital_inr": 101411.45,
+      "return_pct": 1.41
+    }
+  }
+}

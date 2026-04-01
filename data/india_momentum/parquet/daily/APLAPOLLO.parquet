@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 1595.1,
+    "high": 1642.0,
+    "low": 1592.6,
+    "close": 1639.8,
+    "volume": 249588.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 1645.0,
+    "high": 1669.7,
+    "low": 1629.7,
+    "close": 1653.7,
+    "volume": 409587.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 1653.7,
+    "high": 1679.3,
+    "low": 1645.1,
+    "close": 1674.8,
+    "volume": 445589.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 1675.1,
+    "high": 1683.0,
+    "low": 1660.9,
+    "close": 1672.9,
+    "volume": 255090.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 1672.9,
+    "high": 1680.0,
+    "low": 1648.3,
+    "close": 1664.7,
+    "volume": 153809.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 1664.7,
+    "high": 1694.4,
+    "low": 1661.2,
+    "close": 1691.3,
+    "volume": 442018.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 1686.1,
+    "high": 1700.0,
+    "low": 1673.2,
+    "close": 1694.9,
+    "volume": 294773.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 1703.9,
+    "high": 1710.5,
+    "low": 1680.0,
+    "close": 1695.7,
+    "volume": 440991.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 1677.0,
+    "high": 1698.9,
+    "low": 1673.0,
+    "close": 1681.7,
+    "volume": 268553.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 1681.9,
+    "high": 1710.8,
+    "low": 1671.9,
+    "close": 1703.3,
+    "volume": 219959.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 1710.0,
+    "high": 1710.0,
+    "low": 1688.0,
+    "close": 1700.6,
+    "volume": 659777.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 1710.0,
+    "high": 1717.9,
+    "low": 1688.7,
+    "close": 1697.6,
+    "volume": 1014595.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 1701.0,
+    "high": 1703.0,
+    "low": 1676.5,
+    "close": 1689.2,
+    "volume": 306351.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 1697.0,
+    "high": 1705.0,
+    "low": 1677.0,
+    "close": 1696.9,
+    "volume": 460077.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 1690.0,
+    "high": 1699.0,
+    "low": 1668.2,
+    "close": 1691.1,
+    "volume": 694289.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 1683.0,
+    "high": 1697.5,
+    "low": 1672.3,
+    "close": 1679.3,
+    "volume": 261846.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 1676.0,
+    "high": 1694.9,
+    "low": 1665.2,
+    "close": 1683.0,
+    "volume": 433903.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 1683.0,
+    "high": 1691.6,
+    "low": 1671.5,
+    "close": 1676.2,
+    "volume": 571798.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 1676.2,
+    "high": 1699.0,
+    "low": 1674.0,
+    "close": 1688.3,
+    "volume": 1241769.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 1698.0,
+    "high": 1708.0,
+    "low": 1653.3,
+    "close": 1660.1,
+    "volume": 836539.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 1668.7,
+    "high": 1705.0,
+    "low": 1668.1,
+    "close": 1696.0,
+    "volume": 841179.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 1705.0,
+    "high": 1706.4,
+    "low": 1679.3,
+    "close": 1686.1,
+    "volume": 325816.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 1693.7,
+    "high": 1741.7,
+    "low": 1685.3,
+    "close": 1731.1,
+    "volume": 1035192.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 1740.0,
+    "high": 1752.5,
+    "low": 1723.8,
+    "close": 1738.2,
+    "volume": 678344.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 1740.0,
+    "high": 1745.0,
+    "low": 1717.0,
+    "close": 1742.0,
+    "volume": 187698.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 1745.0,
+    "high": 1752.4,
+    "low": 1728.7,
+    "close": 1736.3,
+    "volume": 217829.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 1737.4,
+    "high": 1759.6,
+    "low": 1718.5,
+    "close": 1724.9,
+    "volume": 377095.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 1720.0,
+    "high": 1752.5,
+    "low": 1715.9,
+    "close": 1735.0,
+    "volume": 314463.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 1725.1,
+    "high": 1748.5,
+    "low": 1725.1,
+    "close": 1738.6,
+    "volume": 114758.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 1738.6,
+    "high": 1750.9,
+    "low": 1724.6,
+    "close": 1742.2,
+    "volume": 152410.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 1745.1,
+    "high": 1751.1,
+    "low": 1703.4,
+    "close": 1725.0,
+    "volume": 419048.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 1725.0,
+    "high": 1743.8,
+    "low": 1707.6,
+    "close": 1734.1,
+    "volume": 330717.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 1745.5,
+    "high": 1745.5,
+    "low": 1710.1,
+    "close": 1728.0,
+    "volume": 432617.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 1726.0,
+    "high": 1764.8,
+    "low": 1711.5,
+    "close": 1754.1,
+    "volume": 706846.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 1754.1,
+    "high": 1762.0,
+    "low": 1740.6,
+    "close": 1749.1,
+    "volume": 301595.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 1745.1,
+    "high": 1767.5,
+    "low": 1745.1,
+    "close": 1752.1,
+    "volume": 38844.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 1760.0,
+    "high": 1771.0,
+    "low": 1750.0,
+    "close": 1753.6,
+    "volume": 197842.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 1753.6,
+    "high": 1763.1,
+    "low": 1741.3,
+    "close": 1754.4,
+    "volume": 305810.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 1755.1,
+    "high": 1781.1,
+    "low": 1751.1,
+    "close": 1767.0,
+    "volume": 280131.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 1766.8,
+    "high": 1793.1,
+    "low": 1753.1,
+    "close": 1777.0,
+    "volume": 438596.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 1786.0,
+    "high": 1822.3,
+    "low": 1768.4,
+    "close": 1804.8,
+    "volume": 1682297.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 1825.0,
+    "high": 1825.0,
+    "low": 1754.3,
+    "close": 1784.6,
+    "volume": 1459618.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 1785.7,
+    "high": 1820.0,
+    "low": 1784.6,
+    "close": 1791.5,
+    "volume": 1035265.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 1798.0,
+    "high": 1807.9,
+    "low": 1780.2,
+    "close": 1796.2,
+    "volume": 1084730.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 1800.0,
+    "high": 1807.8,
+    "low": 1758.7,
+    "close": 1779.2,
+    "volume": 535976.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 1789.1,
+    "high": 1811.0,
+    "low": 1779.0,
+    "close": 1785.7,
+    "volume": 896721.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 1780.0,
+    "high": 1805.0,
+    "low": 1777.6,
+    "close": 1800.5,
+    "volume": 679442.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 1809.0,
+    "high": 1810.0,
+    "low": 1785.0,
+    "close": 1799.1,
+    "volume": 491863.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 1799.1,
+    "high": 1801.0,
+    "low": 1787.7,
+    "close": 1791.0,
+    "volume": 317545.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 1806.9,
+    "high": 1806.9,
+    "low": 1778.5,
+    "close": 1796.4,
+    "volume": 630889.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 1798.4,
+    "high": 1802.5,
+    "low": 1760.8,
+    "close": 1765.4,
+    "volume": 528818.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 1769.0,
+    "high": 1777.8,
+    "low": 1737.0,
+    "close": 1763.3,
+    "volume": 273177.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 1763.3,
+    "high": 1787.6,
+    "low": 1763.3,
+    "close": 1777.7,
+    "volume": 226118.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 1778.0,
+    "high": 1782.8,
+    "low": 1757.2,
+    "close": 1763.8,
+    "volume": 244549.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 1754.0,
+    "high": 1770.6,
+    "low": 1717.0,
+    "close": 1720.9,
+    "volume": 541702.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 1730.0,
+    "high": 1746.1,
+    "low": 1714.0,
+    "close": 1721.2,
+    "volume": 1063781.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 1727.0,
+    "high": 1732.7,
+    "low": 1703.0,
+    "close": 1727.8,
+    "volume": 450086.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 1732.7,
+    "high": 1732.7,
+    "low": 1707.2,
+    "close": 1716.2,
+    "volume": 838837.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 1716.2,
+    "high": 1726.0,
+    "low": 1690.0,
+    "close": 1698.4,
+    "volume": 221281.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 1699.9,
+    "high": 1736.4,
+    "low": 1692.9,
+    "close": 1732.8,
+    "volume": 219892.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 1739.0,
+    "high": 1743.0,
+    "low": 1710.0,
+    "close": 1734.9,
+    "volume": 337720.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 1736.0,
+    "high": 1742.8,
+    "low": 1709.3,
+    "close": 1718.9,
+    "volume": 275947.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 1727.8,
+    "high": 1738.1,
+    "low": 1718.6,
+    "close": 1734.3,
+    "volume": 216161.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 1725.0,
+    "high": 1737.3,
+    "low": 1712.0,
+    "close": 1734.6,
+    "volume": 298985.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 1734.6,
+    "high": 1757.4,
+    "low": 1715.6,
+    "close": 1752.1,
+    "volume": 422097.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 1760.0,
+    "high": 1776.0,
+    "low": 1752.7,
+    "close": 1772.9,
+    "volume": 668646.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 1773.0,
+    "high": 1781.3,
+    "low": 1763.8,
+    "close": 1771.0,
+    "volume": 268661.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 1776.9,
+    "high": 1776.9,
+    "low": 1720.7,
+    "close": 1736.1,
+    "volume": 867941.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 1728.0,
+    "high": 1745.1,
+    "low": 1717.2,
+    "close": 1740.8,
+    "volume": 375983.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 1746.7,
+    "high": 1764.7,
+    "low": 1725.0,
+    "close": 1736.0,
+    "volume": 404498.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 1733.7,
+    "high": 1734.7,
+    "low": 1710.6,
+    "close": 1723.0,
+    "volume": 335208.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 1717.0,
+    "high": 1744.3,
+    "low": 1717.0,
+    "close": 1737.9,
+    "volume": 555246.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 1745.2,
+    "high": 1745.2,
+    "low": 1722.1,
+    "close": 1739.1,
+    "volume": 562387.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 1730.0,
+    "high": 1740.3,
+    "low": 1722.0,
+    "close": 1732.9,
+    "volume": 560213.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 1730.0,
+    "high": 1776.8,
+    "low": 1720.0,
+    "close": 1764.5,
+    "volume": 750140.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 1764.5,
+    "high": 1798.0,
+    "low": 1753.4,
+    "close": 1795.7,
+    "volume": 576403.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 1798.0,
+    "high": 1822.9,
+    "low": 1798.0,
+    "close": 1820.1,
+    "volume": 521770.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 1825.0,
+    "high": 1875.0,
+    "low": 1818.0,
+    "close": 1863.3,
+    "volume": 487098.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 1863.3,
+    "high": 1883.7,
+    "low": 1851.2,
+    "close": 1867.9,
+    "volume": 344625.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 1868.0,
+    "high": 1874.6,
+    "low": 1850.9,
+    "close": 1858.6,
+    "volume": 251611.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 1858.6,
+    "high": 1891.0,
+    "low": 1851.4,
+    "close": 1886.1,
+    "volume": 353780.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 1895.5,
+    "high": 1915.7,
+    "low": 1879.2,
+    "close": 1888.6,
+    "volume": 497619.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 1890.9,
+    "high": 1898.0,
+    "low": 1870.3,
+    "close": 1883.2,
+    "volume": 1000926.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 1890.0,
+    "high": 1920.9,
+    "low": 1883.3,
+    "close": 1914.0,
+    "volume": 360627.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 1925.6,
+    "high": 1989.9,
+    "low": 1914.0,
+    "close": 1970.0,
+    "volume": 1879995.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 1975.0,
+    "high": 1993.7,
+    "low": 1921.6,
+    "close": 1931.9,
+    "volume": 755936.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 1938.7,
+    "high": 1969.7,
+    "low": 1904.7,
+    "close": 1966.2,
+    "volume": 653672.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 1975.0,
+    "high": 1984.8,
+    "low": 1938.3,
+    "close": 1947.9,
+    "volume": 511373.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 1947.9,
+    "high": 1956.8,
+    "low": 1934.5,
+    "close": 1949.8,
+    "volume": 320175.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 1949.1,
+    "high": 1949.1,
+    "low": 1911.0,
+    "close": 1913.9,
+    "volume": 246755.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 1904.3,
+    "high": 1912.9,
+    "low": 1886.6,
+    "close": 1890.1,
+    "volume": 498509.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 1889.9,
+    "high": 1908.8,
+    "low": 1847.0,
+    "close": 1904.8,
+    "volume": 561236.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 1910.0,
+    "high": 1920.0,
+    "low": 1883.6,
+    "close": 1905.2,
+    "volume": 776013.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 1905.0,
+    "high": 1950.3,
+    "low": 1900.1,
+    "close": 1934.7,
+    "volume": 819363.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 1944.0,
+    "high": 1963.0,
+    "low": 1930.0,
+    "close": 1940.7,
+    "volume": 405626.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 1940.7,
+    "high": 1951.5,
+    "low": 1911.8,
+    "close": 1919.7,
+    "volume": 274337.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 1919.7,
+    "high": 1933.2,
+    "low": 1894.4,
+    "close": 1906.0,
+    "volume": 510336.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 1905.0,
+    "high": 1921.5,
+    "low": 1857.2,
+    "close": 1878.6,
+    "volume": 522221.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 1899.0,
+    "high": 1984.0,
+    "low": 1886.6,
+    "close": 1976.0,
+    "volume": 1290138.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 2000.0,
+    "high": 2070.6,
+    "low": 1991.6,
+    "close": 2000.1,
+    "volume": 2186960.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 2030.6,
+    "high": 2087.9,
+    "low": 2003.3,
+    "close": 2060.6,
+    "volume": 2529874.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 2070.0,
+    "high": 2097.0,
+    "low": 2051.0,
+    "close": 2091.0,
+    "volume": 836447.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 2095.0,
+    "high": 2151.1,
+    "low": 2032.1,
+    "close": 2053.4,
+    "volume": 1041652.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 2032.1,
+    "high": 2070.7,
+    "low": 2032.1,
+    "close": 2045.7,
+    "volume": 1175836.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 2040.1,
+    "high": 2072.9,
+    "low": 2036.6,
+    "close": 2048.9,
+    "volume": 989633.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 2064.0,
+    "high": 2089.9,
+    "low": 2041.4,
+    "close": 2079.3,
+    "volume": 629971.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 2195.9,
+    "high": 2195.9,
+    "low": 2107.6,
+    "close": 2137.5,
+    "volume": 1273084.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 2140.5,
+    "high": 2187.4,
+    "low": 2117.6,
+    "close": 2174.2,
+    "volume": 1134262.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 2181.0,
+    "high": 2196.4,
+    "low": 2154.9,
+    "close": 2182.1,
+    "volume": 1043338.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 2182.1,
+    "high": 2207.1,
+    "low": 2165.0,
+    "close": 2198.0,
+    "volume": 1580478.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 2220.0,
+    "high": 2244.2,
+    "low": 2204.0,
+    "close": 2234.6,
+    "volume": 974447.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 2249.0,
+    "high": 2259.9,
+    "low": 2222.4,
+    "close": 2238.7,
+    "volume": 962439.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 2238.0,
+    "high": 2283.5,
+    "low": 2230.0,
+    "close": 2280.8,
+    "volume": 668687.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 2293.3,
+    "high": 2301.4,
+    "low": 2259.0,
+    "close": 2272.9,
+    "volume": 2136876.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 2272.4,
+    "high": 2272.8,
+    "low": 2237.8,
+    "close": 2245.9,
+    "volume": 374996.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 2245.9,
+    "high": 2268.6,
+    "low": 2199.0,
+    "close": 2217.4,
+    "volume": 712795.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 2217.4,
+    "high": 2237.8,
+    "low": 2204.5,
+    "close": 2224.5,
+    "volume": 914557.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 2243.2,
+    "high": 2267.7,
+    "low": 2231.7,
+    "close": 2243.9,
+    "volume": 496080.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 2250.0,
+    "high": 2259.9,
+    "low": 2185.2,
+    "close": 2203.0,
+    "volume": 268013.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 2203.0,
+    "high": 2231.7,
+    "low": 2177.4,
+    "close": 2187.5,
+    "volume": 390445.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 2190.6,
+    "high": 2219.1,
+    "low": 2184.8,
+    "close": 2191.5,
+    "volume": 377562.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 2189.6,
+    "high": 2213.4,
+    "low": 2170.0,
+    "close": 2195.6,
+    "volume": 1362267.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 2208.7,
+    "high": 2233.4,
+    "low": 2186.3,
+    "close": 2230.6,
+    "volume": 627610.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 2241.0,
+    "high": 2247.7,
+    "low": 2200.0,
+    "close": 2226.4,
+    "volume": 413834.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 2232.0,
+    "high": 2252.7,
+    "low": 2216.9,
+    "close": 2234.6,
+    "volume": 1301696.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 2195.0,
+    "high": 2251.8,
+    "low": 2194.2,
+    "close": 2222.3,
+    "volume": 509813.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 2200.2,
+    "high": 2211.1,
+    "low": 2105.0,
+    "close": 2119.7,
+    "volume": 588108.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 2126.0,
+    "high": 2165.9,
+    "low": 2119.7,
+    "close": 2161.3,
+    "volume": 391810.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 2160.0,
+    "high": 2191.7,
+    "low": 2143.4,
+    "close": 2152.8,
+    "volume": 693422.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 2093.5,
+    "high": 2140.4,
+    "low": 2051.6,
+    "close": 2097.9,
+    "volume": 355658.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 2137.7,
+    "high": 2168.6,
+    "low": 2085.7,
+    "close": 2100.6,
+    "volume": 1148309.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 2109.9,
+    "high": 2126.5,
+    "low": 1989.5,
+    "close": 2016.3,
+    "volume": 722986.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 2019.9,
+    "high": 2025.0,
+    "low": 1937.2,
+    "close": 2009.2,
+    "volume": 1360299.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 2006.8,
+    "high": 2013.5,
+    "low": 1908.5,
+    "close": 1933.2,
+    "volume": 560842.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 1921.6,
+    "high": 1937.7,
+    "low": 1872.1,
+    "close": 1893.7,
+    "volume": 667940.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 1914.0,
+    "high": 1974.5,
+    "low": 1896.7,
+    "close": 1965.6,
+    "volume": 866076.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 1965.0,
+    "high": 2024.0,
+    "low": 1942.7,
+    "close": 2013.4,
+    "volume": 596269.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 1950.0,
+    "high": 1988.6,
+    "low": 1922.0,
+    "close": 1929.8,
+    "volume": 535700.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 1948.0,
+    "high": 1996.8,
+    "low": 1948.0,
+    "close": 1973.1,
+    "volume": 620833.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 1965.2,
+    "high": 1965.2,
+    "low": 1890.0,
+    "close": 1893.9,
+    "volume": 512633.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 1945.0,
+    "high": 1988.1,
+    "low": 1896.9,
+    "close": 1974.4,
+    "volume": 563124.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 2000.0,
+    "high": 2023.5,
+    "low": 1981.6,
+    "close": 1998.6,
+    "volume": 401241.0,
+    "symbol": "APLAPOLLO",
+    "source": "dhan_daily"
+  }
+]

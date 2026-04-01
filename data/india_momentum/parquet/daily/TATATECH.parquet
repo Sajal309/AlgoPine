@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 657.25,
+    "high": 679.0,
+    "low": 652.0,
+    "close": 677.15,
+    "volume": 810099.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 677.15,
+    "high": 690.0,
+    "low": 674.0,
+    "close": 681.1,
+    "volume": 625279.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 684.6,
+    "high": 686.8,
+    "low": 677.95,
+    "close": 684.8,
+    "volume": 408618.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 689.5,
+    "high": 690.95,
+    "low": 674.3,
+    "close": 676.05,
+    "volume": 376569.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 676.2,
+    "high": 680.6,
+    "low": 666.4,
+    "close": 672.1,
+    "volume": 582676.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 674.05,
+    "high": 684.0,
+    "low": 672.8,
+    "close": 678.2,
+    "volume": 527291.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 680.1,
+    "high": 689.1,
+    "low": 678.25,
+    "close": 679.55,
+    "volume": 598002.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 683.8,
+    "high": 711.9,
+    "low": 682.05,
+    "close": 704.85,
+    "volume": 2612862.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 709.0,
+    "high": 709.0,
+    "low": 698.0,
+    "close": 702.1,
+    "volume": 902219.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 703.0,
+    "high": 707.3,
+    "low": 700.0,
+    "close": 702.1,
+    "volume": 705641.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 710.15,
+    "high": 720.75,
+    "low": 707.75,
+    "close": 711.45,
+    "volume": 2115248.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 711.95,
+    "high": 715.0,
+    "low": 706.0,
+    "close": 711.2,
+    "volume": 866794.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 714.5,
+    "high": 719.75,
+    "low": 711.0,
+    "close": 714.0,
+    "volume": 956224.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 719.0,
+    "high": 724.2,
+    "low": 713.3,
+    "close": 717.4,
+    "volume": 1249512.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 717.4,
+    "high": 725.75,
+    "low": 713.45,
+    "close": 724.4,
+    "volume": 2262078.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 710.0,
+    "high": 713.9,
+    "low": 700.0,
+    "close": 702.25,
+    "volume": 1560556.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 702.25,
+    "high": 706.7,
+    "low": 695.8,
+    "close": 697.8,
+    "volume": 743334.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 700.0,
+    "high": 700.95,
+    "low": 682.35,
+    "close": 684.55,
+    "volume": 808907.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 684.0,
+    "high": 688.65,
+    "low": 678.0,
+    "close": 680.15,
+    "volume": 632219.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 680.1,
+    "high": 681.0,
+    "low": 665.1,
+    "close": 667.3,
+    "volume": 704757.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 670.0,
+    "high": 679.75,
+    "low": 666.8,
+    "close": 676.2,
+    "volume": 749442.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 676.9,
+    "high": 680.7,
+    "low": 665.0,
+    "close": 669.5,
+    "volume": 660364.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 670.0,
+    "high": 692.35,
+    "low": 667.5,
+    "close": 690.4,
+    "volume": 980727.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 693.0,
+    "high": 709.0,
+    "low": 686.15,
+    "close": 707.05,
+    "volume": 1311909.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 708.0,
+    "high": 714.9,
+    "low": 703.6,
+    "close": 710.85,
+    "volume": 999799.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 711.0,
+    "high": 718.5,
+    "low": 709.05,
+    "close": 712.95,
+    "volume": 1047843.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 710.8,
+    "high": 718.95,
+    "low": 706.15,
+    "close": 708.55,
+    "volume": 665696.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 708.0,
+    "high": 718.95,
+    "low": 708.0,
+    "close": 717.6,
+    "volume": 838331.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 719.0,
+    "high": 722.65,
+    "low": 713.0,
+    "close": 714.35,
+    "volume": 562514.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 709.2,
+    "high": 712.5,
+    "low": 699.35,
+    "close": 700.7,
+    "volume": 590082.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 701.5,
+    "high": 703.8,
+    "low": 687.1,
+    "close": 688.0,
+    "volume": 734055.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 687.5,
+    "high": 698.35,
+    "low": 686.2,
+    "close": 695.3,
+    "volume": 573650.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 697.4,
+    "high": 698.5,
+    "low": 688.8,
+    "close": 692.1,
+    "volume": 415722.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 695.0,
+    "high": 695.9,
+    "low": 682.75,
+    "close": 685.2,
+    "volume": 573478.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 686.8,
+    "high": 687.6,
+    "low": 672.5,
+    "close": 680.85,
+    "volume": 859888.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 684.95,
+    "high": 687.45,
+    "low": 680.85,
+    "close": 685.0,
+    "volume": 251178.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 689.15,
+    "high": 699.55,
+    "low": 689.0,
+    "close": 691.4,
+    "volume": 802480.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 692.95,
+    "high": 697.55,
+    "low": 688.0,
+    "close": 689.65,
+    "volume": 361319.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 691.0,
+    "high": 699.1,
+    "low": 691.0,
+    "close": 695.8,
+    "volume": 527137.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 697.0,
+    "high": 703.45,
+    "low": 692.1,
+    "close": 695.5,
+    "volume": 858527.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 700.65,
+    "high": 702.9,
+    "low": 694.85,
+    "close": 701.15,
+    "volume": 456431.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 701.15,
+    "high": 707.75,
+    "low": 698.0,
+    "close": 699.9,
+    "volume": 504066.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 699.9,
+    "high": 703.9,
+    "low": 690.75,
+    "close": 692.25,
+    "volume": 452789.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 692.25,
+    "high": 698.0,
+    "low": 689.0,
+    "close": 696.25,
+    "volume": 414386.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 700.65,
+    "high": 700.65,
+    "low": 684.4,
+    "close": 686.8,
+    "volume": 503812.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 686.8,
+    "high": 688.45,
+    "low": 675.15,
+    "close": 676.9,
+    "volume": 442859.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 675.0,
+    "high": 676.25,
+    "low": 667.1,
+    "close": 672.95,
+    "volume": 451765.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 673.7,
+    "high": 682.95,
+    "low": 671.25,
+    "close": 678.9,
+    "volume": 433778.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 678.9,
+    "high": 685.9,
+    "low": 670.9,
+    "close": 684.85,
+    "volume": 535040.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 690.0,
+    "high": 702.45,
+    "low": 688.2,
+    "close": 696.1,
+    "volume": 1012946.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 696.1,
+    "high": 699.4,
+    "low": 680.35,
+    "close": 686.0,
+    "volume": 695833.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 686.0,
+    "high": 689.65,
+    "low": 675.25,
+    "close": 679.85,
+    "volume": 528375.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 677.05,
+    "high": 685.95,
+    "low": 676.8,
+    "close": 682.8,
+    "volume": 349190.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 682.8,
+    "high": 683.15,
+    "low": 674.25,
+    "close": 675.05,
+    "volume": 402726.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 675.05,
+    "high": 685.1,
+    "low": 674.15,
+    "close": 682.3,
+    "volume": 661254.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 686.3,
+    "high": 686.9,
+    "low": 677.3,
+    "close": 679.8,
+    "volume": 416194.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 679.0,
+    "high": 679.75,
+    "low": 668.0,
+    "close": 670.45,
+    "volume": 490581.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 667.0,
+    "high": 682.35,
+    "low": 667.0,
+    "close": 677.95,
+    "volume": 1472654.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 676.0,
+    "high": 677.95,
+    "low": 668.0,
+    "close": 669.5,
+    "volume": 530688.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 671.7,
+    "high": 686.05,
+    "low": 670.25,
+    "close": 683.3,
+    "volume": 650404.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 685.0,
+    "high": 689.45,
+    "low": 674.0,
+    "close": 677.55,
+    "volume": 601962.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 682.0,
+    "high": 683.75,
+    "low": 675.8,
+    "close": 679.05,
+    "volume": 458003.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 680.9,
+    "high": 684.0,
+    "low": 677.25,
+    "close": 680.25,
+    "volume": 379258.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 679.1,
+    "high": 681.5,
+    "low": 673.0,
+    "close": 676.4,
+    "volume": 301533.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 677.95,
+    "high": 683.9,
+    "low": 668.5,
+    "close": 671.15,
+    "volume": 589673.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 671.8,
+    "high": 679.15,
+    "low": 671.15,
+    "close": 674.45,
+    "volume": 350063.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 676.6,
+    "high": 676.6,
+    "low": 663.5,
+    "close": 666.45,
+    "volume": 530874.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 665.0,
+    "high": 668.35,
+    "low": 645.1,
+    "close": 650.85,
+    "volume": 635690.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 650.1,
+    "high": 655.55,
+    "low": 641.0,
+    "close": 652.1,
+    "volume": 528621.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 653.0,
+    "high": 655.65,
+    "low": 640.5,
+    "close": 643.3,
+    "volume": 505528.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 644.25,
+    "high": 657.4,
+    "low": 642.0,
+    "close": 655.75,
+    "volume": 573328.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 659.6,
+    "high": 660.8,
+    "low": 653.05,
+    "close": 660.0,
+    "volume": 358522.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 660.0,
+    "high": 661.9,
+    "low": 655.15,
+    "close": 657.3,
+    "volume": 386744.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 657.0,
+    "high": 657.75,
+    "low": 648.0,
+    "close": 650.35,
+    "volume": 329892.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 650.3,
+    "high": 653.45,
+    "low": 639.7,
+    "close": 641.8,
+    "volume": 671597.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 639.95,
+    "high": 645.65,
+    "low": 636.5,
+    "close": 643.05,
+    "volume": 378881.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 645.0,
+    "high": 655.5,
+    "low": 643.4,
+    "close": 654.2,
+    "volume": 640716.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 657.9,
+    "high": 668.3,
+    "low": 657.45,
+    "close": 663.4,
+    "volume": 553411.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 664.95,
+    "high": 665.45,
+    "low": 660.15,
+    "close": 663.35,
+    "volume": 369662.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 663.9,
+    "high": 665.3,
+    "low": 656.0,
+    "close": 657.6,
+    "volume": 318271.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 656.0,
+    "high": 662.05,
+    "low": 652.45,
+    "close": 654.55,
+    "volume": 343359.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 654.55,
+    "high": 655.95,
+    "low": 647.1,
+    "close": 651.2,
+    "volume": 408887.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 650.1,
+    "high": 651.2,
+    "low": 638.0,
+    "close": 638.75,
+    "volume": 614244.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 640.1,
+    "high": 647.5,
+    "low": 639.05,
+    "close": 643.0,
+    "volume": 374610.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 645.0,
+    "high": 645.85,
+    "low": 640.4,
+    "close": 644.25,
+    "volume": 357803.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 645.9,
+    "high": 657.0,
+    "low": 643.0,
+    "close": 655.95,
+    "volume": 568871.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 656.0,
+    "high": 659.6,
+    "low": 649.0,
+    "close": 651.05,
+    "volume": 646655.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 651.05,
+    "high": 654.45,
+    "low": 645.6,
+    "close": 649.15,
+    "volume": 388837.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 656.0,
+    "high": 687.7,
+    "low": 651.0,
+    "close": 683.5,
+    "volume": 9021028.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 683.0,
+    "high": 690.0,
+    "low": 660.4,
+    "close": 661.65,
+    "volume": 1864357.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 660.5,
+    "high": 664.85,
+    "low": 648.7,
+    "close": 652.75,
+    "volume": 903801.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 651.0,
+    "high": 654.45,
+    "low": 641.5,
+    "close": 652.7,
+    "volume": 511805.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 652.0,
+    "high": 661.7,
+    "low": 647.5,
+    "close": 660.25,
+    "volume": 830857.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 664.75,
+    "high": 664.75,
+    "low": 645.0,
+    "close": 646.65,
+    "volume": 1158638.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 647.95,
+    "high": 657.0,
+    "low": 647.95,
+    "close": 650.6,
+    "volume": 855667.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 639.25,
+    "high": 679.0,
+    "low": 638.8,
+    "close": 661.35,
+    "volume": 4669456.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 661.55,
+    "high": 664.15,
+    "low": 644.6,
+    "close": 647.45,
+    "volume": 1109131.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 646.0,
+    "high": 650.2,
+    "low": 632.35,
+    "close": 643.75,
+    "volume": 1219597.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 645.5,
+    "high": 663.35,
+    "low": 645.5,
+    "close": 652.15,
+    "volume": 795469.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 653.0,
+    "high": 663.95,
+    "low": 649.1,
+    "close": 657.55,
+    "volume": 1175442.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 657.55,
+    "high": 657.9,
+    "low": 644.0,
+    "close": 651.4,
+    "volume": 1094324.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 652.4,
+    "high": 661.8,
+    "low": 649.4,
+    "close": 660.65,
+    "volume": 586827.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 660.0,
+    "high": 660.2,
+    "low": 646.0,
+    "close": 651.25,
+    "volume": 668578.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 650.0,
+    "high": 650.0,
+    "low": 641.05,
+    "close": 645.95,
+    "volume": 745301.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 645.95,
+    "high": 652.4,
+    "low": 627.05,
+    "close": 638.7,
+    "volume": 587826.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 638.5,
+    "high": 647.55,
+    "low": 633.25,
+    "close": 645.85,
+    "volume": 479353.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 671.35,
+    "high": 671.4,
+    "low": 652.8,
+    "close": 659.5,
+    "volume": 956968.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 655.0,
+    "high": 655.0,
+    "low": 641.8,
+    "close": 650.35,
+    "volume": 816751.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 646.1,
+    "high": 654.2,
+    "low": 641.05,
+    "close": 642.75,
+    "volume": 513808.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 643.0,
+    "high": 643.35,
+    "low": 612.25,
+    "close": 617.65,
+    "volume": 2055179.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 619.2,
+    "high": 624.6,
+    "low": 618.25,
+    "close": 619.15,
+    "volume": 651194.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 621.55,
+    "high": 636.0,
+    "low": 617.7,
+    "close": 630.7,
+    "volume": 1054949.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 634.0,
+    "high": 634.0,
+    "low": 623.3,
+    "close": 627.95,
+    "volume": 455464.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 623.0,
+    "high": 624.0,
+    "low": 611.0,
+    "close": 614.75,
+    "volume": 1044351.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 603.5,
+    "high": 607.05,
+    "low": 575.3,
+    "close": 598.25,
+    "volume": 2899790.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 598.0,
+    "high": 601.35,
+    "low": 592.25,
+    "close": 597.45,
+    "volume": 657508.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 598.0,
+    "high": 614.2,
+    "low": 596.1,
+    "close": 603.95,
+    "volume": 824958.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 609.0,
+    "high": 609.0,
+    "low": 598.6,
+    "close": 604.95,
+    "volume": 611235.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 605.7,
+    "high": 611.55,
+    "low": 599.25,
+    "close": 601.5,
+    "volume": 707706.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 599.4,
+    "high": 610.05,
+    "low": 593.8,
+    "close": 607.7,
+    "volume": 971083.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 610.0,
+    "high": 610.25,
+    "low": 598.0,
+    "close": 600.55,
+    "volume": 593417.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 596.0,
+    "high": 597.3,
+    "low": 568.8,
+    "close": 572.15,
+    "volume": 1747763.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 573.0,
+    "high": 584.65,
+    "low": 573.0,
+    "close": 577.75,
+    "volume": 891075.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 578.55,
+    "high": 588.0,
+    "low": 575.5,
+    "close": 583.0,
+    "volume": 779370.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 586.0,
+    "high": 596.05,
+    "low": 582.8,
+    "close": 585.45,
+    "volume": 724585.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 568.0,
+    "high": 585.7,
+    "low": 567.0,
+    "close": 580.4,
+    "volume": 1019890.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 571.0,
+    "high": 577.9,
+    "low": 570.15,
+    "close": 571.95,
+    "volume": 942117.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 573.0,
+    "high": 578.55,
+    "low": 570.05,
+    "close": 576.1,
+    "volume": 561922.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 572.5,
+    "high": 585.0,
+    "low": 572.5,
+    "close": 576.5,
+    "volume": 575421.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 570.0,
+    "high": 570.0,
+    "low": 558.8,
+    "close": 566.1,
+    "volume": 941151.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 570.1,
+    "high": 573.0,
+    "low": 559.0,
+    "close": 568.0,
+    "volume": 805693.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 568.0,
+    "high": 574.0,
+    "low": 555.1,
+    "close": 556.9,
+    "volume": 847444.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 555.0,
+    "high": 559.4,
+    "low": 544.45,
+    "close": 551.85,
+    "volume": 822824.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 550.0,
+    "high": 551.0,
+    "low": 537.2,
+    "close": 540.35,
+    "volume": 893902.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 540.0,
+    "high": 541.25,
+    "low": 521.55,
+    "close": 528.15,
+    "volume": 1235514.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 530.0,
+    "high": 532.65,
+    "low": 520.0,
+    "close": 524.85,
+    "volume": 935421.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 526.15,
+    "high": 561.55,
+    "low": 526.15,
+    "close": 548.6,
+    "volume": 3031766.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 542.5,
+    "high": 542.5,
+    "low": 521.0,
+    "close": 522.5,
+    "volume": 1299226.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 531.0,
+    "high": 543.1,
+    "low": 531.0,
+    "close": 539.65,
+    "volume": 1210072.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 530.65,
+    "high": 539.45,
+    "low": 517.0,
+    "close": 519.0,
+    "volume": 1257876.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 529.0,
+    "high": 537.0,
+    "low": 521.2,
+    "close": 530.4,
+    "volume": 1337692.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 534.95,
+    "high": 548.3,
+    "low": 534.75,
+    "close": 543.85,
+    "volume": 1117795.0,
+    "symbol": "TATATECH",
+    "source": "dhan_daily"
+  }
+]

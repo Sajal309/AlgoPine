@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 105.6,
+    "high": 108.5,
+    "low": 105.35,
+    "close": 108.06,
+    "volume": 3223942.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 108.45,
+    "high": 108.45,
+    "low": 103.21,
+    "close": 104.05,
+    "volume": 7397867.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 104.3,
+    "high": 108.31,
+    "low": 104.3,
+    "close": 107.8,
+    "volume": 3078877.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 108.0,
+    "high": 108.25,
+    "low": 106.0,
+    "close": 106.31,
+    "volume": 965945.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 106.95,
+    "high": 107.97,
+    "low": 105.04,
+    "close": 106.82,
+    "volume": 1018443.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 107.35,
+    "high": 108.2,
+    "low": 105.66,
+    "close": 106.83,
+    "volume": 930487.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 106.83,
+    "high": 107.04,
+    "low": 105.25,
+    "close": 106.32,
+    "volume": 564003.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 106.69,
+    "high": 107.72,
+    "low": 106.0,
+    "close": 106.99,
+    "volume": 858562.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 107.6,
+    "high": 107.7,
+    "low": 105.79,
+    "close": 106.28,
+    "volume": 644765.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 106.28,
+    "high": 107.25,
+    "low": 106.1,
+    "close": 106.67,
+    "volume": 446539.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 105.25,
+    "high": 107.4,
+    "low": 105.25,
+    "close": 106.59,
+    "volume": 1552895.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 107.2,
+    "high": 107.32,
+    "low": 106.22,
+    "close": 106.84,
+    "volume": 683825.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 107.0,
+    "high": 109.5,
+    "low": 106.9,
+    "close": 108.2,
+    "volume": 2022920.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 108.99,
+    "high": 109.04,
+    "low": 107.0,
+    "close": 107.87,
+    "volume": 1224797.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 107.87,
+    "high": 108.3,
+    "low": 106.4,
+    "close": 107.44,
+    "volume": 2510558.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 107.3,
+    "high": 110.1,
+    "low": 106.8,
+    "close": 109.33,
+    "volume": 1842988.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 111.16,
+    "high": 113.4,
+    "low": 109.99,
+    "close": 111.66,
+    "volume": 3922296.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 111.0,
+    "high": 112.89,
+    "low": 110.08,
+    "close": 112.14,
+    "volume": 2195388.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 112.01,
+    "high": 112.25,
+    "low": 108.11,
+    "close": 108.91,
+    "volume": 1099465.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 108.91,
+    "high": 110.25,
+    "low": 106.0,
+    "close": 106.57,
+    "volume": 1800224.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 106.95,
+    "high": 108.85,
+    "low": 105.74,
+    "close": 107.43,
+    "volume": 977097.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 108.9,
+    "high": 108.9,
+    "low": 105.48,
+    "close": 105.99,
+    "volume": 1917701.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 106.06,
+    "high": 109.45,
+    "low": 106.0,
+    "close": 109.01,
+    "volume": 1287743.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 109.98,
+    "high": 109.98,
+    "low": 107.71,
+    "close": 108.37,
+    "volume": 1718833.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 110.0,
+    "high": 112.5,
+    "low": 109.61,
+    "close": 110.2,
+    "volume": 2351508.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 110.64,
+    "high": 113.5,
+    "low": 108.4,
+    "close": 110.68,
+    "volume": 2367405.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 111.6,
+    "high": 111.6,
+    "low": 108.18,
+    "close": 108.55,
+    "volume": 714010.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 108.55,
+    "high": 109.24,
+    "low": 108.02,
+    "close": 108.64,
+    "volume": 673544.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 109.15,
+    "high": 109.51,
+    "low": 107.71,
+    "close": 108.76,
+    "volume": 1767181.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 107.01,
+    "high": 107.76,
+    "low": 105.5,
+    "close": 105.99,
+    "volume": 1966056.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 106.02,
+    "high": 107.1,
+    "low": 105.25,
+    "close": 106.98,
+    "volume": 1018343.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 107.48,
+    "high": 109.18,
+    "low": 106.9,
+    "close": 108.15,
+    "volume": 779545.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 108.15,
+    "high": 108.99,
+    "low": 107.66,
+    "close": 107.91,
+    "volume": 347420.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 107.75,
+    "high": 113.95,
+    "low": 107.17,
+    "close": 112.83,
+    "volume": 6785245.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 112.8,
+    "high": 112.83,
+    "low": 109.92,
+    "close": 111.15,
+    "volume": 1311500.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 112.95,
+    "high": 117.75,
+    "low": 112.12,
+    "close": 115.8,
+    "volume": 4358687.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 117.0,
+    "high": 117.0,
+    "low": 111.0,
+    "close": 111.77,
+    "volume": 3681498.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 111.78,
+    "high": 117.44,
+    "low": 111.54,
+    "close": 115.48,
+    "volume": 7420560.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 116.01,
+    "high": 116.39,
+    "low": 113.8,
+    "close": 114.8,
+    "volume": 1287832.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 114.7,
+    "high": 116.1,
+    "low": 113.6,
+    "close": 114.98,
+    "volume": 1327147.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 115.2,
+    "high": 115.78,
+    "low": 112.48,
+    "close": 114.19,
+    "volume": 1489590.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 114.0,
+    "high": 114.49,
+    "low": 113.13,
+    "close": 113.78,
+    "volume": 561409.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 114.0,
+    "high": 116.7,
+    "low": 113.51,
+    "close": 114.08,
+    "volume": 1816933.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 117.0,
+    "high": 123.0,
+    "low": 115.28,
+    "close": 118.5,
+    "volume": 29276945.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 119.19,
+    "high": 119.19,
+    "low": 116.11,
+    "close": 117.52,
+    "volume": 2673859.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 117.34,
+    "high": 117.34,
+    "low": 111.12,
+    "close": 112.4,
+    "volume": 2342753.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 112.29,
+    "high": 115.0,
+    "low": 111.02,
+    "close": 113.97,
+    "volume": 2058957.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 113.2,
+    "high": 114.37,
+    "low": 112.0,
+    "close": 112.32,
+    "volume": 1155308.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 113.1,
+    "high": 113.1,
+    "low": 110.0,
+    "close": 110.38,
+    "volume": 1301930.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 110.89,
+    "high": 110.94,
+    "low": 108.95,
+    "close": 109.75,
+    "volume": 2213176.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 109.75,
+    "high": 110.2,
+    "low": 108.29,
+    "close": 108.59,
+    "volume": 1600585.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 108.29,
+    "high": 110.06,
+    "low": 108.0,
+    "close": 109.3,
+    "volume": 1048453.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 109.1,
+    "high": 114.28,
+    "low": 109.1,
+    "close": 110.79,
+    "volume": 4438167.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 111.23,
+    "high": 111.23,
+    "low": 109.0,
+    "close": 109.53,
+    "volume": 1172637.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 109.99,
+    "high": 110.19,
+    "low": 109.01,
+    "close": 109.62,
+    "volume": 744134.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 109.62,
+    "high": 110.05,
+    "low": 108.45,
+    "close": 108.72,
+    "volume": 1128538.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 108.11,
+    "high": 109.55,
+    "low": 107.17,
+    "close": 107.52,
+    "volume": 1037130.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 107.52,
+    "high": 108.08,
+    "low": 104.67,
+    "close": 105.23,
+    "volume": 1517039.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 105.39,
+    "high": 107.76,
+    "low": 105.21,
+    "close": 107.34,
+    "volume": 1361476.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 107.7,
+    "high": 109.0,
+    "low": 107.08,
+    "close": 108.88,
+    "volume": 594141.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 109.09,
+    "high": 109.58,
+    "low": 105.59,
+    "close": 106.56,
+    "volume": 1553597.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 106.66,
+    "high": 108.64,
+    "low": 106.39,
+    "close": 108.38,
+    "volume": 1297436.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 107.61,
+    "high": 108.69,
+    "low": 107.01,
+    "close": 107.69,
+    "volume": 692985.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 107.6,
+    "high": 107.66,
+    "low": 105.9,
+    "close": 106.25,
+    "volume": 635956.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 106.85,
+    "high": 106.9,
+    "low": 105.3,
+    "close": 106.14,
+    "volume": 762790.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 106.14,
+    "high": 106.65,
+    "low": 105.56,
+    "close": 105.92,
+    "volume": 397790.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 105.9,
+    "high": 106.88,
+    "low": 104.17,
+    "close": 106.27,
+    "volume": 796817.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 106.27,
+    "high": 106.57,
+    "low": 103.67,
+    "close": 104.64,
+    "volume": 1748608.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 103.71,
+    "high": 105.59,
+    "low": 103.2,
+    "close": 105.02,
+    "volume": 880828.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 104.64,
+    "high": 106.8,
+    "low": 104.5,
+    "close": 105.45,
+    "volume": 455067.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 105.45,
+    "high": 106.03,
+    "low": 104.88,
+    "close": 105.07,
+    "volume": 594267.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 105.25,
+    "high": 106.45,
+    "low": 104.7,
+    "close": 105.33,
+    "volume": 559018.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 104.93,
+    "high": 105.77,
+    "low": 104.36,
+    "close": 105.14,
+    "volume": 649876.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 106.01,
+    "high": 108.56,
+    "low": 103.92,
+    "close": 105.01,
+    "volume": 5843228.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 105.6,
+    "high": 105.6,
+    "low": 102.5,
+    "close": 103.17,
+    "volume": 1321646.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 103.0,
+    "high": 105.0,
+    "low": 102.35,
+    "close": 103.34,
+    "volume": 922719.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 103.51,
+    "high": 104.29,
+    "low": 102.65,
+    "close": 103.63,
+    "volume": 936296.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 105.0,
+    "high": 105.19,
+    "low": 103.8,
+    "close": 104.38,
+    "volume": 734202.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 104.99,
+    "high": 106.4,
+    "low": 104.34,
+    "close": 104.8,
+    "volume": 1519480.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 103.3,
+    "high": 107.94,
+    "low": 103.3,
+    "close": 106.0,
+    "volume": 1822606.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 105.6,
+    "high": 106.1,
+    "low": 104.3,
+    "close": 104.49,
+    "volume": 657979.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 104.5,
+    "high": 105.2,
+    "low": 102.84,
+    "close": 104.86,
+    "volume": 1440942.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 104.87,
+    "high": 105.26,
+    "low": 103.72,
+    "close": 104.71,
+    "volume": 3654002.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 104.61,
+    "high": 104.8,
+    "low": 103.25,
+    "close": 104.05,
+    "volume": 4803259.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 104.0,
+    "high": 104.29,
+    "low": 102.4,
+    "close": 102.86,
+    "volume": 925896.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 103.7,
+    "high": 103.7,
+    "low": 102.74,
+    "close": 102.99,
+    "volume": 988455.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 103.25,
+    "high": 103.49,
+    "low": 101.55,
+    "close": 101.88,
+    "volume": 954137.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 102.17,
+    "high": 103.29,
+    "low": 101.89,
+    "close": 102.36,
+    "volume": 1239497.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 101.9,
+    "high": 104.3,
+    "low": 101.53,
+    "close": 103.46,
+    "volume": 1222454.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 103.8,
+    "high": 103.8,
+    "low": 101.9,
+    "close": 102.36,
+    "volume": 514565.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 102.36,
+    "high": 102.72,
+    "low": 99.12,
+    "close": 99.45,
+    "volume": 1209862.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 99.43,
+    "high": 105.0,
+    "low": 98.02,
+    "close": 102.37,
+    "volume": 1451437.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 101.5,
+    "high": 102.44,
+    "low": 101.07,
+    "close": 101.94,
+    "volume": 543665.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 101.93,
+    "high": 101.93,
+    "low": 101.18,
+    "close": 101.57,
+    "volume": 384010.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 101.55,
+    "high": 109.75,
+    "low": 101.5,
+    "close": 107.01,
+    "volume": 5943935.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 103.45,
+    "high": 109.7,
+    "low": 103.45,
+    "close": 107.94,
+    "volume": 1751690.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 107.3,
+    "high": 107.3,
+    "low": 103.21,
+    "close": 103.52,
+    "volume": 1467161.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 103.0,
+    "high": 103.7,
+    "low": 99.13,
+    "close": 100.12,
+    "volume": 3334875.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 101.29,
+    "high": 104.0,
+    "low": 101.29,
+    "close": 103.4,
+    "volume": 1573922.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 103.39,
+    "high": 104.1,
+    "low": 100.85,
+    "close": 101.86,
+    "volume": 785431.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 101.8,
+    "high": 101.8,
+    "low": 84.75,
+    "close": 89.97,
+    "volume": 34059915.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 91.64,
+    "high": 91.64,
+    "low": 84.24,
+    "close": 88.85,
+    "volume": 16492933.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 88.95,
+    "high": 90.4,
+    "low": 85.62,
+    "close": 85.99,
+    "volume": 3680573.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 86.13,
+    "high": 86.39,
+    "low": 84.27,
+    "close": 85.42,
+    "volume": 3158323.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 85.42,
+    "high": 86.69,
+    "low": 84.5,
+    "close": 84.97,
+    "volume": 1004244.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 85.01,
+    "high": 87.89,
+    "low": 83.76,
+    "close": 86.07,
+    "volume": 2373755.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 89.04,
+    "high": 92.6,
+    "low": 87.61,
+    "close": 89.98,
+    "volume": 2722616.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 89.54,
+    "high": 90.42,
+    "low": 88.64,
+    "close": 90.13,
+    "volume": 1205085.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 90.1,
+    "high": 91.5,
+    "low": 89.22,
+    "close": 91.02,
+    "volume": 1429614.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 90.41,
+    "high": 94.2,
+    "low": 90.01,
+    "close": 93.64,
+    "volume": 1697542.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 93.62,
+    "high": 97.99,
+    "low": 93.1,
+    "close": 97.39,
+    "volume": 1903124.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 97.38,
+    "high": 99.7,
+    "low": 97.0,
+    "close": 98.52,
+    "volume": 1269654.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 98.84,
+    "high": 99.47,
+    "low": 96.72,
+    "close": 97.36,
+    "volume": 895395.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 97.41,
+    "high": 98.58,
+    "low": 96.52,
+    "close": 98.09,
+    "volume": 903004.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 96.01,
+    "high": 99.0,
+    "low": 95.33,
+    "close": 96.75,
+    "volume": 999527.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 96.38,
+    "high": 98.9,
+    "low": 94.5,
+    "close": 95.48,
+    "volume": 926250.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 95.0,
+    "high": 97.58,
+    "low": 94.95,
+    "close": 97.03,
+    "volume": 614881.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 97.25,
+    "high": 97.5,
+    "low": 95.8,
+    "close": 97.03,
+    "volume": 471358.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 96.74,
+    "high": 97.26,
+    "low": 94.12,
+    "close": 95.16,
+    "volume": 520623.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 94.25,
+    "high": 96.76,
+    "low": 93.06,
+    "close": 96.03,
+    "volume": 758620.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 95.84,
+    "high": 97.49,
+    "low": 95.32,
+    "close": 97.13,
+    "volume": 1193342.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 96.6,
+    "high": 97.42,
+    "low": 95.5,
+    "close": 96.87,
+    "volume": 646622.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 97.32,
+    "high": 97.58,
+    "low": 95.52,
+    "close": 96.25,
+    "volume": 633945.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 96.15,
+    "high": 97.3,
+    "low": 95.6,
+    "close": 96.93,
+    "volume": 604888.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 96.45,
+    "high": 96.69,
+    "low": 92.54,
+    "close": 93.09,
+    "volume": 2407077.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 89.1,
+    "high": 94.23,
+    "low": 89.06,
+    "close": 93.78,
+    "volume": 1625020.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 91.42,
+    "high": 93.0,
+    "low": 90.5,
+    "close": 91.7,
+    "volume": 908764.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 91.97,
+    "high": 93.45,
+    "low": 91.61,
+    "close": 93.01,
+    "volume": 540602.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 93.01,
+    "high": 95.12,
+    "low": 92.49,
+    "close": 93.96,
+    "volume": 851500.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 92.07,
+    "high": 92.82,
+    "low": 90.34,
+    "close": 92.37,
+    "volume": 992529.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 92.99,
+    "high": 93.95,
+    "low": 91.98,
+    "close": 93.17,
+    "volume": 587316.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 93.16,
+    "high": 96.0,
+    "low": 92.0,
+    "close": 92.34,
+    "volume": 698354.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 92.34,
+    "high": 94.5,
+    "low": 90.96,
+    "close": 92.53,
+    "volume": 789821.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 92.0,
+    "high": 92.8,
+    "low": 90.47,
+    "close": 90.95,
+    "volume": 916057.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 90.01,
+    "high": 91.92,
+    "low": 89.05,
+    "close": 91.44,
+    "volume": 997594.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 90.44,
+    "high": 91.42,
+    "low": 89.0,
+    "close": 89.67,
+    "volume": 6011166.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 89.22,
+    "high": 90.8,
+    "low": 88.37,
+    "close": 88.81,
+    "volume": 4264156.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 88.0,
+    "high": 88.0,
+    "low": 85.5,
+    "close": 85.68,
+    "volume": 985118.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 86.01,
+    "high": 88.49,
+    "low": 83.8,
+    "close": 86.77,
+    "volume": 1533707.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 86.0,
+    "high": 86.0,
+    "low": 82.52,
+    "close": 84.51,
+    "volume": 2761303.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 85.0,
+    "high": 87.18,
+    "low": 82.85,
+    "close": 84.41,
+    "volume": 5269142.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 84.62,
+    "high": 87.2,
+    "low": 84.13,
+    "close": 84.47,
+    "volume": 2974695.0,
+    "symbol": "SBFC",
+    "source": "dhan_daily"
+  }
+]

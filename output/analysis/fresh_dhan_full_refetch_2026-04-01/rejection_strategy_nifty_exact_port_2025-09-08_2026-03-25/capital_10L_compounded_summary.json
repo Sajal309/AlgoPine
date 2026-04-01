@@ -1,0 +1,12 @@
+{
+  "initial_capital_inr": 1000000.0,
+  "final_capital_inr": 1033694.97,
+  "net_pnl_inr": 33694.97,
+  "return_pct": 3.37,
+  "trades": 36,
+  "profit_factor": 5.374,
+  "win_rate_pct": 47.22,
+  "avg_trade_inr": 935.97,
+  "max_drawdown_inr": 1859.83,
+  "max_drawdown_pct": 0.19
+}

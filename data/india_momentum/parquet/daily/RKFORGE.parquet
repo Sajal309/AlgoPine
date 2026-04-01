@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 566.55,
+    "high": 575.15,
+    "low": 564.05,
+    "close": 572.65,
+    "volume": 206677.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 574.9,
+    "high": 583.35,
+    "low": 568.6,
+    "close": 578.2,
+    "volume": 312837.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 576.5,
+    "high": 580.0,
+    "low": 569.6,
+    "close": 576.6,
+    "volume": 209299.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 583.5,
+    "high": 585.95,
+    "low": 567.95,
+    "close": 571.0,
+    "volume": 227855.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 572.5,
+    "high": 583.4,
+    "low": 569.05,
+    "close": 570.45,
+    "volume": 437600.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 573.75,
+    "high": 602.0,
+    "low": 570.9,
+    "close": 579.2,
+    "volume": 1419361.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 579.05,
+    "high": 584.25,
+    "low": 574.1,
+    "close": 581.2,
+    "volume": 230858.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 584.0,
+    "high": 605.95,
+    "low": 581.35,
+    "close": 584.85,
+    "volume": 1183736.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 588.9,
+    "high": 594.85,
+    "low": 581.7,
+    "close": 583.15,
+    "volume": 265714.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 585.15,
+    "high": 587.5,
+    "low": 575.1,
+    "close": 576.35,
+    "volume": 217789.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 580.85,
+    "high": 586.0,
+    "low": 575.8,
+    "close": 577.55,
+    "volume": 412860.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 581.5,
+    "high": 584.4,
+    "low": 573.5,
+    "close": 575.15,
+    "volume": 244476.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 579.45,
+    "high": 582.8,
+    "low": 574.75,
+    "close": 576.6,
+    "volume": 323558.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 577.95,
+    "high": 585.0,
+    "low": 572.25,
+    "close": 577.05,
+    "volume": 388113.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 579.7,
+    "high": 579.7,
+    "low": 564.0,
+    "close": 566.8,
+    "volume": 897969.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 569.1,
+    "high": 570.4,
+    "low": 554.2,
+    "close": 555.6,
+    "volume": 420626.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 560.0,
+    "high": 565.0,
+    "low": 549.2,
+    "close": 563.8,
+    "volume": 405554.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 565.0,
+    "high": 566.95,
+    "low": 555.5,
+    "close": 561.75,
+    "volume": 341705.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 561.95,
+    "high": 562.5,
+    "low": 537.05,
+    "close": 539.8,
+    "volume": 693834.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 540.0,
+    "high": 543.45,
+    "low": 528.35,
+    "close": 532.75,
+    "volume": 436487.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 534.8,
+    "high": 539.0,
+    "low": 513.2,
+    "close": 519.85,
+    "volume": 851002.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 527.05,
+    "high": 542.9,
+    "low": 523.1,
+    "close": 539.7,
+    "volume": 1041604.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 544.1,
+    "high": 544.95,
+    "low": 534.0,
+    "close": 539.3,
+    "volume": 343135.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 540.8,
+    "high": 561.9,
+    "low": 540.55,
+    "close": 551.65,
+    "volume": 693698.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 555.0,
+    "high": 556.8,
+    "low": 546.0,
+    "close": 554.75,
+    "volume": 332682.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 554.75,
+    "high": 554.75,
+    "low": 544.5,
+    "close": 549.05,
+    "volume": 224475.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 550.15,
+    "high": 553.65,
+    "low": 536.05,
+    "close": 537.1,
+    "volume": 237773.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 538.0,
+    "high": 552.2,
+    "low": 536.2,
+    "close": 549.9,
+    "volume": 296840.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 549.0,
+    "high": 555.0,
+    "low": 544.55,
+    "close": 552.0,
+    "volume": 177188.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 548.0,
+    "high": 563.75,
+    "low": 542.65,
+    "close": 558.4,
+    "volume": 1348501.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 558.4,
+    "high": 563.0,
+    "low": 544.6,
+    "close": 557.5,
+    "volume": 324609.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 557.5,
+    "high": 557.5,
+    "low": 548.45,
+    "close": 549.95,
+    "volume": 197936.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 552.0,
+    "high": 557.55,
+    "low": 546.05,
+    "close": 552.35,
+    "volume": 270114.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 552.35,
+    "high": 553.95,
+    "low": 531.65,
+    "close": 535.0,
+    "volume": 411070.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 535.05,
+    "high": 559.5,
+    "low": 532.2,
+    "close": 544.25,
+    "volume": 646472.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 550.5,
+    "high": 554.9,
+    "low": 549.1,
+    "close": 551.7,
+    "volume": 115802.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 561.0,
+    "high": 567.85,
+    "low": 552.0,
+    "close": 554.2,
+    "volume": 851166.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 554.5,
+    "high": 557.7,
+    "low": 540.35,
+    "close": 542.55,
+    "volume": 444844.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 545.2,
+    "high": 547.75,
+    "low": 532.05,
+    "close": 533.65,
+    "volume": 438663.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 534.7,
+    "high": 541.0,
+    "low": 532.1,
+    "close": 538.9,
+    "volume": 513212.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 540.1,
+    "high": 551.5,
+    "low": 535.5,
+    "close": 545.4,
+    "volume": 563395.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 546.4,
+    "high": 550.8,
+    "low": 542.25,
+    "close": 545.05,
+    "volume": 185115.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 545.05,
+    "high": 549.65,
+    "low": 538.0,
+    "close": 543.0,
+    "volume": 344812.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 541.0,
+    "high": 548.95,
+    "low": 537.65,
+    "close": 542.85,
+    "volume": 458682.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 540.7,
+    "high": 544.75,
+    "low": 533.0,
+    "close": 534.25,
+    "volume": 224900.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 532.0,
+    "high": 538.3,
+    "low": 523.6,
+    "close": 534.35,
+    "volume": 421046.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 536.5,
+    "high": 536.5,
+    "low": 525.0,
+    "close": 531.75,
+    "volume": 273079.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 531.75,
+    "high": 536.0,
+    "low": 526.1,
+    "close": 533.9,
+    "volume": 204044.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 534.4,
+    "high": 548.95,
+    "low": 528.0,
+    "close": 543.2,
+    "volume": 421267.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 545.9,
+    "high": 546.65,
+    "low": 533.15,
+    "close": 538.45,
+    "volume": 231001.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 533.0,
+    "high": 588.4,
+    "low": 522.0,
+    "close": 556.1,
+    "volume": 10680084.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 552.55,
+    "high": 555.45,
+    "low": 543.1,
+    "close": 552.7,
+    "volume": 510829.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 550.7,
+    "high": 559.4,
+    "low": 544.85,
+    "close": 556.5,
+    "volume": 423578.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 554.0,
+    "high": 554.35,
+    "low": 541.1,
+    "close": 544.6,
+    "volume": 311115.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 541.9,
+    "high": 544.75,
+    "low": 535.2,
+    "close": 539.0,
+    "volume": 374352.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 539.0,
+    "high": 556.0,
+    "low": 537.55,
+    "close": 540.9,
+    "volume": 398899.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 541.9,
+    "high": 545.2,
+    "low": 531.2,
+    "close": 535.0,
+    "volume": 283379.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 538.7,
+    "high": 538.7,
+    "low": 516.55,
+    "close": 521.15,
+    "volume": 351400.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 517.35,
+    "high": 535.65,
+    "low": 515.7,
+    "close": 531.75,
+    "volume": 559816.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 523.15,
+    "high": 544.7,
+    "low": 523.15,
+    "close": 542.1,
+    "volume": 260521.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 544.0,
+    "high": 556.4,
+    "low": 540.0,
+    "close": 544.25,
+    "volume": 527700.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 543.95,
+    "high": 554.9,
+    "low": 539.35,
+    "close": 550.0,
+    "volume": 250877.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 552.9,
+    "high": 553.65,
+    "low": 531.25,
+    "close": 536.5,
+    "volume": 391580.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 536.0,
+    "high": 536.0,
+    "low": 520.2,
+    "close": 522.45,
+    "volume": 399762.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 522.3,
+    "high": 535.5,
+    "low": 521.0,
+    "close": 534.35,
+    "volume": 330250.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 532.65,
+    "high": 536.0,
+    "low": 529.3,
+    "close": 531.4,
+    "volume": 130363.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 531.0,
+    "high": 533.7,
+    "low": 525.1,
+    "close": 531.35,
+    "volume": 232556.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 532.85,
+    "high": 533.3,
+    "low": 522.5,
+    "close": 524.8,
+    "volume": 248921.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 524.0,
+    "high": 534.4,
+    "low": 514.5,
+    "close": 525.45,
+    "volume": 239587.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 522.1,
+    "high": 531.2,
+    "low": 517.55,
+    "close": 523.0,
+    "volume": 236119.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 523.0,
+    "high": 526.8,
+    "low": 516.05,
+    "close": 519.4,
+    "volume": 160956.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 517.0,
+    "high": 524.7,
+    "low": 513.0,
+    "close": 516.15,
+    "volume": 329422.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 516.95,
+    "high": 524.25,
+    "low": 512.0,
+    "close": 520.55,
+    "volume": 232131.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 518.1,
+    "high": 519.15,
+    "low": 513.35,
+    "close": 514.95,
+    "volume": 154160.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 516.0,
+    "high": 520.0,
+    "low": 493.35,
+    "close": 497.0,
+    "volume": 397389.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 495.0,
+    "high": 495.9,
+    "low": 476.2,
+    "close": 478.35,
+    "volume": 709702.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 480.0,
+    "high": 485.45,
+    "low": 475.4,
+    "close": 477.95,
+    "volume": 330564.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 483.5,
+    "high": 511.0,
+    "low": 481.1,
+    "close": 508.55,
+    "volume": 1081876.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 509.0,
+    "high": 528.5,
+    "low": 507.2,
+    "close": 524.15,
+    "volume": 728957.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 522.45,
+    "high": 522.9,
+    "low": 515.05,
+    "close": 516.75,
+    "volume": 173449.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 516.7,
+    "high": 523.0,
+    "low": 508.55,
+    "close": 511.6,
+    "volume": 256445.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 512.1,
+    "high": 520.95,
+    "low": 509.1,
+    "close": 512.9,
+    "volume": 211026.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 511.0,
+    "high": 525.0,
+    "low": 503.25,
+    "close": 507.55,
+    "volume": 2304385.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 513.1,
+    "high": 528.8,
+    "low": 513.05,
+    "close": 523.15,
+    "volume": 513889.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 525.6,
+    "high": 526.85,
+    "low": 514.0,
+    "close": 516.45,
+    "volume": 140326.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 517.25,
+    "high": 542.6,
+    "low": 516.85,
+    "close": 531.4,
+    "volume": 850441.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 531.5,
+    "high": 537.0,
+    "low": 522.65,
+    "close": 528.4,
+    "volume": 226823.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 528.1,
+    "high": 528.3,
+    "low": 520.15,
+    "close": 523.5,
+    "volume": 286535.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 522.5,
+    "high": 523.05,
+    "low": 513.95,
+    "close": 516.6,
+    "volume": 170991.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 515.1,
+    "high": 523.25,
+    "low": 504.35,
+    "close": 508.4,
+    "volume": 280689.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 505.8,
+    "high": 512.5,
+    "low": 496.7,
+    "close": 501.9,
+    "volume": 267128.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 500.0,
+    "high": 508.9,
+    "low": 484.55,
+    "close": 504.35,
+    "volume": 385478.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 506.05,
+    "high": 510.0,
+    "low": 491.6,
+    "close": 496.75,
+    "volume": 233521.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 495.6,
+    "high": 512.25,
+    "low": 493.5,
+    "close": 504.45,
+    "volume": 343916.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 503.2,
+    "high": 507.6,
+    "low": 494.0,
+    "close": 496.3,
+    "volume": 218903.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 491.15,
+    "high": 504.9,
+    "low": 490.05,
+    "close": 494.8,
+    "volume": 232065.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 494.8,
+    "high": 494.85,
+    "low": 482.0,
+    "close": 485.35,
+    "volume": 356597.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 485.0,
+    "high": 496.5,
+    "low": 474.3,
+    "close": 493.95,
+    "volume": 564231.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 497.75,
+    "high": 517.9,
+    "low": 495.0,
+    "close": 513.0,
+    "volume": 398460.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 513.0,
+    "high": 521.65,
+    "low": 506.0,
+    "close": 510.5,
+    "volume": 389553.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 506.35,
+    "high": 516.7,
+    "low": 491.1,
+    "close": 497.85,
+    "volume": 312984.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 510.1,
+    "high": 515.0,
+    "low": 494.0,
+    "close": 512.6,
+    "volume": 425291.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 513.9,
+    "high": 513.95,
+    "low": 498.05,
+    "close": 507.85,
+    "volume": 231459.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 502.15,
+    "high": 519.9,
+    "low": 499.9,
+    "close": 511.1,
+    "volume": 437367.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 511.2,
+    "high": 515.95,
+    "low": 501.05,
+    "close": 510.1,
+    "volume": 96381.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 509.25,
+    "high": 522.75,
+    "low": 486.7,
+    "close": 510.55,
+    "volume": 277382.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 560.0,
+    "high": 575.0,
+    "low": 542.0,
+    "close": 562.5,
+    "volume": 1806262.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 562.5,
+    "high": 568.8,
+    "low": 555.0,
+    "close": 560.9,
+    "volume": 501156.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 558.65,
+    "high": 566.55,
+    "low": 549.95,
+    "close": 562.55,
+    "volume": 308312.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 560.55,
+    "high": 564.45,
+    "low": 550.35,
+    "close": 555.85,
+    "volume": 165983.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 562.6,
+    "high": 577.95,
+    "low": 562.6,
+    "close": 572.65,
+    "volume": 334173.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 570.0,
+    "high": 583.5,
+    "low": 565.0,
+    "close": 567.8,
+    "volume": 328803.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 567.0,
+    "high": 577.0,
+    "low": 560.6,
+    "close": 575.7,
+    "volume": 248803.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 575.8,
+    "high": 580.0,
+    "low": 563.65,
+    "close": 578.4,
+    "volume": 395460.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 571.0,
+    "high": 578.7,
+    "low": 562.05,
+    "close": 571.3,
+    "volume": 413846.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 562.4,
+    "high": 565.95,
+    "low": 558.05,
+    "close": 561.25,
+    "volume": 206700.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 561.35,
+    "high": 570.0,
+    "low": 558.05,
+    "close": 567.7,
+    "volume": 482879.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 565.1,
+    "high": 568.0,
+    "low": 550.05,
+    "close": 551.65,
+    "volume": 306491.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 551.0,
+    "high": 583.9,
+    "low": 547.75,
+    "close": 569.05,
+    "volume": 1465209.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 560.1,
+    "high": 566.9,
+    "low": 549.0,
+    "close": 549.95,
+    "volume": 328198.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 554.0,
+    "high": 565.0,
+    "low": 548.95,
+    "close": 553.2,
+    "volume": 279763.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 553.95,
+    "high": 558.0,
+    "low": 536.0,
+    "close": 543.95,
+    "volume": 176629.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 545.3,
+    "high": 549.85,
+    "low": 536.15,
+    "close": 542.6,
+    "volume": 126289.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 542.6,
+    "high": 548.5,
+    "low": 541.8,
+    "close": 545.75,
+    "volume": 81524.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 542.3,
+    "high": 555.0,
+    "low": 542.0,
+    "close": 551.8,
+    "volume": 252716.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 535.0,
+    "high": 560.0,
+    "low": 522.55,
+    "close": 556.05,
+    "volume": 356731.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 547.5,
+    "high": 552.1,
+    "low": 540.55,
+    "close": 545.55,
+    "volume": 190617.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 553.75,
+    "high": 559.0,
+    "low": 548.0,
+    "close": 554.4,
+    "volume": 223353.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 551.6,
+    "high": 569.9,
+    "low": 551.5,
+    "close": 565.2,
+    "volume": 290460.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 558.0,
+    "high": 559.0,
+    "low": 541.1,
+    "close": 553.0,
+    "volume": 226986.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 555.0,
+    "high": 563.4,
+    "low": 552.55,
+    "close": 560.9,
+    "volume": 246634.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 560.9,
+    "high": 566.15,
+    "low": 551.1,
+    "close": 554.9,
+    "volume": 238605.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 555.0,
+    "high": 564.0,
+    "low": 548.0,
+    "close": 560.1,
+    "volume": 509314.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 560.1,
+    "high": 565.65,
+    "low": 534.35,
+    "close": 559.25,
+    "volume": 536631.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 559.0,
+    "high": 562.3,
+    "low": 539.35,
+    "close": 554.15,
+    "volume": 322329.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 554.15,
+    "high": 559.0,
+    "low": 540.25,
+    "close": 541.75,
+    "volume": 217623.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 541.95,
+    "high": 548.25,
+    "low": 529.0,
+    "close": 533.75,
+    "volume": 363801.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 529.8,
+    "high": 531.1,
+    "low": 510.0,
+    "close": 517.45,
+    "volume": 225556.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 525.0,
+    "high": 525.0,
+    "low": 495.95,
+    "close": 499.6,
+    "volume": 360093.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 497.55,
+    "high": 497.55,
+    "low": 460.15,
+    "close": 462.7,
+    "volume": 514309.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 475.0,
+    "high": 491.25,
+    "low": 468.75,
+    "close": 481.3,
+    "volume": 564820.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 489.0,
+    "high": 517.0,
+    "low": 486.2,
+    "close": 505.25,
+    "volume": 773407.0,
+    "symbol": "RKFORGE",
+    "source": "dhan_daily"
+  }
+]

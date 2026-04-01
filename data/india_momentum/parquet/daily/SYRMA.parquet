@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 758.0,
+    "high": 774.0,
+    "low": 725.1,
+    "close": 756.3,
+    "volume": 1295138.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 769.0,
+    "high": 779.5,
+    "low": 752.0,
+    "close": 760.3,
+    "volume": 1600968.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 759.45,
+    "high": 803.5,
+    "low": 754.95,
+    "close": 791.5,
+    "volume": 4034928.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 804.9,
+    "high": 845.0,
+    "low": 796.0,
+    "close": 836.15,
+    "volume": 5354790.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 831.6,
+    "high": 872.0,
+    "low": 822.85,
+    "close": 831.25,
+    "volume": 3044525.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 833.9,
+    "high": 875.0,
+    "low": 827.0,
+    "close": 860.3,
+    "volume": 1848077.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 860.3,
+    "high": 865.0,
+    "low": 841.15,
+    "close": 859.0,
+    "volume": 1005168.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 861.25,
+    "high": 873.35,
+    "low": 841.6,
+    "close": 846.85,
+    "volume": 967611.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 846.2,
+    "high": 866.95,
+    "low": 832.05,
+    "close": 835.2,
+    "volume": 1122497.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 839.9,
+    "high": 852.3,
+    "low": 817.4,
+    "close": 825.35,
+    "volume": 1337137.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 825.4,
+    "high": 828.5,
+    "low": 800.0,
+    "close": 802.8,
+    "volume": 982832.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 806.4,
+    "high": 831.95,
+    "low": 806.35,
+    "close": 817.65,
+    "volume": 1104929.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 824.0,
+    "high": 829.0,
+    "low": 790.9,
+    "close": 798.45,
+    "volume": 1222358.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 803.7,
+    "high": 818.0,
+    "low": 792.05,
+    "close": 811.85,
+    "volume": 1207585.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 811.85,
+    "high": 840.0,
+    "low": 803.45,
+    "close": 827.55,
+    "volume": 1556820.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 829.8,
+    "high": 837.0,
+    "low": 812.05,
+    "close": 815.65,
+    "volume": 832345.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 818.0,
+    "high": 836.0,
+    "low": 814.2,
+    "close": 817.9,
+    "volume": 737589.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 820.0,
+    "high": 866.5,
+    "low": 816.0,
+    "close": 858.4,
+    "volume": 3528657.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 860.0,
+    "high": 870.9,
+    "low": 830.25,
+    "close": 835.3,
+    "volume": 1989691.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 835.0,
+    "high": 836.85,
+    "low": 798.7,
+    "close": 802.85,
+    "volume": 1381059.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 806.0,
+    "high": 820.75,
+    "low": 791.5,
+    "close": 794.95,
+    "volume": 754781.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 794.0,
+    "high": 800.95,
+    "low": 765.5,
+    "close": 767.4,
+    "volume": 912844.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 770.05,
+    "high": 828.2,
+    "low": 769.0,
+    "close": 804.1,
+    "volume": 3519471.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 809.0,
+    "high": 831.9,
+    "low": 800.1,
+    "close": 828.5,
+    "volume": 1165641.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 835.85,
+    "high": 835.85,
+    "low": 810.7,
+    "close": 817.85,
+    "volume": 583970.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 819.4,
+    "high": 868.95,
+    "low": 818.0,
+    "close": 851.95,
+    "volume": 3969271.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 852.0,
+    "high": 855.25,
+    "low": 826.1,
+    "close": 847.1,
+    "volume": 1195674.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 845.9,
+    "high": 848.7,
+    "low": 819.0,
+    "close": 821.75,
+    "volume": 847812.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 822.0,
+    "high": 848.45,
+    "low": 821.75,
+    "close": 843.65,
+    "volume": 836155.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 838.05,
+    "high": 838.8,
+    "low": 820.0,
+    "close": 829.6,
+    "volume": 671198.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 835.0,
+    "high": 863.0,
+    "low": 795.55,
+    "close": 801.9,
+    "volume": 1976329.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 804.05,
+    "high": 808.0,
+    "low": 790.0,
+    "close": 796.05,
+    "volume": 884834.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 797.8,
+    "high": 802.0,
+    "low": 787.0,
+    "close": 789.85,
+    "volume": 879041.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 795.0,
+    "high": 807.0,
+    "low": 782.15,
+    "close": 787.0,
+    "volume": 869995.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 791.8,
+    "high": 792.5,
+    "low": 775.0,
+    "close": 779.9,
+    "volume": 698497.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 785.85,
+    "high": 801.3,
+    "low": 783.9,
+    "close": 795.65,
+    "volume": 274494.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 800.05,
+    "high": 804.55,
+    "low": 765.0,
+    "close": 768.85,
+    "volume": 1126925.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 777.0,
+    "high": 788.0,
+    "low": 766.5,
+    "close": 773.85,
+    "volume": 949900.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 770.35,
+    "high": 772.6,
+    "low": 742.9,
+    "close": 754.95,
+    "volume": 1376999.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 765.0,
+    "high": 809.55,
+    "low": 763.15,
+    "close": 802.25,
+    "volume": 6476920.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 808.2,
+    "high": 826.75,
+    "low": 801.2,
+    "close": 816.95,
+    "volume": 2020037.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 813.75,
+    "high": 829.9,
+    "low": 805.1,
+    "close": 823.15,
+    "volume": 1191409.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 825.0,
+    "high": 833.3,
+    "low": 809.5,
+    "close": 813.8,
+    "volume": 860044.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 813.8,
+    "high": 821.35,
+    "low": 788.35,
+    "close": 790.55,
+    "volume": 859034.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 791.85,
+    "high": 800.8,
+    "low": 781.6,
+    "close": 784.2,
+    "volume": 663838.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 790.95,
+    "high": 815.8,
+    "low": 780.6,
+    "close": 788.65,
+    "volume": 1846599.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 781.0,
+    "high": 806.0,
+    "low": 760.1,
+    "close": 799.5,
+    "volume": 1231411.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 803.0,
+    "high": 814.6,
+    "low": 794.75,
+    "close": 808.05,
+    "volume": 1204696.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 820.0,
+    "high": 892.75,
+    "low": 798.0,
+    "close": 831.05,
+    "volume": 19204808.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 844.95,
+    "high": 901.0,
+    "low": 842.05,
+    "close": 892.9,
+    "volume": 15178405.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 894.0,
+    "high": 909.9,
+    "low": 872.0,
+    "close": 887.0,
+    "volume": 5818716.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 884.0,
+    "high": 902.1,
+    "low": 878.0,
+    "close": 894.35,
+    "volume": 1812446.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 899.8,
+    "high": 906.0,
+    "low": 888.35,
+    "close": 903.1,
+    "volume": 1553597.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 904.65,
+    "high": 904.65,
+    "low": 872.2,
+    "close": 875.4,
+    "volume": 1563838.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 873.0,
+    "high": 883.8,
+    "low": 860.75,
+    "close": 876.25,
+    "volume": 1127412.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 879.1,
+    "high": 880.0,
+    "low": 857.05,
+    "close": 871.85,
+    "volume": 985239.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 870.0,
+    "high": 875.2,
+    "low": 832.0,
+    "close": 835.9,
+    "volume": 1187636.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 838.3,
+    "high": 852.5,
+    "low": 813.85,
+    "close": 819.15,
+    "volume": 1434923.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 818.0,
+    "high": 849.9,
+    "low": 808.5,
+    "close": 833.8,
+    "volume": 1629737.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 835.9,
+    "high": 859.45,
+    "low": 830.4,
+    "close": 857.3,
+    "volume": 1216314.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 861.0,
+    "high": 864.25,
+    "low": 834.45,
+    "close": 850.3,
+    "volume": 1246792.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 851.2,
+    "high": 852.7,
+    "low": 802.2,
+    "close": 820.25,
+    "volume": 1874508.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 823.5,
+    "high": 850.8,
+    "low": 809.2,
+    "close": 813.05,
+    "volume": 1888896.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 813.0,
+    "high": 821.95,
+    "low": 791.6,
+    "close": 795.15,
+    "volume": 1101287.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 795.85,
+    "high": 797.55,
+    "low": 780.4,
+    "close": 795.35,
+    "volume": 745208.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 794.6,
+    "high": 802.0,
+    "low": 782.85,
+    "close": 786.25,
+    "volume": 1094288.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 784.95,
+    "high": 788.9,
+    "low": 739.35,
+    "close": 743.25,
+    "volume": 1759858.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 749.45,
+    "high": 764.9,
+    "low": 725.4,
+    "close": 728.9,
+    "volume": 2001935.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 726.5,
+    "high": 762.7,
+    "low": 715.0,
+    "close": 757.3,
+    "volume": 1807427.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 759.1,
+    "high": 760.65,
+    "low": 730.1,
+    "close": 734.1,
+    "volume": 859825.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 734.5,
+    "high": 743.5,
+    "low": 729.85,
+    "close": 733.15,
+    "volume": 871616.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 736.9,
+    "high": 752.5,
+    "low": 733.05,
+    "close": 738.8,
+    "volume": 856676.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 738.05,
+    "high": 746.4,
+    "low": 731.1,
+    "close": 733.7,
+    "volume": 591148.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 732.4,
+    "high": 739.15,
+    "low": 717.0,
+    "close": 718.85,
+    "volume": 566943.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 719.0,
+    "high": 723.5,
+    "low": 710.3,
+    "close": 717.45,
+    "volume": 689141.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 719.0,
+    "high": 720.05,
+    "low": 704.4,
+    "close": 709.85,
+    "volume": 618051.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 711.55,
+    "high": 737.9,
+    "low": 704.5,
+    "close": 729.7,
+    "volume": 1460465.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 734.8,
+    "high": 740.0,
+    "low": 718.85,
+    "close": 725.8,
+    "volume": 758212.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 728.0,
+    "high": 735.0,
+    "low": 716.0,
+    "close": 733.5,
+    "volume": 989827.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 732.2,
+    "high": 743.4,
+    "low": 725.7,
+    "close": 733.85,
+    "volume": 883395.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 733.8,
+    "high": 741.9,
+    "low": 727.0,
+    "close": 737.7,
+    "volume": 564067.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 736.9,
+    "high": 736.95,
+    "low": 709.2,
+    "close": 712.95,
+    "volume": 783251.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 712.95,
+    "high": 737.0,
+    "low": 711.0,
+    "close": 722.7,
+    "volume": 1190014.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 722.4,
+    "high": 735.0,
+    "low": 722.25,
+    "close": 733.15,
+    "volume": 377297.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 733.0,
+    "high": 734.95,
+    "low": 714.0,
+    "close": 719.4,
+    "volume": 459942.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 722.9,
+    "high": 744.8,
+    "low": 718.0,
+    "close": 741.9,
+    "volume": 808159.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 745.0,
+    "high": 760.0,
+    "low": 735.1,
+    "close": 750.25,
+    "volume": 822101.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 753.0,
+    "high": 757.9,
+    "low": 743.5,
+    "close": 750.6,
+    "volume": 675230.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 752.0,
+    "high": 757.5,
+    "low": 744.1,
+    "close": 749.4,
+    "volume": 511731.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 749.0,
+    "high": 750.55,
+    "low": 729.1,
+    "close": 737.25,
+    "volume": 746545.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 734.0,
+    "high": 737.9,
+    "low": 711.0,
+    "close": 714.75,
+    "volume": 914338.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 714.95,
+    "high": 715.4,
+    "low": 682.45,
+    "close": 700.9,
+    "volume": 863567.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 707.95,
+    "high": 715.8,
+    "low": 697.3,
+    "close": 705.2,
+    "volume": 605387.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 706.0,
+    "high": 717.85,
+    "low": 701.5,
+    "close": 706.05,
+    "volume": 485308.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 705.95,
+    "high": 716.95,
+    "low": 701.15,
+    "close": 708.15,
+    "volume": 424136.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 708.0,
+    "high": 708.4,
+    "low": 682.0,
+    "close": 685.65,
+    "volume": 517542.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 688.05,
+    "high": 689.85,
+    "low": 642.05,
+    "close": 646.75,
+    "volume": 938312.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 644.0,
+    "high": 659.8,
+    "low": 634.5,
+    "close": 640.15,
+    "volume": 1458011.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 654.45,
+    "high": 670.0,
+    "low": 648.2,
+    "close": 667.55,
+    "volume": 700585.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 668.8,
+    "high": 683.0,
+    "low": 659.15,
+    "close": 665.35,
+    "volume": 788279.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 667.95,
+    "high": 669.5,
+    "low": 649.5,
+    "close": 657.1,
+    "volume": 498330.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 660.95,
+    "high": 728.4,
+    "low": 660.95,
+    "close": 722.9,
+    "volume": 1690981.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 730.0,
+    "high": 736.1,
+    "low": 711.0,
+    "close": 724.05,
+    "volume": 1135778.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 747.9,
+    "high": 802.0,
+    "low": 742.2,
+    "close": 761.0,
+    "volume": 12131593.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 765.1,
+    "high": 812.0,
+    "low": 720.3,
+    "close": 767.25,
+    "volume": 2987001.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 774.8,
+    "high": 802.55,
+    "low": 748.2,
+    "close": 769.35,
+    "volume": 2504120.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 850.0,
+    "high": 850.0,
+    "low": 803.35,
+    "close": 820.15,
+    "volume": 3933687.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 818.0,
+    "high": 854.0,
+    "low": 808.7,
+    "close": 850.2,
+    "volume": 2455947.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 850.0,
+    "high": 865.0,
+    "low": 822.15,
+    "close": 860.6,
+    "volume": 1846003.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 852.5,
+    "high": 877.2,
+    "low": 846.0,
+    "close": 868.6,
+    "volume": 2081789.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 873.0,
+    "high": 895.0,
+    "low": 866.8,
+    "close": 872.15,
+    "volume": 1677905.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 876.2,
+    "high": 888.45,
+    "low": 871.0,
+    "close": 874.5,
+    "volume": 809307.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 875.0,
+    "high": 895.0,
+    "low": 860.4,
+    "close": 890.4,
+    "volume": 1215937.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 890.0,
+    "high": 890.0,
+    "low": 871.0,
+    "close": 874.2,
+    "volume": 668303.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 865.0,
+    "high": 882.9,
+    "low": 852.15,
+    "close": 872.8,
+    "volume": 860010.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 870.9,
+    "high": 889.95,
+    "low": 861.75,
+    "close": 865.2,
+    "volume": 735395.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 863.75,
+    "high": 870.0,
+    "low": 856.05,
+    "close": 863.2,
+    "volume": 454839.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 863.7,
+    "high": 873.85,
+    "low": 850.6,
+    "close": 868.2,
+    "volume": 736367.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 868.2,
+    "high": 876.9,
+    "low": 831.0,
+    "close": 841.15,
+    "volume": 632225.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 834.0,
+    "high": 847.35,
+    "low": 828.0,
+    "close": 832.4,
+    "volume": 571323.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 836.4,
+    "high": 867.0,
+    "low": 825.0,
+    "close": 841.8,
+    "volume": 1065327.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 837.95,
+    "high": 843.15,
+    "low": 815.15,
+    "close": 826.95,
+    "volume": 624176.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 832.0,
+    "high": 855.0,
+    "low": 827.2,
+    "close": 833.9,
+    "volume": 847544.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 835.8,
+    "high": 861.1,
+    "low": 830.0,
+    "close": 833.5,
+    "volume": 914199.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 832.0,
+    "high": 843.85,
+    "low": 817.5,
+    "close": 822.25,
+    "volume": 769838.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 779.35,
+    "high": 802.6,
+    "low": 763.35,
+    "close": 781.35,
+    "volume": 1493348.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 763.0,
+    "high": 764.5,
+    "low": 730.05,
+    "close": 738.85,
+    "volume": 1311944.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 749.95,
+    "high": 777.0,
+    "low": 741.15,
+    "close": 766.95,
+    "volume": 1119878.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 760.0,
+    "high": 774.85,
+    "low": 755.1,
+    "close": 761.55,
+    "volume": 582996.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 730.0,
+    "high": 741.95,
+    "low": 700.1,
+    "close": 729.1,
+    "volume": 1784005.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 748.0,
+    "high": 765.0,
+    "low": 741.4,
+    "close": 761.1,
+    "volume": 1016234.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 766.05,
+    "high": 775.55,
+    "low": 754.15,
+    "close": 757.5,
+    "volume": 932222.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 749.0,
+    "high": 756.9,
+    "low": 727.2,
+    "close": 750.2,
+    "volume": 658937.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 748.0,
+    "high": 762.0,
+    "low": 719.35,
+    "close": 724.55,
+    "volume": 820782.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 721.0,
+    "high": 735.9,
+    "low": 709.0,
+    "close": 727.8,
+    "volume": 936362.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 740.0,
+    "high": 774.85,
+    "low": 732.0,
+    "close": 765.6,
+    "volume": 2744252.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 768.05,
+    "high": 793.0,
+    "low": 750.75,
+    "close": 784.45,
+    "volume": 2064528.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 765.0,
+    "high": 774.95,
+    "low": 754.0,
+    "close": 757.9,
+    "volume": 1174159.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 760.0,
+    "high": 796.85,
+    "low": 760.0,
+    "close": 783.9,
+    "volume": 1772628.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 775.0,
+    "high": 777.65,
+    "low": 735.7,
+    "close": 746.0,
+    "volume": 979054.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 774.9,
+    "high": 801.05,
+    "low": 755.0,
+    "close": 790.9,
+    "volume": 2165668.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 801.0,
+    "high": 831.95,
+    "low": 795.55,
+    "close": 817.75,
+    "volume": 2035624.0,
+    "symbol": "SYRMA",
+    "source": "dhan_daily"
+  }
+]

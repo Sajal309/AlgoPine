@@ -1,0 +1,437 @@
+//@version=6
+// Bank Nifty live trading variant for TradingView -> Dhan webhook flow.
+// Notes:
+// 1. Strategy alerts should be created using "Order fills only" and the alert message `{{strategy.order.alert_message}}`.
+// 2. This script emits Dhan webhook JSON for entries, stop exits, and EOD exits.
+// 3. All Fibonacci pivot levels are always considered for confirmation. There are no per-level enable toggles.
+// 4. A setup trigger is created when price reaches the required VWAP distance while touching a fib pivot.
+// 5. A later 15m close through that same pivot confirms the setup, and entry happens on a later 5m retest.
+
+strategy(
+     "fib gap edit - banknifty vwap stretch all fibs",
+     overlay=true,
+     calc_on_every_tick=true,
+     process_orders_on_close=false,
+     pyramiding=0,
+     initial_capital=100000
+)
+
+enableLong           = input.bool(true, "Enable Long")
+enableShort          = input.bool(true, "Enable Short")
+sessionMorning       = input.session("1100-1200", "Morning Session")
+sessionAfternoon     = input.session("1300-1430", "Afternoon Session")
+eodHour              = input.int(15, "EOD Exit Hour", minval=0, maxval=23)
+eodMinute            = input.int(15, "EOD Exit Minute", minval=0, maxval=59)
+priceVwapDistancePct = input.float(0.6, "Min Price-VWAP Distance %", minval=0.0, step=0.05)
+atrLength            = input.int(10, "ATR Length", minval=1)
+initialAtrMult       = input.float(1.0, "Initial ATR Multiplier", minval=0.1, step=0.1)
+trailAtrMult         = input.float(1.0, "Trailing ATR Multiplier", minval=0.1, step=0.1)
+maxTradesPerSession  = input.int(1, "Max Trades Per Session", minval=0)
+
+underlyingSymbol     = input.string("BANKNIFTY", "Underlying Symbol")
+dhanSecret           = input.string("X5qIP", "Dhan Secret")
+optionExchange       = input.string("NSE", "Option Exchange")
+productType          = input.string("I", "Product Type")
+orderType            = input.string("MKT", "Order Type")
+instrumentType       = input.string("OPT", "Instrument Type")
+expiryDate           = input.string("2026-03-30", "Expiry Date")
+orderQuantity        = input.int(1, "Order Quantity", minval=1)
+atmStrikeStep        = input.int(100, "ATM Strike Step", minval=1)
+
+isFiveMinuteChart  = timeframe.isminutes and timeframe.multiplier == 5
+inMorningSession   = not na(time(timeframe.period, sessionMorning))
+inAfternoonSession = not na(time(timeframe.period, sessionAfternoon))
+inEntrySession     = inMorningSession or inAfternoonSession
+
+prevDayHigh  = request.security(syminfo.tickerid, "D", high[1], lookahead=barmerge.lookahead_on)
+prevDayLow   = request.security(syminfo.tickerid, "D", low[1], lookahead=barmerge.lookahead_on)
+prevDayClose = request.security(syminfo.tickerid, "D", close[1], lookahead=barmerge.lookahead_on)
+
+pp       = (prevDayHigh + prevDayLow + prevDayClose) / 3.0
+dayRange = prevDayHigh - prevDayLow
+
+fibPivot = pp
+fibR1    = pp + 0.382 * dayRange
+fibR2    = pp + 0.618 * dayRange
+fibR3    = pp + 1.000 * dayRange
+fibS1    = pp - 0.382 * dayRange
+fibS2    = pp - 0.618 * dayRange
+fibS3    = pp - 1.000 * dayRange
+
+signalWindowTime = time("15")
+newSignalBar     = ta.change(signalWindowTime) != 0
+close15          = request.security(syminfo.tickerid, "15", close[1], lookahead=barmerge.lookahead_on)
+
+liveVwap = ta.vwap(hlc3)
+atrValue = ta.atr(atrLength)
+priceVwapDistanceRatio = priceVwapDistancePct / 100.0
+
+confirmLongPivot(float level, bool triggered, float currentBest) =>
+    bool valid = triggered and not na(close15) and close15 > level
+    valid and (na(currentBest) or level > currentBest) ? level : currentBest
+
+confirmShortPivot(float level, bool triggered, float currentBest) =>
+    bool valid = triggered and not na(close15) and close15 < level
+    valid and (na(currentBest) or level < currentBest) ? level : currentBest
+
+formatStrikePrice(float value) =>
+    str.tostring(value, "#.0")
+
+buildAlertPayload(string transactionType, string optionSide, float strikePrice) =>
+    string payload =
+         "{" +
+         "\"secret\":\"" + dhanSecret + "\"," +
+         "\"alertType\":\"multi_leg_order\"," +
+         "\"order_legs\":[" +
+         "{" +
+         "\"transactionType\":\"" + transactionType + "\"," +
+         "\"orderType\":\"" + orderType + "\"," +
+         "\"quantity\":\"" + str.tostring(orderQuantity) + "\"," +
+         "\"exchange\":\"" + optionExchange + "\"," +
+         "\"symbol\":\"" + underlyingSymbol + "\"," +
+         "\"instrument\":\"" + instrumentType + "\"," +
+         "\"productType\":\"" + productType + "\"," +
+         "\"sort_order\":\"1\"," +
+         "\"price\":\"0\"," +
+         "\"option_type\":\"" + optionSide + "\"," +
+         "\"strike_price\":\"" + formatStrikePrice(strikePrice) + "\"," +
+         "\"expiry_date\":\"" + expiryDate + "\"" +
+         "}" +
+         "]" +
+         "}"
+    payload
+
+calcAtmStrike(float underlyingPrice) =>
+    math.round(underlyingPrice / atmStrikeStep) * atmStrikeStep
+
+var bool longTrigS3          = false
+var bool longTrigS2          = false
+var bool longTrigS1          = false
+var bool longTrigPivot       = false
+var bool longTrigR1          = false
+var bool longTrigR2          = false
+var bool longTrigR3          = false
+var bool shortTrigS3         = false
+var bool shortTrigS2         = false
+var bool shortTrigS1         = false
+var bool shortTrigPivot      = false
+var bool shortTrigR1         = false
+var bool shortTrigR2         = false
+var bool shortTrigR3         = false
+var string armedDirection     = ""
+var float armedPivot          = na
+var int armedBarIndex         = na
+var float entryPriceState     = na
+var float extremeSinceEntry   = na
+var float initialAtrStop      = na
+var float selectedStrike      = na
+var string selectedOptionType = ""
+var int morningTradeCount     = 0
+var int afternoonTradeCount   = 0
+
+newDay = ta.change(time("D")) != 0
+if newDay
+    longTrigS3 := false
+    longTrigS2 := false
+    longTrigS1 := false
+    longTrigPivot := false
+    longTrigR1 := false
+    longTrigR2 := false
+    longTrigR3 := false
+    shortTrigS3 := false
+    shortTrigS2 := false
+    shortTrigS1 := false
+    shortTrigPivot := false
+    shortTrigR1 := false
+    shortTrigR2 := false
+    shortTrigR3 := false
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+    morningTradeCount := 0
+    afternoonTradeCount := 0
+
+if not inEntrySession and strategy.position_size == 0
+    longTrigS3 := false
+    longTrigS2 := false
+    longTrigS1 := false
+    longTrigPivot := false
+    longTrigR1 := false
+    longTrigR2 := false
+    longTrigR3 := false
+    shortTrigS3 := false
+    shortTrigS2 := false
+    shortTrigS1 := false
+    shortTrigPivot := false
+    shortTrigR1 := false
+    shortTrigR2 := false
+    shortTrigR3 := false
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+
+canTradeCurrentSession = inMorningSession ? morningTradeCount < maxTradesPerSession : inAfternoonSession ? afternoonTradeCount < maxTradesPerSession : false
+
+float candidateLongPivot = na
+candidateLongPivot := confirmLongPivot(fibS3, longTrigS3, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibS2, longTrigS2, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibS1, longTrigS1, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibPivot, longTrigPivot, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibR1, longTrigR1, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibR2, longTrigR2, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibR3, longTrigR3, candidateLongPivot)
+
+float candidateShortPivot = na
+candidateShortPivot := confirmShortPivot(fibS3, shortTrigS3, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibS2, shortTrigS2, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibS1, shortTrigS1, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibPivot, shortTrigPivot, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibR1, shortTrigR1, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibR2, shortTrigR2, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibR3, shortTrigR3, candidateShortPivot)
+
+longSignalReady  = enableLong and not na(candidateLongPivot)
+shortSignalReady = enableShort and not na(candidateShortPivot)
+
+if strategy.position_size == 0 and armedDirection == "" and newSignalBar
+    if inEntrySession and canTradeCurrentSession
+        if longSignalReady and not shortSignalReady
+            armedDirection := "long"
+            armedPivot := candidateLongPivot
+            armedBarIndex := bar_index
+            longTrigS3 := false
+            longTrigS2 := false
+            longTrigS1 := false
+            longTrigPivot := false
+            longTrigR1 := false
+            longTrigR2 := false
+            longTrigR3 := false
+            shortTrigS3 := false
+            shortTrigS2 := false
+            shortTrigS1 := false
+            shortTrigPivot := false
+            shortTrigR1 := false
+            shortTrigR2 := false
+            shortTrigR3 := false
+        else if shortSignalReady and not longSignalReady
+            armedDirection := "short"
+            armedPivot := candidateShortPivot
+            armedBarIndex := bar_index
+            longTrigS3 := false
+            longTrigS2 := false
+            longTrigS1 := false
+            longTrigPivot := false
+            longTrigR1 := false
+            longTrigR2 := false
+            longTrigR3 := false
+            shortTrigS3 := false
+            shortTrigS2 := false
+            shortTrigS1 := false
+            shortTrigPivot := false
+            shortTrigR1 := false
+            shortTrigR2 := false
+            shortTrigR3 := false
+        else if longSignalReady or shortSignalReady
+            longTrigS3 := false
+            longTrigS2 := false
+            longTrigS1 := false
+            longTrigPivot := false
+            longTrigR1 := false
+            longTrigR2 := false
+            longTrigR3 := false
+            shortTrigS3 := false
+            shortTrigS2 := false
+            shortTrigS1 := false
+            shortTrigPivot := false
+            shortTrigR1 := false
+            shortTrigR2 := false
+            shortTrigR3 := false
+
+if strategy.position_size == 0 and armedDirection == "" and inEntrySession and canTradeCurrentSession and not na(liveVwap) and liveVwap != 0
+    longDistanceHitBar = enableLong and low <= liveVwap * (1.0 - priceVwapDistanceRatio)
+    shortDistanceHitBar = enableShort and high >= liveVwap * (1.0 + priceVwapDistanceRatio)
+
+    newLongTrigS3 = longDistanceHitBar and low <= fibS3
+    newLongTrigS2 = longDistanceHitBar and low <= fibS2
+    newLongTrigS1 = longDistanceHitBar and low <= fibS1
+    newLongTrigPivot = longDistanceHitBar and low <= fibPivot
+    newLongTrigR1 = longDistanceHitBar and low <= fibR1
+    newLongTrigR2 = longDistanceHitBar and low <= fibR2
+    newLongTrigR3 = longDistanceHitBar and low <= fibR3
+
+    newShortTrigS3 = shortDistanceHitBar and high >= fibS3
+    newShortTrigS2 = shortDistanceHitBar and high >= fibS2
+    newShortTrigS1 = shortDistanceHitBar and high >= fibS1
+    newShortTrigPivot = shortDistanceHitBar and high >= fibPivot
+    newShortTrigR1 = shortDistanceHitBar and high >= fibR1
+    newShortTrigR2 = shortDistanceHitBar and high >= fibR2
+    newShortTrigR3 = shortDistanceHitBar and high >= fibR3
+
+    hasNewLongTrigger = newLongTrigS3 or newLongTrigS2 or newLongTrigS1 or newLongTrigPivot or newLongTrigR1 or newLongTrigR2 or newLongTrigR3
+    hasNewShortTrigger = newShortTrigS3 or newShortTrigS2 or newShortTrigS1 or newShortTrigPivot or newShortTrigR1 or newShortTrigR2 or newShortTrigR3
+
+    if hasNewLongTrigger and hasNewShortTrigger
+        longTrigS3 := false
+        longTrigS2 := false
+        longTrigS1 := false
+        longTrigPivot := false
+        longTrigR1 := false
+        longTrigR2 := false
+        longTrigR3 := false
+        shortTrigS3 := false
+        shortTrigS2 := false
+        shortTrigS1 := false
+        shortTrigPivot := false
+        shortTrigR1 := false
+        shortTrigR2 := false
+        shortTrigR3 := false
+    else
+        if hasNewLongTrigger
+            shortTrigS3 := false
+            shortTrigS2 := false
+            shortTrigS1 := false
+            shortTrigPivot := false
+            shortTrigR1 := false
+            shortTrigR2 := false
+            shortTrigR3 := false
+        if hasNewShortTrigger
+            longTrigS3 := false
+            longTrigS2 := false
+            longTrigS1 := false
+            longTrigPivot := false
+            longTrigR1 := false
+            longTrigR2 := false
+            longTrigR3 := false
+
+        longTrigS3 := longTrigS3 or newLongTrigS3
+        longTrigS2 := longTrigS2 or newLongTrigS2
+        longTrigS1 := longTrigS1 or newLongTrigS1
+        longTrigPivot := longTrigPivot or newLongTrigPivot
+        longTrigR1 := longTrigR1 or newLongTrigR1
+        longTrigR2 := longTrigR2 or newLongTrigR2
+        longTrigR3 := longTrigR3 or newLongTrigR3
+        shortTrigS3 := shortTrigS3 or newShortTrigS3
+        shortTrigS2 := shortTrigS2 or newShortTrigS2
+        shortTrigS1 := shortTrigS1 or newShortTrigS1
+        shortTrigPivot := shortTrigPivot or newShortTrigPivot
+        shortTrigR1 := shortTrigR1 or newShortTrigR1
+        shortTrigR2 := shortTrigR2 or newShortTrigR2
+        shortTrigR3 := shortTrigR3 or newShortTrigR3
+
+retestTouch     = not na(armedPivot) and low <= armedPivot and high >= armedPivot
+retestBarReady  = not na(armedBarIndex) and bar_index > armedBarIndex
+allowLongEntry  = isFiveMinuteChart and strategy.position_size == 0 and armedDirection == "long" and inEntrySession and canTradeCurrentSession and retestBarReady and retestTouch
+allowShortEntry = isFiveMinuteChart and strategy.position_size == 0 and armedDirection == "short" and inEntrySession and canTradeCurrentSession and retestBarReady and retestTouch
+
+if allowLongEntry
+    float longEntryPivot = armedPivot
+    float plannedLongStop = armedPivot - atrValue * initialAtrMult
+    float longStrike = calcAtmStrike(close)
+    string longEntryPayload = buildAlertPayload("B", "CE", longStrike)
+    strategy.entry("Long", strategy.long, limit=armedPivot, alert_message=longEntryPayload)
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+    entryPriceState := longEntryPivot
+    extremeSinceEntry := high
+    initialAtrStop := plannedLongStop
+    selectedStrike := longStrike
+    selectedOptionType := "CE"
+    if inMorningSession
+        morningTradeCount += 1
+    if inAfternoonSession
+        afternoonTradeCount += 1
+
+if allowShortEntry
+    float shortEntryPivot = armedPivot
+    float plannedShortStop = armedPivot + atrValue * initialAtrMult
+    float shortStrike = calcAtmStrike(close)
+    string shortEntryPayload = buildAlertPayload("B", "PE", shortStrike)
+    strategy.entry("Short", strategy.short, limit=armedPivot, alert_message=shortEntryPayload)
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+    entryPriceState := shortEntryPivot
+    extremeSinceEntry := low
+    initialAtrStop := plannedShortStop
+    selectedStrike := shortStrike
+    selectedOptionType := "PE"
+    if inMorningSession
+        morningTradeCount += 1
+    if inAfternoonSession
+        afternoonTradeCount += 1
+
+float activeStopPlot = na
+
+inLongTrade  = strategy.position_size > 0
+inShortTrade = strategy.position_size < 0
+
+if inLongTrade
+    extremeSinceEntry := na(extremeSinceEntry) ? high : math.max(extremeSinceEntry, high)
+
+    if na(entryPriceState)
+        entryPriceState := strategy.position_avg_price
+    if na(initialAtrStop)
+        initialAtrStop := strategy.position_avg_price - atrValue * initialAtrMult
+
+    atrTrailLong = extremeSinceEntry - atrValue * trailAtrMult
+    activeStopLong = math.max(initialAtrStop, atrTrailLong)
+    string longExitPayload = buildAlertPayload("S", selectedOptionType, selectedStrike)
+
+    activeStopPlot := activeStopLong
+    strategy.exit("Long Exit", "Long", stop=activeStopLong, alert_message=longExitPayload)
+
+if inShortTrade
+    extremeSinceEntry := na(extremeSinceEntry) ? low : math.min(extremeSinceEntry, low)
+
+    if na(entryPriceState)
+        entryPriceState := strategy.position_avg_price
+    if na(initialAtrStop)
+        initialAtrStop := strategy.position_avg_price + atrValue * initialAtrMult
+
+    atrTrailShort = extremeSinceEntry + atrValue * trailAtrMult
+    activeStopShort = math.min(initialAtrStop, atrTrailShort)
+    string shortExitPayload = buildAlertPayload("S", selectedOptionType, selectedStrike)
+
+    activeStopPlot := activeStopShort
+    strategy.exit("Short Exit", "Short", stop=activeStopShort, alert_message=shortExitPayload)
+
+eodReferenceTime = barstate.isrealtime ? timenow : time_close
+eodTimestamp = timestamp(
+     syminfo.timezone,
+     year(eodReferenceTime, syminfo.timezone),
+     month(eodReferenceTime, syminfo.timezone),
+     dayofmonth(eodReferenceTime, syminfo.timezone),
+     eodHour,
+     eodMinute
+)
+eodExitNow = eodReferenceTime >= eodTimestamp
+
+if inLongTrade and eodExitNow
+    string longEodPayload = buildAlertPayload("S", selectedOptionType, selectedStrike)
+    strategy.close("Long", comment="EOD Exit", alert_message=longEodPayload, immediately=true)
+
+if inShortTrade and eodExitNow
+    string shortEodPayload = buildAlertPayload("S", selectedOptionType, selectedStrike)
+    strategy.close("Short", comment="EOD Exit", alert_message=shortEodPayload, immediately=true)
+
+if strategy.position_size == 0
+    entryPriceState := na
+    extremeSinceEntry := na
+    initialAtrStop := na
+    activeStopPlot := na
+    selectedStrike := na
+    selectedOptionType := ""
+
+plot(fibPivot, "Fib Pivot", color=color.yellow, linewidth=2)
+plot(fibR1, "Fib R1", color=color.new(color.green, 0))
+plot(fibR2, "Fib R2", color=color.new(color.green, 20))
+plot(fibR3, "Fib R3", color=color.new(color.green, 40))
+plot(fibS1, "Fib S1", color=color.new(color.red, 0))
+plot(fibS2, "Fib S2", color=color.new(color.red, 20))
+plot(fibS3, "Fib S3", color=color.new(color.red, 40))
+
+plot(armedPivot, "Armed Fib Entry Pivot", color=color.orange, linewidth=2, style=plot.style_linebr)
+plot(activeStopPlot, "Active ATR Stop", color=color.fuchsia, linewidth=2, style=plot.style_linebr)
+
+bgcolor(not isFiveMinuteChart ? color.new(color.red, 85) : na, title="Use 5m Chart")

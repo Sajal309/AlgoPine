@@ -12,6 +12,7 @@ from .models import (
     DailyOHLC,
     Direction,
     IndicatorSnapshot,
+    PendingEntryOrder,
     PivotLevels,
     PositionState,
     SignalEvent,
@@ -37,15 +38,29 @@ class BankNiftyFibStrategy:
             daily_ohlc.low,
             daily_ohlc.close,
         )
+        self.set_pivots(
+            PivotLevels(
+                pivot=pivot,
+                r1=r1,
+                r2=r2,
+                r3=r3,
+                s1=s1,
+                s2=s2,
+                s3=s3,
+                day_range=day_range,
+            )
+        )
+
+    def set_pivots(self, pivots: PivotLevels) -> None:
         self.state.pivots = PivotLevels(
-            pivot=pivot,
-            r1=r1,
-            r2=r2,
-            r3=r3,
-            s1=s1,
-            s2=s2,
-            s3=s3,
-            day_range=day_range,
+            pivot=pivots.pivot,
+            r1=pivots.r1,
+            r2=pivots.r2,
+            r3=pivots.r3,
+            s1=pivots.s1,
+            s2=pivots.s2,
+            s3=pivots.s3,
+            day_range=pivots.day_range,
         )
 
     def on_new_trade_day(self, timestamp: datetime) -> list[SignalEvent]:
@@ -77,6 +92,14 @@ class BankNiftyFibStrategy:
             self.state.indicators,
             vwap_15m=vwap,
             close_15m=candle.close,
+        )
+
+    def set_15m_context(self, close_15m: float | None, vwap_15m: float | None) -> None:
+        self.latest_15m_close = close_15m
+        self.state.indicators = replace(
+            self.state.indicators,
+            vwap_15m=vwap_15m,
+            close_15m=close_15m,
         )
 
     def refresh_armed_pivot(self, timestamp: datetime) -> list[SignalEvent]:
@@ -118,6 +141,33 @@ class BankNiftyFibStrategy:
         contract_expiry: str,
         contract_security_id: str,
     ) -> SignalEvent | None:
+        pending = self.plan_touch_entry(
+            timestamp,
+            low,
+            high,
+            reference_price,
+            contract_expiry,
+            contract_security_id,
+        )
+        if pending is None:
+            return None
+        return self.activate_pending_entry(
+            pending,
+            fill_timestamp=timestamp,
+            fill_price=reference_price,
+            bar_high=high,
+            bar_low=low,
+        )
+
+    def plan_touch_entry(
+        self,
+        timestamp: datetime,
+        low: float,
+        high: float,
+        reference_price: float,
+        contract_expiry: str,
+        contract_security_id: str,
+    ) -> PendingEntryOrder | None:
         if not self.state.armed_direction or self.state.armed_pivot is None:
             return None
         if not self._in_entry_session(timestamp) or not self._can_trade_current_session(timestamp):
@@ -134,10 +184,11 @@ class BankNiftyFibStrategy:
             if direction == "long"
             else self.state.armed_pivot + atr * self.config.initial_atr_mult
         )
-        position = PositionState(
+        pending = PendingEntryOrder(
             direction=direction,
-            entry_time=timestamp,
-            entry_underlying_price=reference_price,
+            signal_timestamp=timestamp,
+            fill_timestamp=timestamp,
+            signal_reference_price=reference_price,
             entry_pivot_price=self.state.armed_pivot,
             selected_strike=self._calc_atm_strike(reference_price),
             selected_option_type=selected_option_type,
@@ -145,29 +196,58 @@ class BankNiftyFibStrategy:
             selected_security_id=contract_security_id,
             quantity=self.config.order_quantity,
             initial_atr_stop=initial_stop,
-            extreme_since_entry=high if direction == "long" else low,
-            active_stop=initial_stop,
+            extreme_since_signal=high if direction == "long" else low,
             correlation_id=self._build_correlation_id(direction, timestamp),
         )
-        self.state.position = position
-        self.state.active_stop = initial_stop
         self.state.armed_direction = None
         self.state.armed_pivot = None
         if self._in_morning_session(timestamp):
             self.state.morning_trade_count += 1
         if self._in_afternoon_session(timestamp):
             self.state.afternoon_trade_count += 1
-        signal_type = "entry_long" if direction == "long" else "entry_short"
+        return pending
+
+    def activate_pending_entry(
+        self,
+        pending: PendingEntryOrder,
+        fill_timestamp: datetime,
+        fill_price: float,
+        bar_high: float,
+        bar_low: float,
+    ) -> SignalEvent:
+        position = PositionState(
+            direction=pending.direction,
+            entry_time=fill_timestamp,
+            entry_underlying_price=fill_price,
+            entry_pivot_price=pending.entry_pivot_price,
+            selected_strike=pending.selected_strike,
+            selected_option_type=pending.selected_option_type,
+            selected_expiry=pending.selected_expiry,
+            selected_security_id=pending.selected_security_id,
+            quantity=pending.quantity,
+            initial_atr_stop=pending.initial_atr_stop,
+            extreme_since_entry=(
+                max(pending.extreme_since_signal, bar_high)
+                if pending.direction == "long"
+                else min(pending.extreme_since_signal, bar_low)
+            ),
+            active_stop=pending.initial_atr_stop,
+            correlation_id=pending.correlation_id,
+        )
+        self.state.position = position
+        self.state.active_stop = pending.initial_atr_stop
+        signal_type = "entry_long" if pending.direction == "long" else "entry_short"
         return self._signal(
             signal_type,
-            timestamp,
-            reference_price,
+            fill_timestamp,
+            fill_price,
             {
                 "pivot": position.entry_pivot_price,
                 "strike": position.selected_strike,
                 "option_type": position.selected_option_type,
                 "expiry": position.selected_expiry,
                 "correlation_id": position.correlation_id,
+                "signal_timestamp": pending.signal_timestamp.isoformat(),
             },
         )
 
@@ -175,22 +255,14 @@ class BankNiftyFibStrategy:
         position = self.state.position
         if position is None:
             return None
+        self.update_active_stop(high=high, low=low)
+        assert position.active_stop is not None
         if position.direction == "long":
-            position.extreme_since_entry = max(position.extreme_since_entry, high)
-            atr = self.state.indicators.atr_5m or 0.0
-            atr_trail = position.extreme_since_entry - atr * self.config.trail_atr_mult
-            position.active_stop = max(position.initial_atr_stop, atr_trail)
-            self.state.active_stop = position.active_stop
             stop_hit = low <= position.active_stop
             reason = "stop"
             exit_price = position.active_stop if stop_hit else close
             should_exit = stop_hit
         else:
-            position.extreme_since_entry = min(position.extreme_since_entry, low)
-            atr = self.state.indicators.atr_5m or 0.0
-            atr_trail = position.extreme_since_entry + atr * self.config.trail_atr_mult
-            position.active_stop = min(position.initial_atr_stop, atr_trail)
-            self.state.active_stop = position.active_stop
             stop_hit = high >= position.active_stop
             reason = "stop"
             exit_price = position.active_stop if stop_hit else close
@@ -201,6 +273,29 @@ class BankNiftyFibStrategy:
             exit_price = close
         if not should_exit:
             return None
+        return self.build_exit_signal(timestamp, exit_price, reason)
+
+    def update_active_stop(self, high: float, low: float) -> float | None:
+        position = self.state.position
+        if position is None:
+            return None
+        if position.direction == "long":
+            position.extreme_since_entry = max(position.extreme_since_entry, high)
+            atr = self.state.indicators.atr_5m or 0.0
+            atr_trail = position.extreme_since_entry - atr * self.config.trail_atr_mult
+            position.active_stop = max(position.initial_atr_stop, atr_trail)
+        else:
+            position.extreme_since_entry = min(position.extreme_since_entry, low)
+            atr = self.state.indicators.atr_5m or 0.0
+            atr_trail = position.extreme_since_entry + atr * self.config.trail_atr_mult
+            position.active_stop = min(position.initial_atr_stop, atr_trail)
+        self.state.active_stop = position.active_stop
+        return position.active_stop
+
+    def build_exit_signal(self, timestamp: datetime, exit_price: float, reason: str) -> SignalEvent:
+        position = self.state.position
+        if position is None:
+            raise StrategyError("Cannot build exit signal without an active position")
         signal_type = "exit_long" if position.direction == "long" else "exit_short"
         signal = self._signal(
             signal_type,

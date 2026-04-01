@@ -1,0 +1,8 @@
+{
+  "from": "2025-09-08",
+  "to": "2026-03-26",
+  "trades": 32,
+  "signals": 667,
+  "signal_source": "dhan_ohlc_tv_volume_overlay_cached",
+  "execution_model": "index"
+}

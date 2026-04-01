@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 55.2,
+    "high": 63.79,
+    "low": 54.5,
+    "close": 62.48,
+    "volume": 1080334634.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 64.01,
+    "high": 65.45,
+    "low": 61.63,
+    "close": 61.96,
+    "volume": 763529974.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 62.44,
+    "high": 70.25,
+    "low": 61.15,
+    "close": 68.99,
+    "volume": 1044506628.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 69.49,
+    "high": 71.25,
+    "low": 63.71,
+    "close": 64.5,
+    "volume": 747216125.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 64.1,
+    "high": 64.72,
+    "low": 59.32,
+    "close": 59.92,
+    "volume": 475352510.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 60.4,
+    "high": 64.35,
+    "low": 59.9,
+    "close": 60.14,
+    "volume": 330266594.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 60.85,
+    "high": 62.0,
+    "low": 57.13,
+    "close": 59.83,
+    "volume": 30953030.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 59.8,
+    "high": 60.79,
+    "low": 57.4,
+    "close": 59.36,
+    "volume": 40060860.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 58.55,
+    "high": 59.0,
+    "low": 56.56,
+    "close": 57.98,
+    "volume": 34606424.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 58.0,
+    "high": 59.34,
+    "low": 56.16,
+    "close": 58.9,
+    "volume": 37534241.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 59.0,
+    "high": 61.02,
+    "low": 57.5,
+    "close": 60.51,
+    "volume": 34709677.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 60.75,
+    "high": 61.0,
+    "low": 58.6,
+    "close": 59.33,
+    "volume": 27820149.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 59.59,
+    "high": 59.94,
+    "low": 58.11,
+    "close": 58.81,
+    "volume": 21307287.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 58.81,
+    "high": 58.81,
+    "low": 57.0,
+    "close": 57.71,
+    "volume": 21173083.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 57.0,
+    "high": 58.7,
+    "low": 56.5,
+    "close": 57.67,
+    "volume": 22137753.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 57.84,
+    "high": 58.29,
+    "low": 56.7,
+    "close": 58.01,
+    "volume": 16967487.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 58.1,
+    "high": 59.2,
+    "low": 57.55,
+    "close": 58.24,
+    "volume": 16657850.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 58.45,
+    "high": 58.6,
+    "low": 56.53,
+    "close": 56.89,
+    "volume": 13013302.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 56.85,
+    "high": 57.24,
+    "low": 54.55,
+    "close": 56.04,
+    "volume": 18048277.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 55.35,
+    "high": 55.4,
+    "low": 53.56,
+    "close": 54.92,
+    "volume": 19469851.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 54.75,
+    "high": 54.88,
+    "low": 53.1,
+    "close": 54.24,
+    "volume": 21340221.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 54.14,
+    "high": 56.95,
+    "low": 53.56,
+    "close": 56.95,
+    "volume": 18935888.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 57.6,
+    "high": 58.65,
+    "low": 55.32,
+    "close": 55.85,
+    "volume": 18327281.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 55.14,
+    "high": 55.55,
+    "low": 53.5,
+    "close": 53.99,
+    "volume": 17624383.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 54.0,
+    "high": 54.16,
+    "low": 51.9,
+    "close": 52.62,
+    "volume": 19925009.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 52.89,
+    "high": 54.29,
+    "low": 52.48,
+    "close": 52.61,
+    "volume": 15016803.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 52.89,
+    "high": 52.95,
+    "low": 51.0,
+    "close": 51.23,
+    "volume": 13839880.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 51.15,
+    "high": 51.65,
+    "low": 49.41,
+    "close": 50.2,
+    "volume": 18683965.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 50.0,
+    "high": 50.9,
+    "low": 49.02,
+    "close": 49.7,
+    "volume": 14678032.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 49.0,
+    "high": 51.0,
+    "low": 48.5,
+    "close": 50.27,
+    "volume": 17433409.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 50.5,
+    "high": 50.6,
+    "low": 48.6,
+    "close": 50.24,
+    "volume": 15688586.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 51.4,
+    "high": 52.75,
+    "low": 50.6,
+    "close": 52.75,
+    "volume": 24207348.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 53.59,
+    "high": 55.38,
+    "low": 53.0,
+    "close": 55.38,
+    "volume": 25545832.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 56.68,
+    "high": 57.95,
+    "low": 55.0,
+    "close": 57.08,
+    "volume": 34605274.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 57.5,
+    "high": 57.8,
+    "low": 54.22,
+    "close": 54.94,
+    "volume": 15665320.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 53.53,
+    "high": 54.48,
+    "low": 52.65,
+    "close": 53.33,
+    "volume": 10703942.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 52.7,
+    "high": 54.37,
+    "low": 52.21,
+    "close": 53.69,
+    "volume": 12545048.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 53.6,
+    "high": 53.96,
+    "low": 52.5,
+    "close": 52.82,
+    "volume": 7261831.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 51.5,
+    "high": 52.82,
+    "low": 50.55,
+    "close": 51.68,
+    "volume": 15658889.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 51.2,
+    "high": 53.0,
+    "low": 51.2,
+    "close": 51.65,
+    "volume": 11530346.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 51.88,
+    "high": 52.52,
+    "low": 51.13,
+    "close": 51.62,
+    "volume": 7153497.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 51.4,
+    "high": 51.6,
+    "low": 50.9,
+    "close": 50.98,
+    "volume": 7519569.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 50.99,
+    "high": 51.23,
+    "low": 50.0,
+    "close": 50.14,
+    "volume": 6751082.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 48.65,
+    "high": 51.85,
+    "low": 48.65,
+    "close": 51.12,
+    "volume": 13095826.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 51.27,
+    "high": 51.27,
+    "low": 49.87,
+    "close": 50.06,
+    "volume": 5980546.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 50.55,
+    "high": 50.55,
+    "low": 47.55,
+    "close": 47.57,
+    "volume": 19149747.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 47.39,
+    "high": 47.39,
+    "low": 45.5,
+    "close": 46.55,
+    "volume": 14846356.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 45.42,
+    "high": 46.45,
+    "low": 44.22,
+    "close": 44.31,
+    "volume": 21823357.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 43.99,
+    "high": 43.99,
+    "low": 42.09,
+    "close": 42.86,
+    "volume": 19638629.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 43.02,
+    "high": 44.4,
+    "low": 41.8,
+    "close": 43.19,
+    "volume": 20381818.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 42.99,
+    "high": 42.99,
+    "low": 41.72,
+    "close": 42.2,
+    "volume": 13404535.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 42.2,
+    "high": 42.9,
+    "low": 41.8,
+    "close": 42.29,
+    "volume": 7007920.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 42.21,
+    "high": 42.88,
+    "low": 41.57,
+    "close": 42.28,
+    "volume": 14745918.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 42.49,
+    "high": 42.54,
+    "low": 41.8,
+    "close": 42.13,
+    "volume": 14288432.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 42.16,
+    "high": 42.48,
+    "low": 41.85,
+    "close": 41.95,
+    "volume": 6017660.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 42.0,
+    "high": 42.35,
+    "low": 41.0,
+    "close": 41.88,
+    "volume": 6880209.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 41.85,
+    "high": 43.04,
+    "low": 41.5,
+    "close": 41.86,
+    "volume": 9791966.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 41.86,
+    "high": 42.55,
+    "low": 40.5,
+    "close": 40.81,
+    "volume": 13233749.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 41.0,
+    "high": 41.36,
+    "low": 40.48,
+    "close": 40.59,
+    "volume": 6658822.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 40.9,
+    "high": 41.75,
+    "low": 40.0,
+    "close": 40.76,
+    "volume": 13608648.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 40.79,
+    "high": 41.78,
+    "low": 40.4,
+    "close": 41.42,
+    "volume": 11020142.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 41.75,
+    "high": 41.95,
+    "low": 40.87,
+    "close": 41.21,
+    "volume": 7551338.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 41.0,
+    "high": 41.95,
+    "low": 40.5,
+    "close": 40.59,
+    "volume": 13930311.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 40.98,
+    "high": 41.8,
+    "low": 39.94,
+    "close": 40.04,
+    "volume": 22236949.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 40.21,
+    "high": 40.4,
+    "low": 38.03,
+    "close": 38.03,
+    "volume": 39683436.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 38.03,
+    "high": 38.32,
+    "low": 36.12,
+    "close": 36.12,
+    "volume": 90074041.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 36.0,
+    "high": 36.36,
+    "low": 34.8,
+    "close": 35.5,
+    "volume": 50087867.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 36.0,
+    "high": 36.44,
+    "low": 33.6,
+    "close": 34.11,
+    "volume": 76139514.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 34.11,
+    "high": 35.25,
+    "low": 33.2,
+    "close": 34.74,
+    "volume": 85504366.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 35.0,
+    "high": 35.3,
+    "low": 34.02,
+    "close": 34.34,
+    "volume": 37605068.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 34.06,
+    "high": 37.7,
+    "low": 33.82,
+    "close": 36.66,
+    "volume": 98227500.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 36.8,
+    "high": 37.48,
+    "low": 36.03,
+    "close": 36.69,
+    "volume": 50054733.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 36.46,
+    "high": 37.9,
+    "low": 36.1,
+    "close": 37.38,
+    "volume": 37950094.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 37.0,
+    "high": 37.1,
+    "low": 34.16,
+    "close": 34.48,
+    "volume": 71996447.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 34.65,
+    "high": 36.17,
+    "low": 32.67,
+    "close": 32.9,
+    "volume": 149331706.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 32.8,
+    "high": 33.44,
+    "low": 30.76,
+    "close": 31.26,
+    "volume": 185451086.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 32.01,
+    "high": 34.38,
+    "low": 32.01,
+    "close": 34.38,
+    "volume": 252313288.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 33.6,
+    "high": 35.1,
+    "low": 33.3,
+    "close": 34.64,
+    "volume": 142323325.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 34.64,
+    "high": 36.1,
+    "low": 34.17,
+    "close": 34.75,
+    "volume": 71221442.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 34.98,
+    "high": 35.9,
+    "low": 34.75,
+    "close": 35.35,
+    "volume": 45902099.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 36.45,
+    "high": 37.25,
+    "low": 35.86,
+    "close": 36.19,
+    "volume": 94118499.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 36.37,
+    "high": 36.43,
+    "low": 34.85,
+    "close": 35.43,
+    "volume": 37843314.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 35.6,
+    "high": 36.8,
+    "low": 35.33,
+    "close": 36.58,
+    "volume": 48537522.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 36.8,
+    "high": 37.5,
+    "low": 35.91,
+    "close": 36.24,
+    "volume": 48241400.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 36.3,
+    "high": 38.16,
+    "low": 36.04,
+    "close": 37.52,
+    "volume": 85390233.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 37.89,
+    "high": 41.2,
+    "low": 37.72,
+    "close": 40.89,
+    "volume": 285226155.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 41.25,
+    "high": 44.29,
+    "low": 39.73,
+    "close": 43.93,
+    "volume": 320853935.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 44.0,
+    "high": 45.87,
+    "low": 41.7,
+    "close": 43.58,
+    "volume": 298921559.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 43.48,
+    "high": 44.05,
+    "low": 41.81,
+    "close": 42.31,
+    "volume": 129281578.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 42.18,
+    "high": 42.24,
+    "low": 40.12,
+    "close": 40.46,
+    "volume": 85525996.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 40.27,
+    "high": 41.02,
+    "low": 39.18,
+    "close": 39.5,
+    "volume": 88392580.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 39.32,
+    "high": 40.55,
+    "low": 37.9,
+    "close": 39.37,
+    "volume": 99471724.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 39.6,
+    "high": 40.5,
+    "low": 38.5,
+    "close": 38.99,
+    "volume": 77147977.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 39.01,
+    "high": 39.48,
+    "low": 38.21,
+    "close": 38.63,
+    "volume": 56674547.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 38.73,
+    "high": 39.37,
+    "low": 37.01,
+    "close": 37.24,
+    "volume": 67283067.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 36.9,
+    "high": 37.06,
+    "low": 35.55,
+    "close": 35.73,
+    "volume": 59661849.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 35.73,
+    "high": 35.78,
+    "low": 32.17,
+    "close": 32.56,
+    "volume": 139090948.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 32.5,
+    "high": 34.15,
+    "low": 32.22,
+    "close": 32.89,
+    "volume": 147905041.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 33.4,
+    "high": 33.85,
+    "low": 32.59,
+    "close": 32.97,
+    "volume": 48994669.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 33.29,
+    "high": 33.3,
+    "low": 31.72,
+    "close": 31.95,
+    "volume": 40687720.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 32.1,
+    "high": 32.25,
+    "low": 30.76,
+    "close": 31.54,
+    "volume": 65883189.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 32.0,
+    "high": 32.53,
+    "low": 31.66,
+    "close": 32.08,
+    "volume": 54842509.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 32.14,
+    "high": 32.17,
+    "low": 31.31,
+    "close": 31.85,
+    "volume": 39892951.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 31.65,
+    "high": 32.85,
+    "low": 31.4,
+    "close": 32.33,
+    "volume": 63496645.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 32.8,
+    "high": 32.8,
+    "low": 31.15,
+    "close": 31.5,
+    "volume": 38509445.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 31.6,
+    "high": 31.99,
+    "low": 30.46,
+    "close": 31.82,
+    "volume": 40129664.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 33.55,
+    "high": 33.55,
+    "low": 30.8,
+    "close": 31.03,
+    "volume": 61221386.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 31.0,
+    "high": 32.38,
+    "low": 30.75,
+    "close": 32.15,
+    "volume": 52258574.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 32.3,
+    "high": 32.3,
+    "low": 31.28,
+    "close": 31.45,
+    "volume": 32116189.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 31.5,
+    "high": 31.8,
+    "low": 31.07,
+    "close": 31.7,
+    "volume": 27253249.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 31.8,
+    "high": 31.94,
+    "low": 31.3,
+    "close": 31.54,
+    "volume": 34846463.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 31.68,
+    "high": 32.55,
+    "low": 31.0,
+    "close": 31.18,
+    "volume": 57753079.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 31.45,
+    "high": 31.72,
+    "low": 31.09,
+    "close": 31.42,
+    "volume": 26929663.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 31.51,
+    "high": 31.54,
+    "low": 30.77,
+    "close": 30.97,
+    "volume": 21471428.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 30.9,
+    "high": 31.43,
+    "low": 30.41,
+    "close": 30.89,
+    "volume": 32322179.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 29.9,
+    "high": 29.9,
+    "low": 28.7,
+    "close": 28.83,
+    "volume": 85359167.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 28.69,
+    "high": 28.69,
+    "low": 27.36,
+    "close": 27.98,
+    "volume": 137519708.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 27.95,
+    "high": 29.35,
+    "low": 27.79,
+    "close": 28.21,
+    "volume": 117185846.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 28.21,
+    "high": 28.47,
+    "low": 27.3,
+    "close": 27.51,
+    "volume": 52518054.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 27.35,
+    "high": 27.38,
+    "low": 26.3,
+    "close": 26.55,
+    "volume": 53351768.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 26.5,
+    "high": 26.78,
+    "low": 25.7,
+    "close": 25.85,
+    "volume": 94940789.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 25.7,
+    "high": 26.4,
+    "low": 25.0,
+    "close": 25.14,
+    "volume": 65924049.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 25.39,
+    "high": 25.79,
+    "low": 24.82,
+    "close": 25.56,
+    "volume": 72323150.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 25.55,
+    "high": 26.12,
+    "low": 25.0,
+    "close": 25.13,
+    "volume": 56555709.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 25.12,
+    "high": 25.49,
+    "low": 24.78,
+    "close": 25.22,
+    "volume": 53882205.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 24.0,
+    "high": 24.9,
+    "low": 23.62,
+    "close": 24.08,
+    "volume": 63409137.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 24.0,
+    "high": 26.1,
+    "low": 23.75,
+    "close": 24.65,
+    "volume": 171294984.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 25.05,
+    "high": 25.2,
+    "low": 24.11,
+    "close": 24.39,
+    "volume": 48278492.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 24.39,
+    "high": 24.53,
+    "low": 23.94,
+    "close": 24.07,
+    "volume": 28412398.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 23.56,
+    "high": 23.81,
+    "low": 23.01,
+    "close": 23.27,
+    "volume": 36993403.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 23.5,
+    "high": 24.6,
+    "low": 23.4,
+    "close": 24.22,
+    "volume": 54237734.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 24.3,
+    "high": 25.04,
+    "low": 23.65,
+    "close": 23.92,
+    "volume": 47139026.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 23.89,
+    "high": 24.05,
+    "low": 23.28,
+    "close": 23.7,
+    "volume": 43853286.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 23.7,
+    "high": 23.9,
+    "low": 23.0,
+    "close": 23.07,
+    "volume": 32393627.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 23.18,
+    "high": 25.84,
+    "low": 22.25,
+    "close": 24.31,
+    "volume": 80291416.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 24.09,
+    "high": 24.18,
+    "low": 23.4,
+    "close": 23.58,
+    "volume": 38993711.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 23.63,
+    "high": 25.12,
+    "low": 23.62,
+    "close": 24.86,
+    "volume": 81634949.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 24.25,
+    "high": 24.46,
+    "low": 23.33,
+    "close": 23.48,
+    "volume": 38442639.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 24.0,
+    "high": 25.35,
+    "low": 23.46,
+    "close": 24.66,
+    "volume": 51124656.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 24.47,
+    "high": 24.5,
+    "low": 23.12,
+    "close": 23.32,
+    "volume": 48421423.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 24.0,
+    "high": 24.0,
+    "low": 23.1,
+    "close": 23.25,
+    "volume": 38234324.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 23.55,
+    "high": 24.49,
+    "low": 23.45,
+    "close": 23.86,
+    "volume": 60361238.0,
+    "symbol": "OLAELEC",
+    "source": "dhan_daily"
+  }
+]

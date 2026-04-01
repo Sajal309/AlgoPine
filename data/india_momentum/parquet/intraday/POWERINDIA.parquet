@@ -1,0 +1,3752 @@
+[
+  {
+    "timestamp": "2026-02-09T09:15:00",
+    "open": 21900.0,
+    "high": 22228.0,
+    "low": 21875.0,
+    "close": 22020.0,
+    "volume": 10010.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:16:00",
+    "open": 21994.0,
+    "high": 22076.0,
+    "low": 21945.0,
+    "close": 22072.0,
+    "volume": 5242.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:17:00",
+    "open": 22063.0,
+    "high": 22082.0,
+    "low": 21993.0,
+    "close": 22068.0,
+    "volume": 3859.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:18:00",
+    "open": 22080.0,
+    "high": 22222.0,
+    "low": 22072.0,
+    "close": 22160.0,
+    "volume": 3232.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:19:00",
+    "open": 22169.0,
+    "high": 22170.0,
+    "low": 22086.0,
+    "close": 22120.0,
+    "volume": 2179.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:20:00",
+    "open": 22139.0,
+    "high": 22177.0,
+    "low": 22104.0,
+    "close": 22163.0,
+    "volume": 2269.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:21:00",
+    "open": 22164.0,
+    "high": 22287.0,
+    "low": 22147.0,
+    "close": 22233.0,
+    "volume": 3812.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:22:00",
+    "open": 22228.0,
+    "high": 22240.0,
+    "low": 22193.0,
+    "close": 22207.0,
+    "volume": 1363.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:23:00",
+    "open": 22206.0,
+    "high": 22216.0,
+    "low": 22170.0,
+    "close": 22194.0,
+    "volume": 1221.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:24:00",
+    "open": 22190.0,
+    "high": 22194.0,
+    "low": 22111.0,
+    "close": 22123.0,
+    "volume": 1190.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:25:00",
+    "open": 22124.0,
+    "high": 22194.0,
+    "low": 22124.0,
+    "close": 22176.0,
+    "volume": 1688.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:26:00",
+    "open": 22176.0,
+    "high": 22338.0,
+    "low": 22165.0,
+    "close": 22293.0,
+    "volume": 3454.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:27:00",
+    "open": 22285.0,
+    "high": 22300.0,
+    "low": 22241.0,
+    "close": 22258.0,
+    "volume": 1031.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:28:00",
+    "open": 22267.0,
+    "high": 22267.0,
+    "low": 22220.0,
+    "close": 22226.0,
+    "volume": 885.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:29:00",
+    "open": 22226.0,
+    "high": 22238.0,
+    "low": 22154.0,
+    "close": 22174.0,
+    "volume": 1699.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:30:00",
+    "open": 22180.0,
+    "high": 22199.0,
+    "low": 22174.0,
+    "close": 22189.0,
+    "volume": 537.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:31:00",
+    "open": 22180.0,
+    "high": 22197.0,
+    "low": 22151.0,
+    "close": 22167.0,
+    "volume": 1418.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:32:00",
+    "open": 22167.0,
+    "high": 22210.0,
+    "low": 22165.0,
+    "close": 22183.0,
+    "volume": 682.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:33:00",
+    "open": 22191.0,
+    "high": 22204.0,
+    "low": 22175.0,
+    "close": 22196.0,
+    "volume": 713.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:34:00",
+    "open": 22185.0,
+    "high": 22185.0,
+    "low": 22105.0,
+    "close": 22105.0,
+    "volume": 1567.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:35:00",
+    "open": 22107.0,
+    "high": 22107.0,
+    "low": 22020.0,
+    "close": 22084.0,
+    "volume": 2547.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:36:00",
+    "open": 22084.0,
+    "high": 22150.0,
+    "low": 22084.0,
+    "close": 22118.0,
+    "volume": 736.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:37:00",
+    "open": 22120.0,
+    "high": 22120.0,
+    "low": 22088.0,
+    "close": 22118.0,
+    "volume": 383.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:38:00",
+    "open": 22115.0,
+    "high": 22135.0,
+    "low": 22115.0,
+    "close": 22135.0,
+    "volume": 411.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:39:00",
+    "open": 22139.0,
+    "high": 22162.0,
+    "low": 22127.0,
+    "close": 22143.0,
+    "volume": 565.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:40:00",
+    "open": 22128.0,
+    "high": 22144.0,
+    "low": 22109.0,
+    "close": 22121.0,
+    "volume": 401.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:41:00",
+    "open": 22122.0,
+    "high": 22180.0,
+    "low": 22122.0,
+    "close": 22173.0,
+    "volume": 430.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:42:00",
+    "open": 22163.0,
+    "high": 22174.0,
+    "low": 22129.0,
+    "close": 22174.0,
+    "volume": 363.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:43:00",
+    "open": 22165.0,
+    "high": 22174.0,
+    "low": 22142.0,
+    "close": 22159.0,
+    "volume": 466.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:44:00",
+    "open": 22150.0,
+    "high": 22158.0,
+    "low": 22131.0,
+    "close": 22152.0,
+    "volume": 177.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:45:00",
+    "open": 22141.0,
+    "high": 22160.0,
+    "low": 22141.0,
+    "close": 22148.0,
+    "volume": 335.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:46:00",
+    "open": 22150.0,
+    "high": 22155.0,
+    "low": 22144.0,
+    "close": 22151.0,
+    "volume": 208.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:47:00",
+    "open": 22145.0,
+    "high": 22189.0,
+    "low": 22145.0,
+    "close": 22187.0,
+    "volume": 553.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:48:00",
+    "open": 22180.0,
+    "high": 22200.0,
+    "low": 22180.0,
+    "close": 22191.0,
+    "volume": 445.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:49:00",
+    "open": 22195.0,
+    "high": 22217.0,
+    "low": 22190.0,
+    "close": 22217.0,
+    "volume": 706.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:50:00",
+    "open": 22221.0,
+    "high": 22222.0,
+    "low": 22204.0,
+    "close": 22219.0,
+    "volume": 408.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:51:00",
+    "open": 22207.0,
+    "high": 22221.0,
+    "low": 22207.0,
+    "close": 22209.0,
+    "volume": 430.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:52:00",
+    "open": 22217.0,
+    "high": 22222.0,
+    "low": 22200.0,
+    "close": 22222.0,
+    "volume": 588.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:53:00",
+    "open": 22240.0,
+    "high": 22243.0,
+    "low": 22221.0,
+    "close": 22227.0,
+    "volume": 577.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:54:00",
+    "open": 22240.0,
+    "high": 22240.0,
+    "low": 22229.0,
+    "close": 22230.0,
+    "volume": 187.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:55:00",
+    "open": 22230.0,
+    "high": 22239.0,
+    "low": 22206.0,
+    "close": 22217.0,
+    "volume": 487.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:56:00",
+    "open": 22211.0,
+    "high": 22224.0,
+    "low": 22202.0,
+    "close": 22204.0,
+    "volume": 295.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:57:00",
+    "open": 22204.0,
+    "high": 22233.0,
+    "low": 22204.0,
+    "close": 22221.0,
+    "volume": 669.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:58:00",
+    "open": 22230.0,
+    "high": 22230.0,
+    "low": 22217.0,
+    "close": 22226.0,
+    "volume": 205.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T09:59:00",
+    "open": 22219.0,
+    "high": 22228.0,
+    "low": 22152.0,
+    "close": 22164.0,
+    "volume": 686.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:00:00",
+    "open": 22160.0,
+    "high": 22187.0,
+    "low": 22160.0,
+    "close": 22175.0,
+    "volume": 243.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:01:00",
+    "open": 22168.0,
+    "high": 22179.0,
+    "low": 22036.0,
+    "close": 22057.0,
+    "volume": 1898.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:02:00",
+    "open": 22043.0,
+    "high": 22071.0,
+    "low": 22027.0,
+    "close": 22038.0,
+    "volume": 1728.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:03:00",
+    "open": 22048.0,
+    "high": 22057.0,
+    "low": 22031.0,
+    "close": 22038.0,
+    "volume": 1103.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:04:00",
+    "open": 22039.0,
+    "high": 22052.0,
+    "low": 22031.0,
+    "close": 22049.0,
+    "volume": 678.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:05:00",
+    "open": 22049.0,
+    "high": 22061.0,
+    "low": 22035.0,
+    "close": 22044.0,
+    "volume": 915.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:06:00",
+    "open": 22044.0,
+    "high": 22057.0,
+    "low": 22040.0,
+    "close": 22040.0,
+    "volume": 786.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:07:00",
+    "open": 22045.0,
+    "high": 22057.0,
+    "low": 22040.0,
+    "close": 22050.0,
+    "volume": 479.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:08:00",
+    "open": 22043.0,
+    "high": 22058.0,
+    "low": 22016.0,
+    "close": 22016.0,
+    "volume": 1132.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:09:00",
+    "open": 22015.0,
+    "high": 22046.0,
+    "low": 22007.0,
+    "close": 22040.0,
+    "volume": 911.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:10:00",
+    "open": 22032.0,
+    "high": 22045.0,
+    "low": 22020.0,
+    "close": 22024.0,
+    "volume": 447.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:11:00",
+    "open": 22016.0,
+    "high": 22016.0,
+    "low": 21959.0,
+    "close": 21974.0,
+    "volume": 1748.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:12:00",
+    "open": 21974.0,
+    "high": 21997.0,
+    "low": 21969.0,
+    "close": 21985.0,
+    "volume": 1186.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:13:00",
+    "open": 21985.0,
+    "high": 21995.0,
+    "low": 21980.0,
+    "close": 21990.0,
+    "volume": 453.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:14:00",
+    "open": 21981.0,
+    "high": 21994.0,
+    "low": 21976.0,
+    "close": 21985.0,
+    "volume": 443.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:15:00",
+    "open": 21985.0,
+    "high": 22004.0,
+    "low": 21982.0,
+    "close": 21993.0,
+    "volume": 693.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:16:00",
+    "open": 21986.0,
+    "high": 22001.0,
+    "low": 21983.0,
+    "close": 21998.0,
+    "volume": 629.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:17:00",
+    "open": 21985.0,
+    "high": 22037.0,
+    "low": 21984.0,
+    "close": 22027.0,
+    "volume": 695.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:18:00",
+    "open": 22011.0,
+    "high": 22030.0,
+    "low": 22011.0,
+    "close": 22012.0,
+    "volume": 336.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:19:00",
+    "open": 22013.0,
+    "high": 22019.0,
+    "low": 21982.0,
+    "close": 21990.0,
+    "volume": 861.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:20:00",
+    "open": 21999.0,
+    "high": 21999.0,
+    "low": 21985.0,
+    "close": 21986.0,
+    "volume": 123.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:21:00",
+    "open": 21986.0,
+    "high": 21990.0,
+    "low": 21921.0,
+    "close": 21933.0,
+    "volume": 1433.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:22:00",
+    "open": 21927.0,
+    "high": 21940.0,
+    "low": 21927.0,
+    "close": 21940.0,
+    "volume": 342.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:23:00",
+    "open": 21939.0,
+    "high": 21949.0,
+    "low": 21933.0,
+    "close": 21934.0,
+    "volume": 451.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:24:00",
+    "open": 21933.0,
+    "high": 21960.0,
+    "low": 21933.0,
+    "close": 21960.0,
+    "volume": 468.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:25:00",
+    "open": 21944.0,
+    "high": 21958.0,
+    "low": 21935.0,
+    "close": 21940.0,
+    "volume": 468.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:26:00",
+    "open": 21940.0,
+    "high": 21953.0,
+    "low": 21940.0,
+    "close": 21942.0,
+    "volume": 135.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:27:00",
+    "open": 21942.0,
+    "high": 21948.0,
+    "low": 21933.0,
+    "close": 21940.0,
+    "volume": 294.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:28:00",
+    "open": 21944.0,
+    "high": 21957.0,
+    "low": 21935.0,
+    "close": 21954.0,
+    "volume": 427.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:29:00",
+    "open": 21943.0,
+    "high": 21990.0,
+    "low": 21943.0,
+    "close": 21953.0,
+    "volume": 924.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:30:00",
+    "open": 21952.0,
+    "high": 21961.0,
+    "low": 21941.0,
+    "close": 21941.0,
+    "volume": 231.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:31:00",
+    "open": 21940.0,
+    "high": 21949.0,
+    "low": 21939.0,
+    "close": 21940.0,
+    "volume": 1429.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:32:00",
+    "open": 21939.0,
+    "high": 21950.0,
+    "low": 21938.0,
+    "close": 21944.0,
+    "volume": 73.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:33:00",
+    "open": 21935.0,
+    "high": 21957.0,
+    "low": 21933.0,
+    "close": 21940.0,
+    "volume": 404.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:34:00",
+    "open": 21939.0,
+    "high": 21947.0,
+    "low": 21934.0,
+    "close": 21945.0,
+    "volume": 163.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:35:00",
+    "open": 21947.0,
+    "high": 21947.0,
+    "low": 21936.0,
+    "close": 21938.0,
+    "volume": 105.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:36:00",
+    "open": 21938.0,
+    "high": 21949.0,
+    "low": 21938.0,
+    "close": 21944.0,
+    "volume": 89.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:37:00",
+    "open": 21944.0,
+    "high": 21977.0,
+    "low": 21944.0,
+    "close": 21975.0,
+    "volume": 422.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:38:00",
+    "open": 21972.0,
+    "high": 21993.0,
+    "low": 21957.0,
+    "close": 21970.0,
+    "volume": 768.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:39:00",
+    "open": 21970.0,
+    "high": 21990.0,
+    "low": 21970.0,
+    "close": 21977.0,
+    "volume": 494.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:40:00",
+    "open": 21977.0,
+    "high": 21990.0,
+    "low": 21968.0,
+    "close": 21968.0,
+    "volume": 361.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:41:00",
+    "open": 21971.0,
+    "high": 21985.0,
+    "low": 21958.0,
+    "close": 21970.0,
+    "volume": 215.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:42:00",
+    "open": 21960.0,
+    "high": 21970.0,
+    "low": 21958.0,
+    "close": 21968.0,
+    "volume": 139.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:43:00",
+    "open": 21959.0,
+    "high": 21985.0,
+    "low": 21959.0,
+    "close": 21964.0,
+    "volume": 323.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:44:00",
+    "open": 21948.0,
+    "high": 21954.0,
+    "low": 21948.0,
+    "close": 21948.0,
+    "volume": 216.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:45:00",
+    "open": 21948.0,
+    "high": 21965.0,
+    "low": 21948.0,
+    "close": 21965.0,
+    "volume": 127.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:46:00",
+    "open": 21963.0,
+    "high": 21974.0,
+    "low": 21908.0,
+    "close": 21910.0,
+    "volume": 869.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:47:00",
+    "open": 21911.0,
+    "high": 21911.0,
+    "low": 21837.0,
+    "close": 21881.0,
+    "volume": 2811.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:48:00",
+    "open": 21875.0,
+    "high": 21897.0,
+    "low": 21875.0,
+    "close": 21895.0,
+    "volume": 327.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:49:00",
+    "open": 21890.0,
+    "high": 21896.0,
+    "low": 21850.0,
+    "close": 21854.0,
+    "volume": 937.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:50:00",
+    "open": 21851.0,
+    "high": 21864.0,
+    "low": 21827.0,
+    "close": 21850.0,
+    "volume": 985.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:51:00",
+    "open": 21859.0,
+    "high": 21886.0,
+    "low": 21850.0,
+    "close": 21877.0,
+    "volume": 477.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:52:00",
+    "open": 21880.0,
+    "high": 21899.0,
+    "low": 21868.0,
+    "close": 21899.0,
+    "volume": 209.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:53:00",
+    "open": 21899.0,
+    "high": 21924.0,
+    "low": 21899.0,
+    "close": 21902.0,
+    "volume": 625.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:54:00",
+    "open": 21902.0,
+    "high": 21927.0,
+    "low": 21902.0,
+    "close": 21927.0,
+    "volume": 287.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:55:00",
+    "open": 21927.0,
+    "high": 21948.0,
+    "low": 21917.0,
+    "close": 21936.0,
+    "volume": 436.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:56:00",
+    "open": 21936.0,
+    "high": 21950.0,
+    "low": 21932.0,
+    "close": 21945.0,
+    "volume": 283.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:57:00",
+    "open": 21969.0,
+    "high": 21972.0,
+    "low": 21955.0,
+    "close": 21971.0,
+    "volume": 521.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:58:00",
+    "open": 21960.0,
+    "high": 21978.0,
+    "low": 21960.0,
+    "close": 21975.0,
+    "volume": 263.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T10:59:00",
+    "open": 21970.0,
+    "high": 21986.0,
+    "low": 21969.0,
+    "close": 21979.0,
+    "volume": 952.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:00:00",
+    "open": 21972.0,
+    "high": 21972.0,
+    "low": 21945.0,
+    "close": 21948.0,
+    "volume": 274.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:01:00",
+    "open": 21948.0,
+    "high": 21950.0,
+    "low": 21945.0,
+    "close": 21945.0,
+    "volume": 246.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:02:00",
+    "open": 21945.0,
+    "high": 21949.0,
+    "low": 21917.0,
+    "close": 21926.0,
+    "volume": 450.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:03:00",
+    "open": 21915.0,
+    "high": 21928.0,
+    "low": 21908.0,
+    "close": 21915.0,
+    "volume": 471.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:04:00",
+    "open": 21916.0,
+    "high": 21920.0,
+    "low": 21915.0,
+    "close": 21915.0,
+    "volume": 193.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:05:00",
+    "open": 21916.0,
+    "high": 21919.0,
+    "low": 21910.0,
+    "close": 21910.0,
+    "volume": 204.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:06:00",
+    "open": 21910.0,
+    "high": 21918.0,
+    "low": 21910.0,
+    "close": 21916.0,
+    "volume": 212.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:07:00",
+    "open": 21918.0,
+    "high": 21918.0,
+    "low": 21901.0,
+    "close": 21901.0,
+    "volume": 145.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:08:00",
+    "open": 21902.0,
+    "high": 21902.0,
+    "low": 21880.0,
+    "close": 21887.0,
+    "volume": 283.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:09:00",
+    "open": 21881.0,
+    "high": 21887.0,
+    "low": 21871.0,
+    "close": 21880.0,
+    "volume": 376.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:10:00",
+    "open": 21885.0,
+    "high": 21889.0,
+    "low": 21878.0,
+    "close": 21889.0,
+    "volume": 179.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:11:00",
+    "open": 21884.0,
+    "high": 21893.0,
+    "low": 21864.0,
+    "close": 21880.0,
+    "volume": 371.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:12:00",
+    "open": 21870.0,
+    "high": 21884.0,
+    "low": 21870.0,
+    "close": 21884.0,
+    "volume": 254.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:13:00",
+    "open": 21880.0,
+    "high": 21897.0,
+    "low": 21880.0,
+    "close": 21895.0,
+    "volume": 150.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:14:00",
+    "open": 21886.0,
+    "high": 21895.0,
+    "low": 21863.0,
+    "close": 21863.0,
+    "volume": 736.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:15:00",
+    "open": 21860.0,
+    "high": 21870.0,
+    "low": 21859.0,
+    "close": 21860.0,
+    "volume": 379.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:16:00",
+    "open": 21864.0,
+    "high": 21891.0,
+    "low": 21864.0,
+    "close": 21890.0,
+    "volume": 120.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:17:00",
+    "open": 21880.0,
+    "high": 21884.0,
+    "low": 21874.0,
+    "close": 21880.0,
+    "volume": 176.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:18:00",
+    "open": 21877.0,
+    "high": 21891.0,
+    "low": 21876.0,
+    "close": 21888.0,
+    "volume": 110.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:19:00",
+    "open": 21880.0,
+    "high": 21888.0,
+    "low": 21880.0,
+    "close": 21880.0,
+    "volume": 49.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:20:00",
+    "open": 21881.0,
+    "high": 21884.0,
+    "low": 21865.0,
+    "close": 21865.0,
+    "volume": 272.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:21:00",
+    "open": 21866.0,
+    "high": 21877.0,
+    "low": 21852.0,
+    "close": 21869.0,
+    "volume": 328.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:22:00",
+    "open": 21867.0,
+    "high": 21874.0,
+    "low": 21855.0,
+    "close": 21860.0,
+    "volume": 348.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:23:00",
+    "open": 21869.0,
+    "high": 21870.0,
+    "low": 21868.0,
+    "close": 21870.0,
+    "volume": 46.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:24:00",
+    "open": 21869.0,
+    "high": 21870.0,
+    "low": 21853.0,
+    "close": 21861.0,
+    "volume": 383.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:25:00",
+    "open": 21853.0,
+    "high": 21863.0,
+    "low": 21853.0,
+    "close": 21855.0,
+    "volume": 103.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:26:00",
+    "open": 21864.0,
+    "high": 21864.0,
+    "low": 21855.0,
+    "close": 21862.0,
+    "volume": 99.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:27:00",
+    "open": 21858.0,
+    "high": 21860.0,
+    "low": 21835.0,
+    "close": 21835.0,
+    "volume": 1964.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:28:00",
+    "open": 21835.0,
+    "high": 21854.0,
+    "low": 21831.0,
+    "close": 21854.0,
+    "volume": 568.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:29:00",
+    "open": 21842.0,
+    "high": 21853.0,
+    "low": 21831.0,
+    "close": 21850.0,
+    "volume": 189.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:30:00",
+    "open": 21839.0,
+    "high": 21850.0,
+    "low": 21837.0,
+    "close": 21838.0,
+    "volume": 67.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:31:00",
+    "open": 21838.0,
+    "high": 21860.0,
+    "low": 21838.0,
+    "close": 21850.0,
+    "volume": 296.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:32:00",
+    "open": 21849.0,
+    "high": 21860.0,
+    "low": 21848.0,
+    "close": 21859.0,
+    "volume": 64.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:33:00",
+    "open": 21852.0,
+    "high": 21860.0,
+    "low": 21845.0,
+    "close": 21850.0,
+    "volume": 140.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:34:00",
+    "open": 21850.0,
+    "high": 21990.0,
+    "low": 21850.0,
+    "close": 21985.0,
+    "volume": 2071.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:35:00",
+    "open": 21976.0,
+    "high": 21987.0,
+    "low": 21970.0,
+    "close": 21978.0,
+    "volume": 814.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:36:00",
+    "open": 21971.0,
+    "high": 21980.0,
+    "low": 21944.0,
+    "close": 21949.0,
+    "volume": 629.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:37:00",
+    "open": 21949.0,
+    "high": 21981.0,
+    "low": 21949.0,
+    "close": 21980.0,
+    "volume": 1161.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:38:00",
+    "open": 21970.0,
+    "high": 21989.0,
+    "low": 21970.0,
+    "close": 21986.0,
+    "volume": 274.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:39:00",
+    "open": 21986.0,
+    "high": 21995.0,
+    "low": 21959.0,
+    "close": 21967.0,
+    "volume": 584.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:40:00",
+    "open": 21960.0,
+    "high": 21974.0,
+    "low": 21954.0,
+    "close": 21964.0,
+    "volume": 271.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:41:00",
+    "open": 21960.0,
+    "high": 21980.0,
+    "low": 21960.0,
+    "close": 21980.0,
+    "volume": 175.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:42:00",
+    "open": 21976.0,
+    "high": 21989.0,
+    "low": 21976.0,
+    "close": 21985.0,
+    "volume": 349.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:43:00",
+    "open": 21980.0,
+    "high": 22002.0,
+    "low": 21980.0,
+    "close": 21993.0,
+    "volume": 1144.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:44:00",
+    "open": 21991.0,
+    "high": 21998.0,
+    "low": 21982.0,
+    "close": 21985.0,
+    "volume": 719.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:45:00",
+    "open": 21986.0,
+    "high": 22100.0,
+    "low": 21986.0,
+    "close": 22068.0,
+    "volume": 2799.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:46:00",
+    "open": 22073.0,
+    "high": 22100.0,
+    "low": 22062.0,
+    "close": 22100.0,
+    "volume": 752.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:47:00",
+    "open": 22099.0,
+    "high": 22100.0,
+    "low": 22014.0,
+    "close": 22016.0,
+    "volume": 1374.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:48:00",
+    "open": 22028.0,
+    "high": 22034.0,
+    "low": 22000.0,
+    "close": 22010.0,
+    "volume": 1674.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:49:00",
+    "open": 22010.0,
+    "high": 22086.0,
+    "low": 21982.0,
+    "close": 22086.0,
+    "volume": 1658.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:50:00",
+    "open": 22084.0,
+    "high": 22176.0,
+    "low": 22081.0,
+    "close": 22147.0,
+    "volume": 3827.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:51:00",
+    "open": 22151.0,
+    "high": 22173.0,
+    "low": 22147.0,
+    "close": 22173.0,
+    "volume": 974.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:52:00",
+    "open": 22158.0,
+    "high": 22200.0,
+    "low": 22158.0,
+    "close": 22182.0,
+    "volume": 869.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:53:00",
+    "open": 22170.0,
+    "high": 22185.0,
+    "low": 22161.0,
+    "close": 22170.0,
+    "volume": 411.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:54:00",
+    "open": 22167.0,
+    "high": 22197.0,
+    "low": 22167.0,
+    "close": 22194.0,
+    "volume": 808.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:55:00",
+    "open": 22198.0,
+    "high": 22300.0,
+    "low": 22198.0,
+    "close": 22288.0,
+    "volume": 3055.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:56:00",
+    "open": 22280.0,
+    "high": 22295.0,
+    "low": 22252.0,
+    "close": 22267.0,
+    "volume": 1069.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:57:00",
+    "open": 22273.0,
+    "high": 22310.0,
+    "low": 22273.0,
+    "close": 22310.0,
+    "volume": 1940.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:58:00",
+    "open": 22310.0,
+    "high": 22323.0,
+    "low": 22280.0,
+    "close": 22292.0,
+    "volume": 1625.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T11:59:00",
+    "open": 22285.0,
+    "high": 22291.0,
+    "low": 22237.0,
+    "close": 22253.0,
+    "volume": 983.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:00:00",
+    "open": 22250.0,
+    "high": 22266.0,
+    "low": 22241.0,
+    "close": 22260.0,
+    "volume": 709.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:01:00",
+    "open": 22257.0,
+    "high": 22280.0,
+    "low": 22250.0,
+    "close": 22269.0,
+    "volume": 572.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:02:00",
+    "open": 22269.0,
+    "high": 22279.0,
+    "low": 22256.0,
+    "close": 22256.0,
+    "volume": 710.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:03:00",
+    "open": 22262.0,
+    "high": 22279.0,
+    "low": 22262.0,
+    "close": 22278.0,
+    "volume": 174.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:04:00",
+    "open": 22279.0,
+    "high": 22368.0,
+    "low": 22274.0,
+    "close": 22361.0,
+    "volume": 3547.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:05:00",
+    "open": 22372.0,
+    "high": 22405.0,
+    "low": 22360.0,
+    "close": 22371.0,
+    "volume": 2428.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:06:00",
+    "open": 22373.0,
+    "high": 22374.0,
+    "low": 22321.0,
+    "close": 22348.0,
+    "volume": 1774.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:07:00",
+    "open": 22349.0,
+    "high": 22395.0,
+    "low": 22349.0,
+    "close": 22391.0,
+    "volume": 1295.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:08:00",
+    "open": 22388.0,
+    "high": 22449.0,
+    "low": 22380.0,
+    "close": 22418.0,
+    "volume": 4505.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:09:00",
+    "open": 22423.0,
+    "high": 22425.0,
+    "low": 22389.0,
+    "close": 22405.0,
+    "volume": 763.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:10:00",
+    "open": 22402.0,
+    "high": 22418.0,
+    "low": 22399.0,
+    "close": 22418.0,
+    "volume": 902.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:11:00",
+    "open": 22419.0,
+    "high": 22468.0,
+    "low": 22409.0,
+    "close": 22455.0,
+    "volume": 2020.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:12:00",
+    "open": 22455.0,
+    "high": 22460.0,
+    "low": 22433.0,
+    "close": 22450.0,
+    "volume": 804.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:13:00",
+    "open": 22452.0,
+    "high": 22458.0,
+    "low": 22402.0,
+    "close": 22410.0,
+    "volume": 775.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:14:00",
+    "open": 22415.0,
+    "high": 22430.0,
+    "low": 22409.0,
+    "close": 22415.0,
+    "volume": 618.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:15:00",
+    "open": 22413.0,
+    "high": 22420.0,
+    "low": 22368.0,
+    "close": 22368.0,
+    "volume": 1237.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:16:00",
+    "open": 22374.0,
+    "high": 22382.0,
+    "low": 22362.0,
+    "close": 22380.0,
+    "volume": 832.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:17:00",
+    "open": 22374.0,
+    "high": 22380.0,
+    "low": 22364.0,
+    "close": 22375.0,
+    "volume": 533.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:18:00",
+    "open": 22376.0,
+    "high": 22380.0,
+    "low": 22350.0,
+    "close": 22358.0,
+    "volume": 724.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:19:00",
+    "open": 22354.0,
+    "high": 22375.0,
+    "low": 22350.0,
+    "close": 22374.0,
+    "volume": 484.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:20:00",
+    "open": 22364.0,
+    "high": 22375.0,
+    "low": 22360.0,
+    "close": 22360.0,
+    "volume": 246.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:21:00",
+    "open": 22364.0,
+    "high": 22375.0,
+    "low": 22355.0,
+    "close": 22374.0,
+    "volume": 330.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:22:00",
+    "open": 22374.0,
+    "high": 22381.0,
+    "low": 22360.0,
+    "close": 22370.0,
+    "volume": 422.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:23:00",
+    "open": 22369.0,
+    "high": 22384.0,
+    "low": 22369.0,
+    "close": 22374.0,
+    "volume": 591.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:24:00",
+    "open": 22360.0,
+    "high": 22384.0,
+    "low": 22360.0,
+    "close": 22380.0,
+    "volume": 592.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:25:00",
+    "open": 22380.0,
+    "high": 22387.0,
+    "low": 22366.0,
+    "close": 22374.0,
+    "volume": 449.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:26:00",
+    "open": 22372.0,
+    "high": 22397.0,
+    "low": 22370.0,
+    "close": 22397.0,
+    "volume": 376.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:27:00",
+    "open": 22398.0,
+    "high": 22412.0,
+    "low": 22371.0,
+    "close": 22380.0,
+    "volume": 613.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:28:00",
+    "open": 22372.0,
+    "high": 22376.0,
+    "low": 22355.0,
+    "close": 22357.0,
+    "volume": 606.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:29:00",
+    "open": 22361.0,
+    "high": 22382.0,
+    "low": 22357.0,
+    "close": 22382.0,
+    "volume": 334.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:30:00",
+    "open": 22382.0,
+    "high": 22394.0,
+    "low": 22371.0,
+    "close": 22376.0,
+    "volume": 458.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:31:00",
+    "open": 22376.0,
+    "high": 22385.0,
+    "low": 22363.0,
+    "close": 22377.0,
+    "volume": 409.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:32:00",
+    "open": 22377.0,
+    "high": 22400.0,
+    "low": 22376.0,
+    "close": 22390.0,
+    "volume": 564.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:33:00",
+    "open": 22382.0,
+    "high": 22393.0,
+    "low": 22331.0,
+    "close": 22340.0,
+    "volume": 702.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:34:00",
+    "open": 22336.0,
+    "high": 22350.0,
+    "low": 22336.0,
+    "close": 22350.0,
+    "volume": 511.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:35:00",
+    "open": 22348.0,
+    "high": 22374.0,
+    "low": 22348.0,
+    "close": 22374.0,
+    "volume": 245.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:36:00",
+    "open": 22370.0,
+    "high": 22380.0,
+    "low": 22334.0,
+    "close": 22348.0,
+    "volume": 771.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:37:00",
+    "open": 22345.0,
+    "high": 22380.0,
+    "low": 22345.0,
+    "close": 22370.0,
+    "volume": 234.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:38:00",
+    "open": 22370.0,
+    "high": 22379.0,
+    "low": 22364.0,
+    "close": 22378.0,
+    "volume": 126.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:39:00",
+    "open": 22370.0,
+    "high": 22379.0,
+    "low": 22362.0,
+    "close": 22370.0,
+    "volume": 140.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:40:00",
+    "open": 22370.0,
+    "high": 22373.0,
+    "low": 22365.0,
+    "close": 22373.0,
+    "volume": 173.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:41:00",
+    "open": 22369.0,
+    "high": 22410.0,
+    "low": 22369.0,
+    "close": 22410.0,
+    "volume": 853.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:42:00",
+    "open": 22406.0,
+    "high": 22413.0,
+    "low": 22385.0,
+    "close": 22391.0,
+    "volume": 334.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:43:00",
+    "open": 22385.0,
+    "high": 22400.0,
+    "low": 22385.0,
+    "close": 22393.0,
+    "volume": 205.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:44:00",
+    "open": 22396.0,
+    "high": 22398.0,
+    "low": 22380.0,
+    "close": 22385.0,
+    "volume": 244.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:45:00",
+    "open": 22390.0,
+    "high": 22395.0,
+    "low": 22370.0,
+    "close": 22383.0,
+    "volume": 219.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:46:00",
+    "open": 22379.0,
+    "high": 22383.0,
+    "low": 22363.0,
+    "close": 22380.0,
+    "volume": 370.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:47:00",
+    "open": 22372.0,
+    "high": 22378.0,
+    "low": 22367.0,
+    "close": 22378.0,
+    "volume": 267.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:48:00",
+    "open": 22367.0,
+    "high": 22380.0,
+    "low": 22367.0,
+    "close": 22373.0,
+    "volume": 118.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:49:00",
+    "open": 22373.0,
+    "high": 22383.0,
+    "low": 22368.0,
+    "close": 22368.0,
+    "volume": 341.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:50:00",
+    "open": 22369.0,
+    "high": 22384.0,
+    "low": 22369.0,
+    "close": 22378.0,
+    "volume": 102.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:51:00",
+    "open": 22372.0,
+    "high": 22381.0,
+    "low": 22355.0,
+    "close": 22355.0,
+    "volume": 329.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:52:00",
+    "open": 22355.0,
+    "high": 22358.0,
+    "low": 22336.0,
+    "close": 22353.0,
+    "volume": 593.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:53:00",
+    "open": 22341.0,
+    "high": 22360.0,
+    "low": 22341.0,
+    "close": 22360.0,
+    "volume": 133.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:54:00",
+    "open": 22360.0,
+    "high": 22364.0,
+    "low": 22343.0,
+    "close": 22364.0,
+    "volume": 247.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:55:00",
+    "open": 22359.0,
+    "high": 22370.0,
+    "low": 22351.0,
+    "close": 22370.0,
+    "volume": 304.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:56:00",
+    "open": 22367.0,
+    "high": 22373.0,
+    "low": 22358.0,
+    "close": 22372.0,
+    "volume": 223.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:57:00",
+    "open": 22362.0,
+    "high": 22389.0,
+    "low": 22362.0,
+    "close": 22389.0,
+    "volume": 562.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:58:00",
+    "open": 22381.0,
+    "high": 22389.0,
+    "low": 22362.0,
+    "close": 22362.0,
+    "volume": 219.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T12:59:00",
+    "open": 22362.0,
+    "high": 22390.0,
+    "low": 22362.0,
+    "close": 22390.0,
+    "volume": 271.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:00:00",
+    "open": 22385.0,
+    "high": 22394.0,
+    "low": 22362.0,
+    "close": 22376.0,
+    "volume": 373.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:01:00",
+    "open": 22362.0,
+    "high": 22362.0,
+    "low": 22321.0,
+    "close": 22346.0,
+    "volume": 882.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:02:00",
+    "open": 22334.0,
+    "high": 22366.0,
+    "low": 22334.0,
+    "close": 22366.0,
+    "volume": 282.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:03:00",
+    "open": 22360.0,
+    "high": 22371.0,
+    "low": 22355.0,
+    "close": 22370.0,
+    "volume": 204.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:04:00",
+    "open": 22370.0,
+    "high": 22370.0,
+    "low": 22362.0,
+    "close": 22370.0,
+    "volume": 127.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:05:00",
+    "open": 22369.0,
+    "high": 22370.0,
+    "low": 22344.0,
+    "close": 22344.0,
+    "volume": 306.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:06:00",
+    "open": 22338.0,
+    "high": 22428.0,
+    "low": 22331.0,
+    "close": 22415.0,
+    "volume": 1756.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:07:00",
+    "open": 22407.0,
+    "high": 22420.0,
+    "low": 22400.0,
+    "close": 22410.0,
+    "volume": 393.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:08:00",
+    "open": 22410.0,
+    "high": 22414.0,
+    "low": 22400.0,
+    "close": 22410.0,
+    "volume": 277.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:09:00",
+    "open": 22410.0,
+    "high": 22450.0,
+    "low": 22405.0,
+    "close": 22449.0,
+    "volume": 977.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:10:00",
+    "open": 22448.0,
+    "high": 22455.0,
+    "low": 22440.0,
+    "close": 22455.0,
+    "volume": 902.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:11:00",
+    "open": 22449.0,
+    "high": 22455.0,
+    "low": 22438.0,
+    "close": 22442.0,
+    "volume": 505.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:12:00",
+    "open": 22442.0,
+    "high": 22442.0,
+    "low": 22411.0,
+    "close": 22419.0,
+    "volume": 303.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:13:00",
+    "open": 22418.0,
+    "high": 22439.0,
+    "low": 22418.0,
+    "close": 22439.0,
+    "volume": 267.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:14:00",
+    "open": 22436.0,
+    "high": 22465.0,
+    "low": 22436.0,
+    "close": 22460.0,
+    "volume": 1607.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:15:00",
+    "open": 22465.0,
+    "high": 22471.0,
+    "low": 22445.0,
+    "close": 22463.0,
+    "volume": 1924.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:16:00",
+    "open": 22451.0,
+    "high": 22529.0,
+    "low": 22448.0,
+    "close": 22504.0,
+    "volume": 5740.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:17:00",
+    "open": 22494.0,
+    "high": 22540.0,
+    "low": 22493.0,
+    "close": 22520.0,
+    "volume": 1590.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:18:00",
+    "open": 22508.0,
+    "high": 22519.0,
+    "low": 22502.0,
+    "close": 22510.0,
+    "volume": 851.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:19:00",
+    "open": 22502.0,
+    "high": 22510.0,
+    "low": 22500.0,
+    "close": 22510.0,
+    "volume": 619.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:20:00",
+    "open": 22504.0,
+    "high": 22523.0,
+    "low": 22504.0,
+    "close": 22517.0,
+    "volume": 1178.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:21:00",
+    "open": 22511.0,
+    "high": 22523.0,
+    "low": 22491.0,
+    "close": 22491.0,
+    "volume": 1013.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:22:00",
+    "open": 22491.0,
+    "high": 22500.0,
+    "low": 22462.0,
+    "close": 22462.0,
+    "volume": 2030.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:23:00",
+    "open": 22462.0,
+    "high": 22462.0,
+    "low": 22402.0,
+    "close": 22413.0,
+    "volume": 2218.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:24:00",
+    "open": 22411.0,
+    "high": 22443.0,
+    "low": 22409.0,
+    "close": 22410.0,
+    "volume": 2029.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:25:00",
+    "open": 22410.0,
+    "high": 22447.0,
+    "low": 22410.0,
+    "close": 22440.0,
+    "volume": 597.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:26:00",
+    "open": 22440.0,
+    "high": 22449.0,
+    "low": 22430.0,
+    "close": 22433.0,
+    "volume": 222.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:27:00",
+    "open": 22440.0,
+    "high": 22449.0,
+    "low": 22438.0,
+    "close": 22438.0,
+    "volume": 222.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:28:00",
+    "open": 22438.0,
+    "high": 22449.0,
+    "low": 22433.0,
+    "close": 22433.0,
+    "volume": 572.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:29:00",
+    "open": 22415.0,
+    "high": 22428.0,
+    "low": 22415.0,
+    "close": 22425.0,
+    "volume": 110.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:30:00",
+    "open": 22416.0,
+    "high": 22434.0,
+    "low": 22410.0,
+    "close": 22425.0,
+    "volume": 446.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:31:00",
+    "open": 22420.0,
+    "high": 22436.0,
+    "low": 22357.0,
+    "close": 22380.0,
+    "volume": 1224.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:32:00",
+    "open": 22374.0,
+    "high": 22400.0,
+    "low": 22368.0,
+    "close": 22393.0,
+    "volume": 312.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:33:00",
+    "open": 22393.0,
+    "high": 22408.0,
+    "low": 22393.0,
+    "close": 22408.0,
+    "volume": 144.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:34:00",
+    "open": 22400.0,
+    "high": 22413.0,
+    "low": 22378.0,
+    "close": 22398.0,
+    "volume": 835.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:35:00",
+    "open": 22398.0,
+    "high": 22400.0,
+    "low": 22383.0,
+    "close": 22385.0,
+    "volume": 319.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:36:00",
+    "open": 22385.0,
+    "high": 22397.0,
+    "low": 22380.0,
+    "close": 22393.0,
+    "volume": 229.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:37:00",
+    "open": 22384.0,
+    "high": 22393.0,
+    "low": 22384.0,
+    "close": 22393.0,
+    "volume": 39.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:38:00",
+    "open": 22386.0,
+    "high": 22393.0,
+    "low": 22385.0,
+    "close": 22392.0,
+    "volume": 331.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:39:00",
+    "open": 22392.0,
+    "high": 22392.0,
+    "low": 22370.0,
+    "close": 22390.0,
+    "volume": 448.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:40:00",
+    "open": 22381.0,
+    "high": 22390.0,
+    "low": 22375.0,
+    "close": 22385.0,
+    "volume": 114.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:41:00",
+    "open": 22375.0,
+    "high": 22389.0,
+    "low": 22371.0,
+    "close": 22389.0,
+    "volume": 223.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:42:00",
+    "open": 22385.0,
+    "high": 22389.0,
+    "low": 22380.0,
+    "close": 22380.0,
+    "volume": 62.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:43:00",
+    "open": 22385.0,
+    "high": 22423.0,
+    "low": 22380.0,
+    "close": 22414.0,
+    "volume": 463.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:44:00",
+    "open": 22414.0,
+    "high": 22415.0,
+    "low": 22390.0,
+    "close": 22392.0,
+    "volume": 140.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:45:00",
+    "open": 22389.0,
+    "high": 22409.0,
+    "low": 22385.0,
+    "close": 22399.0,
+    "volume": 183.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:46:00",
+    "open": 22395.0,
+    "high": 22400.0,
+    "low": 22391.0,
+    "close": 22400.0,
+    "volume": 98.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:47:00",
+    "open": 22390.0,
+    "high": 22400.0,
+    "low": 22389.0,
+    "close": 22400.0,
+    "volume": 123.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:48:00",
+    "open": 22393.0,
+    "high": 22400.0,
+    "low": 22392.0,
+    "close": 22400.0,
+    "volume": 122.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:49:00",
+    "open": 22400.0,
+    "high": 22410.0,
+    "low": 22400.0,
+    "close": 22400.0,
+    "volume": 347.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:50:00",
+    "open": 22390.0,
+    "high": 22407.0,
+    "low": 22380.0,
+    "close": 22380.0,
+    "volume": 484.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:51:00",
+    "open": 22380.0,
+    "high": 22396.0,
+    "low": 22380.0,
+    "close": 22396.0,
+    "volume": 408.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:52:00",
+    "open": 22391.0,
+    "high": 22398.0,
+    "low": 22380.0,
+    "close": 22398.0,
+    "volume": 173.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:53:00",
+    "open": 22393.0,
+    "high": 22399.0,
+    "low": 22380.0,
+    "close": 22393.0,
+    "volume": 239.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:54:00",
+    "open": 22392.0,
+    "high": 22399.0,
+    "low": 22375.0,
+    "close": 22375.0,
+    "volume": 215.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:55:00",
+    "open": 22375.0,
+    "high": 22388.0,
+    "low": 22370.0,
+    "close": 22383.0,
+    "volume": 264.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:56:00",
+    "open": 22372.0,
+    "high": 22372.0,
+    "low": 22335.0,
+    "close": 22369.0,
+    "volume": 2093.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:57:00",
+    "open": 22367.0,
+    "high": 22395.0,
+    "low": 22367.0,
+    "close": 22395.0,
+    "volume": 122.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:58:00",
+    "open": 22395.0,
+    "high": 22395.0,
+    "low": 22384.0,
+    "close": 22386.0,
+    "volume": 77.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T13:59:00",
+    "open": 22384.0,
+    "high": 22390.0,
+    "low": 22376.0,
+    "close": 22384.0,
+    "volume": 130.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:00:00",
+    "open": 22380.0,
+    "high": 22399.0,
+    "low": 22380.0,
+    "close": 22399.0,
+    "volume": 124.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:01:00",
+    "open": 22399.0,
+    "high": 22460.0,
+    "low": 22398.0,
+    "close": 22432.0,
+    "volume": 1142.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:02:00",
+    "open": 22432.0,
+    "high": 22435.0,
+    "low": 22417.0,
+    "close": 22417.0,
+    "volume": 151.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:03:00",
+    "open": 22416.0,
+    "high": 22424.0,
+    "low": 22403.0,
+    "close": 22413.0,
+    "volume": 142.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:04:00",
+    "open": 22413.0,
+    "high": 22418.0,
+    "low": 22410.0,
+    "close": 22411.0,
+    "volume": 191.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:05:00",
+    "open": 22417.0,
+    "high": 22417.0,
+    "low": 22405.0,
+    "close": 22406.0,
+    "volume": 104.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:06:00",
+    "open": 22415.0,
+    "high": 22420.0,
+    "low": 22407.0,
+    "close": 22420.0,
+    "volume": 166.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:07:00",
+    "open": 22425.0,
+    "high": 22426.0,
+    "low": 22425.0,
+    "close": 22426.0,
+    "volume": 117.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:08:00",
+    "open": 22426.0,
+    "high": 22433.0,
+    "low": 22426.0,
+    "close": 22429.0,
+    "volume": 163.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:09:00",
+    "open": 22427.0,
+    "high": 22436.0,
+    "low": 22421.0,
+    "close": 22436.0,
+    "volume": 321.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:10:00",
+    "open": 22425.0,
+    "high": 22434.0,
+    "low": 22425.0,
+    "close": 22430.0,
+    "volume": 71.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:11:00",
+    "open": 22434.0,
+    "high": 22434.0,
+    "low": 22424.0,
+    "close": 22434.0,
+    "volume": 131.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:12:00",
+    "open": 22427.0,
+    "high": 22427.0,
+    "low": 22402.0,
+    "close": 22406.0,
+    "volume": 330.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:13:00",
+    "open": 22400.0,
+    "high": 22427.0,
+    "low": 22400.0,
+    "close": 22422.0,
+    "volume": 173.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:14:00",
+    "open": 22429.0,
+    "high": 22433.0,
+    "low": 22422.0,
+    "close": 22424.0,
+    "volume": 74.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:15:00",
+    "open": 22424.0,
+    "high": 22434.0,
+    "low": 22424.0,
+    "close": 22429.0,
+    "volume": 202.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:16:00",
+    "open": 22429.0,
+    "high": 22432.0,
+    "low": 22418.0,
+    "close": 22418.0,
+    "volume": 139.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:17:00",
+    "open": 22425.0,
+    "high": 22426.0,
+    "low": 22405.0,
+    "close": 22415.0,
+    "volume": 238.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:18:00",
+    "open": 22415.0,
+    "high": 22431.0,
+    "low": 22405.0,
+    "close": 22422.0,
+    "volume": 213.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:19:00",
+    "open": 22435.0,
+    "high": 22435.0,
+    "low": 22423.0,
+    "close": 22434.0,
+    "volume": 190.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:20:00",
+    "open": 22435.0,
+    "high": 22440.0,
+    "low": 22435.0,
+    "close": 22440.0,
+    "volume": 292.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:21:00",
+    "open": 22440.0,
+    "high": 22445.0,
+    "low": 22436.0,
+    "close": 22436.0,
+    "volume": 163.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:22:00",
+    "open": 22445.0,
+    "high": 22449.0,
+    "low": 22440.0,
+    "close": 22449.0,
+    "volume": 94.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:23:00",
+    "open": 22450.0,
+    "high": 22450.0,
+    "low": 22423.0,
+    "close": 22427.0,
+    "volume": 579.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:24:00",
+    "open": 22424.0,
+    "high": 22437.0,
+    "low": 22418.0,
+    "close": 22421.0,
+    "volume": 124.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:25:00",
+    "open": 22430.0,
+    "high": 22436.0,
+    "low": 22430.0,
+    "close": 22436.0,
+    "volume": 217.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:26:00",
+    "open": 22431.0,
+    "high": 22435.0,
+    "low": 22426.0,
+    "close": 22426.0,
+    "volume": 153.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:27:00",
+    "open": 22427.0,
+    "high": 22430.0,
+    "low": 22422.0,
+    "close": 22425.0,
+    "volume": 67.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:28:00",
+    "open": 22425.0,
+    "high": 22431.0,
+    "low": 22424.0,
+    "close": 22425.0,
+    "volume": 154.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:29:00",
+    "open": 22425.0,
+    "high": 22436.0,
+    "low": 22425.0,
+    "close": 22429.0,
+    "volume": 87.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:30:00",
+    "open": 22429.0,
+    "high": 22434.0,
+    "low": 22429.0,
+    "close": 22432.0,
+    "volume": 131.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:31:00",
+    "open": 22431.0,
+    "high": 22441.0,
+    "low": 22431.0,
+    "close": 22441.0,
+    "volume": 162.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:32:00",
+    "open": 22440.0,
+    "high": 22449.0,
+    "low": 22436.0,
+    "close": 22446.0,
+    "volume": 99.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:33:00",
+    "open": 22450.0,
+    "high": 22450.0,
+    "low": 22435.0,
+    "close": 22441.0,
+    "volume": 317.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:34:00",
+    "open": 22441.0,
+    "high": 22444.0,
+    "low": 22434.0,
+    "close": 22434.0,
+    "volume": 120.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:35:00",
+    "open": 22440.0,
+    "high": 22444.0,
+    "low": 22428.0,
+    "close": 22435.0,
+    "volume": 305.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:36:00",
+    "open": 22429.0,
+    "high": 22435.0,
+    "low": 22420.0,
+    "close": 22420.0,
+    "volume": 109.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:37:00",
+    "open": 22421.0,
+    "high": 22428.0,
+    "low": 22420.0,
+    "close": 22428.0,
+    "volume": 72.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:38:00",
+    "open": 22421.0,
+    "high": 22421.0,
+    "low": 22409.0,
+    "close": 22417.0,
+    "volume": 195.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:39:00",
+    "open": 22410.0,
+    "high": 22410.0,
+    "low": 22390.0,
+    "close": 22395.0,
+    "volume": 378.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:40:00",
+    "open": 22400.0,
+    "high": 22429.0,
+    "low": 22388.0,
+    "close": 22418.0,
+    "volume": 269.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:41:00",
+    "open": 22418.0,
+    "high": 22422.0,
+    "low": 22403.0,
+    "close": 22403.0,
+    "volume": 343.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:42:00",
+    "open": 22403.0,
+    "high": 22403.0,
+    "low": 22400.0,
+    "close": 22401.0,
+    "volume": 224.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:43:00",
+    "open": 22401.0,
+    "high": 22418.0,
+    "low": 22401.0,
+    "close": 22412.0,
+    "volume": 198.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:44:00",
+    "open": 22403.0,
+    "high": 22411.0,
+    "low": 22399.0,
+    "close": 22399.0,
+    "volume": 136.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:45:00",
+    "open": 22399.0,
+    "high": 22416.0,
+    "low": 22390.0,
+    "close": 22416.0,
+    "volume": 287.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:46:00",
+    "open": 22409.0,
+    "high": 22424.0,
+    "low": 22407.0,
+    "close": 22416.0,
+    "volume": 208.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:47:00",
+    "open": 22415.0,
+    "high": 22420.0,
+    "low": 22414.0,
+    "close": 22416.0,
+    "volume": 153.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:48:00",
+    "open": 22416.0,
+    "high": 22445.0,
+    "low": 22415.0,
+    "close": 22445.0,
+    "volume": 417.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:49:00",
+    "open": 22444.0,
+    "high": 22448.0,
+    "low": 22433.0,
+    "close": 22443.0,
+    "volume": 358.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:50:00",
+    "open": 22445.0,
+    "high": 22445.0,
+    "low": 22438.0,
+    "close": 22445.0,
+    "volume": 118.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:51:00",
+    "open": 22445.0,
+    "high": 22445.0,
+    "low": 22405.0,
+    "close": 22426.0,
+    "volume": 644.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:52:00",
+    "open": 22430.0,
+    "high": 22430.0,
+    "low": 22420.0,
+    "close": 22425.0,
+    "volume": 142.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:53:00",
+    "open": 22435.0,
+    "high": 22435.0,
+    "low": 22423.0,
+    "close": 22430.0,
+    "volume": 74.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:54:00",
+    "open": 22430.0,
+    "high": 22449.0,
+    "low": 22423.0,
+    "close": 22449.0,
+    "volume": 256.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:55:00",
+    "open": 22449.0,
+    "high": 22450.0,
+    "low": 22442.0,
+    "close": 22450.0,
+    "volume": 236.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:56:00",
+    "open": 22450.0,
+    "high": 22485.0,
+    "low": 22450.0,
+    "close": 22485.0,
+    "volume": 618.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:57:00",
+    "open": 22481.0,
+    "high": 22487.0,
+    "low": 22474.0,
+    "close": 22476.0,
+    "volume": 599.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:58:00",
+    "open": 22481.0,
+    "high": 22486.0,
+    "low": 22476.0,
+    "close": 22477.0,
+    "volume": 810.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T14:59:00",
+    "open": 22485.0,
+    "high": 22493.0,
+    "low": 22476.0,
+    "close": 22493.0,
+    "volume": 129.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:00:00",
+    "open": 22484.0,
+    "high": 22550.0,
+    "low": 22484.0,
+    "close": 22529.0,
+    "volume": 2606.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:01:00",
+    "open": 22537.0,
+    "high": 22541.0,
+    "low": 22524.0,
+    "close": 22528.0,
+    "volume": 961.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:02:00",
+    "open": 22526.0,
+    "high": 22532.0,
+    "low": 22499.0,
+    "close": 22504.0,
+    "volume": 732.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:03:00",
+    "open": 22504.0,
+    "high": 22529.0,
+    "low": 22495.0,
+    "close": 22517.0,
+    "volume": 787.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:04:00",
+    "open": 22517.0,
+    "high": 22528.0,
+    "low": 22503.0,
+    "close": 22505.0,
+    "volume": 463.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:05:00",
+    "open": 22505.0,
+    "high": 22509.0,
+    "low": 22480.0,
+    "close": 22489.0,
+    "volume": 868.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:06:00",
+    "open": 22483.0,
+    "high": 22500.0,
+    "low": 22480.0,
+    "close": 22498.0,
+    "volume": 535.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:07:00",
+    "open": 22498.0,
+    "high": 22500.0,
+    "low": 22489.0,
+    "close": 22499.0,
+    "volume": 390.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:08:00",
+    "open": 22502.0,
+    "high": 22514.0,
+    "low": 22502.0,
+    "close": 22513.0,
+    "volume": 599.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:09:00",
+    "open": 22512.0,
+    "high": 22520.0,
+    "low": 22508.0,
+    "close": 22514.0,
+    "volume": 433.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:10:00",
+    "open": 22514.0,
+    "high": 22520.0,
+    "low": 22503.0,
+    "close": 22516.0,
+    "volume": 963.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:11:00",
+    "open": 22512.0,
+    "high": 22521.0,
+    "low": 22510.0,
+    "close": 22510.0,
+    "volume": 434.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:12:00",
+    "open": 22510.0,
+    "high": 22529.0,
+    "low": 22510.0,
+    "close": 22517.0,
+    "volume": 542.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:13:00",
+    "open": 22517.0,
+    "high": 22522.0,
+    "low": 22513.0,
+    "close": 22522.0,
+    "volume": 351.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:14:00",
+    "open": 22503.0,
+    "high": 22516.0,
+    "low": 22491.0,
+    "close": 22499.0,
+    "volume": 1365.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:15:00",
+    "open": 22491.0,
+    "high": 22515.0,
+    "low": 22491.0,
+    "close": 22500.0,
+    "volume": 1530.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:16:00",
+    "open": 22490.0,
+    "high": 22514.0,
+    "low": 22490.0,
+    "close": 22500.0,
+    "volume": 674.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:17:00",
+    "open": 22498.0,
+    "high": 22499.0,
+    "low": 22450.0,
+    "close": 22470.0,
+    "volume": 1157.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:18:00",
+    "open": 22469.0,
+    "high": 22494.0,
+    "low": 22469.0,
+    "close": 22489.0,
+    "volume": 2587.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:19:00",
+    "open": 22495.0,
+    "high": 22525.0,
+    "low": 22489.0,
+    "close": 22525.0,
+    "volume": 2842.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:20:00",
+    "open": 22516.0,
+    "high": 22528.0,
+    "low": 22516.0,
+    "close": 22527.0,
+    "volume": 1388.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:21:00",
+    "open": 22519.0,
+    "high": 22529.0,
+    "low": 22514.0,
+    "close": 22521.0,
+    "volume": 775.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:22:00",
+    "open": 22523.0,
+    "high": 22529.0,
+    "low": 22510.0,
+    "close": 22520.0,
+    "volume": 731.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:23:00",
+    "open": 22515.0,
+    "high": 22528.0,
+    "low": 22515.0,
+    "close": 22528.0,
+    "volume": 1555.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:24:00",
+    "open": 22515.0,
+    "high": 22539.0,
+    "low": 22501.0,
+    "close": 22504.0,
+    "volume": 1782.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:25:00",
+    "open": 22515.0,
+    "high": 22550.0,
+    "low": 22511.0,
+    "close": 22522.0,
+    "volume": 1926.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:26:00",
+    "open": 22522.0,
+    "high": 22525.0,
+    "low": 22506.0,
+    "close": 22513.0,
+    "volume": 637.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:27:00",
+    "open": 22510.0,
+    "high": 22522.0,
+    "low": 22506.0,
+    "close": 22508.0,
+    "volume": 530.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:28:00",
+    "open": 22512.0,
+    "high": 22536.0,
+    "low": 22511.0,
+    "close": 22536.0,
+    "volume": 394.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-09T15:29:00",
+    "open": 22526.0,
+    "high": 22547.0,
+    "low": 22525.0,
+    "close": 22547.0,
+    "volume": 359.0,
+    "symbol": "POWERINDIA",
+    "source": "dhan_intraday_1m"
+  }
+]

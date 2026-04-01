@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 574.0,
+    "high": 583.15,
+    "low": 571.5,
+    "close": 582.15,
+    "volume": 262840.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 585.0,
+    "high": 600.0,
+    "low": 581.2,
+    "close": 595.7,
+    "volume": 581897.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 600.0,
+    "high": 605.3,
+    "low": 589.3,
+    "close": 590.9,
+    "volume": 224303.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 606.0,
+    "high": 618.0,
+    "low": 601.35,
+    "close": 615.5,
+    "volume": 2581730.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 618.0,
+    "high": 618.0,
+    "low": 596.3,
+    "close": 604.95,
+    "volume": 500248.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 605.95,
+    "high": 609.7,
+    "low": 595.6,
+    "close": 599.7,
+    "volume": 254765.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 604.55,
+    "high": 604.55,
+    "low": 586.5,
+    "close": 587.85,
+    "volume": 353373.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 590.5,
+    "high": 605.0,
+    "low": 589.25,
+    "close": 599.8,
+    "volume": 298037.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 599.5,
+    "high": 603.9,
+    "low": 593.0,
+    "close": 602.05,
+    "volume": 221438.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 602.55,
+    "high": 606.55,
+    "low": 595.15,
+    "close": 601.95,
+    "volume": 202347.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 601.95,
+    "high": 605.6,
+    "low": 593.9,
+    "close": 599.7,
+    "volume": 191285.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 602.5,
+    "high": 606.9,
+    "low": 596.15,
+    "close": 603.15,
+    "volume": 224889.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 603.15,
+    "high": 607.6,
+    "low": 599.0,
+    "close": 603.25,
+    "volume": 218537.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 607.0,
+    "high": 614.0,
+    "low": 598.05,
+    "close": 602.1,
+    "volume": 263729.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 604.0,
+    "high": 605.55,
+    "low": 576.9,
+    "close": 579.6,
+    "volume": 827160.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 583.2,
+    "high": 591.5,
+    "low": 580.8,
+    "close": 582.45,
+    "volume": 232438.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 585.9,
+    "high": 585.9,
+    "low": 574.55,
+    "close": 576.55,
+    "volume": 660408.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 580.05,
+    "high": 581.9,
+    "low": 572.6,
+    "close": 577.65,
+    "volume": 229847.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 579.7,
+    "high": 581.85,
+    "low": 565.1,
+    "close": 570.0,
+    "volume": 518243.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 563.1,
+    "high": 567.9,
+    "low": 556.2,
+    "close": 557.85,
+    "volume": 301703.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 557.85,
+    "high": 562.25,
+    "low": 545.65,
+    "close": 553.8,
+    "volume": 2573129.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 553.05,
+    "high": 567.5,
+    "low": 536.0,
+    "close": 538.25,
+    "volume": 1013745.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 538.25,
+    "high": 546.15,
+    "low": 533.9,
+    "close": 542.05,
+    "volume": 543941.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 546.8,
+    "high": 553.75,
+    "low": 542.25,
+    "close": 550.55,
+    "volume": 305767.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 556.0,
+    "high": 560.0,
+    "low": 540.0,
+    "close": 557.95,
+    "volume": 374196.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 557.95,
+    "high": 558.55,
+    "low": 548.45,
+    "close": 551.85,
+    "volume": 282606.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 551.85,
+    "high": 554.5,
+    "low": 539.0,
+    "close": 544.3,
+    "volume": 439144.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 547.0,
+    "high": 548.05,
+    "low": 538.35,
+    "close": 541.7,
+    "volume": 481719.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 545.65,
+    "high": 547.2,
+    "low": 539.1,
+    "close": 542.4,
+    "volume": 1131658.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 544.0,
+    "high": 547.2,
+    "low": 535.9,
+    "close": 536.85,
+    "volume": 307328.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 537.25,
+    "high": 539.5,
+    "low": 528.0,
+    "close": 532.0,
+    "volume": 374966.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 531.0,
+    "high": 543.8,
+    "low": 528.5,
+    "close": 540.35,
+    "volume": 672407.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 540.35,
+    "high": 541.5,
+    "low": 533.0,
+    "close": 538.95,
+    "volume": 608369.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 542.45,
+    "high": 553.8,
+    "low": 538.1,
+    "close": 551.5,
+    "volume": 606408.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 551.1,
+    "high": 551.85,
+    "low": 539.0,
+    "close": 541.45,
+    "volume": 525731.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 545.0,
+    "high": 547.8,
+    "low": 542.05,
+    "close": 544.0,
+    "volume": 25760.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 544.15,
+    "high": 551.6,
+    "low": 536.65,
+    "close": 546.6,
+    "volume": 422193.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 549.9,
+    "high": 550.4,
+    "low": 539.0,
+    "close": 544.65,
+    "volume": 222364.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 547.0,
+    "high": 547.15,
+    "low": 543.1,
+    "close": 544.85,
+    "volume": 102703.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 545.3,
+    "high": 556.15,
+    "low": 542.4,
+    "close": 550.6,
+    "volume": 630741.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 550.75,
+    "high": 553.3,
+    "low": 542.15,
+    "close": 543.95,
+    "volume": 273916.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 542.25,
+    "high": 546.2,
+    "low": 541.35,
+    "close": 542.7,
+    "volume": 208381.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 542.4,
+    "high": 544.75,
+    "low": 533.65,
+    "close": 534.4,
+    "volume": 272709.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 535.15,
+    "high": 535.5,
+    "low": 524.5,
+    "close": 533.7,
+    "volume": 571507.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 534.85,
+    "high": 540.7,
+    "low": 532.4,
+    "close": 537.6,
+    "volume": 317900.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 537.6,
+    "high": 539.9,
+    "low": 520.2,
+    "close": 523.0,
+    "volume": 314468.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 524.5,
+    "high": 524.55,
+    "low": 512.55,
+    "close": 514.1,
+    "volume": 290217.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 514.6,
+    "high": 529.0,
+    "low": 498.45,
+    "close": 525.75,
+    "volume": 1278954.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 517.85,
+    "high": 530.1,
+    "low": 513.75,
+    "close": 525.45,
+    "volume": 454002.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 527.55,
+    "high": 529.5,
+    "low": 522.0,
+    "close": 526.25,
+    "volume": 214932.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 528.0,
+    "high": 530.3,
+    "low": 520.1,
+    "close": 522.2,
+    "volume": 245031.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 514.95,
+    "high": 529.0,
+    "low": 510.0,
+    "close": 520.35,
+    "volume": 395051.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 520.35,
+    "high": 525.1,
+    "low": 516.1,
+    "close": 522.15,
+    "volume": 602671.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 522.15,
+    "high": 523.2,
+    "low": 512.65,
+    "close": 519.2,
+    "volume": 979614.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 519.2,
+    "high": 519.7,
+    "low": 509.0,
+    "close": 511.1,
+    "volume": 541478.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 511.1,
+    "high": 522.4,
+    "low": 510.0,
+    "close": 519.2,
+    "volume": 1862237.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 517.0,
+    "high": 522.4,
+    "low": 512.0,
+    "close": 513.3,
+    "volume": 296257.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 513.0,
+    "high": 513.25,
+    "low": 504.0,
+    "close": 506.8,
+    "volume": 333006.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 506.0,
+    "high": 517.65,
+    "low": 500.4,
+    "close": 515.55,
+    "volume": 514725.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 516.0,
+    "high": 517.6,
+    "low": 510.45,
+    "close": 514.05,
+    "volume": 658499.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 528.2,
+    "high": 538.45,
+    "low": 522.0,
+    "close": 527.8,
+    "volume": 1397808.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 530.4,
+    "high": 532.95,
+    "low": 524.1,
+    "close": 530.5,
+    "volume": 326124.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 530.0,
+    "high": 530.0,
+    "low": 523.3,
+    "close": 525.7,
+    "volume": 365939.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 524.9,
+    "high": 529.4,
+    "low": 520.05,
+    "close": 522.0,
+    "volume": 201142.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 522.0,
+    "high": 524.95,
+    "low": 514.1,
+    "close": 520.8,
+    "volume": 377835.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 519.0,
+    "high": 520.0,
+    "low": 515.75,
+    "close": 516.55,
+    "volume": 333827.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 517.0,
+    "high": 529.05,
+    "low": 511.25,
+    "close": 525.3,
+    "volume": 1457612.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 525.3,
+    "high": 525.3,
+    "low": 516.9,
+    "close": 522.45,
+    "volume": 343886.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 522.45,
+    "high": 524.85,
+    "low": 510.8,
+    "close": 519.75,
+    "volume": 391905.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 520.7,
+    "high": 529.5,
+    "low": 519.25,
+    "close": 525.95,
+    "volume": 758645.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 526.0,
+    "high": 533.9,
+    "low": 520.0,
+    "close": 530.9,
+    "volume": 189889.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 531.35,
+    "high": 541.3,
+    "low": 527.0,
+    "close": 539.55,
+    "volume": 393594.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 539.0,
+    "high": 548.8,
+    "low": 532.7,
+    "close": 545.75,
+    "volume": 441916.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 548.0,
+    "high": 550.9,
+    "low": 538.35,
+    "close": 542.35,
+    "volume": 524724.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 534.3,
+    "high": 545.75,
+    "low": 533.95,
+    "close": 537.6,
+    "volume": 301860.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 536.25,
+    "high": 536.25,
+    "low": 521.5,
+    "close": 527.6,
+    "volume": 454358.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 532.0,
+    "high": 532.0,
+    "low": 516.3,
+    "close": 519.25,
+    "volume": 664682.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 524.0,
+    "high": 526.3,
+    "low": 520.1,
+    "close": 523.7,
+    "volume": 182857.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 526.9,
+    "high": 526.9,
+    "low": 518.15,
+    "close": 521.55,
+    "volume": 223288.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 523.8,
+    "high": 523.8,
+    "low": 516.0,
+    "close": 516.7,
+    "volume": 142104.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 518.65,
+    "high": 519.0,
+    "low": 513.0,
+    "close": 514.7,
+    "volume": 402348.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 513.1,
+    "high": 537.25,
+    "low": 508.5,
+    "close": 532.2,
+    "volume": 823368.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 524.85,
+    "high": 540.0,
+    "low": 520.0,
+    "close": 528.15,
+    "volume": 1894233.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 526.0,
+    "high": 532.6,
+    "low": 520.1,
+    "close": 528.6,
+    "volume": 2487096.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 524.65,
+    "high": 530.3,
+    "low": 523.8,
+    "close": 524.95,
+    "volume": 107589.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 525.65,
+    "high": 529.5,
+    "low": 518.0,
+    "close": 522.55,
+    "volume": 259902.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 524.0,
+    "high": 529.0,
+    "low": 522.55,
+    "close": 526.85,
+    "volume": 136849.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 530.0,
+    "high": 530.0,
+    "low": 519.65,
+    "close": 521.8,
+    "volume": 124139.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 521.7,
+    "high": 530.8,
+    "low": 519.05,
+    "close": 526.35,
+    "volume": 1230669.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 524.0,
+    "high": 526.0,
+    "low": 513.95,
+    "close": 516.05,
+    "volume": 275633.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 515.5,
+    "high": 520.0,
+    "low": 506.0,
+    "close": 508.0,
+    "volume": 340056.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 508.0,
+    "high": 519.15,
+    "low": 498.6,
+    "close": 512.7,
+    "volume": 498467.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 516.0,
+    "high": 516.0,
+    "low": 501.85,
+    "close": 510.55,
+    "volume": 418627.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 508.0,
+    "high": 511.35,
+    "low": 499.65,
+    "close": 501.95,
+    "volume": 431091.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 505.0,
+    "high": 507.85,
+    "low": 502.4,
+    "close": 505.5,
+    "volume": 322055.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 502.05,
+    "high": 505.5,
+    "low": 499.4,
+    "close": 502.2,
+    "volume": 179802.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 503.45,
+    "high": 505.0,
+    "low": 491.1,
+    "close": 495.3,
+    "volume": 546694.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 490.5,
+    "high": 495.0,
+    "low": 481.0,
+    "close": 486.75,
+    "volume": 429667.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 487.0,
+    "high": 506.9,
+    "low": 486.8,
+    "close": 502.55,
+    "volume": 232053.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 502.0,
+    "high": 512.6,
+    "low": 499.05,
+    "close": 504.45,
+    "volume": 375429.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 504.9,
+    "high": 506.2,
+    "low": 491.05,
+    "close": 495.95,
+    "volume": 357102.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 496.0,
+    "high": 499.0,
+    "low": 485.0,
+    "close": 488.1,
+    "volume": 377097.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 488.1,
+    "high": 488.95,
+    "low": 478.2,
+    "close": 480.35,
+    "volume": 461414.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 479.0,
+    "high": 488.9,
+    "low": 478.05,
+    "close": 483.8,
+    "volume": 422055.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 487.0,
+    "high": 490.0,
+    "low": 474.4,
+    "close": 475.05,
+    "volume": 157481.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 475.05,
+    "high": 483.8,
+    "low": 470.0,
+    "close": 482.45,
+    "volume": 238878.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 487.0,
+    "high": 494.25,
+    "low": 478.0,
+    "close": 483.05,
+    "volume": 310164.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 485.95,
+    "high": 528.0,
+    "low": 476.0,
+    "close": 489.25,
+    "volume": 3040234.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 505.0,
+    "high": 514.0,
+    "low": 496.1,
+    "close": 503.3,
+    "volume": 3468949.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 503.3,
+    "high": 508.5,
+    "low": 499.6,
+    "close": 504.35,
+    "volume": 1035477.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 505.95,
+    "high": 511.0,
+    "low": 501.9,
+    "close": 506.85,
+    "volume": 428866.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 506.85,
+    "high": 508.2,
+    "low": 495.0,
+    "close": 499.1,
+    "volume": 1008046.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 499.4,
+    "high": 503.55,
+    "low": 498.95,
+    "close": 500.9,
+    "volume": 1157236.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 505.0,
+    "high": 505.75,
+    "low": 493.35,
+    "close": 495.35,
+    "volume": 390085.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 490.0,
+    "high": 496.7,
+    "low": 487.25,
+    "close": 489.6,
+    "volume": 410629.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 488.2,
+    "high": 491.8,
+    "low": 482.3,
+    "close": 488.1,
+    "volume": 274403.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 487.8,
+    "high": 496.15,
+    "low": 484.75,
+    "close": 490.6,
+    "volume": 192399.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 490.35,
+    "high": 493.95,
+    "low": 483.55,
+    "close": 488.15,
+    "volume": 268900.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 488.0,
+    "high": 493.6,
+    "low": 478.0,
+    "close": 485.6,
+    "volume": 491516.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 480.6,
+    "high": 483.75,
+    "low": 477.3,
+    "close": 479.6,
+    "volume": 312482.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 479.75,
+    "high": 483.8,
+    "low": 475.15,
+    "close": 479.75,
+    "volume": 307732.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 477.05,
+    "high": 479.75,
+    "low": 470.0,
+    "close": 474.7,
+    "volume": 501781.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 474.75,
+    "high": 480.0,
+    "low": 472.0,
+    "close": 479.1,
+    "volume": 255811.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 478.5,
+    "high": 481.9,
+    "low": 473.0,
+    "close": 474.85,
+    "volume": 207885.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 473.0,
+    "high": 476.05,
+    "low": 460.75,
+    "close": 462.6,
+    "volume": 707375.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 450.0,
+    "high": 463.0,
+    "low": 448.0,
+    "close": 458.7,
+    "volume": 450197.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 451.0,
+    "high": 461.65,
+    "low": 446.05,
+    "close": 460.0,
+    "volume": 413733.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 460.0,
+    "high": 474.75,
+    "low": 456.4,
+    "close": 471.85,
+    "volume": 436592.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 468.1,
+    "high": 470.7,
+    "low": 454.5,
+    "close": 458.45,
+    "volume": 506123.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 451.0,
+    "high": 453.45,
+    "low": 439.15,
+    "close": 443.05,
+    "volume": 669754.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 443.95,
+    "high": 447.7,
+    "low": 440.4,
+    "close": 444.7,
+    "volume": 646256.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 444.7,
+    "high": 447.05,
+    "low": 430.35,
+    "close": 433.25,
+    "volume": 735624.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 433.0,
+    "high": 434.0,
+    "low": 425.3,
+    "close": 428.1,
+    "volume": 280897.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 428.05,
+    "high": 429.75,
+    "low": 415.0,
+    "close": 416.05,
+    "volume": 245344.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 416.15,
+    "high": 428.0,
+    "low": 405.05,
+    "close": 424.1,
+    "volume": 581549.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 423.0,
+    "high": 427.45,
+    "low": 411.0,
+    "close": 418.55,
+    "volume": 1001023.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 420.4,
+    "high": 422.05,
+    "low": 412.9,
+    "close": 416.85,
+    "volume": 1733003.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 410.6,
+    "high": 412.0,
+    "low": 404.4,
+    "close": 405.7,
+    "volume": 241537.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 409.95,
+    "high": 412.45,
+    "low": 400.3,
+    "close": 402.75,
+    "volume": 590866.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 401.9,
+    "high": 416.95,
+    "low": 395.45,
+    "close": 401.7,
+    "volume": 2160233.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 412.0,
+    "high": 412.0,
+    "low": 398.3,
+    "close": 402.7,
+    "volume": 338322.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 408.0,
+    "high": 416.9,
+    "low": 403.75,
+    "close": 410.45,
+    "volume": 838389.0,
+    "symbol": "EMAMILTD",
+    "source": "dhan_daily"
+  }
+]

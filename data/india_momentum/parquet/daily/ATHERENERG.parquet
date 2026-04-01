@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 465.05,
+    "high": 512.8,
+    "low": 445.3,
+    "close": 486.8,
+    "volume": 20738470.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 491.9,
+    "high": 500.0,
+    "low": 481.1,
+    "close": 496.7,
+    "volume": 5731260.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 499.1,
+    "high": 510.35,
+    "low": 491.9,
+    "close": 500.6,
+    "volume": 4527758.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 504.9,
+    "high": 507.3,
+    "low": 485.0,
+    "close": 487.05,
+    "volume": 1972024.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 489.9,
+    "high": 508.8,
+    "low": 488.35,
+    "close": 499.35,
+    "volume": 2637989.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 501.5,
+    "high": 549.65,
+    "low": 492.7,
+    "close": 520.25,
+    "volume": 9863869.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 525.4,
+    "high": 603.0,
+    "low": 522.0,
+    "close": 573.25,
+    "volume": 6958106.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 576.15,
+    "high": 578.8,
+    "low": 522.05,
+    "close": 541.55,
+    "volume": 9281402.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 545.1,
+    "high": 554.8,
+    "low": 529.2,
+    "close": 541.95,
+    "volume": 3790172.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 544.95,
+    "high": 551.75,
+    "low": 537.55,
+    "close": 542.55,
+    "volume": 2298895.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 546.05,
+    "high": 560.75,
+    "low": 542.8,
+    "close": 546.95,
+    "volume": 2906042.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 550.0,
+    "high": 559.5,
+    "low": 548.5,
+    "close": 556.3,
+    "volume": 1799189.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 561.85,
+    "high": 587.0,
+    "low": 559.95,
+    "close": 570.0,
+    "volume": 4337300.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 573.0,
+    "high": 573.0,
+    "low": 557.0,
+    "close": 562.5,
+    "volume": 1245500.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 560.0,
+    "high": 589.0,
+    "low": 557.1,
+    "close": 584.5,
+    "volume": 2683018.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 583.6,
+    "high": 614.4,
+    "low": 580.35,
+    "close": 591.55,
+    "volume": 3437632.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 593.9,
+    "high": 594.45,
+    "low": 566.0,
+    "close": 572.6,
+    "volume": 1909319.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 572.6,
+    "high": 592.0,
+    "low": 568.5,
+    "close": 581.85,
+    "volume": 1874021.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 581.5,
+    "high": 581.5,
+    "low": 534.5,
+    "close": 557.2,
+    "volume": 3574883.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 552.05,
+    "high": 565.75,
+    "low": 537.45,
+    "close": 539.9,
+    "volume": 2318093.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 545.9,
+    "high": 587.95,
+    "low": 542.5,
+    "close": 580.5,
+    "volume": 3903208.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 579.75,
+    "high": 580.45,
+    "low": 556.5,
+    "close": 565.5,
+    "volume": 1627211.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 568.0,
+    "high": 598.8,
+    "low": 565.45,
+    "close": 587.2,
+    "volume": 2936283.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 589.5,
+    "high": 609.5,
+    "low": 585.55,
+    "close": 593.0,
+    "volume": 2593675.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 591.8,
+    "high": 624.9,
+    "low": 582.0,
+    "close": 620.85,
+    "volume": 3979396.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 621.0,
+    "high": 639.9,
+    "low": 615.5,
+    "close": 630.05,
+    "volume": 3995656.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 630.0,
+    "high": 679.0,
+    "low": 624.0,
+    "close": 639.15,
+    "volume": 8286039.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 640.0,
+    "high": 644.85,
+    "low": 621.35,
+    "close": 624.05,
+    "volume": 2224905.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 625.75,
+    "high": 625.75,
+    "low": 592.0,
+    "close": 594.85,
+    "volume": 2935522.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 596.55,
+    "high": 623.4,
+    "low": 595.85,
+    "close": 611.45,
+    "volume": 4112180.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 614.0,
+    "high": 627.35,
+    "low": 603.8,
+    "close": 615.0,
+    "volume": 2448761.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 618.0,
+    "high": 661.7,
+    "low": 612.45,
+    "close": 635.5,
+    "volume": 5974698.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 638.0,
+    "high": 694.9,
+    "low": 637.95,
+    "close": 688.55,
+    "volume": 15041099.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 680.0,
+    "high": 703.0,
+    "low": 672.0,
+    "close": 693.3,
+    "volume": 7026025.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 688.0,
+    "high": 730.45,
+    "low": 683.0,
+    "close": 722.2,
+    "volume": 4661258.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 735.0,
+    "high": 790.0,
+    "low": 726.2,
+    "close": 765.85,
+    "volume": 3216919.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 770.0,
+    "high": 773.5,
+    "low": 713.7,
+    "close": 733.4,
+    "volume": 6165372.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 738.85,
+    "high": 747.45,
+    "low": 693.3,
+    "close": 706.3,
+    "volume": 4914129.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 705.0,
+    "high": 749.45,
+    "low": 705.0,
+    "close": 734.35,
+    "volume": 5506352.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 748.9,
+    "high": 765.9,
+    "low": 731.0,
+    "close": 736.35,
+    "volume": 4132281.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 740.0,
+    "high": 742.0,
+    "low": 700.2,
+    "close": 706.2,
+    "volume": 2376591.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 708.35,
+    "high": 721.0,
+    "low": 677.45,
+    "close": 707.3,
+    "volume": 3128104.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 714.0,
+    "high": 722.05,
+    "low": 686.0,
+    "close": 691.95,
+    "volume": 1709337.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 700.05,
+    "high": 700.05,
+    "low": 686.9,
+    "close": 691.65,
+    "volume": 1180308.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 691.0,
+    "high": 708.0,
+    "low": 660.75,
+    "close": 667.15,
+    "volume": 2213018.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 665.05,
+    "high": 665.05,
+    "low": 582.05,
+    "close": 633.85,
+    "volume": 28107723.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 632.6,
+    "high": 663.0,
+    "low": 625.0,
+    "close": 654.65,
+    "volume": 5182271.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 653.1,
+    "high": 653.85,
+    "low": 615.1,
+    "close": 625.7,
+    "volume": 5714254.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 640.0,
+    "high": 664.15,
+    "low": 625.0,
+    "close": 659.8,
+    "volume": 7006525.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 658.0,
+    "high": 659.3,
+    "low": 624.0,
+    "close": 628.55,
+    "volume": 2972690.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 643.05,
+    "high": 659.9,
+    "low": 619.05,
+    "close": 639.15,
+    "volume": 7172037.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 641.45,
+    "high": 662.0,
+    "low": 623.2,
+    "close": 649.6,
+    "volume": 5464288.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 656.0,
+    "high": 657.0,
+    "low": 636.15,
+    "close": 648.45,
+    "volume": 2905416.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 646.55,
+    "high": 679.9,
+    "low": 645.55,
+    "close": 668.45,
+    "volume": 6312858.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 676.4,
+    "high": 688.0,
+    "low": 665.35,
+    "close": 685.0,
+    "volume": 5093797.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 685.0,
+    "high": 704.0,
+    "low": 670.15,
+    "close": 697.0,
+    "volume": 4784453.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 696.95,
+    "high": 713.0,
+    "low": 686.45,
+    "close": 695.9,
+    "volume": 4107125.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 697.0,
+    "high": 701.1,
+    "low": 665.0,
+    "close": 672.8,
+    "volume": 2718631.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 672.8,
+    "high": 687.85,
+    "low": 666.3,
+    "close": 684.95,
+    "volume": 1700459.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 683.0,
+    "high": 699.3,
+    "low": 671.2,
+    "close": 692.5,
+    "volume": 2257179.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 694.95,
+    "high": 718.0,
+    "low": 694.95,
+    "close": 710.4,
+    "volume": 3549144.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 713.0,
+    "high": 722.0,
+    "low": 692.5,
+    "close": 717.95,
+    "volume": 3843760.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 717.0,
+    "high": 724.7,
+    "low": 700.15,
+    "close": 708.85,
+    "volume": 2836480.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 708.85,
+    "high": 709.8,
+    "low": 680.0,
+    "close": 685.25,
+    "volume": 2570834.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 685.5,
+    "high": 693.85,
+    "low": 675.0,
+    "close": 682.3,
+    "volume": 1556942.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 682.3,
+    "high": 696.95,
+    "low": 654.8,
+    "close": 672.2,
+    "volume": 2315617.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 674.0,
+    "high": 680.4,
+    "low": 663.0,
+    "close": 675.2,
+    "volume": 1697532.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 673.85,
+    "high": 685.0,
+    "low": 661.55,
+    "close": 678.75,
+    "volume": 1523208.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 673.55,
+    "high": 674.5,
+    "low": 638.3,
+    "close": 648.65,
+    "volume": 3688017.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 655.0,
+    "high": 661.55,
+    "low": 636.1,
+    "close": 644.75,
+    "volume": 1692366.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 641.9,
+    "high": 660.0,
+    "low": 639.05,
+    "close": 646.45,
+    "volume": 1220049.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 647.8,
+    "high": 660.0,
+    "low": 641.0,
+    "close": 645.1,
+    "volume": 946014.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 645.0,
+    "high": 692.75,
+    "low": 642.95,
+    "close": 685.25,
+    "volume": 2476727.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 683.9,
+    "high": 693.4,
+    "low": 670.75,
+    "close": 676.05,
+    "volume": 1866805.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 676.05,
+    "high": 687.2,
+    "low": 657.25,
+    "close": 660.8,
+    "volume": 1298953.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 660.0,
+    "high": 672.85,
+    "low": 651.25,
+    "close": 662.85,
+    "volume": 1590154.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 663.0,
+    "high": 718.0,
+    "low": 655.2,
+    "close": 701.95,
+    "volume": 6527742.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 705.6,
+    "high": 719.0,
+    "low": 683.05,
+    "close": 696.2,
+    "volume": 2116233.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 697.7,
+    "high": 709.85,
+    "low": 688.15,
+    "close": 706.35,
+    "volume": 1315630.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 708.5,
+    "high": 739.45,
+    "low": 707.0,
+    "close": 721.75,
+    "volume": 3430861.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 721.7,
+    "high": 727.8,
+    "low": 705.0,
+    "close": 709.95,
+    "volume": 1678326.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 709.95,
+    "high": 723.5,
+    "low": 700.0,
+    "close": 717.2,
+    "volume": 1077190.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 717.9,
+    "high": 747.95,
+    "low": 707.65,
+    "close": 731.9,
+    "volume": 3396056.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 732.35,
+    "high": 760.0,
+    "low": 732.35,
+    "close": 754.75,
+    "volume": 2105792.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 755.0,
+    "high": 764.9,
+    "low": 727.85,
+    "close": 738.5,
+    "volume": 1392172.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 738.0,
+    "high": 753.8,
+    "low": 736.05,
+    "close": 741.65,
+    "volume": 1251316.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 744.0,
+    "high": 744.0,
+    "low": 677.0,
+    "close": 684.9,
+    "volume": 3409934.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 690.15,
+    "high": 706.65,
+    "low": 680.05,
+    "close": 694.45,
+    "volume": 2912639.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 697.85,
+    "high": 700.9,
+    "low": 683.5,
+    "close": 692.45,
+    "volume": 1312206.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 692.45,
+    "high": 699.6,
+    "low": 662.45,
+    "close": 672.7,
+    "volume": 1904523.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 672.65,
+    "high": 672.65,
+    "low": 625.0,
+    "close": 633.3,
+    "volume": 1813986.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 633.3,
+    "high": 644.0,
+    "low": 606.15,
+    "close": 639.3,
+    "volume": 2234389.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 649.25,
+    "high": 661.95,
+    "low": 635.2,
+    "close": 653.35,
+    "volume": 1878212.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 659.6,
+    "high": 659.9,
+    "low": 637.15,
+    "close": 646.6,
+    "volume": 1168689.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 645.0,
+    "high": 645.0,
+    "low": 605.05,
+    "close": 618.75,
+    "volume": 2356991.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 615.0,
+    "high": 630.0,
+    "low": 600.85,
+    "close": 625.5,
+    "volume": 1745003.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 620.0,
+    "high": 624.1,
+    "low": 595.05,
+    "close": 606.9,
+    "volume": 1941428.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 597.0,
+    "high": 619.0,
+    "low": 589.0,
+    "close": 613.25,
+    "volume": 1484970.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 616.9,
+    "high": 639.65,
+    "low": 607.0,
+    "close": 631.65,
+    "volume": 1163769.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 634.6,
+    "high": 634.6,
+    "low": 614.0,
+    "close": 621.2,
+    "volume": 957315.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 614.65,
+    "high": 627.9,
+    "low": 604.35,
+    "close": 619.1,
+    "volume": 929567.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 618.0,
+    "high": 623.95,
+    "low": 602.3,
+    "close": 607.35,
+    "volume": 1107075.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 606.0,
+    "high": 609.3,
+    "low": 594.6,
+    "close": 601.35,
+    "volume": 967775.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 601.35,
+    "high": 631.0,
+    "low": 600.5,
+    "close": 621.25,
+    "volume": 1137970.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 621.0,
+    "high": 637.1,
+    "low": 605.5,
+    "close": 626.0,
+    "volume": 734872.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 626.0,
+    "high": 627.85,
+    "low": 599.3,
+    "close": 606.55,
+    "volume": 1807314.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 654.0,
+    "high": 684.85,
+    "low": 625.95,
+    "close": 675.9,
+    "volume": 7390281.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 678.95,
+    "high": 704.4,
+    "low": 672.6,
+    "close": 696.05,
+    "volume": 2423190.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 694.1,
+    "high": 718.0,
+    "low": 678.2,
+    "close": 714.5,
+    "volume": 1670941.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 710.7,
+    "high": 713.6,
+    "low": 695.0,
+    "close": 706.1,
+    "volume": 1087231.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 706.95,
+    "high": 729.0,
+    "low": 702.15,
+    "close": 726.05,
+    "volume": 1038049.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 726.0,
+    "high": 736.0,
+    "low": 717.0,
+    "close": 727.55,
+    "volume": 922362.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 730.5,
+    "high": 736.55,
+    "low": 710.25,
+    "close": 716.25,
+    "volume": 1555260.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 722.95,
+    "high": 742.85,
+    "low": 714.4,
+    "close": 725.75,
+    "volume": 1717671.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 715.25,
+    "high": 717.05,
+    "low": 691.25,
+    "close": 708.25,
+    "volume": 1945549.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 706.0,
+    "high": 728.85,
+    "low": 697.25,
+    "close": 708.95,
+    "volume": 998139.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 710.0,
+    "high": 731.95,
+    "low": 703.45,
+    "close": 726.35,
+    "volume": 1119344.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 726.3,
+    "high": 733.85,
+    "low": 713.45,
+    "close": 728.5,
+    "volume": 1173105.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 728.0,
+    "high": 749.5,
+    "low": 717.0,
+    "close": 733.7,
+    "volume": 2895730.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 727.0,
+    "high": 730.4,
+    "low": 702.0,
+    "close": 708.8,
+    "volume": 1059652.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 709.95,
+    "high": 720.8,
+    "low": 705.2,
+    "close": 718.15,
+    "volume": 838251.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 714.05,
+    "high": 715.35,
+    "low": 680.0,
+    "close": 698.85,
+    "volume": 1945327.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 706.0,
+    "high": 729.3,
+    "low": 699.1,
+    "close": 706.3,
+    "volume": 1389510.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 710.45,
+    "high": 710.5,
+    "low": 686.0,
+    "close": 700.3,
+    "volume": 2048529.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 698.85,
+    "high": 712.7,
+    "low": 686.75,
+    "close": 710.9,
+    "volume": 1409206.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 680.0,
+    "high": 710.1,
+    "low": 674.0,
+    "close": 705.0,
+    "volume": 1950250.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 699.05,
+    "high": 704.9,
+    "low": 673.8,
+    "close": 701.0,
+    "volume": 1637001.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 701.0,
+    "high": 703.2,
+    "low": 673.1,
+    "close": 684.3,
+    "volume": 1712935.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 680.3,
+    "high": 687.8,
+    "low": 662.9,
+    "close": 674.05,
+    "volume": 752277.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 660.0,
+    "high": 685.0,
+    "low": 650.6,
+    "close": 681.7,
+    "volume": 1444623.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 695.0,
+    "high": 699.0,
+    "low": 677.45,
+    "close": 695.75,
+    "volume": 1140241.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 698.0,
+    "high": 704.85,
+    "low": 690.3,
+    "close": 702.0,
+    "volume": 883658.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 690.05,
+    "high": 713.0,
+    "low": 685.4,
+    "close": 710.55,
+    "volume": 1003844.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 710.0,
+    "high": 721.0,
+    "low": 692.1,
+    "close": 705.0,
+    "volume": 2014478.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 700.0,
+    "high": 723.45,
+    "low": 684.45,
+    "close": 713.2,
+    "volume": 1762085.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 726.95,
+    "high": 729.65,
+    "low": 706.35,
+    "close": 723.75,
+    "volume": 1252990.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 727.5,
+    "high": 775.8,
+    "low": 723.8,
+    "close": 750.2,
+    "volume": 4976847.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 740.15,
+    "high": 784.8,
+    "low": 735.65,
+    "close": 754.3,
+    "volume": 6981015.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 769.0,
+    "high": 795.9,
+    "low": 755.9,
+    "close": 780.6,
+    "volume": 4290744.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 789.0,
+    "high": 789.0,
+    "low": 717.05,
+    "close": 749.05,
+    "volume": 4878841.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 764.0,
+    "high": 772.4,
+    "low": 750.1,
+    "close": 757.0,
+    "volume": 2447156.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 763.0,
+    "high": 794.85,
+    "low": 762.2,
+    "close": 776.65,
+    "volume": 2971815.0,
+    "symbol": "ATHERENERG",
+    "source": "dhan_daily"
+  }
+]

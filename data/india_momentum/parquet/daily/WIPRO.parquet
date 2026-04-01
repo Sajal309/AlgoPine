@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 249.42,
+    "high": 252.99,
+    "low": 249.4,
+    "close": 250.36,
+    "volume": 3198345.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 250.36,
+    "high": 253.15,
+    "low": 249.6,
+    "close": 250.93,
+    "volume": 5046939.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 251.9,
+    "high": 252.4,
+    "low": 249.12,
+    "close": 249.56,
+    "volume": 3862765.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 249.5,
+    "high": 250.34,
+    "low": 244.44,
+    "close": 244.97,
+    "volume": 5021036.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 246.1,
+    "high": 247.32,
+    "low": 241.27,
+    "close": 243.67,
+    "volume": 6233782.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 244.36,
+    "high": 246.99,
+    "low": 242.2,
+    "close": 242.52,
+    "volume": 6596932.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 245.0,
+    "high": 249.85,
+    "low": 245.0,
+    "close": 249.15,
+    "volume": 12836972.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 249.3,
+    "high": 257.17,
+    "low": 249.25,
+    "close": 255.75,
+    "volume": 15261331.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 255.7,
+    "high": 255.7,
+    "low": 252.17,
+    "close": 253.91,
+    "volume": 5865301.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 254.88,
+    "high": 255.9,
+    "low": 250.82,
+    "close": 251.94,
+    "volume": 5345794.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 251.5,
+    "high": 251.79,
+    "low": 249.6,
+    "close": 251.28,
+    "volume": 3700703.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 252.0,
+    "high": 254.5,
+    "low": 250.2,
+    "close": 254.01,
+    "volume": 7316998.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 253.3,
+    "high": 255.5,
+    "low": 252.85,
+    "close": 254.15,
+    "volume": 7339871.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 257.0,
+    "high": 259.8,
+    "low": 256.0,
+    "close": 256.93,
+    "volume": 10498239.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 257.0,
+    "high": 257.66,
+    "low": 254.7,
+    "close": 255.88,
+    "volume": 10741757.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 248.55,
+    "high": 251.78,
+    "low": 247.21,
+    "close": 250.33,
+    "volume": 15784007.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 250.22,
+    "high": 252.0,
+    "low": 248.75,
+    "close": 249.63,
+    "volume": 8674114.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 248.33,
+    "high": 249.12,
+    "low": 244.25,
+    "close": 244.59,
+    "volume": 7888797.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 245.45,
+    "high": 245.64,
+    "low": 241.28,
+    "close": 242.0,
+    "volume": 7957740.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 241.45,
+    "high": 241.55,
+    "low": 235.01,
+    "close": 235.75,
+    "volume": 16999628.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 236.88,
+    "high": 240.79,
+    "low": 236.29,
+    "close": 239.64,
+    "volume": 8894412.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 239.93,
+    "high": 241.5,
+    "low": 239.0,
+    "close": 239.37,
+    "volume": 5590909.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 240.0,
+    "high": 243.57,
+    "low": 237.84,
+    "close": 241.07,
+    "volume": 9479378.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 240.98,
+    "high": 241.4,
+    "low": 238.06,
+    "close": 240.98,
+    "volume": 10968346.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 240.0,
+    "high": 242.96,
+    "low": 239.32,
+    "close": 242.13,
+    "volume": 6064946.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 242.9,
+    "high": 245.0,
+    "low": 242.14,
+    "close": 243.53,
+    "volume": 6587728.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 243.25,
+    "high": 246.35,
+    "low": 242.57,
+    "close": 244.27,
+    "volume": 7360563.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 243.99,
+    "high": 246.8,
+    "low": 243.16,
+    "close": 246.4,
+    "volume": 4629760.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 248.0,
+    "high": 251.25,
+    "low": 246.25,
+    "close": 248.7,
+    "volume": 7070200.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 246.06,
+    "high": 247.7,
+    "low": 244.51,
+    "close": 245.13,
+    "volume": 6717589.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 245.8,
+    "high": 250.15,
+    "low": 245.11,
+    "close": 248.42,
+    "volume": 7888607.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 250.0,
+    "high": 252.13,
+    "low": 248.54,
+    "close": 250.21,
+    "volume": 13278925.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 250.4,
+    "high": 254.07,
+    "low": 248.8,
+    "close": 253.81,
+    "volume": 10661302.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 250.0,
+    "high": 250.0,
+    "low": 239.11,
+    "close": 240.9,
+    "volume": 43802251.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 240.9,
+    "high": 241.94,
+    "low": 239.27,
+    "close": 241.24,
+    "volume": 9871824.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 241.0,
+    "high": 242.16,
+    "low": 240.36,
+    "close": 241.36,
+    "volume": 2082336.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 244.8,
+    "high": 247.8,
+    "low": 243.37,
+    "close": 244.3,
+    "volume": 18964626.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 245.0,
+    "high": 245.88,
+    "low": 242.16,
+    "close": 242.98,
+    "volume": 6803979.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 243.29,
+    "high": 245.73,
+    "low": 243.06,
+    "close": 243.91,
+    "volume": 9550336.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 243.66,
+    "high": 244.7,
+    "low": 241.4,
+    "close": 242.38,
+    "volume": 8780789.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 243.6,
+    "high": 243.6,
+    "low": 241.64,
+    "close": 242.28,
+    "volume": 8776917.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 242.89,
+    "high": 244.77,
+    "low": 240.5,
+    "close": 241.92,
+    "volume": 8344622.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 242.11,
+    "high": 243.19,
+    "low": 240.5,
+    "close": 240.67,
+    "volume": 5659566.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 240.67,
+    "high": 241.29,
+    "low": 239.5,
+    "close": 240.5,
+    "volume": 4902693.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 240.5,
+    "high": 240.84,
+    "low": 237.52,
+    "close": 237.92,
+    "volume": 6848284.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 240.0,
+    "high": 240.62,
+    "low": 238.37,
+    "close": 240.05,
+    "volume": 7141517.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 238.7,
+    "high": 239.25,
+    "low": 236.0,
+    "close": 236.49,
+    "volume": 5520619.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 237.44,
+    "high": 241.55,
+    "low": 237.02,
+    "close": 239.84,
+    "volume": 8566758.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 241.1,
+    "high": 242.05,
+    "low": 238.81,
+    "close": 241.69,
+    "volume": 8831094.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 242.75,
+    "high": 246.3,
+    "low": 242.1,
+    "close": 245.22,
+    "volume": 13152546.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 246.0,
+    "high": 246.0,
+    "low": 244.0,
+    "close": 245.33,
+    "volume": 6211124.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 243.92,
+    "high": 245.9,
+    "low": 242.15,
+    "close": 244.37,
+    "volume": 6841554.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 243.97,
+    "high": 244.78,
+    "low": 242.69,
+    "close": 244.05,
+    "volume": 6559062.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 242.93,
+    "high": 244.0,
+    "low": 240.3,
+    "close": 240.9,
+    "volume": 4730012.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 241.2,
+    "high": 246.85,
+    "low": 240.54,
+    "close": 246.07,
+    "volume": 13298452.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 247.5,
+    "high": 247.8,
+    "low": 245.71,
+    "close": 246.26,
+    "volume": 6705862.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 245.0,
+    "high": 247.25,
+    "low": 243.61,
+    "close": 244.49,
+    "volume": 5516450.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 245.02,
+    "high": 249.38,
+    "low": 245.02,
+    "close": 247.27,
+    "volume": 19711070.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 248.0,
+    "high": 248.0,
+    "low": 244.0,
+    "close": 245.64,
+    "volume": 8188793.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 246.0,
+    "high": 250.55,
+    "low": 245.62,
+    "close": 250.19,
+    "volume": 8202096.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 250.4,
+    "high": 251.92,
+    "low": 247.69,
+    "close": 249.56,
+    "volume": 5268129.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 251.0,
+    "high": 251.99,
+    "low": 248.6,
+    "close": 249.53,
+    "volume": 7049965.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 250.1,
+    "high": 250.75,
+    "low": 248.86,
+    "close": 250.28,
+    "volume": 3865446.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 250.0,
+    "high": 251.45,
+    "low": 248.87,
+    "close": 250.17,
+    "volume": 8535708.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 250.6,
+    "high": 257.13,
+    "low": 250.55,
+    "close": 254.69,
+    "volume": 17215454.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 256.0,
+    "high": 258.8,
+    "low": 255.5,
+    "close": 256.93,
+    "volume": 10687381.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 258.2,
+    "high": 261.1,
+    "low": 257.7,
+    "close": 259.91,
+    "volume": 7886562.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 260.01,
+    "high": 263.07,
+    "low": 259.71,
+    "close": 261.38,
+    "volume": 9684253.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 261.38,
+    "high": 261.82,
+    "low": 257.05,
+    "close": 257.41,
+    "volume": 8560580.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 258.01,
+    "high": 260.37,
+    "low": 257.25,
+    "close": 257.98,
+    "volume": 7944200.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 258.31,
+    "high": 259.98,
+    "low": 257.72,
+    "close": 259.25,
+    "volume": 6473376.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 259.5,
+    "high": 260.82,
+    "low": 257.36,
+    "close": 260.6,
+    "volume": 4008271.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 259.99,
+    "high": 262.5,
+    "low": 258.54,
+    "close": 261.74,
+    "volume": 4023911.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 261.74,
+    "high": 261.75,
+    "low": 258.8,
+    "close": 259.22,
+    "volume": 2982041.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 259.0,
+    "high": 262.13,
+    "low": 258.31,
+    "close": 261.14,
+    "volume": 4923276.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 261.18,
+    "high": 264.99,
+    "low": 261.0,
+    "close": 263.85,
+    "volume": 9008412.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 267.0,
+    "high": 267.0,
+    "low": 263.3,
+    "close": 264.45,
+    "volume": 12750745.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 267.51,
+    "high": 273.1,
+    "low": 266.8,
+    "close": 272.67,
+    "volume": 14651313.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 272.0,
+    "high": 272.48,
+    "low": 270.21,
+    "close": 271.4,
+    "volume": 7572420.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 270.94,
+    "high": 270.98,
+    "low": 267.2,
+    "close": 268.06,
+    "volume": 4694861.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 267.2,
+    "high": 268.88,
+    "low": 265.74,
+    "close": 266.3,
+    "volume": 2899112.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 265.99,
+    "high": 267.39,
+    "low": 263.6,
+    "close": 264.24,
+    "volume": 3755074.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 264.0,
+    "high": 264.72,
+    "low": 263.02,
+    "close": 263.65,
+    "volume": 5117699.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 264.0,
+    "high": 264.6,
+    "low": 261.26,
+    "close": 263.28,
+    "volume": 5705044.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 264.5,
+    "high": 268.05,
+    "low": 263.75,
+    "close": 267.35,
+    "volume": 3639755.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 267.35,
+    "high": 272.4,
+    "low": 266.15,
+    "close": 269.0,
+    "volume": 8286204.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 269.45,
+    "high": 269.65,
+    "low": 261.7,
+    "close": 263.3,
+    "volume": 7006599.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 263.3,
+    "high": 266.1,
+    "low": 262.95,
+    "close": 265.6,
+    "volume": 4083654.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 265.0,
+    "high": 272.5,
+    "low": 264.5,
+    "close": 270.8,
+    "volume": 10242615.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 270.9,
+    "high": 270.9,
+    "low": 261.35,
+    "close": 262.2,
+    "volume": 9269522.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 261.35,
+    "high": 263.95,
+    "low": 260.45,
+    "close": 261.95,
+    "volume": 4735387.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 260.7,
+    "high": 264.5,
+    "low": 259.05,
+    "close": 263.1,
+    "volume": 3802164.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 263.45,
+    "high": 264.85,
+    "low": 261.3,
+    "close": 264.2,
+    "volume": 6931244.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 264.0,
+    "high": 264.0,
+    "low": 259.6,
+    "close": 260.2,
+    "volume": 5625861.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 263.25,
+    "high": 269.8,
+    "low": 263.0,
+    "close": 267.45,
+    "volume": 12028289.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 252.0,
+    "high": 252.0,
+    "low": 241.55,
+    "close": 245.95,
+    "volume": 65833247.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 245.95,
+    "high": 246.0,
+    "low": 239.4,
+    "close": 239.9,
+    "volume": 16796201.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 239.9,
+    "high": 242.6,
+    "low": 237.6,
+    "close": 239.55,
+    "volume": 14397792.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 242.0,
+    "high": 242.9,
+    "low": 239.2,
+    "close": 240.65,
+    "volume": 8537915.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 242.3,
+    "high": 243.55,
+    "low": 237.85,
+    "close": 238.4,
+    "volume": 13546802.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 235.2,
+    "high": 236.4,
+    "low": 231.75,
+    "close": 234.8,
+    "volume": 15677537.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 235.5,
+    "high": 238.1,
+    "low": 234.95,
+    "close": 237.35,
+    "volume": 10155128.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 236.2,
+    "high": 240.9,
+    "low": 235.45,
+    "close": 239.8,
+    "volume": 12201949.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 238.0,
+    "high": 238.0,
+    "low": 235.3,
+    "close": 236.9,
+    "volume": 11362317.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 236.8,
+    "high": 247.23,
+    "low": 235.44,
+    "close": 241.8,
+    "volume": 21033580.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 244.0,
+    "high": 244.08,
+    "low": 239.29,
+    "close": 242.3,
+    "volume": 12335721.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 259.21,
+    "high": 259.89,
+    "low": 242.28,
+    "close": 242.69,
+    "volume": 25915412.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 235.91,
+    "high": 235.92,
+    "low": 226.26,
+    "close": 233.34,
+    "volume": 25995324.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 233.34,
+    "high": 235.57,
+    "low": 231.7,
+    "close": 233.39,
+    "volume": 10102736.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 232.93,
+    "high": 232.93,
+    "low": 228.6,
+    "close": 230.72,
+    "volume": 12279085.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 231.85,
+    "high": 232.93,
+    "low": 229.61,
+    "close": 230.08,
+    "volume": 9112474.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 229.98,
+    "high": 232.86,
+    "low": 227.2,
+    "close": 231.47,
+    "volume": 12435622.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 231.47,
+    "high": 233.0,
+    "low": 229.5,
+    "close": 229.81,
+    "volume": 7874912.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 226.2,
+    "high": 226.26,
+    "low": 218.5,
+    "close": 219.08,
+    "volume": 40899346.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 210.65,
+    "high": 216.48,
+    "low": 209.01,
+    "close": 214.09,
+    "volume": 23721186.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 214.62,
+    "high": 216.91,
+    "low": 210.11,
+    "close": 213.26,
+    "volume": 20754327.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 213.26,
+    "high": 219.39,
+    "low": 212.26,
+    "close": 215.69,
+    "volume": 26941553.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 216.2,
+    "high": 216.4,
+    "low": 210.26,
+    "close": 211.95,
+    "volume": 22679760.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 214.0,
+    "high": 215.44,
+    "low": 210.4,
+    "close": 211.21,
+    "volume": 14151588.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 209.7,
+    "high": 211.96,
+    "low": 208.25,
+    "close": 209.86,
+    "volume": 17690420.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 210.36,
+    "high": 211.74,
+    "low": 204.28,
+    "close": 205.89,
+    "volume": 20946229.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 203.0,
+    "high": 203.29,
+    "low": 199.36,
+    "close": 200.14,
+    "volume": 25036686.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 201.31,
+    "high": 205.48,
+    "low": 201.31,
+    "close": 201.92,
+    "volume": 13979068.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 203.71,
+    "high": 204.63,
+    "low": 199.12,
+    "close": 201.08,
+    "volume": 14378069.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 204.0,
+    "high": 204.0,
+    "low": 200.05,
+    "close": 200.96,
+    "volume": 13288519.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 195.0,
+    "high": 200.36,
+    "low": 194.7,
+    "close": 198.57,
+    "volume": 10486866.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 196.01,
+    "high": 197.12,
+    "low": 194.51,
+    "close": 195.55,
+    "volume": 19562075.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 196.4,
+    "high": 196.97,
+    "low": 193.22,
+    "close": 195.68,
+    "volume": 13149281.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 195.6,
+    "high": 198.93,
+    "low": 195.0,
+    "close": 195.4,
+    "volume": 9022914.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 194.0,
+    "high": 199.5,
+    "low": 193.03,
+    "close": 198.75,
+    "volume": 25862728.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 200.5,
+    "high": 201.31,
+    "low": 197.42,
+    "close": 200.93,
+    "volume": 12982340.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 202.69,
+    "high": 205.95,
+    "low": 201.58,
+    "close": 202.23,
+    "volume": 29199002.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 201.06,
+    "high": 203.8,
+    "low": 199.7,
+    "close": 202.51,
+    "volume": 19042475.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 200.6,
+    "high": 202.07,
+    "low": 196.04,
+    "close": 197.58,
+    "volume": 12629652.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 196.24,
+    "high": 198.29,
+    "low": 192.77,
+    "close": 195.11,
+    "volume": 12631649.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 195.0,
+    "high": 195.11,
+    "low": 188.25,
+    "close": 191.32,
+    "volume": 21778468.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 193.0,
+    "high": 198.0,
+    "low": 192.69,
+    "close": 194.3,
+    "volume": 24529164.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 191.98,
+    "high": 192.79,
+    "low": 187.68,
+    "close": 188.41,
+    "volume": 13685195.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 191.19,
+    "high": 192.3,
+    "low": 188.41,
+    "close": 190.9,
+    "volume": 24395304.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 189.41,
+    "high": 190.62,
+    "low": 187.0,
+    "close": 187.54,
+    "volume": 12014988.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 191.5,
+    "high": 191.5,
+    "low": 187.8,
+    "close": 188.74,
+    "volume": 11843191.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 189.0,
+    "high": 190.62,
+    "low": 187.9,
+    "close": 189.05,
+    "volume": 13862888.0,
+    "symbol": "WIPRO",
+    "source": "dhan_daily"
+  }
+]

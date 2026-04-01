@@ -12,6 +12,7 @@ class UnderlyingSpec:
     strike_step: int
     exchange: str
     lot_size: int
+    weekly_expiry_weekday: int | None = None
 
 
 @dataclass(frozen=True)

@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 262.25,
+    "high": 275.85,
+    "low": 262.25,
+    "close": 275.0,
+    "volume": 5587800.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 276.0,
+    "high": 282.8,
+    "low": 274.1,
+    "close": 281.0,
+    "volume": 6743439.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 282.25,
+    "high": 292.7,
+    "low": 282.0,
+    "close": 288.0,
+    "volume": 7920982.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 289.5,
+    "high": 290.55,
+    "low": 283.1,
+    "close": 284.1,
+    "volume": 2774294.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 284.3,
+    "high": 288.8,
+    "low": 281.8,
+    "close": 284.5,
+    "volume": 3249849.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 287.6,
+    "high": 294.95,
+    "low": 285.25,
+    "close": 292.1,
+    "volume": 5034951.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 293.0,
+    "high": 295.55,
+    "low": 290.1,
+    "close": 291.6,
+    "volume": 3266871.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 293.0,
+    "high": 293.35,
+    "low": 287.05,
+    "close": 288.0,
+    "volume": 2385081.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 288.0,
+    "high": 290.9,
+    "low": 283.65,
+    "close": 287.2,
+    "volume": 2054735.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 287.2,
+    "high": 291.8,
+    "low": 286.55,
+    "close": 291.2,
+    "volume": 2362429.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 291.2,
+    "high": 293.15,
+    "low": 289.6,
+    "close": 291.3,
+    "volume": 1375445.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 292.7,
+    "high": 297.3,
+    "low": 292.0,
+    "close": 296.1,
+    "volume": 3500063.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 296.15,
+    "high": 298.0,
+    "low": 291.1,
+    "close": 292.85,
+    "volume": 3007330.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 293.0,
+    "high": 293.4,
+    "low": 289.05,
+    "close": 292.25,
+    "volume": 1918250.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 293.9,
+    "high": 294.05,
+    "low": 285.55,
+    "close": 286.5,
+    "volume": 3324038.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 286.5,
+    "high": 294.8,
+    "low": 286.5,
+    "close": 293.9,
+    "volume": 3620384.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 296.0,
+    "high": 297.0,
+    "low": 288.55,
+    "close": 293.25,
+    "volume": 3071893.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 291.8,
+    "high": 295.55,
+    "low": 285.5,
+    "close": 286.95,
+    "volume": 2400471.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 287.0,
+    "high": 287.35,
+    "low": 277.4,
+    "close": 281.2,
+    "volume": 4349078.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 281.15,
+    "high": 282.05,
+    "low": 275.3,
+    "close": 276.9,
+    "volume": 1706175.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 277.8,
+    "high": 283.3,
+    "low": 274.7,
+    "close": 282.75,
+    "volume": 5810565.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 284.2,
+    "high": 287.4,
+    "low": 277.6,
+    "close": 280.8,
+    "volume": 3436973.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 282.75,
+    "high": 287.5,
+    "low": 279.3,
+    "close": 286.35,
+    "volume": 3474218.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 287.6,
+    "high": 287.6,
+    "low": 281.55,
+    "close": 286.2,
+    "volume": 1835564.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 286.05,
+    "high": 293.5,
+    "low": 283.9,
+    "close": 290.75,
+    "volume": 3613570.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 293.0,
+    "high": 294.9,
+    "low": 290.2,
+    "close": 290.95,
+    "volume": 2769162.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 292.0,
+    "high": 295.55,
+    "low": 289.0,
+    "close": 293.0,
+    "volume": 1978228.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 292.95,
+    "high": 295.5,
+    "low": 290.6,
+    "close": 294.25,
+    "volume": 2163470.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 293.0,
+    "high": 295.0,
+    "low": 282.8,
+    "close": 284.75,
+    "volume": 5022003.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 285.2,
+    "high": 287.35,
+    "low": 283.15,
+    "close": 286.35,
+    "volume": 1573608.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 288.4,
+    "high": 292.0,
+    "low": 282.9,
+    "close": 283.75,
+    "volume": 3160597.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 285.9,
+    "high": 289.85,
+    "low": 284.0,
+    "close": 289.1,
+    "volume": 1895445.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 290.0,
+    "high": 290.6,
+    "low": 286.05,
+    "close": 286.8,
+    "volume": 1757915.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 288.05,
+    "high": 291.5,
+    "low": 283.1,
+    "close": 283.8,
+    "volume": 3085939.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 285.05,
+    "high": 288.3,
+    "low": 283.35,
+    "close": 287.9,
+    "volume": 1310935.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 288.9,
+    "high": 289.8,
+    "low": 285.0,
+    "close": 286.1,
+    "volume": 632007.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 282.05,
+    "high": 283.7,
+    "low": 277.9,
+    "close": 281.95,
+    "volume": 3819787.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 282.0,
+    "high": 284.0,
+    "low": 278.5,
+    "close": 279.95,
+    "volume": 1950496.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 279.2,
+    "high": 281.1,
+    "low": 275.0,
+    "close": 276.4,
+    "volume": 2290776.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 275.8,
+    "high": 279.8,
+    "low": 274.0,
+    "close": 276.35,
+    "volume": 3653581.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 278.6,
+    "high": 278.6,
+    "low": 273.95,
+    "close": 276.55,
+    "volume": 1979660.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 276.1,
+    "high": 280.5,
+    "low": 272.35,
+    "close": 274.9,
+    "volume": 5235133.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 265.1,
+    "high": 279.9,
+    "low": 262.9,
+    "close": 269.5,
+    "volume": 15980536.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 269.0,
+    "high": 274.3,
+    "low": 267.35,
+    "close": 267.85,
+    "volume": 3643932.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 268.1,
+    "high": 271.65,
+    "low": 264.65,
+    "close": 266.45,
+    "volume": 6000539.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 266.8,
+    "high": 277.4,
+    "low": 266.5,
+    "close": 274.0,
+    "volume": 9529258.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 272.0,
+    "high": 274.0,
+    "low": 267.95,
+    "close": 270.65,
+    "volume": 4893893.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 271.6,
+    "high": 279.55,
+    "low": 269.55,
+    "close": 277.95,
+    "volume": 6026935.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 278.55,
+    "high": 280.85,
+    "low": 274.0,
+    "close": 274.9,
+    "volume": 3886000.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 276.0,
+    "high": 277.15,
+    "low": 270.75,
+    "close": 274.05,
+    "volume": 2417862.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 274.35,
+    "high": 277.25,
+    "low": 273.2,
+    "close": 273.85,
+    "volume": 2321527.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 278.0,
+    "high": 286.3,
+    "low": 277.8,
+    "close": 281.15,
+    "volume": 10797588.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 280.9,
+    "high": 285.3,
+    "low": 277.9,
+    "close": 282.65,
+    "volume": 2687916.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 282.6,
+    "high": 282.9,
+    "low": 278.4,
+    "close": 280.35,
+    "volume": 2244434.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 280.35,
+    "high": 282.15,
+    "low": 275.9,
+    "close": 280.35,
+    "volume": 2344692.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 281.0,
+    "high": 283.4,
+    "low": 279.1,
+    "close": 282.05,
+    "volume": 2316989.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 281.9,
+    "high": 281.9,
+    "low": 276.55,
+    "close": 277.1,
+    "volume": 2046853.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 277.0,
+    "high": 280.45,
+    "low": 274.25,
+    "close": 275.0,
+    "volume": 1795640.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 277.0,
+    "high": 279.6,
+    "low": 276.35,
+    "close": 279.05,
+    "volume": 2890631.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 279.95,
+    "high": 288.5,
+    "low": 279.45,
+    "close": 287.8,
+    "volume": 3733700.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 290.95,
+    "high": 292.0,
+    "low": 283.85,
+    "close": 285.65,
+    "volume": 2835986.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 286.05,
+    "high": 287.6,
+    "low": 282.1,
+    "close": 284.95,
+    "volume": 2580356.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 286.05,
+    "high": 289.9,
+    "low": 281.5,
+    "close": 282.4,
+    "volume": 1881580.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 281.75,
+    "high": 282.4,
+    "low": 274.55,
+    "close": 278.0,
+    "volume": 2319622.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 279.7,
+    "high": 279.7,
+    "low": 273.35,
+    "close": 275.8,
+    "volume": 1802773.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 275.85,
+    "high": 276.3,
+    "low": 273.0,
+    "close": 274.3,
+    "volume": 1057552.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 275.0,
+    "high": 280.25,
+    "low": 271.6,
+    "close": 279.7,
+    "volume": 1631977.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 279.7,
+    "high": 279.7,
+    "low": 269.7,
+    "close": 271.75,
+    "volume": 2635929.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 272.0,
+    "high": 277.5,
+    "low": 268.5,
+    "close": 275.2,
+    "volume": 2546678.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 275.2,
+    "high": 285.25,
+    "low": 275.05,
+    "close": 277.8,
+    "volume": 4311169.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 279.4,
+    "high": 283.75,
+    "low": 276.85,
+    "close": 283.15,
+    "volume": 2334561.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 283.0,
+    "high": 288.8,
+    "low": 283.0,
+    "close": 287.6,
+    "volume": 2857546.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 287.55,
+    "high": 290.25,
+    "low": 285.1,
+    "close": 286.25,
+    "volume": 1150976.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 284.3,
+    "high": 285.0,
+    "low": 281.15,
+    "close": 283.5,
+    "volume": 1233353.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 283.5,
+    "high": 287.35,
+    "low": 283.35,
+    "close": 286.25,
+    "volume": 3145379.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 287.35,
+    "high": 290.75,
+    "low": 284.75,
+    "close": 287.05,
+    "volume": 3185020.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 287.45,
+    "high": 294.0,
+    "low": 284.75,
+    "close": 292.65,
+    "volume": 3476859.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 293.55,
+    "high": 296.4,
+    "low": 291.6,
+    "close": 294.1,
+    "volume": 2466469.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 296.45,
+    "high": 296.45,
+    "low": 292.7,
+    "close": 294.8,
+    "volume": 1697212.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 296.5,
+    "high": 316.1,
+    "low": 295.0,
+    "close": 314.55,
+    "volume": 24308241.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 316.1,
+    "high": 318.9,
+    "low": 309.95,
+    "close": 313.35,
+    "volume": 6023960.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 314.9,
+    "high": 318.0,
+    "low": 309.45,
+    "close": 310.5,
+    "volume": 2341110.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 308.2,
+    "high": 311.9,
+    "low": 305.85,
+    "close": 309.55,
+    "volume": 5780455.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 309.55,
+    "high": 312.75,
+    "low": 305.15,
+    "close": 308.55,
+    "volume": 2344174.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 310.05,
+    "high": 315.7,
+    "low": 306.0,
+    "close": 314.1,
+    "volume": 3758145.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 314.1,
+    "high": 319.4,
+    "low": 309.5,
+    "close": 311.15,
+    "volume": 3182203.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 311.2,
+    "high": 312.7,
+    "low": 305.05,
+    "close": 307.1,
+    "volume": 3775651.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 309.45,
+    "high": 310.4,
+    "low": 305.0,
+    "close": 308.25,
+    "volume": 2069927.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 308.25,
+    "high": 321.6,
+    "low": 305.5,
+    "close": 319.9,
+    "volume": 8374754.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 319.9,
+    "high": 320.2,
+    "low": 306.4,
+    "close": 309.5,
+    "volume": 4155251.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 309.5,
+    "high": 312.35,
+    "low": 278.55,
+    "close": 285.85,
+    "volume": 28986822.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 290.9,
+    "high": 298.7,
+    "low": 290.0,
+    "close": 294.2,
+    "volume": 15984613.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 294.95,
+    "high": 309.3,
+    "low": 293.0,
+    "close": 308.05,
+    "volume": 12463499.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 307.0,
+    "high": 309.6,
+    "low": 303.0,
+    "close": 309.0,
+    "volume": 3052968.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 306.85,
+    "high": 316.75,
+    "low": 306.05,
+    "close": 314.0,
+    "volume": 5458689.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 315.2,
+    "high": 317.85,
+    "low": 311.0,
+    "close": 314.45,
+    "volume": 3272655.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 315.45,
+    "high": 315.45,
+    "low": 300.5,
+    "close": 301.85,
+    "volume": 3633872.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 303.5,
+    "high": 305.55,
+    "low": 294.1,
+    "close": 298.55,
+    "volume": 6339116.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 300.0,
+    "high": 303.5,
+    "low": 292.8,
+    "close": 300.2,
+    "volume": 3353520.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 303.2,
+    "high": 303.2,
+    "low": 293.1,
+    "close": 294.75,
+    "volume": 3609963.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 298.1,
+    "high": 299.4,
+    "low": 290.9,
+    "close": 295.1,
+    "volume": 2924572.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 297.8,
+    "high": 298.65,
+    "low": 289.0,
+    "close": 291.7,
+    "volume": 5839880.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 294.95,
+    "high": 298.75,
+    "low": 291.8,
+    "close": 296.9,
+    "volume": 6316641.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 290.0,
+    "high": 293.8,
+    "low": 270.0,
+    "close": 284.65,
+    "volume": 8065063.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 280.8,
+    "high": 284.75,
+    "low": 267.4,
+    "close": 269.9,
+    "volume": 6350038.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 267.4,
+    "high": 283.5,
+    "low": 260.7,
+    "close": 279.4,
+    "volume": 6854966.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 290.0,
+    "high": 294.0,
+    "low": 282.6,
+    "close": 291.25,
+    "volume": 5480961.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 290.0,
+    "high": 296.8,
+    "low": 290.0,
+    "close": 293.65,
+    "volume": 2366082.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 290.95,
+    "high": 295.45,
+    "low": 283.65,
+    "close": 294.75,
+    "volume": 2423804.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 291.85,
+    "high": 302.35,
+    "low": 284.2,
+    "close": 300.9,
+    "volume": 5297331.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 302.65,
+    "high": 307.9,
+    "low": 300.4,
+    "close": 306.7,
+    "volume": 5004499.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 305.1,
+    "high": 313.25,
+    "low": 302.5,
+    "close": 308.95,
+    "volume": 4686621.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 308.0,
+    "high": 312.0,
+    "low": 301.1,
+    "close": 302.55,
+    "volume": 6236977.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 304.0,
+    "high": 309.8,
+    "low": 300.6,
+    "close": 308.65,
+    "volume": 4824609.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 306.7,
+    "high": 306.7,
+    "low": 296.6,
+    "close": 302.65,
+    "volume": 4916102.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 303.25,
+    "high": 306.0,
+    "low": 295.35,
+    "close": 303.75,
+    "volume": 7805766.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 303.7,
+    "high": 309.15,
+    "low": 299.3,
+    "close": 306.55,
+    "volume": 2846316.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 308.0,
+    "high": 311.75,
+    "low": 306.0,
+    "close": 310.15,
+    "volume": 3510885.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 310.15,
+    "high": 310.35,
+    "low": 303.5,
+    "close": 305.7,
+    "volume": 2951795.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 304.8,
+    "high": 308.1,
+    "low": 303.35,
+    "close": 306.5,
+    "volume": 1307604.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 308.8,
+    "high": 311.4,
+    "low": 302.5,
+    "close": 303.85,
+    "volume": 2470708.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 303.85,
+    "high": 307.5,
+    "low": 300.85,
+    "close": 305.3,
+    "volume": 1681412.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 305.0,
+    "high": 305.85,
+    "low": 294.8,
+    "close": 296.6,
+    "volume": 9105927.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 287.1,
+    "high": 297.25,
+    "low": 284.45,
+    "close": 293.05,
+    "volume": 17619024.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 293.65,
+    "high": 293.65,
+    "low": 281.7,
+    "close": 283.25,
+    "volume": 6870390.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 280.0,
+    "high": 287.6,
+    "low": 272.15,
+    "close": 282.0,
+    "volume": 7099198.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 277.4,
+    "high": 278.5,
+    "low": 268.0,
+    "close": 269.25,
+    "volume": 6504593.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 270.25,
+    "high": 273.1,
+    "low": 263.4,
+    "close": 267.3,
+    "volume": 3505279.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 266.65,
+    "high": 270.05,
+    "low": 262.0,
+    "close": 262.75,
+    "volume": 3498921.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 255.0,
+    "high": 257.9,
+    "low": 249.7,
+    "close": 256.85,
+    "volume": 5806106.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 260.45,
+    "high": 265.3,
+    "low": 258.3,
+    "close": 261.8,
+    "volume": 5046203.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 263.8,
+    "high": 268.85,
+    "low": 256.8,
+    "close": 258.0,
+    "volume": 4767483.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 255.0,
+    "high": 259.35,
+    "low": 250.95,
+    "close": 255.55,
+    "volume": 4928562.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 254.0,
+    "high": 258.05,
+    "low": 251.6,
+    "close": 256.1,
+    "volume": 3401711.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 253.85,
+    "high": 257.05,
+    "low": 246.95,
+    "close": 251.2,
+    "volume": 5145342.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 251.45,
+    "high": 260.55,
+    "low": 249.7,
+    "close": 256.85,
+    "volume": 7837935.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 257.5,
+    "high": 272.0,
+    "low": 257.5,
+    "close": 270.0,
+    "volume": 8530540.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 268.6,
+    "high": 273.25,
+    "low": 262.7,
+    "close": 264.15,
+    "volume": 7163097.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 265.35,
+    "high": 268.0,
+    "low": 258.5,
+    "close": 259.25,
+    "volume": 3301085.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 252.9,
+    "high": 254.95,
+    "low": 245.15,
+    "close": 252.3,
+    "volume": 7400338.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 253.75,
+    "high": 257.0,
+    "low": 248.65,
+    "close": 252.65,
+    "volume": 3882589.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 258.0,
+    "high": 269.35,
+    "low": 256.25,
+    "close": 262.35,
+    "volume": 7394398.0,
+    "symbol": "MANAPPURAM",
+    "source": "dhan_daily"
+  }
+]

@@ -11,8 +11,10 @@ from .backfill import backfill_option_rolling_atm, backfill_spot_1m
 from .backtest import (
     build_dhan_spot_5m_with_tradingview_overlay,
     parse_tradingview_export_csv,
+    parse_tradingview_pivot_lookup,
     run_backtest,
 )
+from .comparison import write_trade_comparison_report
 from .config import load_config
 from .dhan_auth import DhanAuthenticator
 from .dhan_market_data import DhanHistoricalClient
@@ -58,6 +60,12 @@ def build_parser() -> argparse.ArgumentParser:
     auth_check = subparsers.add_parser("token-check", help="Validate Dhan auth against profile and option endpoints.")
     auth_check.set_defaults(func=command_token_check)
 
+    compare = subparsers.add_parser("compare-tv-trades", help="Compare TradingView trade export with local backtest trades.")
+    compare.add_argument("--tv-trades-csv", dest="tv_trades_csv", type=Path, required=True)
+    compare.add_argument("--local-trades-csv", dest="local_trades_csv", type=Path, required=True)
+    compare.add_argument("--output", dest="output_csv", type=Path, required=True)
+    compare.set_defaults(func=command_compare_tv_trades)
+
     doctor_cmd = subparsers.add_parser("doctor", help="Validate local config.")
     doctor_cmd.set_defaults(func=command_doctor)
     return parser
@@ -87,7 +95,7 @@ def command_backtest(args: argparse.Namespace) -> None:
     client = build_historical_client(config)
     start = date.fromisoformat(args.from_date)
     end = date.fromisoformat(args.to_date)
-    signal_candles, signal_source = resolve_signal_candles(args, config, client, start, end)
+    signal_candles, signal_source, pivot_lookup = resolve_signal_candles(args, config, client, start, end)
     result = run_backtest(
         config,
         client,
@@ -96,6 +104,7 @@ def command_backtest(args: argparse.Namespace) -> None:
         signal_candles=signal_candles,
         signal_source=signal_source,
         include_options=not args.index_only,
+        pivot_lookup=pivot_lookup,
     )
     output_dir = config.paths.output_root / f"{start}_{end}"
     write_backtest_report(output_dir, result)
@@ -106,7 +115,7 @@ def command_replay_day(args: argparse.Namespace) -> None:
     config = load_config(args.config)
     client = build_historical_client(config)
     trade_date = date.fromisoformat(args.trade_date)
-    signal_candles, signal_source = resolve_signal_candles(args, config, client, trade_date, trade_date)
+    signal_candles, signal_source, pivot_lookup = resolve_signal_candles(args, config, client, trade_date, trade_date)
     result = run_backtest(
         config,
         client,
@@ -115,6 +124,7 @@ def command_replay_day(args: argparse.Namespace) -> None:
         signal_candles=signal_candles,
         signal_source=signal_source,
         include_options=not args.index_only,
+        pivot_lookup=pivot_lookup,
     )
     payload = {
         "trade_date": trade_date.isoformat(),
@@ -156,6 +166,27 @@ def command_token_check(args: argparse.Namespace) -> None:
     print(json.dumps(payload, indent=2, default=str))
 
 
+def command_compare_tv_trades(args: argparse.Namespace) -> None:
+    summary = write_trade_comparison_report(
+        tradingview_csv=args.tv_trades_csv,
+        local_trades_csv=args.local_trades_csv,
+        output_csv=args.output_csv,
+    )
+    print(
+        json.dumps(
+            {
+                "output_csv": str(args.output_csv),
+                "tradingview_trades": summary.tradingview_trades,
+                "local_trades": summary.local_trades,
+                "matched_trades": summary.matched_trades,
+                "tradingview_only_trades": summary.tradingview_only_trades,
+                "local_only_trades": summary.local_only_trades,
+            },
+            indent=2,
+        )
+    )
+
+
 def build_historical_client(config) -> DhanHistoricalClient:
     auth = DhanAuthenticator(config.dhan)
     access_token = auth.get_access_token().token
@@ -172,14 +203,19 @@ def resolve_signal_candles(
     if args.tv_csv and args.tv_overlay_csv:
         raise SystemExit("Use either --tv-csv or --tv-overlay-csv, not both.")
     if args.tv_csv:
-        return parse_tradingview_export_csv(args.tv_csv, timezone=config.strategy.timezone), "tradingview_5m_csv"
+        return (
+            parse_tradingview_export_csv(args.tv_csv, timezone=config.strategy.timezone),
+            "tradingview_5m_csv",
+            parse_tradingview_pivot_lookup(args.tv_csv, timezone=config.strategy.timezone),
+        )
     if args.tv_overlay_csv:
         overlay_candles = parse_tradingview_export_csv(args.tv_overlay_csv, timezone=config.strategy.timezone)
         return (
             build_dhan_spot_5m_with_tradingview_overlay(config, client, start, end, overlay_candles),
             "dhan_ohlc_tv_volume_overlay",
+            parse_tradingview_pivot_lookup(args.tv_overlay_csv, timezone=config.strategy.timezone),
         )
-    return None, "dhan_spot_1m"
+    return None, "dhan_spot_1m", None
 
 
 if __name__ == "__main__":

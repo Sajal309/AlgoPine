@@ -1,0 +1,9 @@
+scan_date,execution_date,symbol,company_name,industry,security_id,exchange_segment,instrument,setup_type,score,rs20,rs60,relative_volume,trigger_price,structural_stop,previous_high,previous_low,setup_close,regime,risk_multiplier,notes
+2026-03-25,2026-03-27,CPPLUS,Aditya Infotech Ltd.,Capital Goods,758858,NSE_EQ,EQUITY,potent_day,0.979291,0.227128,0.213467,2.515278,1840.7,1681.3,1840.7,1681.3,1809.4,weak,0.0,{'rank_score': 0.979291}
+2026-03-25,2026-03-27,BALRAMCHIN,Balrampur Chini Mills Ltd.,Fast Moving Consumer Goods,341,NSE_EQ,EQUITY,potent_day,0.946339,0.112813,0.175723,1.606911,514.0,482.7,514.0,482.7,508.5,weak,0.0,{'rank_score': 0.946339}
+2026-03-25,2026-03-27,LINDEINDIA,Linde India Ltd.,Chemicals,1627,NSE_EQ,EQUITY,inside_day,0.945881,0.108491,0.236698,1.473306,7514.0,7282.0,7514.0,7282.0,7356.5,weak,0.0,{'rank_score': 0.945881}
+2026-03-25,2026-03-27,EMCURE,Emcure Pharmaceuticals Ltd.,Healthcare,24398,NSE_EQ,EQUITY,ema_compression,0.927918,0.11077,0.1349,1.569655,1621.7,1544.1,1621.7,1544.1,1593.4,weak,0.0,{'rank_score': 0.927918}
+2026-03-25,2026-03-27,GPIL,Godawari Power & Ispat Ltd.,Capital Goods,13409,NSE_EQ,EQUITY,potent_day,0.902517,0.032352,0.081555,2.942078,281.5,264.55,281.5,264.55,277.3,weak,0.0,{'rank_score': 0.902517}
+2026-03-25,2026-03-27,LUPIN,Lupin Ltd.,Healthcare,10440,NSE_EQ,EQUITY,ema_compression,0.861213,0.043285,0.127515,1.165666,2360.7,2331.2,2360.7,2331.2,2347.6,weak,0.0,{'rank_score': 0.861213}
+2026-03-25,2026-03-27,DMART,Avenue Supermarts Ltd.,Consumer Services,19913,NSE_EQ,EQUITY,potent_day,0.85286,0.015977,0.032418,3.057602,3939.0,3761.0,3939.0,3761.0,3910.8,weak,0.0,{'rank_score': 0.85286}
+2026-03-25,2026-03-27,PIRAMALFIN,Piramal Finance Ltd.,Financial Services,759551,NSE_EQ,EQUITY,inside_day,0.85,0.032866,0.127464,1.147553,1821.4,1780.3,1821.4,1780.3,1813.3,weak,0.0,{'rank_score': 0.85}

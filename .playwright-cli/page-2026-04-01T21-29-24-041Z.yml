@@ -1,0 +1,127 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - heading "AlgoPine V1" [level=1] [ref=e6]
+    - paragraph [ref=e7]: Chart-first local backtesting with strategy authoring, historical run recall, and TradingView-style tester flow.
+  - generic [ref=e8]:
+    - complementary [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: New Strategy
+        - textbox "My custom strategy" [ref=e12]
+        - textbox "Short description" [ref=e13]
+        - generic [ref=e14]:
+          - combobox [ref=e15]:
+            - option "Pine" [selected]
+            - option "Python"
+          - button "Create Strategy" [ref=e16] [cursor=pointer]
+        - generic [ref=e17]: A template is created automatically, then you can paste your own script into the editor and save a new version.
+      - generic [ref=e18]:
+        - generic [ref=e19]: Strategy
+        - combobox [ref=e20]
+      - generic [ref=e21]:
+        - generic [ref=e22]: Source Editor
+        - textbox [ref=e23]
+        - button "Save as New Version" [disabled] [ref=e25]
+      - generic [ref=e26]:
+        - generic [ref=e27]: Segment
+        - combobox [ref=e28]:
+          - option "Index" [selected]
+          - option "Equity"
+          - option "Options"
+        - generic [ref=e29]: Instrument
+        - combobox [ref=e30]
+        - generic [ref=e31]: Timeframe
+        - combobox [ref=e32]:
+          - option "1m"
+          - option "3m"
+          - option "5m" [selected]
+          - option "15m"
+          - option "30m"
+          - option "45m"
+          - option "1h"
+          - option "1d"
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - text: Start
+            - textbox [ref=e35]: 2025-09-08
+          - generic [ref=e36]:
+            - text: End
+            - textbox [ref=e37]: 2025-10-15
+      - generic [ref=e39]: Strategy Inputs
+      - generic [ref=e40]:
+        - generic [ref=e41]: Robustness Checks
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]: Parameter Sensitivity
+            - checkbox "Parameter Sensitivity" [checked] [ref=e45]
+          - generic [ref=e46]:
+            - generic [ref=e47]: Walk-Forward
+            - checkbox "Walk-Forward" [checked] [ref=e48]
+          - generic [ref=e49]:
+            - generic [ref=e50]: Walk-Forward Folds
+            - spinbutton "Walk-Forward Folds" [ref=e51]: "3"
+          - generic [ref=e52]:
+            - generic [ref=e53]: Monte Carlo
+            - checkbox "Monte Carlo" [checked] [ref=e54]
+          - generic [ref=e55]:
+            - generic [ref=e56]: Monte Carlo Iterations
+            - spinbutton "Monte Carlo Iterations" [ref=e57]: "250"
+          - generic [ref=e58]:
+            - generic [ref=e59]: Return Distribution
+            - checkbox "Return Distribution" [checked] [ref=e60]
+        - generic [ref=e61]: "Video-derived robustness checks for user-edited strategies: sensitivity, walk-forward, Monte Carlo, and return distribution."
+      - button "Run Backtest" [disabled] [ref=e62]
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - heading "Recent Runs" [level=3] [ref=e65]
+          - generic [ref=e66]: 0 saved
+        - generic [ref=e68]: No saved runs for this strategy yet.
+    - generic [ref=e69]:
+      - generic [ref=e71]:
+        - heading "NIFTY 5m" [level=2] [ref=e72]
+        - paragraph [ref=e73]: Run a strategy or load a saved run to populate the chart and tester dock.
+      - generic [ref=e74]:
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - heading "Run Snapshot" [level=3] [ref=e77]
+            - generic [ref=e78]: No run loaded
+          - generic [ref=e79]:
+            - generic [ref=e80]: Strategy
+            - generic [ref=e81]: language
+            - generic [ref=e82]: v?
+            - generic [ref=e83]: 2025-09-08 to 2025-10-15
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - heading "Indicators" [level=3] [ref=e86]
+            - generic [ref=e87]: 0 active
+          - generic [ref=e89]: Run a strategy to inspect overlays.
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - heading "Selected Trade" [level=3] [ref=e92]
+            - generic [ref=e93]: No trade selected
+          - generic [ref=e94]: Select a row in the trade ledger to focus the chart on that position window.
+      - table [ref=e97]:
+        - row "Charting by TradingView" [ref=e98]:
+          - cell
+          - cell "Charting by TradingView" [ref=e99]:
+            - link "Charting by TradingView" [ref=e103] [cursor=pointer]:
+              - /url: https://www.tradingview.com/?utm_medium=lwc-link&utm_campaign=lwc-chart&utm_source=127.0.0.1/
+              - img [ref=e104]
+          - cell
+        - row [ref=e108]:
+          - cell
+          - cell [ref=e109]
+          - cell
+      - generic [ref=e113]:
+        - generic [ref=e114]:
+          - button "Overview" [ref=e115] [cursor=pointer]
+          - button "Metrics" [ref=e116] [cursor=pointer]
+          - button "List of trades" [ref=e117] [cursor=pointer]
+          - button "Robustness" [ref=e118] [cursor=pointer]
+        - generic [ref=e119]:
+          - generic [ref=e120]:
+            - heading "Run Context" [level=3] [ref=e121]
+            - generic [ref=e122]: "{}"
+          - generic [ref=e123]:
+            - heading "Strategy Snapshot" [level=3] [ref=e124]
+            - generic [ref=e125]: "{}"
+          - heading "Performance" [level=3] [ref=e127]

@@ -1,0 +1,42 @@
+[     239ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:21608
+[     447ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/favicon.ico:0
+[  427197ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/src/App.tsx?t=1774996020692:0
+[  427215ms] [ERROR] [vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:881
+[  550446ms] Error: Value is undefined
+    at ensureDefined (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:567:11)
+    at ChartApi.removeSeries (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:12509:20)
+    at http://127.0.0.1:5173/src/components/ChartView.tsx?t=1774995569039:131:13
+    at safelyCallDestroy (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16796:13)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16923:19)
+    at commitPassiveUnmountInsideDeletedTreeOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18333:17)
+    at commitPassiveUnmountEffectsInsideOfDeletedTree_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18295:13)
+    at commitPassiveUnmountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18231:19)
+    at commitPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18219:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:19542:11)
+[  550510ms] [ERROR] The above error occurred in the <ChartView> component:
+
+    at ChartView (http://127.0.0.1:5173/src/components/ChartView.tsx?t=1774995569039:27:29)
+    at section
+    at section
+    at main
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1774995984541:34:39)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:14079
+[  550547ms] Error: Value is undefined
+    at ensureDefined (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:567:11)
+    at ChartApi.removeSeries (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:12509:20)
+    at http://127.0.0.1:5173/src/components/ChartView.tsx?t=1774995569039:131:13
+    at safelyCallDestroy (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16796:13)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16923:19)
+    at commitPassiveUnmountInsideDeletedTreeOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18333:17)
+    at commitPassiveUnmountEffectsInsideOfDeletedTree_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18295:13)
+    at commitPassiveUnmountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18231:19)
+    at commitPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18219:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:19542:11)
+[  567992ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/src/components/ChartView.tsx?t=1774996161485:0
+[  568000ms] [ERROR] [vite] Failed to reload /src/components/ChartView.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:881
+[  615070ms] [ERROR] [vite] SyntaxError: The requested module '/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c' does not provide an export named 'LineSeries' @ http://127.0.0.1:5173/@vite/client:881
+[  615082ms] [ERROR] [vite] Failed to reload /src/components/ChartView.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:881
+[  615165ms] [ERROR] [vite] SyntaxError: The requested module '/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c' does not provide an export named 'LineSeries' @ http://127.0.0.1:5173/@vite/client:881
+[  615165ms] [ERROR] [vite] Failed to reload /src/components/ChartView.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:881

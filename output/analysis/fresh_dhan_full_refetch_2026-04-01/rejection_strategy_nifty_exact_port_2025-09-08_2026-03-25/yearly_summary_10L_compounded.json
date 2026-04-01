@@ -1,0 +1,26 @@
+[
+  {
+    "period": "2025",
+    "start_capital_inr": 1000000.0,
+    "end_capital_inr": 1001216.69,
+    "net_pnl_inr": 1216.69,
+    "return_pct": 0.12,
+    "trades": 21,
+    "win_rate_pct": 42.86,
+    "profit_factor": 1.222,
+    "avg_trade_inr": 57.94,
+    "max_drawdown_inr": 1859.83
+  },
+  {
+    "period": "2026",
+    "start_capital_inr": 1001216.69,
+    "end_capital_inr": 1033694.97,
+    "net_pnl_inr": 32478.28,
+    "return_pct": 3.24,
+    "trades": 15,
+    "win_rate_pct": 53.33,
+    "profit_factor": 15.614,
+    "avg_trade_inr": 2165.22,
+    "max_drawdown_inr": 972.99
+  }
+]

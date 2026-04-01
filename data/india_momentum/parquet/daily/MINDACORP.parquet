@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 498.05,
+    "high": 515.4,
+    "low": 498.05,
+    "close": 507.1,
+    "volume": 395990.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 504.5,
+    "high": 518.9,
+    "low": 500.4,
+    "close": 507.6,
+    "volume": 886331.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 509.0,
+    "high": 511.8,
+    "low": 505.0,
+    "close": 506.7,
+    "volume": 76256.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 513.8,
+    "high": 517.5,
+    "low": 498.75,
+    "close": 502.5,
+    "volume": 169107.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 505.4,
+    "high": 507.9,
+    "low": 501.7,
+    "close": 504.0,
+    "volume": 57672.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 504.8,
+    "high": 528.8,
+    "low": 504.8,
+    "close": 520.6,
+    "volume": 523065.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 521.8,
+    "high": 525.5,
+    "low": 514.0,
+    "close": 515.25,
+    "volume": 213802.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 518.9,
+    "high": 521.85,
+    "low": 508.7,
+    "close": 509.9,
+    "volume": 136649.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 509.0,
+    "high": 511.0,
+    "low": 503.4,
+    "close": 507.0,
+    "volume": 98014.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 507.0,
+    "high": 513.55,
+    "low": 504.75,
+    "close": 511.6,
+    "volume": 103351.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 511.6,
+    "high": 515.15,
+    "low": 508.5,
+    "close": 509.65,
+    "volume": 88823.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 512.0,
+    "high": 519.5,
+    "low": 509.35,
+    "close": 518.0,
+    "volume": 147803.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 512.8,
+    "high": 543.0,
+    "low": 510.5,
+    "close": 531.75,
+    "volume": 622486.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 537.3,
+    "high": 540.0,
+    "low": 521.1,
+    "close": 531.45,
+    "volume": 492319.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 532.8,
+    "high": 550.5,
+    "low": 532.55,
+    "close": 549.25,
+    "volume": 847095.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 550.0,
+    "high": 552.1,
+    "low": 531.9,
+    "close": 532.8,
+    "volume": 261018.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 532.8,
+    "high": 552.85,
+    "low": 530.05,
+    "close": 534.5,
+    "volume": 537326.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 550.0,
+    "high": 601.65,
+    "low": 550.0,
+    "close": 579.1,
+    "volume": 25409277.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 579.0,
+    "high": 591.7,
+    "low": 570.9,
+    "close": 575.05,
+    "volume": 2277181.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 573.0,
+    "high": 584.1,
+    "low": 566.0,
+    "close": 571.3,
+    "volume": 929711.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 578.0,
+    "high": 591.85,
+    "low": 565.1,
+    "close": 568.85,
+    "volume": 1702044.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 573.3,
+    "high": 575.85,
+    "low": 567.05,
+    "close": 569.45,
+    "volume": 510752.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 575.0,
+    "high": 584.95,
+    "low": 566.25,
+    "close": 579.8,
+    "volume": 470262.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 582.0,
+    "high": 594.0,
+    "low": 577.25,
+    "close": 588.3,
+    "volume": 1250916.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 590.9,
+    "high": 590.9,
+    "low": 577.05,
+    "close": 579.6,
+    "volume": 354339.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 577.0,
+    "high": 606.9,
+    "low": 572.85,
+    "close": 594.35,
+    "volume": 2025707.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 594.0,
+    "high": 604.8,
+    "low": 578.45,
+    "close": 582.15,
+    "volume": 897206.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 582.0,
+    "high": 590.0,
+    "low": 577.9,
+    "close": 582.05,
+    "volume": 456333.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 584.6,
+    "high": 593.4,
+    "low": 578.75,
+    "close": 588.95,
+    "volume": 454191.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 587.1,
+    "high": 587.1,
+    "low": 555.55,
+    "close": 569.65,
+    "volume": 1057728.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 570.05,
+    "high": 572.0,
+    "low": 553.25,
+    "close": 564.2,
+    "volume": 502114.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 564.6,
+    "high": 572.0,
+    "low": 559.4,
+    "close": 568.75,
+    "volume": 236231.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 569.9,
+    "high": 588.0,
+    "low": 569.9,
+    "close": 583.05,
+    "volume": 492458.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 581.25,
+    "high": 584.8,
+    "low": 566.55,
+    "close": 568.5,
+    "volume": 287792.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 571.5,
+    "high": 580.0,
+    "low": 569.0,
+    "close": 577.4,
+    "volume": 230024.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 581.65,
+    "high": 587.6,
+    "low": 567.9,
+    "close": 576.95,
+    "volume": 89301.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 585.0,
+    "high": 585.0,
+    "low": 565.2,
+    "close": 567.2,
+    "volume": 147887.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 567.75,
+    "high": 578.4,
+    "low": 563.05,
+    "close": 565.05,
+    "volume": 292510.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 565.05,
+    "high": 567.9,
+    "low": 560.0,
+    "close": 562.8,
+    "volume": 144472.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 567.0,
+    "high": 572.9,
+    "low": 564.5,
+    "close": 566.65,
+    "volume": 121352.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 566.65,
+    "high": 578.5,
+    "low": 565.0,
+    "close": 575.1,
+    "volume": 212059.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 578.1,
+    "high": 578.1,
+    "low": 565.1,
+    "close": 569.15,
+    "volume": 175987.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 569.15,
+    "high": 579.25,
+    "low": 562.15,
+    "close": 563.7,
+    "volume": 246495.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 563.7,
+    "high": 591.1,
+    "low": 563.7,
+    "close": 588.85,
+    "volume": 519357.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 589.0,
+    "high": 598.1,
+    "low": 583.0,
+    "close": 591.4,
+    "volume": 651323.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 595.0,
+    "high": 596.75,
+    "low": 566.25,
+    "close": 573.35,
+    "volume": 959199.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 582.0,
+    "high": 615.0,
+    "low": 574.1,
+    "close": 579.2,
+    "volume": 7870298.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 577.0,
+    "high": 591.45,
+    "low": 566.25,
+    "close": 590.35,
+    "volume": 580425.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 590.0,
+    "high": 604.5,
+    "low": 582.55,
+    "close": 597.4,
+    "volume": 549905.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 603.6,
+    "high": 612.25,
+    "low": 593.85,
+    "close": 607.6,
+    "volume": 811450.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 610.05,
+    "high": 619.95,
+    "low": 602.5,
+    "close": 605.35,
+    "volume": 781452.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 595.05,
+    "high": 612.0,
+    "low": 595.05,
+    "close": 601.15,
+    "volume": 294868.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 604.3,
+    "high": 613.9,
+    "low": 602.1,
+    "close": 605.45,
+    "volume": 280905.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 605.45,
+    "high": 608.15,
+    "low": 594.0,
+    "close": 595.25,
+    "volume": 213028.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 593.0,
+    "high": 619.0,
+    "low": 593.0,
+    "close": 605.3,
+    "volume": 802110.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 606.45,
+    "high": 607.95,
+    "low": 600.0,
+    "close": 601.95,
+    "volume": 167525.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 601.65,
+    "high": 601.65,
+    "low": 587.1,
+    "close": 595.2,
+    "volume": 197242.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 597.75,
+    "high": 598.0,
+    "low": 582.6,
+    "close": 586.2,
+    "volume": 171038.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 583.95,
+    "high": 595.5,
+    "low": 581.4,
+    "close": 593.4,
+    "volume": 119583.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 597.0,
+    "high": 608.0,
+    "low": 592.15,
+    "close": 595.65,
+    "volume": 261604.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 596.2,
+    "high": 597.45,
+    "low": 585.1,
+    "close": 586.7,
+    "volume": 117825.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 586.7,
+    "high": 587.0,
+    "low": 576.3,
+    "close": 581.25,
+    "volume": 253217.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 576.0,
+    "high": 588.8,
+    "low": 575.6,
+    "close": 576.65,
+    "volume": 112207.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 577.0,
+    "high": 606.0,
+    "low": 575.8,
+    "close": 600.9,
+    "volume": 601107.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 603.85,
+    "high": 606.25,
+    "low": 586.45,
+    "close": 590.25,
+    "volume": 343427.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 591.7,
+    "high": 593.95,
+    "low": 584.0,
+    "close": 590.75,
+    "volume": 136418.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 590.8,
+    "high": 590.9,
+    "low": 576.5,
+    "close": 586.15,
+    "volume": 186500.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 588.95,
+    "high": 588.95,
+    "low": 576.65,
+    "close": 582.1,
+    "volume": 110795.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 577.0,
+    "high": 583.55,
+    "low": 557.25,
+    "close": 581.4,
+    "volume": 330726.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 585.8,
+    "high": 597.65,
+    "low": 578.2,
+    "close": 586.0,
+    "volume": 229609.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 581.0,
+    "high": 588.55,
+    "low": 578.4,
+    "close": 584.05,
+    "volume": 120399.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 588.3,
+    "high": 594.6,
+    "low": 583.6,
+    "close": 584.95,
+    "volume": 135914.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 588.0,
+    "high": 598.9,
+    "low": 583.6,
+    "close": 592.35,
+    "volume": 365561.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 600.0,
+    "high": 606.95,
+    "low": 594.0,
+    "close": 597.8,
+    "volume": 578154.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 597.85,
+    "high": 617.0,
+    "low": 593.0,
+    "close": 596.05,
+    "volume": 738614.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 592.1,
+    "high": 593.0,
+    "low": 577.35,
+    "close": 581.65,
+    "volume": 253228.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 586.0,
+    "high": 598.75,
+    "low": 586.0,
+    "close": 596.65,
+    "volume": 204095.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 598.8,
+    "high": 608.5,
+    "low": 593.35,
+    "close": 605.25,
+    "volume": 217202.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 609.0,
+    "high": 609.0,
+    "low": 595.25,
+    "close": 597.25,
+    "volume": 96634.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 597.75,
+    "high": 600.25,
+    "low": 586.0,
+    "close": 587.35,
+    "volume": 125851.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 587.35,
+    "high": 589.75,
+    "low": 578.05,
+    "close": 581.3,
+    "volume": 151602.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 578.4,
+    "high": 584.9,
+    "low": 565.0,
+    "close": 566.75,
+    "volume": 216043.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 569.25,
+    "high": 571.45,
+    "low": 561.6,
+    "close": 567.15,
+    "volume": 136197.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 570.1,
+    "high": 585.0,
+    "low": 569.2,
+    "close": 574.1,
+    "volume": 146947.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 577.0,
+    "high": 586.9,
+    "low": 572.4,
+    "close": 584.9,
+    "volume": 195587.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 585.8,
+    "high": 609.35,
+    "low": 582.8,
+    "close": 602.5,
+    "volume": 775507.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 605.0,
+    "high": 614.7,
+    "low": 599.95,
+    "close": 603.05,
+    "volume": 399120.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 605.15,
+    "high": 606.0,
+    "low": 596.1,
+    "close": 597.95,
+    "volume": 342761.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 595.0,
+    "high": 604.15,
+    "low": 594.0,
+    "close": 596.0,
+    "volume": 234501.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 593.65,
+    "high": 602.15,
+    "low": 585.35,
+    "close": 586.75,
+    "volume": 146552.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 590.5,
+    "high": 594.0,
+    "low": 575.35,
+    "close": 578.5,
+    "volume": 153822.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 577.5,
+    "high": 580.5,
+    "low": 563.95,
+    "close": 579.75,
+    "volume": 201542.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 579.5,
+    "high": 585.2,
+    "low": 570.2,
+    "close": 575.0,
+    "volume": 107175.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 576.85,
+    "high": 576.85,
+    "low": 567.1,
+    "close": 569.05,
+    "volume": 162504.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 568.05,
+    "high": 572.8,
+    "low": 557.5,
+    "close": 560.8,
+    "volume": 346600.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 559.0,
+    "high": 560.7,
+    "low": 535.0,
+    "close": 544.8,
+    "volume": 313516.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 544.85,
+    "high": 547.4,
+    "low": 530.2,
+    "close": 536.15,
+    "volume": 213949.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 536.05,
+    "high": 536.05,
+    "low": 504.45,
+    "close": 524.05,
+    "volume": 416938.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 532.0,
+    "high": 573.25,
+    "low": 529.2,
+    "close": 564.55,
+    "volume": 1205847.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 560.0,
+    "high": 560.0,
+    "low": 537.45,
+    "close": 542.9,
+    "volume": 402595.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 538.95,
+    "high": 544.25,
+    "low": 525.05,
+    "close": 539.75,
+    "volume": 133458.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 542.6,
+    "high": 545.5,
+    "low": 530.7,
+    "close": 543.35,
+    "volume": 139598.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 543.35,
+    "high": 572.0,
+    "low": 541.0,
+    "close": 558.6,
+    "volume": 120500.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 555.5,
+    "high": 570.95,
+    "low": 544.95,
+    "close": 562.85,
+    "volume": 188831.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 562.85,
+    "high": 577.9,
+    "low": 542.35,
+    "close": 552.05,
+    "volume": 152046.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 550.3,
+    "high": 573.1,
+    "low": 544.35,
+    "close": 563.65,
+    "volume": 107570.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 594.4,
+    "high": 594.4,
+    "low": 568.95,
+    "close": 581.55,
+    "volume": 225538.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 579.9,
+    "high": 584.95,
+    "low": 574.35,
+    "close": 582.0,
+    "volume": 142126.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 580.5,
+    "high": 607.5,
+    "low": 576.15,
+    "close": 595.3,
+    "volume": 1325125.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 595.3,
+    "high": 597.5,
+    "low": 580.6,
+    "close": 584.2,
+    "volume": 265177.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 588.95,
+    "high": 591.1,
+    "low": 580.6,
+    "close": 589.05,
+    "volume": 301374.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 592.5,
+    "high": 606.1,
+    "low": 584.6,
+    "close": 587.2,
+    "volume": 370257.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 590.85,
+    "high": 598.35,
+    "low": 587.25,
+    "close": 595.15,
+    "volume": 168864.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 592.0,
+    "high": 596.6,
+    "low": 582.5,
+    "close": 592.1,
+    "volume": 138682.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 582.5,
+    "high": 604.9,
+    "low": 582.0,
+    "close": 598.0,
+    "volume": 467092.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 595.6,
+    "high": 597.3,
+    "low": 578.0,
+    "close": 595.15,
+    "volume": 246804.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 595.0,
+    "high": 595.0,
+    "low": 585.1,
+    "close": 587.35,
+    "volume": 90327.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 587.95,
+    "high": 590.7,
+    "low": 580.85,
+    "close": 586.05,
+    "volume": 101670.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 591.0,
+    "high": 594.9,
+    "low": 570.45,
+    "close": 572.85,
+    "volume": 110078.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 572.85,
+    "high": 586.75,
+    "low": 565.6,
+    "close": 583.3,
+    "volume": 122513.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 585.0,
+    "high": 585.85,
+    "low": 572.8,
+    "close": 579.45,
+    "volume": 181055.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 581.0,
+    "high": 581.0,
+    "low": 567.75,
+    "close": 573.65,
+    "volume": 85297.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 573.65,
+    "high": 584.5,
+    "low": 572.5,
+    "close": 579.15,
+    "volume": 171486.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 581.65,
+    "high": 582.7,
+    "low": 569.0,
+    "close": 572.45,
+    "volume": 89247.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 573.75,
+    "high": 573.75,
+    "low": 553.1,
+    "close": 555.55,
+    "volume": 182500.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 525.2,
+    "high": 548.0,
+    "low": 510.0,
+    "close": 540.8,
+    "volume": 303882.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 532.0,
+    "high": 536.45,
+    "low": 517.85,
+    "close": 525.15,
+    "volume": 199082.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 530.4,
+    "high": 542.3,
+    "low": 518.45,
+    "close": 528.35,
+    "volume": 221367.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 529.55,
+    "high": 530.0,
+    "low": 519.3,
+    "close": 520.95,
+    "volume": 104496.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 502.05,
+    "high": 518.0,
+    "low": 492.3,
+    "close": 497.65,
+    "volume": 181330.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 518.0,
+    "high": 521.6,
+    "low": 504.0,
+    "close": 507.05,
+    "volume": 649991.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 513.1,
+    "high": 513.1,
+    "low": 493.05,
+    "close": 494.25,
+    "volume": 160285.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 495.05,
+    "high": 495.1,
+    "low": 468.5,
+    "close": 481.15,
+    "volume": 470493.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 476.45,
+    "high": 486.25,
+    "low": 473.3,
+    "close": 480.85,
+    "volume": 201480.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 480.85,
+    "high": 483.7,
+    "low": 470.35,
+    "close": 481.1,
+    "volume": 231454.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 483.5,
+    "high": 495.0,
+    "low": 477.0,
+    "close": 489.35,
+    "volume": 165154.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 495.8,
+    "high": 510.0,
+    "low": 491.75,
+    "close": 505.4,
+    "volume": 188358.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 496.0,
+    "high": 505.1,
+    "low": 494.35,
+    "close": 500.6,
+    "volume": 110058.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 502.95,
+    "high": 508.0,
+    "low": 496.35,
+    "close": 502.5,
+    "volume": 199397.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 492.5,
+    "high": 494.85,
+    "low": 484.15,
+    "close": 490.85,
+    "volume": 145054.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 498.0,
+    "high": 529.9,
+    "low": 489.3,
+    "close": 521.1,
+    "volume": 266220.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 524.95,
+    "high": 554.5,
+    "low": 517.5,
+    "close": 543.95,
+    "volume": 434307.0,
+    "symbol": "MINDACORP",
+    "source": "dhan_daily"
+  }
+]

@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 887.0,
+    "high": 898.0,
+    "low": 884.0,
+    "close": 891.6,
+    "volume": 219788.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 899.0,
+    "high": 904.7,
+    "low": 889.05,
+    "close": 891.4,
+    "volume": 241933.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 891.45,
+    "high": 923.2,
+    "low": 881.05,
+    "close": 904.35,
+    "volume": 715607.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 904.9,
+    "high": 925.9,
+    "low": 894.1,
+    "close": 899.1,
+    "volume": 424039.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 901.05,
+    "high": 903.2,
+    "low": 884.0,
+    "close": 886.75,
+    "volume": 254993.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 897.25,
+    "high": 897.25,
+    "low": 880.65,
+    "close": 884.65,
+    "volume": 224699.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 888.0,
+    "high": 890.0,
+    "low": 875.0,
+    "close": 878.0,
+    "volume": 159869.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 880.0,
+    "high": 909.0,
+    "low": 877.0,
+    "close": 884.95,
+    "volume": 579411.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 890.5,
+    "high": 902.95,
+    "low": 883.0,
+    "close": 885.9,
+    "volume": 219265.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 887.55,
+    "high": 894.9,
+    "low": 880.2,
+    "close": 887.5,
+    "volume": 176964.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 887.5,
+    "high": 891.15,
+    "low": 880.75,
+    "close": 885.55,
+    "volume": 176695.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 889.0,
+    "high": 894.5,
+    "low": 882.5,
+    "close": 885.2,
+    "volume": 168093.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 887.5,
+    "high": 898.15,
+    "low": 882.35,
+    "close": 884.6,
+    "volume": 271448.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 891.0,
+    "high": 947.0,
+    "low": 887.0,
+    "close": 918.7,
+    "volume": 6826720.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 922.8,
+    "high": 924.9,
+    "low": 906.0,
+    "close": 915.5,
+    "volume": 467814.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 896.35,
+    "high": 900.0,
+    "low": 888.6,
+    "close": 898.1,
+    "volume": 346990.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 898.1,
+    "high": 899.1,
+    "low": 881.7,
+    "close": 884.2,
+    "volume": 203983.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 883.5,
+    "high": 886.1,
+    "low": 873.0,
+    "close": 875.5,
+    "volume": 216371.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 913.65,
+    "high": 937.8,
+    "low": 898.7,
+    "close": 909.45,
+    "volume": 6625203.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 903.0,
+    "high": 903.6,
+    "low": 876.75,
+    "close": 888.6,
+    "volume": 408640.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 889.95,
+    "high": 890.05,
+    "low": 875.1,
+    "close": 876.95,
+    "volume": 210034.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 877.0,
+    "high": 895.0,
+    "low": 873.05,
+    "close": 889.7,
+    "volume": 215996.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 896.55,
+    "high": 921.2,
+    "low": 890.0,
+    "close": 899.8,
+    "volume": 1072664.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 900.8,
+    "high": 903.65,
+    "low": 888.15,
+    "close": 891.65,
+    "volume": 227344.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 895.55,
+    "high": 895.55,
+    "low": 879.45,
+    "close": 882.65,
+    "volume": 192341.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 882.65,
+    "high": 892.5,
+    "low": 877.0,
+    "close": 883.1,
+    "volume": 190456.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 879.9,
+    "high": 897.8,
+    "low": 871.1,
+    "close": 874.25,
+    "volume": 316638.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 878.55,
+    "high": 881.85,
+    "low": 866.0,
+    "close": 872.65,
+    "volume": 213183.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 874.0,
+    "high": 881.9,
+    "low": 871.0,
+    "close": 871.9,
+    "volume": 144965.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 870.05,
+    "high": 871.0,
+    "low": 861.1,
+    "close": 866.0,
+    "volume": 169276.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 866.0,
+    "high": 869.0,
+    "low": 847.6,
+    "close": 849.65,
+    "volume": 218245.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 849.95,
+    "high": 909.8,
+    "low": 849.95,
+    "close": 887.0,
+    "volume": 4867103.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 881.6,
+    "high": 881.85,
+    "low": 872.0,
+    "close": 877.55,
+    "volume": 223444.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 877.55,
+    "high": 884.25,
+    "low": 870.05,
+    "close": 872.05,
+    "volume": 195685.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 876.55,
+    "high": 889.0,
+    "low": 873.5,
+    "close": 880.1,
+    "volume": 261867.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 881.8,
+    "high": 888.3,
+    "low": 875.6,
+    "close": 880.6,
+    "volume": 45719.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 890.0,
+    "high": 929.0,
+    "low": 886.1,
+    "close": 899.5,
+    "volume": 1976237.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 898.05,
+    "high": 898.05,
+    "low": 887.0,
+    "close": 892.75,
+    "volume": 131329.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 892.75,
+    "high": 898.9,
+    "low": 885.2,
+    "close": 896.25,
+    "volume": 222885.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 899.95,
+    "high": 1015.0,
+    "low": 898.0,
+    "close": 996.55,
+    "volume": 9589387.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 996.55,
+    "high": 1041.95,
+    "low": 971.15,
+    "close": 995.75,
+    "volume": 11226817.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 994.0,
+    "high": 994.0,
+    "low": 964.4,
+    "close": 969.25,
+    "volume": 1021709.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 969.6,
+    "high": 1017.7,
+    "low": 960.95,
+    "close": 976.1,
+    "volume": 2248710.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 983.35,
+    "high": 1008.4,
+    "low": 967.15,
+    "close": 994.6,
+    "volume": 1005261.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 996.3,
+    "high": 996.3,
+    "low": 968.6,
+    "close": 972.15,
+    "volume": 394978.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 972.15,
+    "high": 996.25,
+    "low": 948.0,
+    "close": 955.2,
+    "volume": 566336.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 950.0,
+    "high": 963.3,
+    "low": 932.85,
+    "close": 947.95,
+    "volume": 475953.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 950.0,
+    "high": 954.8,
+    "low": 936.3,
+    "close": 942.1,
+    "volume": 207473.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 942.95,
+    "high": 968.8,
+    "low": 942.9,
+    "close": 958.95,
+    "volume": 511240.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 962.8,
+    "high": 991.05,
+    "low": 957.65,
+    "close": 983.65,
+    "volume": 647655.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 991.95,
+    "high": 995.5,
+    "low": 961.0,
+    "close": 964.35,
+    "volume": 325150.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 938.2,
+    "high": 958.0,
+    "low": 938.2,
+    "close": 940.7,
+    "volume": 312852.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 945.3,
+    "high": 947.0,
+    "low": 920.0,
+    "close": 923.55,
+    "volume": 330293.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 926.3,
+    "high": 932.95,
+    "low": 910.55,
+    "close": 919.4,
+    "volume": 437746.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 919.4,
+    "high": 950.6,
+    "low": 915.0,
+    "close": 921.0,
+    "volume": 846346.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 924.0,
+    "high": 928.05,
+    "low": 915.55,
+    "close": 918.4,
+    "volume": 177988.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 915.1,
+    "high": 915.65,
+    "low": 898.1,
+    "close": 902.0,
+    "volume": 227001.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 896.8,
+    "high": 932.85,
+    "low": 884.0,
+    "close": 889.55,
+    "volume": 544977.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 889.0,
+    "high": 891.0,
+    "low": 871.35,
+    "close": 873.95,
+    "volume": 251423.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 874.0,
+    "high": 897.85,
+    "low": 865.8,
+    "close": 892.5,
+    "volume": 304533.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 890.0,
+    "high": 893.15,
+    "low": 876.0,
+    "close": 880.35,
+    "volume": 206548.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 883.5,
+    "high": 899.0,
+    "low": 878.05,
+    "close": 881.15,
+    "volume": 303213.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 883.85,
+    "high": 888.95,
+    "low": 877.0,
+    "close": 880.05,
+    "volume": 149150.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 878.0,
+    "high": 878.0,
+    "low": 865.0,
+    "close": 871.35,
+    "volume": 140693.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 871.3,
+    "high": 885.0,
+    "low": 868.05,
+    "close": 879.85,
+    "volume": 198227.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 884.4,
+    "high": 904.0,
+    "low": 876.1,
+    "close": 901.0,
+    "volume": 588166.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 900.85,
+    "high": 918.0,
+    "low": 875.6,
+    "close": 879.0,
+    "volume": 405557.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 872.0,
+    "high": 884.25,
+    "low": 837.25,
+    "close": 845.75,
+    "volume": 565901.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 840.0,
+    "high": 850.95,
+    "low": 816.05,
+    "close": 844.9,
+    "volume": 442418.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 847.4,
+    "high": 862.4,
+    "low": 835.0,
+    "close": 837.0,
+    "volume": 200832.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 836.0,
+    "high": 854.9,
+    "low": 826.15,
+    "close": 850.5,
+    "volume": 211112.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 853.9,
+    "high": 862.75,
+    "low": 848.8,
+    "close": 857.1,
+    "volume": 153920.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 855.0,
+    "high": 867.0,
+    "low": 846.35,
+    "close": 862.3,
+    "volume": 203775.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 866.1,
+    "high": 875.5,
+    "low": 841.0,
+    "close": 844.4,
+    "volume": 327611.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 848.9,
+    "high": 851.0,
+    "low": 831.65,
+    "close": 834.95,
+    "volume": 130881.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 835.0,
+    "high": 841.7,
+    "low": 830.3,
+    "close": 834.85,
+    "volume": 123464.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 840.0,
+    "high": 844.4,
+    "low": 818.0,
+    "close": 828.25,
+    "volume": 328501.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 835.0,
+    "high": 874.95,
+    "low": 832.05,
+    "close": 858.15,
+    "volume": 717703.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 861.95,
+    "high": 871.95,
+    "low": 850.15,
+    "close": 852.75,
+    "volume": 170439.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 854.5,
+    "high": 854.5,
+    "low": 844.0,
+    "close": 850.15,
+    "volume": 178724.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 850.0,
+    "high": 851.45,
+    "low": 837.0,
+    "close": 838.7,
+    "volume": 151501.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 839.55,
+    "high": 848.15,
+    "low": 828.65,
+    "close": 830.45,
+    "volume": 124592.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 834.55,
+    "high": 836.8,
+    "low": 820.05,
+    "close": 826.25,
+    "volume": 306463.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 832.0,
+    "high": 847.6,
+    "low": 830.35,
+    "close": 845.1,
+    "volume": 140039.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 848.0,
+    "high": 848.0,
+    "low": 833.0,
+    "close": 834.9,
+    "volume": 90666.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 834.9,
+    "high": 845.0,
+    "low": 828.2,
+    "close": 840.15,
+    "volume": 113946.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 840.0,
+    "high": 845.0,
+    "low": 832.0,
+    "close": 833.2,
+    "volume": 167507.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 834.55,
+    "high": 836.7,
+    "low": 820.05,
+    "close": 822.15,
+    "volume": 159660.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 827.9,
+    "high": 845.0,
+    "low": 820.85,
+    "close": 836.4,
+    "volume": 226860.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 837.0,
+    "high": 837.0,
+    "low": 825.0,
+    "close": 828.65,
+    "volume": 139827.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 829.85,
+    "high": 831.45,
+    "low": 800.1,
+    "close": 802.55,
+    "volume": 235316.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 802.55,
+    "high": 802.55,
+    "low": 779.6,
+    "close": 785.4,
+    "volume": 320917.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 794.95,
+    "high": 795.05,
+    "low": 767.0,
+    "close": 779.15,
+    "volume": 247246.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 779.1,
+    "high": 781.95,
+    "low": 768.4,
+    "close": 770.15,
+    "volume": 173187.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 773.0,
+    "high": 777.6,
+    "low": 747.0,
+    "close": 749.85,
+    "volume": 408114.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 749.9,
+    "high": 749.9,
+    "low": 726.8,
+    "close": 735.2,
+    "volume": 372734.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 739.25,
+    "high": 739.25,
+    "low": 617.55,
+    "close": 628.45,
+    "volume": 7305075.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 640.65,
+    "high": 658.15,
+    "low": 621.1,
+    "close": 632.1,
+    "volume": 4487893.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 640.7,
+    "high": 653.5,
+    "low": 629.25,
+    "close": 648.4,
+    "volume": 724428.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 649.0,
+    "high": 650.0,
+    "low": 620.15,
+    "close": 624.25,
+    "volume": 497938.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 626.0,
+    "high": 626.0,
+    "low": 598.35,
+    "close": 604.95,
+    "volume": 585584.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 603.0,
+    "high": 610.65,
+    "low": 595.95,
+    "close": 599.95,
+    "volume": 450106.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 598.8,
+    "high": 603.3,
+    "low": 578.5,
+    "close": 581.45,
+    "volume": 508976.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 577.05,
+    "high": 588.3,
+    "low": 571.45,
+    "close": 582.0,
+    "volume": 403818.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 582.0,
+    "high": 589.6,
+    "low": 570.35,
+    "close": 572.85,
+    "volume": 236681.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 572.0,
+    "high": 572.35,
+    "low": 544.15,
+    "close": 557.7,
+    "volume": 557766.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 594.65,
+    "high": 594.95,
+    "low": 561.1,
+    "close": 567.1,
+    "volume": 587645.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 560.0,
+    "high": 563.4,
+    "low": 542.55,
+    "close": 560.5,
+    "volume": 851151.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 562.95,
+    "high": 562.95,
+    "low": 542.2,
+    "close": 545.95,
+    "volume": 488395.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 545.0,
+    "high": 545.0,
+    "low": 526.55,
+    "close": 530.95,
+    "volume": 591448.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 538.75,
+    "high": 574.4,
+    "low": 533.6,
+    "close": 562.2,
+    "volume": 2678842.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 568.75,
+    "high": 568.75,
+    "low": 551.75,
+    "close": 553.7,
+    "volume": 414589.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 553.7,
+    "high": 556.0,
+    "low": 532.0,
+    "close": 533.95,
+    "volume": 516487.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 530.0,
+    "high": 530.0,
+    "low": 506.0,
+    "close": 507.75,
+    "volume": 1220512.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 495.25,
+    "high": 499.1,
+    "low": 475.8,
+    "close": 479.6,
+    "volume": 1554969.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 478.95,
+    "high": 478.95,
+    "low": 460.25,
+    "close": 463.05,
+    "volume": 1316471.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 463.05,
+    "high": 541.0,
+    "low": 458.65,
+    "close": 527.5,
+    "volume": 49247741.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 519.95,
+    "high": 545.65,
+    "low": 505.05,
+    "close": 531.55,
+    "volume": 21278172.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 536.0,
+    "high": 637.5,
+    "low": 526.05,
+    "close": 622.9,
+    "volume": 61297141.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 609.95,
+    "high": 614.0,
+    "low": 542.1,
+    "close": 556.9,
+    "volume": 22847085.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 558.4,
+    "high": 578.0,
+    "low": 528.0,
+    "close": 536.65,
+    "volume": 14571546.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 539.25,
+    "high": 540.45,
+    "low": 510.5,
+    "close": 513.95,
+    "volume": 5164871.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 519.4,
+    "high": 535.0,
+    "low": 495.0,
+    "close": 499.9,
+    "volume": 9158255.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 505.0,
+    "high": 535.4,
+    "low": 503.2,
+    "close": 517.9,
+    "volume": 12521842.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 522.0,
+    "high": 524.0,
+    "low": 506.0,
+    "close": 508.75,
+    "volume": 2995977.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 478.75,
+    "high": 502.35,
+    "low": 478.0,
+    "close": 487.8,
+    "volume": 2610138.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 486.95,
+    "high": 499.8,
+    "low": 474.0,
+    "close": 477.05,
+    "volume": 3716330.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 482.1,
+    "high": 483.0,
+    "low": 462.55,
+    "close": 467.75,
+    "volume": 1896404.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 470.0,
+    "high": 485.0,
+    "low": 460.1,
+    "close": 465.5,
+    "volume": 2436722.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 456.0,
+    "high": 465.3,
+    "low": 447.0,
+    "close": 460.65,
+    "volume": 1704810.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 471.0,
+    "high": 472.9,
+    "low": 456.05,
+    "close": 467.35,
+    "volume": 1257397.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 469.0,
+    "high": 472.85,
+    "low": 454.1,
+    "close": 457.6,
+    "volume": 981084.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 455.0,
+    "high": 457.75,
+    "low": 446.35,
+    "close": 451.85,
+    "volume": 1074237.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 447.55,
+    "high": 451.0,
+    "low": 436.9,
+    "close": 441.9,
+    "volume": 1153467.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 446.0,
+    "high": 467.9,
+    "low": 440.15,
+    "close": 451.2,
+    "volume": 5788784.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 455.9,
+    "high": 455.9,
+    "low": 434.5,
+    "close": 445.0,
+    "volume": 1614677.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 449.0,
+    "high": 469.85,
+    "low": 447.8,
+    "close": 459.75,
+    "volume": 2434446.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 452.0,
+    "high": 452.75,
+    "low": 438.25,
+    "close": 439.9,
+    "volume": 792654.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 446.05,
+    "high": 455.95,
+    "low": 439.0,
+    "close": 440.6,
+    "volume": 953676.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 435.0,
+    "high": 435.0,
+    "low": 415.0,
+    "close": 420.55,
+    "volume": 854702.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 429.0,
+    "high": 437.45,
+    "low": 421.45,
+    "close": 433.0,
+    "volume": 1082682.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 436.0,
+    "high": 448.0,
+    "low": 433.4,
+    "close": 435.65,
+    "volume": 759792.0,
+    "symbol": "NEWGEN",
+    "source": "dhan_daily"
+  }
+]

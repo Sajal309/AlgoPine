@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 490.0,
+    "high": 501.9,
+    "low": 488.0,
+    "close": 501.1,
+    "volume": 1287794.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 504.0,
+    "high": 513.1,
+    "low": 499.55,
+    "close": 511.3,
+    "volume": 2096621.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 511.3,
+    "high": 515.5,
+    "low": 508.35,
+    "close": 509.05,
+    "volume": 1579405.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 509.9,
+    "high": 513.75,
+    "low": 501.5,
+    "close": 502.5,
+    "volume": 1691028.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 502.1,
+    "high": 507.15,
+    "low": 499.55,
+    "close": 504.1,
+    "volume": 1075403.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 505.2,
+    "high": 520.0,
+    "low": 505.2,
+    "close": 510.2,
+    "volume": 1649154.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 511.95,
+    "high": 512.35,
+    "low": 505.0,
+    "close": 506.1,
+    "volume": 1197551.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 508.9,
+    "high": 523.0,
+    "low": 508.2,
+    "close": 519.0,
+    "volume": 2428381.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 518.65,
+    "high": 529.5,
+    "low": 516.45,
+    "close": 521.55,
+    "volume": 2031990.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 525.0,
+    "high": 529.6,
+    "low": 523.1,
+    "close": 525.75,
+    "volume": 1823634.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 523.95,
+    "high": 535.0,
+    "low": 523.15,
+    "close": 532.0,
+    "volume": 1875958.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 532.45,
+    "high": 551.25,
+    "low": 532.0,
+    "close": 540.05,
+    "volume": 5756908.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 541.9,
+    "high": 545.3,
+    "low": 534.0,
+    "close": 535.0,
+    "volume": 1370817.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 535.4,
+    "high": 542.5,
+    "low": 533.8,
+    "close": 537.8,
+    "volume": 1135518.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 551.0,
+    "high": 552.0,
+    "low": 542.65,
+    "close": 545.5,
+    "volume": 4396075.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 547.0,
+    "high": 549.45,
+    "low": 539.35,
+    "close": 542.95,
+    "volume": 1883318.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 542.5,
+    "high": 555.5,
+    "low": 541.1,
+    "close": 543.85,
+    "volume": 3398352.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 546.05,
+    "high": 551.0,
+    "low": 533.25,
+    "close": 535.15,
+    "volume": 2427695.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 536.0,
+    "high": 539.85,
+    "low": 527.15,
+    "close": 528.6,
+    "volume": 2098712.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 526.15,
+    "high": 528.4,
+    "low": 518.3,
+    "close": 520.1,
+    "volume": 1451737.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 521.0,
+    "high": 531.85,
+    "low": 520.2,
+    "close": 528.55,
+    "volume": 1476731.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 526.5,
+    "high": 534.35,
+    "low": 525.0,
+    "close": 530.85,
+    "volume": 1505150.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 532.9,
+    "high": 538.0,
+    "low": 528.2,
+    "close": 536.45,
+    "volume": 840361.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 537.0,
+    "high": 542.35,
+    "low": 532.05,
+    "close": 539.9,
+    "volume": 1851581.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 539.9,
+    "high": 542.8,
+    "low": 536.1,
+    "close": 541.0,
+    "volume": 1940149.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 541.0,
+    "high": 557.4,
+    "low": 538.55,
+    "close": 548.05,
+    "volume": 4233559.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 547.05,
+    "high": 547.95,
+    "low": 530.1,
+    "close": 534.45,
+    "volume": 3256894.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 534.0,
+    "high": 544.0,
+    "low": 532.55,
+    "close": 542.8,
+    "volume": 1425566.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 542.8,
+    "high": 547.5,
+    "low": 541.5,
+    "close": 546.0,
+    "volume": 1605532.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 543.0,
+    "high": 546.5,
+    "low": 538.65,
+    "close": 544.45,
+    "volume": 1373686.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 546.0,
+    "high": 549.5,
+    "low": 534.9,
+    "close": 541.05,
+    "volume": 2538458.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 541.25,
+    "high": 547.1,
+    "low": 537.6,
+    "close": 545.75,
+    "volume": 1730184.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 545.75,
+    "high": 551.5,
+    "low": 545.0,
+    "close": 548.6,
+    "volume": 2481559.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 550.0,
+    "high": 552.7,
+    "low": 536.75,
+    "close": 540.8,
+    "volume": 3399859.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 539.6,
+    "high": 539.6,
+    "low": 514.0,
+    "close": 525.2,
+    "volume": 5106756.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 531.5,
+    "high": 531.5,
+    "low": 525.3,
+    "close": 528.1,
+    "volume": 489245.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 528.25,
+    "high": 535.0,
+    "low": 522.85,
+    "close": 533.3,
+    "volume": 2656263.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 533.0,
+    "high": 538.05,
+    "low": 528.25,
+    "close": 531.15,
+    "volume": 2323758.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 531.0,
+    "high": 535.85,
+    "low": 527.8,
+    "close": 529.35,
+    "volume": 2154794.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 527.0,
+    "high": 539.9,
+    "low": 525.1,
+    "close": 536.35,
+    "volume": 2738818.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 536.5,
+    "high": 546.35,
+    "low": 531.85,
+    "close": 534.45,
+    "volume": 2691960.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 535.0,
+    "high": 541.3,
+    "low": 529.0,
+    "close": 538.15,
+    "volume": 1726926.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 538.0,
+    "high": 540.0,
+    "low": 525.5,
+    "close": 527.45,
+    "volume": 2820568.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 528.0,
+    "high": 536.25,
+    "low": 524.8,
+    "close": 532.9,
+    "volume": 1781082.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 534.0,
+    "high": 535.45,
+    "low": 525.9,
+    "close": 528.1,
+    "volume": 1525398.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 526.15,
+    "high": 531.95,
+    "low": 515.6,
+    "close": 517.35,
+    "volume": 2026463.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 522.0,
+    "high": 523.9,
+    "low": 511.2,
+    "close": 519.15,
+    "volume": 1562135.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 521.0,
+    "high": 527.0,
+    "low": 519.55,
+    "close": 522.5,
+    "volume": 878117.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 523.0,
+    "high": 529.45,
+    "low": 518.25,
+    "close": 526.85,
+    "volume": 1434139.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 527.9,
+    "high": 532.35,
+    "low": 523.05,
+    "close": 528.05,
+    "volume": 1747648.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 527.5,
+    "high": 532.9,
+    "low": 525.4,
+    "close": 528.3,
+    "volume": 1677794.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 525.05,
+    "high": 531.75,
+    "low": 522.55,
+    "close": 528.8,
+    "volume": 1755919.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 528.0,
+    "high": 535.5,
+    "low": 526.85,
+    "close": 527.65,
+    "volume": 1230818.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 526.8,
+    "high": 528.5,
+    "low": 520.95,
+    "close": 526.95,
+    "volume": 2011169.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 526.05,
+    "high": 528.7,
+    "low": 512.35,
+    "close": 513.65,
+    "volume": 2913764.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 516.0,
+    "high": 517.3,
+    "low": 503.5,
+    "close": 504.85,
+    "volume": 3532744.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 506.0,
+    "high": 507.65,
+    "low": 483.0,
+    "close": 484.55,
+    "volume": 6244965.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 487.9,
+    "high": 487.9,
+    "low": 479.5,
+    "close": 481.0,
+    "volume": 3561430.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 481.4,
+    "high": 482.4,
+    "low": 475.0,
+    "close": 476.6,
+    "volume": 2950968.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 476.6,
+    "high": 489.6,
+    "low": 473.8,
+    "close": 487.25,
+    "volume": 1486994.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 489.0,
+    "high": 490.2,
+    "low": 480.65,
+    "close": 488.0,
+    "volume": 2266552.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 489.5,
+    "high": 489.5,
+    "low": 483.45,
+    "close": 488.65,
+    "volume": 1256225.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 488.7,
+    "high": 493.4,
+    "low": 484.1,
+    "close": 491.8,
+    "volume": 1933563.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 488.05,
+    "high": 490.55,
+    "low": 480.0,
+    "close": 484.15,
+    "volume": 2109674.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 482.2,
+    "high": 484.85,
+    "low": 468.1,
+    "close": 470.2,
+    "volume": 2984285.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 470.2,
+    "high": 473.3,
+    "low": 457.9,
+    "close": 459.85,
+    "volume": 6057866.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 459.85,
+    "high": 465.0,
+    "low": 448.65,
+    "close": 461.95,
+    "volume": 4893964.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 461.9,
+    "high": 470.9,
+    "low": 449.55,
+    "close": 453.85,
+    "volume": 3062061.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 453.5,
+    "high": 456.9,
+    "low": 442.7,
+    "close": 451.2,
+    "volume": 21783593.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 452.0,
+    "high": 470.8,
+    "low": 448.9,
+    "close": 451.15,
+    "volume": 5390865.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 452.15,
+    "high": 460.0,
+    "low": 448.15,
+    "close": 457.8,
+    "volume": 2098580.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 457.8,
+    "high": 485.1,
+    "low": 457.8,
+    "close": 482.2,
+    "volume": 5749586.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 484.1,
+    "high": 487.8,
+    "low": 478.9,
+    "close": 486.45,
+    "volume": 3760447.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 484.0,
+    "high": 484.95,
+    "low": 472.15,
+    "close": 478.5,
+    "volume": 1861838.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 477.8,
+    "high": 482.55,
+    "low": 473.0,
+    "close": 475.25,
+    "volume": 1837506.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 475.25,
+    "high": 475.25,
+    "low": 467.65,
+    "close": 472.0,
+    "volume": 1792598.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 475.0,
+    "high": 479.9,
+    "low": 468.3,
+    "close": 478.25,
+    "volume": 1533200.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 479.0,
+    "high": 482.1,
+    "low": 476.1,
+    "close": 478.95,
+    "volume": 847804.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 480.0,
+    "high": 486.75,
+    "low": 477.2,
+    "close": 485.65,
+    "volume": 1158705.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 486.9,
+    "high": 488.1,
+    "low": 481.55,
+    "close": 484.35,
+    "volume": 1822866.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 481.9,
+    "high": 486.95,
+    "low": 477.3,
+    "close": 479.4,
+    "volume": 712818.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 479.0,
+    "high": 479.35,
+    "low": 470.0,
+    "close": 471.15,
+    "volume": 796387.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 469.3,
+    "high": 474.65,
+    "low": 468.0,
+    "close": 469.75,
+    "volume": 638823.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 470.05,
+    "high": 484.15,
+    "low": 469.95,
+    "close": 482.45,
+    "volume": 2308011.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 484.0,
+    "high": 503.05,
+    "low": 483.0,
+    "close": 502.0,
+    "volume": 6027942.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 505.0,
+    "high": 514.55,
+    "low": 502.2,
+    "close": 510.65,
+    "volume": 5505156.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 510.05,
+    "high": 524.1,
+    "low": 509.85,
+    "close": 516.9,
+    "volume": 3982373.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 517.25,
+    "high": 521.6,
+    "low": 511.5,
+    "close": 514.85,
+    "volume": 1579518.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 515.0,
+    "high": 518.0,
+    "low": 507.2,
+    "close": 512.6,
+    "volume": 1268975.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 512.0,
+    "high": 512.9,
+    "low": 497.0,
+    "close": 499.7,
+    "volume": 1233169.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 499.8,
+    "high": 502.3,
+    "low": 487.4,
+    "close": 490.25,
+    "volume": 1227007.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 490.0,
+    "high": 499.9,
+    "low": 479.35,
+    "close": 498.8,
+    "volume": 2300943.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 500.0,
+    "high": 502.05,
+    "low": 488.0,
+    "close": 494.15,
+    "volume": 1491221.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 493.0,
+    "high": 501.0,
+    "low": 491.5,
+    "close": 494.65,
+    "volume": 950741.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 496.5,
+    "high": 503.65,
+    "low": 490.6,
+    "close": 492.8,
+    "volume": 2548099.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 492.9,
+    "high": 500.35,
+    "low": 484.2,
+    "close": 486.35,
+    "volume": 954571.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 486.35,
+    "high": 487.75,
+    "low": 476.05,
+    "close": 479.1,
+    "volume": 1392651.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 479.5,
+    "high": 481.55,
+    "low": 471.0,
+    "close": 477.8,
+    "volume": 1565280.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 479.8,
+    "high": 494.3,
+    "low": 479.25,
+    "close": 492.35,
+    "volume": 1249211.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 492.0,
+    "high": 492.0,
+    "low": 472.5,
+    "close": 477.65,
+    "volume": 1759170.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 475.0,
+    "high": 475.0,
+    "low": 427.75,
+    "close": 440.05,
+    "volume": 24092304.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 442.0,
+    "high": 452.4,
+    "low": 438.7,
+    "close": 446.25,
+    "volume": 9881272.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 454.0,
+    "high": 461.05,
+    "low": 446.2,
+    "close": 459.0,
+    "volume": 3250586.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 458.8,
+    "high": 461.6,
+    "low": 449.1,
+    "close": 459.8,
+    "volume": 3023985.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 461.9,
+    "high": 461.9,
+    "low": 436.55,
+    "close": 440.8,
+    "volume": 2534551.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 443.0,
+    "high": 453.6,
+    "low": 440.05,
+    "close": 451.5,
+    "volume": 1249736.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 465.0,
+    "high": 475.0,
+    "low": 451.85,
+    "close": 459.15,
+    "volume": 3452273.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 458.9,
+    "high": 470.0,
+    "low": 456.0,
+    "close": 468.85,
+    "volume": 2034405.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 468.85,
+    "high": 474.9,
+    "low": 462.85,
+    "close": 473.95,
+    "volume": 1740344.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 471.55,
+    "high": 474.25,
+    "low": 465.35,
+    "close": 473.15,
+    "volume": 902590.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 474.0,
+    "high": 480.9,
+    "low": 469.55,
+    "close": 480.1,
+    "volume": 2276852.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 484.0,
+    "high": 485.4,
+    "low": 478.9,
+    "close": 483.7,
+    "volume": 1165204.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 481.0,
+    "high": 485.45,
+    "low": 475.75,
+    "close": 482.35,
+    "volume": 823108.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 481.5,
+    "high": 481.5,
+    "low": 474.5,
+    "close": 479.5,
+    "volume": 831728.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 479.0,
+    "high": 479.0,
+    "low": 468.85,
+    "close": 474.7,
+    "volume": 1171877.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 471.5,
+    "high": 492.25,
+    "low": 470.0,
+    "close": 489.95,
+    "volume": 2229748.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 489.75,
+    "high": 490.7,
+    "low": 484.45,
+    "close": 487.35,
+    "volume": 2076399.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 487.0,
+    "high": 490.85,
+    "low": 484.0,
+    "close": 486.25,
+    "volume": 1371295.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 486.25,
+    "high": 495.9,
+    "low": 477.4,
+    "close": 480.1,
+    "volume": 4010107.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 478.65,
+    "high": 495.0,
+    "low": 477.65,
+    "close": 493.95,
+    "volume": 3144930.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 495.0,
+    "high": 498.95,
+    "low": 484.35,
+    "close": 486.4,
+    "volume": 1910698.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 485.0,
+    "high": 493.0,
+    "low": 479.75,
+    "close": 490.25,
+    "volume": 1388776.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 490.25,
+    "high": 495.8,
+    "low": 487.0,
+    "close": 490.05,
+    "volume": 1377169.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 491.9,
+    "high": 506.25,
+    "low": 490.7,
+    "close": 498.65,
+    "volume": 3459654.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 498.0,
+    "high": 498.1,
+    "low": 484.35,
+    "close": 487.75,
+    "volume": 1308481.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 468.0,
+    "high": 486.85,
+    "low": 466.05,
+    "close": 481.3,
+    "volume": 2507740.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 473.0,
+    "high": 477.2,
+    "low": 464.5,
+    "close": 468.05,
+    "volume": 1507529.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 469.9,
+    "high": 482.05,
+    "low": 469.65,
+    "close": 479.5,
+    "volume": 1465343.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 476.9,
+    "high": 499.5,
+    "low": 476.9,
+    "close": 488.2,
+    "volume": 4021658.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 475.5,
+    "high": 480.45,
+    "low": 465.5,
+    "close": 478.9,
+    "volume": 2458736.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 480.0,
+    "high": 491.05,
+    "low": 478.95,
+    "close": 488.7,
+    "volume": 1802094.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 489.0,
+    "high": 498.7,
+    "low": 486.0,
+    "close": 488.0,
+    "volume": 1218087.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 484.0,
+    "high": 528.0,
+    "low": 484.0,
+    "close": 518.3,
+    "volume": 19316979.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 521.5,
+    "high": 530.5,
+    "low": 509.0,
+    "close": 512.95,
+    "volume": 4917316.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 512.95,
+    "high": 516.9,
+    "low": 496.05,
+    "close": 505.15,
+    "volume": 3366984.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 505.15,
+    "high": 512.5,
+    "low": 500.95,
+    "close": 505.8,
+    "volume": 1767086.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 505.0,
+    "high": 514.45,
+    "low": 504.3,
+    "close": 509.1,
+    "volume": 3030560.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 505.0,
+    "high": 512.9,
+    "low": 499.0,
+    "close": 505.9,
+    "volume": 3261515.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 513.0,
+    "high": 523.25,
+    "low": 505.1,
+    "close": 507.05,
+    "volume": 4377294.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 506.8,
+    "high": 506.8,
+    "low": 480.0,
+    "close": 482.7,
+    "volume": 3486905.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 491.5,
+    "high": 495.5,
+    "low": 482.05,
+    "close": 484.0,
+    "volume": 2125827.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 490.0,
+    "high": 503.55,
+    "low": 489.05,
+    "close": 494.3,
+    "volume": 3450016.0,
+    "symbol": "JSWENERGY",
+    "source": "dhan_daily"
+  }
+]

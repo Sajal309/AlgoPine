@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 1730.0,
+    "high": 1771.3,
+    "low": 1729.0,
+    "close": 1764.6,
+    "volume": 1050753.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 1778.0,
+    "high": 1782.3,
+    "low": 1751.5,
+    "close": 1754.6,
+    "volume": 1084460.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 1745.0,
+    "high": 1759.2,
+    "low": 1718.1,
+    "close": 1731.8,
+    "volume": 915451.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 1741.0,
+    "high": 1747.7,
+    "low": 1686.5,
+    "close": 1692.5,
+    "volume": 1208094.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 1705.8,
+    "high": 1710.8,
+    "low": 1640.0,
+    "close": 1658.3,
+    "volume": 1573984.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 1669.9,
+    "high": 1686.0,
+    "low": 1656.2,
+    "close": 1662.4,
+    "volume": 1245512.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 1675.0,
+    "high": 1714.0,
+    "low": 1667.0,
+    "close": 1696.6,
+    "volume": 1705824.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 1712.0,
+    "high": 1778.8,
+    "low": 1710.0,
+    "close": 1768.6,
+    "volume": 2946800.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 1768.6,
+    "high": 1774.8,
+    "low": 1745.0,
+    "close": 1771.0,
+    "volume": 900505.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 1782.0,
+    "high": 1790.9,
+    "low": 1760.9,
+    "close": 1764.0,
+    "volume": 1155805.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 1765.9,
+    "high": 1773.9,
+    "low": 1740.3,
+    "close": 1754.3,
+    "volume": 570950.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 1759.0,
+    "high": 1785.0,
+    "low": 1753.4,
+    "close": 1779.6,
+    "volume": 782670.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 1787.0,
+    "high": 1817.6,
+    "low": 1778.8,
+    "close": 1791.9,
+    "volume": 1223772.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 1806.0,
+    "high": 1827.4,
+    "low": 1803.1,
+    "close": 1824.5,
+    "volume": 2107488.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 1830.0,
+    "high": 1830.0,
+    "low": 1792.1,
+    "close": 1795.3,
+    "volume": 1490876.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 1720.0,
+    "high": 1746.6,
+    "low": 1702.2,
+    "close": 1716.9,
+    "volume": 2928020.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 1718.0,
+    "high": 1723.2,
+    "low": 1662.2,
+    "close": 1667.9,
+    "volume": 2038607.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 1673.3,
+    "high": 1673.3,
+    "low": 1618.0,
+    "close": 1623.2,
+    "volume": 2635426.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 1623.8,
+    "high": 1647.0,
+    "low": 1587.4,
+    "close": 1591.3,
+    "volume": 1465683.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 1591.5,
+    "high": 1594.0,
+    "low": 1531.7,
+    "close": 1538.5,
+    "volume": 1851852.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 1553.9,
+    "high": 1574.9,
+    "low": 1525.0,
+    "close": 1552.2,
+    "volume": 2271394.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 1583.9,
+    "high": 1611.0,
+    "low": 1558.4,
+    "close": 1591.0,
+    "volume": 6590593.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 1591.0,
+    "high": 1606.5,
+    "low": 1554.3,
+    "close": 1600.8,
+    "volume": 1603862.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 1595.0,
+    "high": 1619.8,
+    "low": 1588.5,
+    "close": 1613.1,
+    "volume": 1434833.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 1614.9,
+    "high": 1666.3,
+    "low": 1598.1,
+    "close": 1662.4,
+    "volume": 1432985.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 1670.4,
+    "high": 1692.0,
+    "low": 1647.0,
+    "close": 1686.5,
+    "volume": 1937983.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 1682.5,
+    "high": 1733.2,
+    "low": 1673.3,
+    "close": 1713.7,
+    "volume": 2733508.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 1720.0,
+    "high": 1728.5,
+    "low": 1699.0,
+    "close": 1720.1,
+    "volume": 1167579.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 1735.0,
+    "high": 1747.4,
+    "low": 1713.0,
+    "close": 1722.3,
+    "volume": 1374406.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 1710.0,
+    "high": 1722.9,
+    "low": 1686.4,
+    "close": 1716.0,
+    "volume": 857446.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 1727.1,
+    "high": 1735.0,
+    "low": 1688.0,
+    "close": 1700.5,
+    "volume": 836488.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 1710.0,
+    "high": 1771.8,
+    "low": 1710.0,
+    "close": 1765.4,
+    "volume": 2653260.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 1767.0,
+    "high": 1775.0,
+    "low": 1748.8,
+    "close": 1761.5,
+    "volume": 579027.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 1757.0,
+    "high": 1757.0,
+    "low": 1711.0,
+    "close": 1734.9,
+    "volume": 1237165.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 1740.0,
+    "high": 1757.5,
+    "low": 1737.9,
+    "close": 1747.4,
+    "volume": 456862.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 1762.7,
+    "high": 1764.6,
+    "low": 1729.0,
+    "close": 1741.5,
+    "volume": 106674.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 1776.0,
+    "high": 1782.3,
+    "low": 1746.1,
+    "close": 1754.7,
+    "volume": 1981822.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 1769.0,
+    "high": 1775.0,
+    "low": 1747.1,
+    "close": 1760.0,
+    "volume": 1609152.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 1850.0,
+    "high": 1866.6,
+    "low": 1820.0,
+    "close": 1830.6,
+    "volume": 6887265.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 1841.9,
+    "high": 1846.0,
+    "low": 1801.5,
+    "close": 1809.8,
+    "volume": 2276191.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 1810.0,
+    "high": 1822.0,
+    "low": 1782.2,
+    "close": 1797.4,
+    "volume": 1754243.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 1809.6,
+    "high": 1813.0,
+    "low": 1788.9,
+    "close": 1807.7,
+    "volume": 1236877.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 1810.0,
+    "high": 1812.7,
+    "low": 1774.3,
+    "close": 1778.1,
+    "volume": 697258.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 1778.0,
+    "high": 1798.0,
+    "low": 1758.0,
+    "close": 1794.8,
+    "volume": 1055825.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 1787.0,
+    "high": 1794.4,
+    "low": 1760.0,
+    "close": 1767.0,
+    "volume": 1067437.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 1751.0,
+    "high": 1777.0,
+    "low": 1748.6,
+    "close": 1763.9,
+    "volume": 1453706.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 1750.0,
+    "high": 1751.5,
+    "low": 1715.0,
+    "close": 1740.2,
+    "volume": 1410909.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 1740.4,
+    "high": 1772.2,
+    "low": 1723.3,
+    "close": 1757.6,
+    "volume": 1401690.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 1768.8,
+    "high": 1800.0,
+    "low": 1757.8,
+    "close": 1797.1,
+    "volume": 2162659.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 1808.0,
+    "high": 1832.0,
+    "low": 1801.0,
+    "close": 1827.7,
+    "volume": 1138331.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 1830.0,
+    "high": 1830.0,
+    "low": 1798.4,
+    "close": 1810.2,
+    "volume": 1550251.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 1801.0,
+    "high": 1805.0,
+    "low": 1756.0,
+    "close": 1799.6,
+    "volume": 1575511.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 1806.1,
+    "high": 1815.1,
+    "low": 1791.5,
+    "close": 1801.1,
+    "volume": 518247.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 1790.0,
+    "high": 1795.0,
+    "low": 1771.5,
+    "close": 1784.3,
+    "volume": 785781.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 1783.4,
+    "high": 1865.7,
+    "low": 1775.8,
+    "close": 1858.2,
+    "volume": 2324817.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 1878.0,
+    "high": 1888.0,
+    "low": 1840.5,
+    "close": 1846.1,
+    "volume": 1733072.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 1836.9,
+    "high": 1849.9,
+    "low": 1791.1,
+    "close": 1797.5,
+    "volume": 1342531.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 1802.0,
+    "high": 1835.0,
+    "low": 1800.0,
+    "close": 1808.2,
+    "volume": 1409000.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 1815.0,
+    "high": 1834.2,
+    "low": 1793.2,
+    "close": 1831.7,
+    "volume": 1612174.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 1845.7,
+    "high": 1873.0,
+    "low": 1830.2,
+    "close": 1871.1,
+    "volume": 902345.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 1878.0,
+    "high": 1915.0,
+    "low": 1872.0,
+    "close": 1910.2,
+    "volume": 1702344.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 1916.0,
+    "high": 1932.4,
+    "low": 1901.0,
+    "close": 1908.7,
+    "volume": 1344163.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 1919.0,
+    "high": 1936.0,
+    "low": 1898.0,
+    "close": 1902.6,
+    "volume": 957784.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 1908.0,
+    "high": 1927.2,
+    "low": 1902.0,
+    "close": 1913.9,
+    "volume": 789262.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 1922.0,
+    "high": 1934.0,
+    "low": 1895.1,
+    "close": 1912.5,
+    "volume": 1033164.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 1922.0,
+    "high": 1986.0,
+    "low": 1917.8,
+    "close": 1966.2,
+    "volume": 3120396.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 1970.0,
+    "high": 1988.2,
+    "low": 1957.0,
+    "close": 1977.9,
+    "volume": 1822538.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 1980.0,
+    "high": 1989.7,
+    "low": 1932.7,
+    "close": 1951.3,
+    "volume": 1538773.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 1938.1,
+    "high": 1938.1,
+    "low": 1855.2,
+    "close": 1873.5,
+    "volume": 2178634.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 1883.7,
+    "high": 1889.0,
+    "low": 1816.2,
+    "close": 1820.2,
+    "volume": 1182576.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 1828.0,
+    "high": 1864.0,
+    "low": 1823.9,
+    "close": 1841.4,
+    "volume": 1305450.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 1850.0,
+    "high": 1854.7,
+    "low": 1825.8,
+    "close": 1851.0,
+    "volume": 1341771.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 1855.0,
+    "high": 1874.9,
+    "low": 1835.5,
+    "close": 1870.0,
+    "volume": 774833.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 1867.0,
+    "high": 1871.4,
+    "low": 1841.5,
+    "close": 1866.8,
+    "volume": 810515.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 1866.8,
+    "high": 1887.3,
+    "low": 1840.9,
+    "close": 1844.7,
+    "volume": 728993.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 1849.7,
+    "high": 1870.2,
+    "low": 1828.0,
+    "close": 1854.8,
+    "volume": 983034.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 1871.2,
+    "high": 1877.7,
+    "low": 1837.0,
+    "close": 1845.4,
+    "volume": 2031217.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 1850.0,
+    "high": 1882.0,
+    "low": 1847.8,
+    "close": 1868.7,
+    "volume": 824181.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 1847.0,
+    "high": 1847.0,
+    "low": 1739.3,
+    "close": 1780.2,
+    "volume": 3815131.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 1780.2,
+    "high": 1781.0,
+    "low": 1732.1,
+    "close": 1737.7,
+    "volume": 2702033.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 1730.0,
+    "high": 1744.7,
+    "low": 1658.9,
+    "close": 1673.3,
+    "volume": 4261704.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 1711.0,
+    "high": 1714.7,
+    "low": 1637.1,
+    "close": 1683.3,
+    "volume": 8071211.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 1684.9,
+    "high": 1684.9,
+    "low": 1633.3,
+    "close": 1654.9,
+    "volume": 8204848.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 1670.9,
+    "high": 1677.4,
+    "low": 1646.7,
+    "close": 1663.0,
+    "volume": 2650044.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 1670.0,
+    "high": 1672.0,
+    "low": 1651.9,
+    "close": 1655.8,
+    "volume": 1009599.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 1662.9,
+    "high": 1662.9,
+    "low": 1628.3,
+    "close": 1650.3,
+    "volume": 2358220.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 1659.0,
+    "high": 1661.1,
+    "low": 1630.0,
+    "close": 1642.0,
+    "volume": 1643132.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 1648.0,
+    "high": 1662.4,
+    "low": 1634.1,
+    "close": 1657.1,
+    "volume": 1387735.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 1660.0,
+    "high": 1705.0,
+    "low": 1650.0,
+    "close": 1701.5,
+    "volume": 1845212.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 1700.0,
+    "high": 1707.7,
+    "low": 1643.7,
+    "close": 1647.0,
+    "volume": 1508881.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 1647.9,
+    "high": 1685.0,
+    "low": 1647.9,
+    "close": 1681.6,
+    "volume": 1700004.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 1685.0,
+    "high": 1702.2,
+    "low": 1668.3,
+    "close": 1697.1,
+    "volume": 1476570.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 1710.0,
+    "high": 1717.0,
+    "low": 1683.1,
+    "close": 1708.5,
+    "volume": 2425785.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 1710.0,
+    "high": 1729.2,
+    "low": 1673.4,
+    "close": 1681.6,
+    "volume": 1903405.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 1700.0,
+    "high": 1735.8,
+    "low": 1696.0,
+    "close": 1732.3,
+    "volume": 3448276.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 1740.0,
+    "high": 1741.9,
+    "low": 1716.1,
+    "close": 1728.0,
+    "volume": 1311096.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 1731.0,
+    "high": 1731.0,
+    "low": 1686.0,
+    "close": 1693.7,
+    "volume": 1719928.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 1693.7,
+    "high": 1694.5,
+    "low": 1593.0,
+    "close": 1669.2,
+    "volume": 3976423.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 1681.0,
+    "high": 1740.2,
+    "low": 1674.0,
+    "close": 1687.7,
+    "volume": 2134697.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 1673.9,
+    "high": 1710.0,
+    "low": 1629.4,
+    "close": 1636.4,
+    "volume": 3575484.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 1644.0,
+    "high": 1684.4,
+    "low": 1633.3,
+    "close": 1664.3,
+    "volume": 3017548.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 1671.0,
+    "high": 1697.2,
+    "low": 1668.7,
+    "close": 1694.2,
+    "volume": 1311827.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 1690.5,
+    "high": 1694.8,
+    "low": 1660.2,
+    "close": 1678.1,
+    "volume": 1643016.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 1655.1,
+    "high": 1668.5,
+    "low": 1644.6,
+    "close": 1653.8,
+    "volume": 1487848.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 1654.9,
+    "high": 1701.3,
+    "low": 1603.8,
+    "close": 1655.4,
+    "volume": 770445.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 1665.4,
+    "high": 1677.9,
+    "low": 1638.0,
+    "close": 1668.2,
+    "volume": 790021.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 1741.0,
+    "high": 1759.0,
+    "low": 1702.5,
+    "close": 1712.1,
+    "volume": 1260061.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 1662.0,
+    "high": 1662.0,
+    "low": 1564.6,
+    "close": 1613.9,
+    "volume": 4759330.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 1598.0,
+    "high": 1620.0,
+    "low": 1587.6,
+    "close": 1599.8,
+    "volume": 1684388.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 1604.0,
+    "high": 1604.0,
+    "low": 1531.2,
+    "close": 1546.0,
+    "volume": 2751610.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 1552.1,
+    "high": 1572.4,
+    "low": 1538.3,
+    "close": 1549.3,
+    "volume": 1542877.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 1561.0,
+    "high": 1577.7,
+    "low": 1542.4,
+    "close": 1551.0,
+    "volume": 3139868.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 1558.0,
+    "high": 1560.0,
+    "low": 1513.0,
+    "close": 1520.4,
+    "volume": 1685032.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 1500.0,
+    "high": 1501.0,
+    "low": 1412.3,
+    "close": 1421.5,
+    "volume": 5303522.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 1359.4,
+    "high": 1392.5,
+    "low": 1334.0,
+    "close": 1361.8,
+    "volume": 12847607.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 1357.4,
+    "high": 1399.0,
+    "low": 1335.0,
+    "close": 1392.5,
+    "volume": 5116779.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 1395.0,
+    "high": 1432.9,
+    "low": 1370.0,
+    "close": 1378.8,
+    "volume": 3467546.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 1383.6,
+    "high": 1385.0,
+    "low": 1339.0,
+    "close": 1372.8,
+    "volume": 2353241.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 1407.0,
+    "high": 1418.0,
+    "low": 1355.0,
+    "close": 1361.0,
+    "volume": 3014508.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 1340.4,
+    "high": 1372.3,
+    "low": 1318.9,
+    "close": 1340.6,
+    "volume": 2423179.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 1340.8,
+    "high": 1345.5,
+    "low": 1277.6,
+    "close": 1289.0,
+    "volume": 4790112.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 1278.0,
+    "high": 1282.2,
+    "low": 1198.9,
+    "close": 1212.2,
+    "volume": 10454471.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 1227.9,
+    "high": 1265.9,
+    "low": 1208.0,
+    "close": 1212.9,
+    "volume": 5227982.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 1230.0,
+    "high": 1239.5,
+    "low": 1196.0,
+    "close": 1200.4,
+    "volume": 6063557.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 1217.1,
+    "high": 1235.0,
+    "low": 1182.1,
+    "close": 1185.8,
+    "volume": 3210664.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 1130.0,
+    "high": 1196.8,
+    "low": 1129.7,
+    "close": 1162.7,
+    "volume": 2447816.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 1140.0,
+    "high": 1175.9,
+    "low": 1136.0,
+    "close": 1170.0,
+    "volume": 3036423.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 1186.0,
+    "high": 1191.0,
+    "low": 1137.1,
+    "close": 1152.7,
+    "volume": 3099614.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 1152.7,
+    "high": 1181.8,
+    "low": 1148.1,
+    "close": 1162.9,
+    "volume": 1741522.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 1137.0,
+    "high": 1174.4,
+    "low": 1117.5,
+    "close": 1168.5,
+    "volume": 2207760.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 1180.1,
+    "high": 1182.0,
+    "low": 1136.0,
+    "close": 1139.2,
+    "volume": 2443222.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 1145.9,
+    "high": 1159.4,
+    "low": 1105.0,
+    "close": 1108.8,
+    "volume": 3030604.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 1107.0,
+    "high": 1128.1,
+    "low": 1078.5,
+    "close": 1107.9,
+    "volume": 4181637.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 1100.0,
+    "high": 1100.0,
+    "low": 1073.0,
+    "close": 1089.7,
+    "volume": 2704974.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 1076.0,
+    "high": 1101.1,
+    "low": 1070.5,
+    "close": 1080.6,
+    "volume": 3504696.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 1087.9,
+    "high": 1087.9,
+    "low": 1008.1,
+    "close": 1073.9,
+    "volume": 6318399.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 1084.3,
+    "high": 1148.2,
+    "low": 1081.4,
+    "close": 1132.0,
+    "volume": 6762954.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 1110.0,
+    "high": 1120.9,
+    "low": 1087.5,
+    "close": 1092.3,
+    "volume": 2611603.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 1110.0,
+    "high": 1131.0,
+    "low": 1077.3,
+    "close": 1089.3,
+    "volume": 2721237.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 1077.0,
+    "high": 1107.5,
+    "low": 1064.9,
+    "close": 1100.4,
+    "volume": 3639224.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 1127.0,
+    "high": 1127.9,
+    "low": 1083.0,
+    "close": 1110.1,
+    "volume": 3020611.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 1130.0,
+    "high": 1165.7,
+    "low": 1110.2,
+    "close": 1163.1,
+    "volume": 4460380.0,
+    "symbol": "COFORGE",
+    "source": "dhan_daily"
+  }
+]

@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 5113.5,
+    "high": 5259.5,
+    "low": 5109.5,
+    "close": 5244.0,
+    "volume": 659443.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 5290.0,
+    "high": 5348.0,
+    "low": 5208.0,
+    "close": 5312.0,
+    "volume": 962257.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 5325.0,
+    "high": 5363.5,
+    "low": 5256.5,
+    "close": 5349.0,
+    "volume": 659989.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 5505.0,
+    "high": 5519.0,
+    "low": 5341.0,
+    "close": 5351.0,
+    "volume": 1187848.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 5360.0,
+    "high": 5419.5,
+    "low": 5348.5,
+    "close": 5363.0,
+    "volume": 517415.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 5370.0,
+    "high": 5524.5,
+    "low": 5335.0,
+    "close": 5443.0,
+    "volume": 726543.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 5465.5,
+    "high": 5488.0,
+    "low": 5391.0,
+    "close": 5423.5,
+    "volume": 608443.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 5450.0,
+    "high": 5458.0,
+    "low": 5317.5,
+    "close": 5350.5,
+    "volume": 536616.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 5350.5,
+    "high": 5363.0,
+    "low": 5286.0,
+    "close": 5302.0,
+    "volume": 765635.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 5306.0,
+    "high": 5389.5,
+    "low": 5286.0,
+    "close": 5301.5,
+    "volume": 537933.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 5324.0,
+    "high": 5356.0,
+    "low": 5268.0,
+    "close": 5288.5,
+    "volume": 588879.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 5307.0,
+    "high": 5349.0,
+    "low": 5284.0,
+    "close": 5316.0,
+    "volume": 925160.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 5344.0,
+    "high": 5388.0,
+    "low": 5310.5,
+    "close": 5350.0,
+    "volume": 616629.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 5360.0,
+    "high": 5387.0,
+    "low": 5340.0,
+    "close": 5370.0,
+    "volume": 420977.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 5390.0,
+    "high": 5435.0,
+    "low": 5372.0,
+    "close": 5408.0,
+    "volume": 579031.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 5409.0,
+    "high": 5499.0,
+    "low": 5400.0,
+    "close": 5429.5,
+    "volume": 672445.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 5450.0,
+    "high": 5514.0,
+    "low": 5351.0,
+    "close": 5370.5,
+    "volume": 507377.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 5370.0,
+    "high": 5376.0,
+    "low": 5265.0,
+    "close": 5277.0,
+    "volume": 410267.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 5270.0,
+    "high": 5374.0,
+    "low": 5231.0,
+    "close": 5354.5,
+    "volume": 640474.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 5354.5,
+    "high": 5454.0,
+    "low": 5308.5,
+    "close": 5328.0,
+    "volume": 689941.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 5328.0,
+    "high": 5429.0,
+    "low": 5269.0,
+    "close": 5300.5,
+    "volume": 8318930.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 5323.0,
+    "high": 5483.5,
+    "low": 5323.0,
+    "close": 5472.5,
+    "volume": 1141788.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 5472.5,
+    "high": 5519.0,
+    "low": 5410.0,
+    "close": 5432.5,
+    "volume": 701001.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 5465.0,
+    "high": 5584.0,
+    "low": 5370.5,
+    "close": 5550.5,
+    "volume": 1634394.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 5527.0,
+    "high": 5595.0,
+    "low": 5527.0,
+    "close": 5581.5,
+    "volume": 844413.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 5581.5,
+    "high": 5649.0,
+    "low": 5572.5,
+    "close": 5615.0,
+    "volume": 858678.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 5612.0,
+    "high": 5659.0,
+    "low": 5492.5,
+    "close": 5512.5,
+    "volume": 789561.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 5515.0,
+    "high": 5537.0,
+    "low": 5466.0,
+    "close": 5512.0,
+    "volume": 872880.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 5512.0,
+    "high": 5567.5,
+    "low": 5476.5,
+    "close": 5500.0,
+    "volume": 835407.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 5500.0,
+    "high": 5581.0,
+    "low": 5484.5,
+    "close": 5559.0,
+    "volume": 417645.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 5582.5,
+    "high": 5591.0,
+    "low": 5540.0,
+    "close": 5571.5,
+    "volume": 375269.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 5580.0,
+    "high": 5609.0,
+    "low": 5447.0,
+    "close": 5537.5,
+    "volume": 484777.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 5577.0,
+    "high": 5612.0,
+    "low": 5551.5,
+    "close": 5579.5,
+    "volume": 294066.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 5582.0,
+    "high": 5625.0,
+    "low": 5550.5,
+    "close": 5592.5,
+    "volume": 435204.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 5620.0,
+    "high": 5694.0,
+    "low": 5606.5,
+    "close": 5641.0,
+    "volume": 368799.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 5667.0,
+    "high": 5668.0,
+    "low": 5631.0,
+    "close": 5646.5,
+    "volume": 40575.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 5715.0,
+    "high": 5717.0,
+    "low": 5561.5,
+    "close": 5588.5,
+    "volume": 489097.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 5615.0,
+    "high": 5625.0,
+    "low": 5484.5,
+    "close": 5540.5,
+    "volume": 546761.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 5570.0,
+    "high": 5662.0,
+    "low": 5550.0,
+    "close": 5646.5,
+    "volume": 424721.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 5640.0,
+    "high": 5665.0,
+    "low": 5575.0,
+    "close": 5609.5,
+    "volume": 539781.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 5637.5,
+    "high": 5638.5,
+    "low": 5527.0,
+    "close": 5551.5,
+    "volume": 432099.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 5570.5,
+    "high": 5587.5,
+    "low": 5493.0,
+    "close": 5515.0,
+    "volume": 402078.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 5514.5,
+    "high": 5625.0,
+    "low": 5501.0,
+    "close": 5544.0,
+    "volume": 424188.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 5579.5,
+    "high": 5579.5,
+    "low": 5482.0,
+    "close": 5539.0,
+    "volume": 223771.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 5475.0,
+    "high": 5475.0,
+    "low": 5252.5,
+    "close": 5309.0,
+    "volume": 2003141.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 5352.5,
+    "high": 5408.5,
+    "low": 5305.0,
+    "close": 5326.0,
+    "volume": 815323.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 5305.0,
+    "high": 5324.0,
+    "low": 5258.0,
+    "close": 5296.0,
+    "volume": 436406.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 5310.0,
+    "high": 5410.0,
+    "low": 5300.5,
+    "close": 5359.5,
+    "volume": 347961.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 5375.5,
+    "high": 5430.0,
+    "low": 5331.0,
+    "close": 5417.5,
+    "volume": 348232.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 5440.0,
+    "high": 5557.0,
+    "low": 5421.5,
+    "close": 5534.0,
+    "volume": 534031.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 5554.0,
+    "high": 5594.5,
+    "low": 5485.5,
+    "close": 5508.5,
+    "volume": 585663.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 5521.5,
+    "high": 5629.5,
+    "low": 5462.5,
+    "close": 5538.5,
+    "volume": 938647.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 5589.0,
+    "high": 5810.0,
+    "low": 5571.0,
+    "close": 5798.5,
+    "volume": 1770568.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 5820.0,
+    "high": 5882.0,
+    "low": 5789.5,
+    "close": 5799.5,
+    "volume": 1182455.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 5851.0,
+    "high": 5916.5,
+    "low": 5835.0,
+    "close": 5876.5,
+    "volume": 935374.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 5950.0,
+    "high": 6042.0,
+    "low": 5921.5,
+    "close": 5999.5,
+    "volume": 1276202.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 5970.0,
+    "high": 6038.0,
+    "low": 5957.5,
+    "close": 6002.5,
+    "volume": 703572.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 6003.0,
+    "high": 6049.0,
+    "low": 5972.0,
+    "close": 5982.0,
+    "volume": 1349305.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 6000.0,
+    "high": 6087.5,
+    "low": 5969.5,
+    "close": 6081.5,
+    "volume": 707293.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 6083.5,
+    "high": 6146.0,
+    "low": 6052.0,
+    "close": 6136.5,
+    "volume": 452071.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 6137.0,
+    "high": 6200.0,
+    "low": 6097.0,
+    "close": 6151.0,
+    "volume": 352120.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 6152.0,
+    "high": 6239.0,
+    "low": 6128.0,
+    "close": 6174.5,
+    "volume": 504441.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 6230.0,
+    "high": 6333.5,
+    "low": 6210.5,
+    "close": 6295.5,
+    "volume": 912454.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 6330.0,
+    "high": 6340.0,
+    "low": 6231.0,
+    "close": 6270.5,
+    "volume": 809216.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 6294.0,
+    "high": 6294.0,
+    "low": 6191.0,
+    "close": 6211.5,
+    "volume": 543787.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 6248.0,
+    "high": 6351.0,
+    "low": 6239.5,
+    "close": 6340.0,
+    "volume": 883433.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 6335.0,
+    "high": 6388.5,
+    "low": 6305.0,
+    "close": 6350.5,
+    "volume": 651633.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 6310.0,
+    "high": 6351.0,
+    "low": 6144.5,
+    "close": 6167.0,
+    "volume": 707514.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 6164.0,
+    "high": 6164.0,
+    "low": 5966.0,
+    "close": 6001.0,
+    "volume": 1186776.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 6028.0,
+    "high": 6044.5,
+    "low": 5915.5,
+    "close": 5945.5,
+    "volume": 820197.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 5945.5,
+    "high": 6019.5,
+    "low": 5905.5,
+    "close": 5979.5,
+    "volume": 695094.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 6003.5,
+    "high": 6037.5,
+    "low": 5950.5,
+    "close": 5960.0,
+    "volume": 679186.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 5939.5,
+    "high": 5976.5,
+    "low": 5876.5,
+    "close": 5959.5,
+    "volume": 652031.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 5960.5,
+    "high": 5986.0,
+    "low": 5932.5,
+    "close": 5946.5,
+    "volume": 388048.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 5970.0,
+    "high": 5971.0,
+    "low": 5782.0,
+    "close": 5817.0,
+    "volume": 538205.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 5785.0,
+    "high": 5785.0,
+    "low": 5513.0,
+    "close": 5748.5,
+    "volume": 1016539.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 5725.0,
+    "high": 5797.5,
+    "low": 5725.0,
+    "close": 5781.0,
+    "volume": 769295.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 5793.5,
+    "high": 5793.5,
+    "low": 5681.0,
+    "close": 5699.5,
+    "volume": 1213460.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 5710.0,
+    "high": 5752.5,
+    "low": 5695.0,
+    "close": 5744.0,
+    "volume": 351302.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 5744.0,
+    "high": 5750.0,
+    "low": 5690.0,
+    "close": 5698.5,
+    "volume": 313655.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 5698.5,
+    "high": 5720.0,
+    "low": 5611.0,
+    "close": 5637.0,
+    "volume": 249826.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 5637.0,
+    "high": 5651.0,
+    "low": 5550.5,
+    "close": 5566.0,
+    "volume": 572147.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 5570.0,
+    "high": 5742.5,
+    "low": 5566.5,
+    "close": 5711.0,
+    "volume": 2980473.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 5709.5,
+    "high": 5785.5,
+    "low": 5684.5,
+    "close": 5771.0,
+    "volume": 473265.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 5771.0,
+    "high": 5856.0,
+    "low": 5730.0,
+    "close": 5841.5,
+    "volume": 384697.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 5900.0,
+    "high": 6029.5,
+    "low": 5875.0,
+    "close": 5933.0,
+    "volume": 1069537.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 5960.0,
+    "high": 6045.0,
+    "low": 5925.0,
+    "close": 5985.5,
+    "volume": 653817.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 6010.0,
+    "high": 6037.0,
+    "low": 5960.0,
+    "close": 6000.0,
+    "volume": 453152.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 6033.5,
+    "high": 6049.0,
+    "low": 5944.0,
+    "close": 5981.0,
+    "volume": 609748.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 5981.0,
+    "high": 5985.0,
+    "low": 5830.0,
+    "close": 5850.0,
+    "volume": 562060.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 5850.0,
+    "high": 5891.0,
+    "low": 5751.0,
+    "close": 5773.0,
+    "volume": 500234.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 5773.0,
+    "high": 5792.0,
+    "low": 5627.0,
+    "close": 5726.5,
+    "volume": 314329.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 5780.0,
+    "high": 5780.0,
+    "low": 5680.5,
+    "close": 5734.5,
+    "volume": 336437.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 5720.0,
+    "high": 5741.0,
+    "low": 5640.0,
+    "close": 5676.5,
+    "volume": 368182.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 5622.0,
+    "high": 5732.0,
+    "low": 5617.5,
+    "close": 5651.5,
+    "volume": 588398.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 5625.0,
+    "high": 5787.5,
+    "low": 5590.0,
+    "close": 5762.5,
+    "volume": 581040.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 5779.0,
+    "high": 5845.0,
+    "low": 5555.0,
+    "close": 5580.5,
+    "volume": 394664.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 5580.5,
+    "high": 5642.0,
+    "low": 5504.0,
+    "close": 5538.5,
+    "volume": 406596.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 5593.0,
+    "high": 5665.0,
+    "low": 5465.5,
+    "close": 5488.5,
+    "volume": 401574.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 5514.0,
+    "high": 5524.5,
+    "low": 5368.0,
+    "close": 5384.0,
+    "volume": 460330.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 5418.0,
+    "high": 5424.5,
+    "low": 5298.5,
+    "close": 5380.0,
+    "volume": 400942.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 5407.0,
+    "high": 5524.0,
+    "low": 5328.5,
+    "close": 5512.5,
+    "volume": 547414.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 5522.0,
+    "high": 5595.0,
+    "low": 5472.0,
+    "close": 5580.0,
+    "volume": 337842.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 5540.5,
+    "high": 5595.0,
+    "low": 5465.0,
+    "close": 5534.0,
+    "volume": 466102.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 5568.0,
+    "high": 5694.5,
+    "low": 5404.5,
+    "close": 5502.5,
+    "volume": 430982.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 5550.0,
+    "high": 5650.5,
+    "low": 5418.0,
+    "close": 5623.0,
+    "volume": 449861.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 5734.0,
+    "high": 5791.0,
+    "low": 5676.5,
+    "close": 5763.0,
+    "volume": 592655.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 5747.0,
+    "high": 5878.0,
+    "low": 5716.5,
+    "close": 5851.5,
+    "volume": 490202.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 5880.5,
+    "high": 5890.0,
+    "low": 5745.0,
+    "close": 5766.0,
+    "volume": 331312.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 5772.0,
+    "high": 5841.0,
+    "low": 5715.5,
+    "close": 5753.5,
+    "volume": 770475.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 5800.0,
+    "high": 5816.0,
+    "low": 5667.0,
+    "close": 5756.5,
+    "volume": 543956.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 5785.0,
+    "high": 5845.0,
+    "low": 5718.0,
+    "close": 5753.5,
+    "volume": 816528.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 5695.0,
+    "high": 5750.0,
+    "low": 5546.0,
+    "close": 5682.5,
+    "volume": 684908.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 5704.0,
+    "high": 5805.0,
+    "low": 5683.5,
+    "close": 5733.0,
+    "volume": 560676.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 5702.0,
+    "high": 5724.5,
+    "low": 5560.0,
+    "close": 5584.0,
+    "volume": 394003.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 5578.0,
+    "high": 5623.5,
+    "low": 5459.0,
+    "close": 5492.0,
+    "volume": 285719.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 5490.0,
+    "high": 5588.0,
+    "low": 5446.5,
+    "close": 5577.0,
+    "volume": 288723.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 5595.0,
+    "high": 5628.0,
+    "low": 5546.5,
+    "close": 5592.0,
+    "volume": 197770.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 5600.0,
+    "high": 5644.5,
+    "low": 5387.5,
+    "close": 5414.5,
+    "volume": 307768.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 5400.0,
+    "high": 5472.0,
+    "low": 5375.0,
+    "close": 5465.0,
+    "volume": 560735.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 5504.5,
+    "high": 5549.0,
+    "low": 5437.0,
+    "close": 5488.5,
+    "volume": 310190.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 5480.0,
+    "high": 5523.0,
+    "low": 5436.5,
+    "close": 5511.0,
+    "volume": 396015.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 5511.0,
+    "high": 5840.0,
+    "low": 5500.5,
+    "close": 5737.5,
+    "volume": 898486.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 5760.0,
+    "high": 5829.0,
+    "low": 5718.5,
+    "close": 5787.0,
+    "volume": 489797.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 5775.0,
+    "high": 5800.0,
+    "low": 5689.0,
+    "close": 5710.0,
+    "volume": 584546.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 5565.0,
+    "high": 5725.0,
+    "low": 5503.0,
+    "close": 5591.5,
+    "volume": 432301.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 5520.0,
+    "high": 5529.0,
+    "low": 5427.5,
+    "close": 5500.0,
+    "volume": 455955.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 5513.5,
+    "high": 5622.5,
+    "low": 5480.0,
+    "close": 5588.5,
+    "volume": 545405.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 5571.0,
+    "high": 5571.5,
+    "low": 5490.0,
+    "close": 5512.5,
+    "volume": 431008.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 5447.0,
+    "high": 5510.0,
+    "low": 5337.5,
+    "close": 5480.0,
+    "volume": 306358.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 5546.5,
+    "high": 5733.5,
+    "low": 5527.5,
+    "close": 5711.5,
+    "volume": 493375.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 5729.5,
+    "high": 5766.0,
+    "low": 5554.0,
+    "close": 5575.0,
+    "volume": 511965.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 5589.0,
+    "high": 5589.0,
+    "low": 5376.0,
+    "close": 5394.5,
+    "volume": 476478.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 5338.0,
+    "high": 5377.5,
+    "low": 5168.0,
+    "close": 5206.0,
+    "volume": 496250.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 5198.5,
+    "high": 5329.0,
+    "low": 5124.5,
+    "close": 5278.5,
+    "volume": 466610.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 5276.5,
+    "high": 5384.0,
+    "low": 5232.0,
+    "close": 5355.0,
+    "volume": 403766.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 5370.0,
+    "high": 5488.0,
+    "low": 5365.0,
+    "close": 5426.0,
+    "volume": 390261.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 5349.0,
+    "high": 5366.5,
+    "low": 5151.0,
+    "close": 5172.5,
+    "volume": 397483.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 5218.0,
+    "high": 5367.5,
+    "low": 5216.0,
+    "close": 5275.5,
+    "volume": 1043098.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 5191.0,
+    "high": 5200.0,
+    "low": 5051.0,
+    "close": 5065.0,
+    "volume": 340775.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 5185.0,
+    "high": 5317.0,
+    "low": 5124.5,
+    "close": 5253.0,
+    "volume": 435050.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 5305.0,
+    "high": 5364.0,
+    "low": 5278.0,
+    "close": 5289.5,
+    "volume": 531702.0,
+    "symbol": "HEROMOTOCO",
+    "source": "dhan_daily"
+  }
+]

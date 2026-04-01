@@ -1,0 +1,159 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - heading "AlgoPine V1" [level=1] [ref=e6]
+    - paragraph [ref=e7]: Chart-first local backtesting with strategy authoring, historical run recall, and TradingView-style tester flow.
+  - generic [ref=e8]:
+    - complementary [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: New Strategy
+        - textbox "My custom strategy" [ref=e12]
+        - textbox "Short description" [ref=e13]
+        - generic [ref=e14]:
+          - combobox [ref=e15]:
+            - option "Pine" [selected]
+            - option "Python"
+          - button "Create Strategy" [ref=e16] [cursor=pointer]
+        - generic [ref=e17]: A template is created automatically, then you can paste your own script into the editor and save a new version.
+      - generic [ref=e18]:
+        - generic [ref=e19]: Strategy
+        - combobox [ref=e20]:
+          - option "User Pine Strategy" [selected]
+          - option "User Pine Strategy"
+          - option "User Pine Strategy"
+          - option "User Pine Strategy"
+          - option "User Pine Strategy"
+          - option "User Pine Strategy"
+          - option "User Pine Strategy"
+          - option "Rejection Wick Nifty 50"
+          - option "Smoke Custom Strategy"
+          - option "User Pine Strategy"
+          - option "EMA Crossover Pine"
+          - option "EMA Crossover Python"
+        - generic [ref=e21]: pine v2
+      - generic [ref=e22]:
+        - generic [ref=e23]: Source Editor
+        - textbox [ref=e24]: //@version=5 strategy("EMA Crossover", overlay=true) fast = input.int(9, "Fast EMA") slow = input.int(21, "Slow EMA") fast_ma = ta.ema(close, fast) slow_ma = ta.ema(close, slow) longCondition = ta.crossover(fast_ma, slow_ma) shortCondition = ta.crossunder(fast_ma, slow_ma) if longCondition strategy.entry("Long", strategy.long) if shortCondition strategy.entry("Short", strategy.short)
+        - button "Save as New Version" [ref=e26] [cursor=pointer]
+      - generic [ref=e27]:
+        - generic [ref=e28]: Segment
+        - combobox [ref=e29]:
+          - option "Index" [selected]
+          - option "Equity"
+          - option "Options"
+        - generic [ref=e30]: Instrument
+        - combobox [ref=e31]:
+          - option "BANKNIFTY"
+          - option "NIFTY" [selected]
+        - generic [ref=e32]: Timeframe
+        - combobox [ref=e33]:
+          - option "1m"
+          - option "3m"
+          - option "5m" [selected]
+          - option "15m"
+          - option "30m"
+          - option "45m"
+          - option "1h"
+          - option "1d"
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - text: Start
+            - textbox [ref=e36]: 2025-09-08
+          - generic [ref=e37]:
+            - text: End
+            - textbox [ref=e38]: 2025-10-15
+      - generic [ref=e39]:
+        - generic [ref=e40]: Strategy Inputs
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - generic [ref=e129]: Fast EMA
+            - spinbutton "Fast EMA" [ref=e130]: "9"
+          - generic [ref=e131]:
+            - generic [ref=e132]: Slow EMA
+            - spinbutton "Slow EMA" [ref=e133]: "21"
+      - generic [ref=e41]:
+        - generic [ref=e42]: Robustness Checks
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - generic [ref=e45]: Parameter Sensitivity
+            - checkbox "Parameter Sensitivity" [checked] [ref=e46]
+          - generic [ref=e47]:
+            - generic [ref=e48]: Walk-Forward
+            - checkbox "Walk-Forward" [checked] [ref=e49]
+          - generic [ref=e50]:
+            - generic [ref=e51]: Walk-Forward Folds
+            - spinbutton "Walk-Forward Folds" [ref=e52]: "3"
+          - generic [ref=e53]:
+            - generic [ref=e54]: Monte Carlo
+            - checkbox "Monte Carlo" [checked] [ref=e55]
+          - generic [ref=e56]:
+            - generic [ref=e57]: Monte Carlo Iterations
+            - spinbutton "Monte Carlo Iterations" [ref=e58]: "250"
+          - generic [ref=e59]:
+            - generic [ref=e60]: Return Distribution
+            - checkbox "Return Distribution" [checked] [ref=e61]
+        - generic [ref=e62]: "Video-derived robustness checks for user-edited strategies: sensitivity, walk-forward, Monte Carlo, and return distribution."
+      - button "Run Backtest" [ref=e63] [cursor=pointer]
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - heading "Recent Runs" [level=3] [ref=e66]
+          - generic [ref=e67]: 1 saved
+        - button "ABB 15m 2026-03-10 to 2026-03-27 0 0 trades PF 0 02 Apr 2026, 03:20 am" [ref=e135]:
+          - generic [ref=e136]:
+            - strong [ref=e137]: ABB
+            - generic [ref=e138]: 15m
+          - generic [ref=e139]: 2026-03-10 to 2026-03-27
+          - generic [ref=e140]:
+            - generic [ref=e141]: "0"
+            - generic [ref=e142]: 0 trades
+            - generic [ref=e143]: PF 0
+          - generic [ref=e144]: 02 Apr 2026, 03:20 am
+    - generic [ref=e68]:
+      - generic [ref=e70]:
+        - heading "NIFTY 5m" [level=2] [ref=e71]
+        - paragraph [ref=e72]: Run a strategy or load a saved run to populate the chart and tester dock.
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - heading "Run Snapshot" [level=3] [ref=e76]
+            - generic [ref=e77]: No run loaded
+          - generic [ref=e78]:
+            - generic [ref=e79]: User Pine Strategy
+            - generic [ref=e80]: pine
+            - generic [ref=e81]: v2
+            - generic [ref=e82]: 2025-09-08 to 2025-10-15
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - heading "Indicators" [level=3] [ref=e85]
+            - generic [ref=e86]: 0 active
+          - generic [ref=e88]: Run a strategy to inspect overlays.
+        - generic [ref=e89]:
+          - generic [ref=e90]:
+            - heading "Selected Trade" [level=3] [ref=e91]
+            - generic [ref=e92]: No trade selected
+          - generic [ref=e93]: Select a row in the trade ledger to focus the chart on that position window.
+      - table [ref=e96]:
+        - row "Charting by TradingView" [ref=e97]:
+          - cell
+          - cell "Charting by TradingView" [ref=e98]:
+            - link "Charting by TradingView" [ref=e102] [cursor=pointer]:
+              - /url: https://www.tradingview.com/?utm_medium=lwc-link&utm_campaign=lwc-chart&utm_source=127.0.0.1/
+              - img [ref=e103]
+          - cell
+        - row [ref=e107]:
+          - cell
+          - cell [ref=e108]
+          - cell
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - button "Overview" [ref=e114] [cursor=pointer]
+          - button "Metrics" [ref=e115] [cursor=pointer]
+          - button "List of trades" [ref=e116] [cursor=pointer]
+          - button "Robustness" [ref=e117] [cursor=pointer]
+        - generic [ref=e145]:
+          - generic [ref=e146]:
+            - heading "Run Context" [level=3] [ref=e147]
+            - generic [ref=e148]: "{}"
+          - generic [ref=e149]:
+            - heading "Strategy Snapshot" [level=3] [ref=e150]
+            - generic [ref=e151]: "{}"
+          - heading "Performance" [level=3] [ref=e153]

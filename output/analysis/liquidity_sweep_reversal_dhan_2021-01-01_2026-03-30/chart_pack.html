@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Liquidity Sweep Reversal Dashboard</title>
+  <style>
+    body { font-family: Helvetica, Arial, sans-serif; margin: 0; background: #f6f4ee; color: #1f1a14; }
+    .wrap { max-width: 1380px; margin: 0 auto; padding: 28px; }
+    h1 { margin: 0 0 10px; }
+    .sub { color: #6b6257; margin-bottom: 18px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .card { background: #fffdf8; border: 1px solid #d9d2c3; border-radius: 16px; padding: 16px 18px; }
+    .label { color: #6b6257; font-size: 13px; margin-bottom: 6px; }
+    .value { font-size: 28px; font-weight: 700; }
+    .chart { background: #fffdf8; border: 1px solid #d9d2c3; border-radius: 18px; padding: 16px; margin-bottom: 20px; }
+    .chart img { width: 100%; height: auto; display: block; border-radius: 12px; }
+    h2 { margin: 0 0 12px; font-size: 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #d9d2c3; text-align: left; }
+    th { color: #6b6257; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Liquidity Sweep Reversal Dashboard</h1>
+    <div class="sub">NIFTY backtest on Dhan spot data through 2026-03-30. Base equity Rs 10,00,000, 100% equity deployed per trade.</div>
+    <div class="grid"><div class="card"><div class="label">Net Profit</div><div class="value">-Rs 76,445</div></div><div class="card"><div class="label">Return</div><div class="value">-7.64%</div></div><div class="card"><div class="label">Max Drawdown</div><div class="value">Rs 157,779</div></div><div class="card"><div class="label">Profit Factor</div><div class="value">0.85</div></div><div class="card"><div class="label">Sharpe</div><div class="value">-0.37</div></div><div class="card"><div class="label">Sortino</div><div class="value">-0.44</div></div><div class="card"><div class="label">Calmar</div><div class="value">-0.10</div></div><div class="card"><div class="label">Recovery</div><div class="value">-0.48</div></div><div class="card"><div class="label">Payoff</div><div class="value">1.25</div></div><div class="card"><div class="label">Expectancy</div><div class="value">-Rs 221</div></div><div class="card"><div class="label">Avg Hold</div><div class="value">135.7 min</div></div><div class="card"><div class="label">Profitable Months</div><div class="value">48.57%</div></div></div>
+    <section class="chart">
+      <h2>Additional Ratios</h2>
+      <table>
+        <thead><tr><th>Metric</th><th>Value</th></tr></thead>
+        <tbody><tr><td>CAGR</td><td>-1.51%</td></tr><tr><td>Best Trade</td><td>Rs 22,597</td></tr><tr><td>Worst Trade</td><td>-Rs 79,037</td></tr><tr><td>Max Consecutive Wins</td><td>5</td></tr><tr><td>Max Consecutive Losses</td><td>7</td></tr><tr><td>Profitable Years</td><td>50.00%</td></tr></tbody>
+      </table>
+    </section>
+    <section class="chart"><h2>Compounded Equity Curve</h2><img src="compounded_equity_curve.svg" alt="compounded_equity_curve.svg" /></section><section class="chart"><h2>Drawdown Curve</h2><img src="drawdown_curve.svg" alt="drawdown_curve.svg" /></section><section class="chart"><h2>Monthly Pnl</h2><img src="monthly_pnl.svg" alt="monthly_pnl.svg" /></section><section class="chart"><h2>Yearly Returns</h2><img src="yearly_returns.svg" alt="yearly_returns.svg" /></section><section class="chart"><h2>Yearly Net Pnl</h2><img src="yearly_net_pnl.svg" alt="yearly_net_pnl.svg" /></section><section class="chart"><h2>Expectancy Curve</h2><img src="expectancy_curve.svg" alt="expectancy_curve.svg" /></section><section class="chart"><h2>Trade Pnl Distribution</h2><img src="trade_pnl_distribution.svg" alt="trade_pnl_distribution.svg" /></section><section class="chart"><h2>Rolling Win Rate</h2><img src="rolling_win_rate.svg" alt="rolling_win_rate.svg" /></section><section class="chart"><h2>Exit Reason Breakdown</h2><img src="exit_reason_breakdown.svg" alt="exit_reason_breakdown.svg" /></section><section class="chart"><h2>Direction Contribution</h2><img src="direction_contribution.svg" alt="direction_contribution.svg" /></section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "strategy": "Rejection Strategy",
+  "underlying": "BANKNIFTY",
+  "index_trade_source": "/Users/sajal/Documents/AlgoPine/output/analysis/rejection_strategy_dhan_2021-08-04_2026-03-27/trades.csv",
+  "option_data_source": "Dhan monthly rolling ATM option history",
+  "data_range": {
+    "from": "2021-08-06",
+    "to": "2026-03-25"
+  },
+  "trade_counts": {
+    "matched_option_trades": 1679,
+    "missing_option_trades": 43
+  },
+  "contract_model": {
+    "expiry_rule": "Dhan rolling MONTH option history, front monthly contract until expiry, then next monthly contract",
+    "entry_strike_rule": {
+      "LONG": "buy CE at ceil(index_price / 100) * 100",
+      "SHORT": "buy PE at floor(index_price / 100) * 100"
+    },
+    "lot_size": 30,
+    "important_note": "Dhan MONTH history is still a rolling ATM series. Requested entry strike is recorded, but pricing uses Dhan's monthly rolling strike at each timestamp."
+  },
+  "summary_1lot": {
+    "net_pnl_points": 833.35,
+    "net_pnl_inr_1lot": 25000.5,
+    "gross_profit_inr_1lot": 497980.5,
+    "gross_loss_inr_1lot": 472980.0,
+    "profit_factor": 1.053,
+    "win_rate_pct": 45.74,
+    "avg_trade_inr_1lot": 14.89,
+    "avg_winner_inr_1lot": 648.41,
+    "avg_loser_inr_1lot": 520.33,
+    "risk_reward_ratio": 1.246,
+    "max_drawdown_inr_1lot": 33304.5
+  },
+  "strike_audit": {
+    "requested_strike_step": 100,
+    "entry_strike_match_count": 915,
+    "entry_strike_match_pct": 54.5
+  },
+  "output_dir": "/Users/sajal/Documents/AlgoPine/output/analysis/rejection_strategy_banknifty_monthly_options_1lot_2021-08-06_2026-03-25"
+}

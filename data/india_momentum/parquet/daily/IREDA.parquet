@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 141.15,
+    "high": 142.74,
+    "low": 140.76,
+    "close": 142.51,
+    "volume": 4554608.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 143.25,
+    "high": 146.75,
+    "low": 142.45,
+    "close": 144.14,
+    "volume": 6130396.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 144.8,
+    "high": 146.0,
+    "low": 144.5,
+    "close": 145.7,
+    "volume": 3407827.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 147.69,
+    "high": 147.8,
+    "low": 143.77,
+    "close": 144.01,
+    "volume": 4245679.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 144.8,
+    "high": 146.21,
+    "low": 143.2,
+    "close": 145.51,
+    "volume": 3657064.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 146.01,
+    "high": 147.3,
+    "low": 145.28,
+    "close": 145.55,
+    "volume": 2882119.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 145.69,
+    "high": 146.19,
+    "low": 144.36,
+    "close": 145.09,
+    "volume": 2521588.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 145.44,
+    "high": 149.1,
+    "low": 145.44,
+    "close": 147.57,
+    "volume": 6625296.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 147.57,
+    "high": 148.46,
+    "low": 146.5,
+    "close": 146.63,
+    "volume": 3591765.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 147.4,
+    "high": 148.46,
+    "low": 146.73,
+    "close": 147.35,
+    "volume": 4417254.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 147.9,
+    "high": 154.44,
+    "low": 147.89,
+    "close": 152.37,
+    "volume": 17984216.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 152.85,
+    "high": 153.42,
+    "low": 150.56,
+    "close": 152.94,
+    "volume": 5429477.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 153.69,
+    "high": 154.69,
+    "low": 153.0,
+    "close": 153.97,
+    "volume": 5633032.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 154.8,
+    "high": 159.29,
+    "low": 154.2,
+    "close": 155.53,
+    "volume": 17949103.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 155.51,
+    "high": 161.2,
+    "low": 154.11,
+    "close": 160.87,
+    "volume": 26176765.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 160.85,
+    "high": 163.35,
+    "low": 158.3,
+    "close": 159.06,
+    "volume": 14677794.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 159.3,
+    "high": 159.81,
+    "low": 155.0,
+    "close": 155.64,
+    "volume": 8095947.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 155.5,
+    "high": 156.3,
+    "low": 152.2,
+    "close": 152.68,
+    "volume": 5142721.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 152.5,
+    "high": 155.4,
+    "low": 149.81,
+    "close": 150.27,
+    "volume": 5060148.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 149.99,
+    "high": 150.26,
+    "low": 146.0,
+    "close": 146.28,
+    "volume": 5121293.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 146.9,
+    "high": 150.62,
+    "low": 146.63,
+    "close": 148.78,
+    "volume": 6447550.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 149.59,
+    "high": 150.75,
+    "low": 147.26,
+    "close": 148.7,
+    "volume": 5826154.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 151.68,
+    "high": 155.37,
+    "low": 149.77,
+    "close": 152.68,
+    "volume": 21170795.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 152.65,
+    "high": 156.4,
+    "low": 151.8,
+    "close": 154.09,
+    "volume": 10126517.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 154.09,
+    "high": 154.75,
+    "low": 150.51,
+    "close": 151.16,
+    "volume": 6858953.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 151.16,
+    "high": 153.42,
+    "low": 150.5,
+    "close": 152.44,
+    "volume": 5953210.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 152.45,
+    "high": 152.99,
+    "low": 148.4,
+    "close": 148.64,
+    "volume": 6214215.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 148.64,
+    "high": 150.0,
+    "low": 147.01,
+    "close": 148.85,
+    "volume": 7966035.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 149.3,
+    "high": 152.25,
+    "low": 149.0,
+    "close": 150.96,
+    "volume": 4967262.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 149.9,
+    "high": 150.8,
+    "low": 148.57,
+    "close": 150.07,
+    "volume": 4860814.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 151.0,
+    "high": 155.86,
+    "low": 148.31,
+    "close": 154.52,
+    "volume": 44012398.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 156.39,
+    "high": 158.7,
+    "low": 153.29,
+    "close": 154.89,
+    "volume": 28256777.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 155.9,
+    "high": 156.0,
+    "low": 152.86,
+    "close": 153.13,
+    "volume": 8073946.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 153.0,
+    "high": 153.38,
+    "low": 149.63,
+    "close": 151.05,
+    "volume": 7076999.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 151.54,
+    "high": 154.98,
+    "low": 151.54,
+    "close": 153.25,
+    "volume": 6935396.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 153.0,
+    "high": 154.02,
+    "low": 152.66,
+    "close": 153.14,
+    "volume": 1964004.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 153.65,
+    "high": 155.39,
+    "low": 153.03,
+    "close": 153.54,
+    "volume": 6341599.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 153.54,
+    "high": 155.19,
+    "low": 152.75,
+    "close": 153.4,
+    "volume": 6503396.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 153.58,
+    "high": 155.75,
+    "low": 153.13,
+    "close": 153.37,
+    "volume": 7162776.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 153.9,
+    "high": 153.99,
+    "low": 150.9,
+    "close": 151.47,
+    "volume": 8270601.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 151.74,
+    "high": 156.75,
+    "low": 151.15,
+    "close": 155.57,
+    "volume": 9965445.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 155.96,
+    "high": 156.66,
+    "low": 153.11,
+    "close": 153.74,
+    "volume": 5699289.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 153.74,
+    "high": 154.75,
+    "low": 151.42,
+    "close": 151.93,
+    "volume": 4278444.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 152.15,
+    "high": 153.74,
+    "low": 151.56,
+    "close": 153.3,
+    "volume": 3593706.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 153.44,
+    "high": 153.44,
+    "low": 150.45,
+    "close": 151.01,
+    "volume": 5500388.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 151.2,
+    "high": 151.5,
+    "low": 148.2,
+    "close": 148.56,
+    "volume": 5841929.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 148.0,
+    "high": 150.39,
+    "low": 146.25,
+    "close": 149.37,
+    "volume": 5338117.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 149.95,
+    "high": 150.25,
+    "low": 148.42,
+    "close": 148.71,
+    "volume": 3224588.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 148.9,
+    "high": 149.39,
+    "low": 146.58,
+    "close": 149.04,
+    "volume": 4634146.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 149.76,
+    "high": 153.48,
+    "low": 149.55,
+    "close": 150.93,
+    "volume": 6667190.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 150.96,
+    "high": 152.13,
+    "low": 149.05,
+    "close": 149.29,
+    "volume": 4602992.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 149.51,
+    "high": 150.95,
+    "low": 148.31,
+    "close": 149.61,
+    "volume": 5447973.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 149.61,
+    "high": 152.38,
+    "low": 149.51,
+    "close": 150.71,
+    "volume": 5346259.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 151.0,
+    "high": 151.0,
+    "low": 148.0,
+    "close": 148.08,
+    "volume": 5482207.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 148.0,
+    "high": 148.37,
+    "low": 146.5,
+    "close": 147.1,
+    "volume": 3350146.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 147.29,
+    "high": 148.16,
+    "low": 146.45,
+    "close": 146.64,
+    "volume": 3146750.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 146.5,
+    "high": 146.77,
+    "low": 144.0,
+    "close": 144.41,
+    "volume": 4102741.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 144.41,
+    "high": 145.16,
+    "low": 142.2,
+    "close": 142.49,
+    "volume": 3755997.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 142.49,
+    "high": 143.28,
+    "low": 140.53,
+    "close": 141.36,
+    "volume": 4975277.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 142.11,
+    "high": 144.79,
+    "low": 142.1,
+    "close": 144.35,
+    "volume": 3691030.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 144.44,
+    "high": 145.48,
+    "low": 143.1,
+    "close": 143.76,
+    "volume": 2478216.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 143.92,
+    "high": 144.2,
+    "low": 142.42,
+    "close": 142.9,
+    "volume": 2469997.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 142.9,
+    "high": 144.3,
+    "low": 142.0,
+    "close": 142.48,
+    "volume": 3070252.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 142.01,
+    "high": 142.39,
+    "low": 139.61,
+    "close": 140.18,
+    "volume": 5527876.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 140.24,
+    "high": 140.95,
+    "low": 136.2,
+    "close": 136.84,
+    "volume": 6328520.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 137.0,
+    "high": 138.8,
+    "low": 136.3,
+    "close": 136.75,
+    "volume": 4460457.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 136.75,
+    "high": 137.29,
+    "low": 132.0,
+    "close": 133.4,
+    "volume": 11660475.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 133.69,
+    "high": 134.75,
+    "low": 129.78,
+    "close": 131.21,
+    "volume": 9036262.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 131.0,
+    "high": 134.98,
+    "low": 129.11,
+    "close": 134.46,
+    "volume": 10090650.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 135.0,
+    "high": 136.33,
+    "low": 132.0,
+    "close": 133.02,
+    "volume": 5960605.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 133.02,
+    "high": 134.91,
+    "low": 132.25,
+    "close": 134.48,
+    "volume": 4341676.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 135.0,
+    "high": 136.64,
+    "low": 134.5,
+    "close": 136.18,
+    "volume": 3598713.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 136.16,
+    "high": 136.16,
+    "low": 134.5,
+    "close": 135.46,
+    "volume": 2980237.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 135.46,
+    "high": 135.5,
+    "low": 133.25,
+    "close": 133.87,
+    "volume": 2540425.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 133.5,
+    "high": 134.21,
+    "low": 131.0,
+    "close": 131.43,
+    "volume": 4043309.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 131.3,
+    "high": 132.6,
+    "low": 129.58,
+    "close": 131.42,
+    "volume": 4469203.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 132.0,
+    "high": 133.42,
+    "low": 131.05,
+    "close": 133.19,
+    "volume": 4037139.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 134.0,
+    "high": 136.41,
+    "low": 133.77,
+    "close": 135.67,
+    "volume": 5217248.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 136.2,
+    "high": 141.1,
+    "low": 135.38,
+    "close": 138.73,
+    "volume": 13763143.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 139.0,
+    "high": 139.95,
+    "low": 137.55,
+    "close": 138.1,
+    "volume": 5479430.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 137.76,
+    "high": 143.3,
+    "low": 137.21,
+    "close": 140.99,
+    "volume": 22038445.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 141.99,
+    "high": 142.75,
+    "low": 138.1,
+    "close": 138.71,
+    "volume": 7619648.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 138.69,
+    "high": 138.69,
+    "low": 135.62,
+    "close": 136.86,
+    "volume": 6007412.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 136.86,
+    "high": 141.25,
+    "low": 136.85,
+    "close": 139.9,
+    "volume": 7422921.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 141.0,
+    "high": 142.3,
+    "low": 138.74,
+    "close": 139.36,
+    "volume": 8273710.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 140.05,
+    "high": 147.6,
+    "low": 140.05,
+    "close": 146.64,
+    "volume": 28577864.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 147.5,
+    "high": 149.48,
+    "low": 143.64,
+    "close": 144.57,
+    "volume": 12236304.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 144.59,
+    "high": 146.02,
+    "low": 142.33,
+    "close": 143.55,
+    "volume": 8695194.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 143.7,
+    "high": 146.3,
+    "low": 142.85,
+    "close": 146.03,
+    "volume": 9089693.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 146.3,
+    "high": 146.9,
+    "low": 140.5,
+    "close": 141.18,
+    "volume": 10554455.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 141.0,
+    "high": 141.64,
+    "low": 135.6,
+    "close": 136.61,
+    "volume": 15649670.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 139.99,
+    "high": 142.48,
+    "low": 137.46,
+    "close": 141.5,
+    "volume": 50046560.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 141.4,
+    "high": 143.0,
+    "low": 138.25,
+    "close": 139.99,
+    "volume": 15616131.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 139.0,
+    "high": 141.75,
+    "low": 137.7,
+    "close": 138.1,
+    "volume": 8600026.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 138.77,
+    "high": 139.48,
+    "low": 135.56,
+    "close": 136.29,
+    "volume": 8246756.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 136.29,
+    "high": 136.44,
+    "low": 133.78,
+    "close": 134.59,
+    "volume": 10537465.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 134.41,
+    "high": 134.81,
+    "low": 129.45,
+    "close": 129.94,
+    "volume": 11729376.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 129.94,
+    "high": 131.1,
+    "low": 126.27,
+    "close": 127.38,
+    "volume": 13750584.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 129.53,
+    "high": 131.55,
+    "low": 128.6,
+    "close": 129.93,
+    "volume": 8580673.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 130.51,
+    "high": 130.99,
+    "low": 127.0,
+    "close": 127.4,
+    "volume": 8841839.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 127.8,
+    "high": 130.0,
+    "low": 126.15,
+    "close": 128.88,
+    "volume": 10136248.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 129.99,
+    "high": 134.35,
+    "low": 129.01,
+    "close": 133.87,
+    "volume": 10440084.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 134.5,
+    "high": 134.61,
+    "low": 131.65,
+    "close": 133.26,
+    "volume": 6860132.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 132.03,
+    "high": 132.95,
+    "low": 130.5,
+    "close": 132.08,
+    "volume": 6513022.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 132.88,
+    "high": 136.14,
+    "low": 124.11,
+    "close": 128.24,
+    "volume": 14269538.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 128.21,
+    "high": 128.6,
+    "low": 124.25,
+    "close": 127.44,
+    "volume": 9565522.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 133.55,
+    "high": 134.67,
+    "low": 129.29,
+    "close": 129.54,
+    "volume": 8032191.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 129.54,
+    "high": 132.5,
+    "low": 128.4,
+    "close": 131.76,
+    "volume": 7136455.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 131.76,
+    "high": 132.16,
+    "low": 129.11,
+    "close": 129.93,
+    "volume": 5242856.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 129.14,
+    "high": 129.56,
+    "low": 125.85,
+    "close": 128.29,
+    "volume": 10282823.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 129.5,
+    "high": 130.45,
+    "low": 128.56,
+    "close": 128.81,
+    "volume": 5427943.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 129.1,
+    "high": 130.41,
+    "low": 128.6,
+    "close": 129.28,
+    "volume": 4986434.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 129.28,
+    "high": 129.5,
+    "low": 125.4,
+    "close": 126.67,
+    "volume": 12883457.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 126.3,
+    "high": 126.4,
+    "low": 124.1,
+    "close": 125.22,
+    "volume": 10994504.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 124.55,
+    "high": 124.58,
+    "low": 121.65,
+    "close": 123.56,
+    "volume": 10190497.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 123.4,
+    "high": 127.75,
+    "low": 122.26,
+    "close": 127.07,
+    "volume": 12339521.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 127.07,
+    "high": 127.59,
+    "low": 126.25,
+    "close": 127.03,
+    "volume": 5252696.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 127.13,
+    "high": 128.55,
+    "low": 126.13,
+    "close": 127.87,
+    "volume": 4939699.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 127.87,
+    "high": 128.79,
+    "low": 125.0,
+    "close": 125.72,
+    "volume": 4783277.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 125.0,
+    "high": 127.74,
+    "low": 124.5,
+    "close": 126.65,
+    "volume": 5752620.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 126.84,
+    "high": 127.5,
+    "low": 125.07,
+    "close": 127.23,
+    "volume": 6011063.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 126.28,
+    "high": 127.6,
+    "low": 124.65,
+    "close": 126.01,
+    "volume": 6387831.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 127.34,
+    "high": 127.34,
+    "low": 124.2,
+    "close": 125.49,
+    "volume": 5795505.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 125.49,
+    "high": 126.82,
+    "low": 123.72,
+    "close": 124.75,
+    "volume": 5057763.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 124.0,
+    "high": 124.5,
+    "low": 122.0,
+    "close": 122.25,
+    "volume": 6156137.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 115.91,
+    "high": 119.4,
+    "low": 114.75,
+    "close": 115.93,
+    "volume": 12595759.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 113.65,
+    "high": 114.64,
+    "low": 112.21,
+    "close": 113.52,
+    "volume": 10489846.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 113.56,
+    "high": 116.19,
+    "low": 112.8,
+    "close": 115.65,
+    "volume": 8974731.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 116.5,
+    "high": 120.35,
+    "low": 115.08,
+    "close": 117.28,
+    "volume": 12595130.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 113.22,
+    "high": 115.23,
+    "low": 112.07,
+    "close": 114.35,
+    "volume": 7968912.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 116.55,
+    "high": 117.5,
+    "low": 114.41,
+    "close": 116.97,
+    "volume": 6188063.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 117.31,
+    "high": 119.17,
+    "low": 114.0,
+    "close": 114.8,
+    "volume": 6491893.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 114.0,
+    "high": 118.95,
+    "low": 112.59,
+    "close": 117.03,
+    "volume": 9357674.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 117.0,
+    "high": 118.94,
+    "low": 114.21,
+    "close": 114.85,
+    "volume": 11395700.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 114.85,
+    "high": 116.17,
+    "low": 112.07,
+    "close": 115.19,
+    "volume": 7970878.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 115.95,
+    "high": 116.7,
+    "low": 114.0,
+    "close": 116.2,
+    "volume": 6073558.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 117.0,
+    "high": 119.49,
+    "low": 116.4,
+    "close": 117.97,
+    "volume": 7510333.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 116.0,
+    "high": 117.77,
+    "low": 114.72,
+    "close": 116.58,
+    "volume": 7033332.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 118.0,
+    "high": 120.5,
+    "low": 115.51,
+    "close": 116.37,
+    "volume": 12638739.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 115.0,
+    "high": 115.05,
+    "low": 110.0,
+    "close": 110.51,
+    "volume": 10405779.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 113.9,
+    "high": 115.2,
+    "low": 111.63,
+    "close": 114.37,
+    "volume": 9452505.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 115.46,
+    "high": 120.18,
+    "low": 115.46,
+    "close": 119.2,
+    "volume": 12930750.0,
+    "symbol": "IREDA",
+    "source": "dhan_daily"
+  }
+]

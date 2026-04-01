@@ -1,0 +1,2 @@
+period,start_capital_inr,end_capital_inr,net_pnl_inr,return_pct,trades,win_rate_pct,profit_factor,avg_trade_inr,max_drawdown_inr
+2026,1000000.0,1036012.22,36012.22,3.6,10,70.0,7.861,3601.22,3940.28

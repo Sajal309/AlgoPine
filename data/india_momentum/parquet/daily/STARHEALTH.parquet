@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 448.55,
+    "high": 452.05,
+    "low": 445.1,
+    "close": 449.5,
+    "volume": 308685.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 449.5,
+    "high": 455.85,
+    "low": 439.0,
+    "close": 439.75,
+    "volume": 984300.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 443.2,
+    "high": 454.2,
+    "low": 441.05,
+    "close": 452.05,
+    "volume": 683765.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 494.0,
+    "high": 494.0,
+    "low": 440.3,
+    "close": 443.85,
+    "volume": 6020837.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 446.0,
+    "high": 451.25,
+    "low": 439.25,
+    "close": 441.75,
+    "volume": 646147.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 444.5,
+    "high": 457.25,
+    "low": 439.9,
+    "close": 451.6,
+    "volume": 704522.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 447.5,
+    "high": 450.95,
+    "low": 436.8,
+    "close": 440.0,
+    "volume": 370242.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 442.85,
+    "high": 444.8,
+    "low": 437.2,
+    "close": 438.8,
+    "volume": 367465.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 442.15,
+    "high": 445.5,
+    "low": 438.0,
+    "close": 443.7,
+    "volume": 533101.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 443.5,
+    "high": 445.95,
+    "low": 439.05,
+    "close": 443.35,
+    "volume": 409120.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 441.5,
+    "high": 444.9,
+    "low": 439.3,
+    "close": 442.6,
+    "volume": 340710.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 441.95,
+    "high": 452.55,
+    "low": 438.45,
+    "close": 450.85,
+    "volume": 9918275.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 454.0,
+    "high": 454.0,
+    "low": 446.55,
+    "close": 450.45,
+    "volume": 801747.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 450.5,
+    "high": 452.8,
+    "low": 444.0,
+    "close": 448.55,
+    "volume": 357590.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 448.0,
+    "high": 457.3,
+    "low": 445.55,
+    "close": 449.5,
+    "volume": 1342269.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 450.0,
+    "high": 454.95,
+    "low": 447.8,
+    "close": 448.7,
+    "volume": 336977.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 448.7,
+    "high": 452.25,
+    "low": 447.55,
+    "close": 450.85,
+    "volume": 309690.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 450.85,
+    "high": 460.85,
+    "low": 449.0,
+    "close": 456.3,
+    "volume": 637670.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 456.3,
+    "high": 460.45,
+    "low": 451.1,
+    "close": 455.9,
+    "volume": 386842.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 452.55,
+    "high": 454.9,
+    "low": 444.5,
+    "close": 445.85,
+    "volume": 468090.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 446.45,
+    "high": 448.5,
+    "low": 432.25,
+    "close": 438.6,
+    "volume": 1989019.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 440.0,
+    "high": 452.55,
+    "low": 439.55,
+    "close": 446.75,
+    "volume": 450535.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 449.9,
+    "high": 459.8,
+    "low": 445.4,
+    "close": 457.6,
+    "volume": 388407.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 457.6,
+    "high": 459.85,
+    "low": 453.55,
+    "close": 457.0,
+    "volume": 220895.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 459.8,
+    "high": 459.8,
+    "low": 455.0,
+    "close": 457.5,
+    "volume": 233364.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 457.5,
+    "high": 480.55,
+    "low": 454.8,
+    "close": 476.4,
+    "volume": 2223089.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 475.25,
+    "high": 486.7,
+    "low": 473.8,
+    "close": 482.1,
+    "volume": 864175.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 479.7,
+    "high": 484.9,
+    "low": 476.0,
+    "close": 478.6,
+    "volume": 537322.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 478.6,
+    "high": 481.0,
+    "low": 474.0,
+    "close": 478.75,
+    "volume": 414140.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 478.0,
+    "high": 481.5,
+    "low": 469.6,
+    "close": 479.7,
+    "volume": 299880.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 479.5,
+    "high": 479.65,
+    "low": 463.1,
+    "close": 467.45,
+    "volume": 520909.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 465.7,
+    "high": 490.0,
+    "low": 465.7,
+    "close": 485.1,
+    "volume": 795930.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 481.4,
+    "high": 495.95,
+    "low": 480.0,
+    "close": 490.45,
+    "volume": 891911.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 495.05,
+    "high": 508.6,
+    "low": 490.65,
+    "close": 503.95,
+    "volume": 1654269.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 505.0,
+    "high": 505.0,
+    "low": 491.0,
+    "close": 495.1,
+    "volume": 450678.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 499.0,
+    "high": 504.6,
+    "low": 480.0,
+    "close": 495.6,
+    "volume": 226612.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 495.6,
+    "high": 502.0,
+    "low": 492.3,
+    "close": 493.9,
+    "volume": 268066.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 493.9,
+    "high": 497.95,
+    "low": 486.8,
+    "close": 488.05,
+    "volume": 612443.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 487.9,
+    "high": 491.1,
+    "low": 482.0,
+    "close": 487.4,
+    "volume": 338831.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 486.95,
+    "high": 498.4,
+    "low": 486.9,
+    "close": 494.65,
+    "volume": 380356.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 480.0,
+    "high": 484.4,
+    "low": 461.95,
+    "close": 480.45,
+    "volume": 3546603.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 480.7,
+    "high": 483.4,
+    "low": 470.45,
+    "close": 481.05,
+    "volume": 377871.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 483.6,
+    "high": 500.0,
+    "low": 481.65,
+    "close": 494.4,
+    "volume": 1544477.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 494.55,
+    "high": 499.0,
+    "low": 484.9,
+    "close": 487.0,
+    "volume": 335890.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 486.9,
+    "high": 491.65,
+    "low": 484.35,
+    "close": 488.55,
+    "volume": 386183.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 483.05,
+    "high": 489.85,
+    "low": 477.2,
+    "close": 486.7,
+    "volume": 189589.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 485.8,
+    "high": 492.05,
+    "low": 474.95,
+    "close": 488.65,
+    "volume": 249847.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 488.65,
+    "high": 498.0,
+    "low": 488.0,
+    "close": 490.75,
+    "volume": 303178.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 490.0,
+    "high": 492.6,
+    "low": 487.05,
+    "close": 490.0,
+    "volume": 117957.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 492.0,
+    "high": 499.75,
+    "low": 485.05,
+    "close": 497.6,
+    "volume": 267805.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 498.0,
+    "high": 504.9,
+    "low": 495.8,
+    "close": 500.85,
+    "volume": 550934.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 502.0,
+    "high": 531.85,
+    "low": 500.5,
+    "close": 522.45,
+    "volume": 2771568.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 528.45,
+    "high": 534.0,
+    "low": 518.55,
+    "close": 520.25,
+    "volume": 1306153.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 522.0,
+    "high": 524.3,
+    "low": 512.2,
+    "close": 515.55,
+    "volume": 537500.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 517.0,
+    "high": 517.0,
+    "low": 504.65,
+    "close": 507.75,
+    "volume": 212084.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 507.75,
+    "high": 510.4,
+    "low": 503.3,
+    "close": 505.55,
+    "volume": 130538.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 502.95,
+    "high": 504.5,
+    "low": 486.55,
+    "close": 491.4,
+    "volume": 343313.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 491.4,
+    "high": 499.95,
+    "low": 481.45,
+    "close": 496.9,
+    "volume": 337554.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 494.9,
+    "high": 498.0,
+    "low": 486.25,
+    "close": 496.25,
+    "volume": 205132.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 496.95,
+    "high": 496.95,
+    "low": 485.0,
+    "close": 489.8,
+    "volume": 318238.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 490.4,
+    "high": 493.0,
+    "low": 487.75,
+    "close": 491.0,
+    "volume": 187007.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 491.05,
+    "high": 492.75,
+    "low": 483.0,
+    "close": 487.95,
+    "volume": 344587.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 489.0,
+    "high": 491.9,
+    "low": 479.45,
+    "close": 481.0,
+    "volume": 2026407.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 481.0,
+    "high": 484.9,
+    "low": 477.7,
+    "close": 479.3,
+    "volume": 377228.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 486.9,
+    "high": 486.9,
+    "low": 470.0,
+    "close": 471.55,
+    "volume": 2168966.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 471.0,
+    "high": 475.7,
+    "low": 463.95,
+    "close": 465.0,
+    "volume": 487950.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 464.9,
+    "high": 467.3,
+    "low": 455.0,
+    "close": 457.85,
+    "volume": 528128.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 459.0,
+    "high": 471.0,
+    "low": 455.85,
+    "close": 461.7,
+    "volume": 1548247.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 461.7,
+    "high": 471.9,
+    "low": 456.55,
+    "close": 470.4,
+    "volume": 999170.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 467.3,
+    "high": 475.6,
+    "low": 466.05,
+    "close": 468.85,
+    "volume": 279352.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 471.85,
+    "high": 471.85,
+    "low": 464.3,
+    "close": 465.15,
+    "volume": 170839.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 465.15,
+    "high": 468.65,
+    "low": 461.65,
+    "close": 464.6,
+    "volume": 351157.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 465.95,
+    "high": 476.7,
+    "low": 463.1,
+    "close": 466.5,
+    "volume": 586095.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 465.0,
+    "high": 467.6,
+    "low": 455.25,
+    "close": 461.45,
+    "volume": 659325.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 464.05,
+    "high": 464.05,
+    "low": 457.3,
+    "close": 461.7,
+    "volume": 430736.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 461.0,
+    "high": 466.05,
+    "low": 458.0,
+    "close": 461.5,
+    "volume": 287700.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 458.8,
+    "high": 467.8,
+    "low": 458.0,
+    "close": 465.35,
+    "volume": 227684.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 465.5,
+    "high": 468.05,
+    "low": 459.0,
+    "close": 461.35,
+    "volume": 209311.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 463.55,
+    "high": 463.65,
+    "low": 458.0,
+    "close": 460.2,
+    "volume": 177247.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 461.0,
+    "high": 461.0,
+    "low": 452.05,
+    "close": 453.4,
+    "volume": 483710.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 453.2,
+    "high": 457.0,
+    "low": 442.55,
+    "close": 443.5,
+    "volume": 396547.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 441.0,
+    "high": 446.0,
+    "low": 437.55,
+    "close": 441.7,
+    "volume": 290875.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 441.7,
+    "high": 450.7,
+    "low": 440.6,
+    "close": 448.75,
+    "volume": 385454.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 448.0,
+    "high": 456.3,
+    "low": 445.1,
+    "close": 455.0,
+    "volume": 231591.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 455.0,
+    "high": 467.6,
+    "low": 455.0,
+    "close": 464.7,
+    "volume": 714802.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 463.9,
+    "high": 469.8,
+    "low": 458.1,
+    "close": 459.75,
+    "volume": 287749.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 459.75,
+    "high": 460.5,
+    "low": 455.05,
+    "close": 458.8,
+    "volume": 167553.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 458.8,
+    "high": 458.8,
+    "low": 450.3,
+    "close": 451.85,
+    "volume": 256359.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 450.0,
+    "high": 453.0,
+    "low": 442.45,
+    "close": 444.55,
+    "volume": 1707609.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 444.95,
+    "high": 461.65,
+    "low": 444.95,
+    "close": 447.65,
+    "volume": 1484237.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 446.2,
+    "high": 458.2,
+    "low": 442.85,
+    "close": 449.45,
+    "volume": 774067.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 449.45,
+    "high": 449.45,
+    "low": 439.3,
+    "close": 444.55,
+    "volume": 497533.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 442.1,
+    "high": 454.9,
+    "low": 442.1,
+    "close": 449.2,
+    "volume": 1451562.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 447.0,
+    "high": 455.0,
+    "low": 444.65,
+    "close": 445.15,
+    "volume": 967067.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 445.15,
+    "high": 451.8,
+    "low": 438.0,
+    "close": 441.4,
+    "volume": 377713.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 441.4,
+    "high": 442.5,
+    "low": 435.9,
+    "close": 438.45,
+    "volume": 334635.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 437.5,
+    "high": 442.95,
+    "low": 432.45,
+    "close": 435.0,
+    "volume": 405657.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 433.0,
+    "high": 439.0,
+    "low": 430.9,
+    "close": 435.85,
+    "volume": 335893.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 435.85,
+    "high": 439.95,
+    "low": 433.6,
+    "close": 435.75,
+    "volume": 230239.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 435.75,
+    "high": 436.35,
+    "low": 423.65,
+    "close": 425.15,
+    "volume": 561220.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 426.2,
+    "high": 432.0,
+    "low": 416.55,
+    "close": 425.2,
+    "volume": 305556.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 425.2,
+    "high": 443.65,
+    "low": 423.0,
+    "close": 440.55,
+    "volume": 753426.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 446.0,
+    "high": 459.9,
+    "low": 444.45,
+    "close": 450.5,
+    "volume": 3422300.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 449.0,
+    "high": 478.0,
+    "low": 446.0,
+    "close": 469.25,
+    "volume": 2853787.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 470.0,
+    "high": 479.45,
+    "low": 461.8,
+    "close": 471.5,
+    "volume": 576077.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 473.5,
+    "high": 478.95,
+    "low": 464.7,
+    "close": 468.15,
+    "volume": 856221.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 472.0,
+    "high": 478.25,
+    "low": 468.65,
+    "close": 470.2,
+    "volume": 564028.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 470.0,
+    "high": 476.45,
+    "low": 465.3,
+    "close": 469.8,
+    "volume": 277391.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 468.55,
+    "high": 468.8,
+    "low": 458.7,
+    "close": 464.9,
+    "volume": 222255.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 464.4,
+    "high": 464.4,
+    "low": 453.0,
+    "close": 458.75,
+    "volume": 152184.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 460.0,
+    "high": 465.0,
+    "low": 455.8,
+    "close": 463.25,
+    "volume": 240389.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 463.55,
+    "high": 472.9,
+    "low": 460.65,
+    "close": 468.75,
+    "volume": 331078.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 471.0,
+    "high": 488.6,
+    "low": 466.2,
+    "close": 480.4,
+    "volume": 890941.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 481.4,
+    "high": 482.4,
+    "low": 474.7,
+    "close": 480.6,
+    "volume": 327949.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 477.7,
+    "high": 482.0,
+    "low": 466.15,
+    "close": 467.85,
+    "volume": 234045.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 465.7,
+    "high": 476.05,
+    "low": 462.2,
+    "close": 470.2,
+    "volume": 219260.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 471.8,
+    "high": 481.0,
+    "low": 467.95,
+    "close": 478.4,
+    "volume": 218161.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 480.5,
+    "high": 485.6,
+    "low": 471.5,
+    "close": 473.6,
+    "volume": 221257.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 474.2,
+    "high": 474.2,
+    "low": 455.6,
+    "close": 459.35,
+    "volume": 177077.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 456.05,
+    "high": 458.75,
+    "low": 450.05,
+    "close": 453.35,
+    "volume": 137897.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 454.1,
+    "high": 461.3,
+    "low": 453.6,
+    "close": 459.5,
+    "volume": 134451.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 459.5,
+    "high": 459.5,
+    "low": 450.55,
+    "close": 455.65,
+    "volume": 199832.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 463.95,
+    "high": 486.45,
+    "low": 460.05,
+    "close": 467.85,
+    "volume": 3009791.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 467.85,
+    "high": 478.5,
+    "low": 465.65,
+    "close": 474.05,
+    "volume": 271246.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 476.0,
+    "high": 476.5,
+    "low": 464.8,
+    "close": 465.5,
+    "volume": 176061.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 455.0,
+    "high": 466.35,
+    "low": 451.0,
+    "close": 461.3,
+    "volume": 421337.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 452.0,
+    "high": 462.65,
+    "low": 444.6,
+    "close": 459.85,
+    "volume": 232422.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 460.0,
+    "high": 463.95,
+    "low": 455.85,
+    "close": 459.1,
+    "volume": 801938.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 463.75,
+    "high": 467.0,
+    "low": 452.55,
+    "close": 458.85,
+    "volume": 173817.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 455.0,
+    "high": 455.0,
+    "low": 433.05,
+    "close": 447.3,
+    "volume": 391065.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 447.3,
+    "high": 457.7,
+    "low": 446.15,
+    "close": 451.05,
+    "volume": 394015.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 450.0,
+    "high": 460.0,
+    "low": 447.05,
+    "close": 455.9,
+    "volume": 311564.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 450.5,
+    "high": 464.65,
+    "low": 443.05,
+    "close": 462.3,
+    "volume": 754325.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 455.0,
+    "high": 467.75,
+    "low": 455.0,
+    "close": 463.6,
+    "volume": 581939.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 467.05,
+    "high": 469.0,
+    "low": 451.8,
+    "close": 457.45,
+    "volume": 272460.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 460.85,
+    "high": 464.0,
+    "low": 452.0,
+    "close": 457.2,
+    "volume": 486827.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 453.5,
+    "high": 467.55,
+    "low": 453.25,
+    "close": 461.7,
+    "volume": 346618.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 458.0,
+    "high": 466.75,
+    "low": 449.9,
+    "close": 452.65,
+    "volume": 284741.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 453.45,
+    "high": 467.5,
+    "low": 449.0,
+    "close": 452.0,
+    "volume": 477160.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 450.35,
+    "high": 450.35,
+    "low": 439.25,
+    "close": 444.1,
+    "volume": 1097076.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 453.0,
+    "high": 459.0,
+    "low": 441.15,
+    "close": 455.5,
+    "volume": 268182.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 455.1,
+    "high": 465.55,
+    "low": 453.75,
+    "close": 459.15,
+    "volume": 337250.0,
+    "symbol": "STARHEALTH",
+    "source": "dhan_daily"
+  }
+]

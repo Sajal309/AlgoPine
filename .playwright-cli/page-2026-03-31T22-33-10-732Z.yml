@@ -1,0 +1,306 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - heading "AlgoPine V1" [level=1] [ref=e6]
+    - paragraph [ref=e7]: Chart-first local backtesting with strategy authoring, historical run recall, and TradingView-style tester flow.
+  - generic [ref=e8]:
+    - complementary [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: New Strategy
+        - textbox "My custom strategy" [ref=e12]
+        - textbox "Short description" [ref=e13]
+        - generic [ref=e14]:
+          - combobox [ref=e15]:
+            - option "Pine" [selected]
+            - option "Python"
+          - button "Create Strategy" [ref=e16] [cursor=pointer]
+        - generic [ref=e17]: A template is created automatically, then you can paste your own script into the editor and save a new version.
+      - generic [ref=e18]:
+        - generic [ref=e19]: Strategy
+        - combobox [ref=e20]:
+          - option "Smoke Custom Strategy" [selected]
+          - option "User Pine Strategy"
+          - option "EMA Crossover Pine"
+          - option "EMA Crossover Python"
+        - generic [ref=e21]: pine v1
+      - generic [ref=e22]:
+        - generic [ref=e23]: Source Editor
+        - textbox [ref=e24]: //@version=5 strategy("EMA Crossover", overlay=true) fast = input.int(9, "Fast EMA") slow = input.int(21, "Slow EMA") fast_ma = ta.ema(close, fast) slow_ma = ta.ema(close, slow) longCondition = ta.crossover(fast_ma, slow_ma) shortCondition = ta.crossunder(fast_ma, slow_ma) if longCondition strategy.entry("Long", strategy.long) if shortCondition strategy.entry("Short", strategy.short)
+        - button "Save as New Version" [ref=e26] [cursor=pointer]
+      - generic [ref=e27]:
+        - generic [ref=e28]: Segment
+        - combobox [ref=e29]:
+          - option "Index" [selected]
+          - option "Equity"
+          - option "Options"
+        - generic [ref=e30]: Instrument
+        - combobox [ref=e31]:
+          - option "BANKNIFTY" [selected]
+          - option "NIFTY"
+        - generic [ref=e32]: Timeframe
+        - combobox [ref=e33]:
+          - option "1m"
+          - option "3m"
+          - option "5m" [selected]
+          - option "15m"
+          - option "30m"
+          - option "45m"
+          - option "1h"
+          - option "1d"
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - text: Start
+            - textbox [ref=e36]: 2025-09-08
+          - generic [ref=e37]:
+            - text: End
+            - textbox [ref=e38]: 2025-10-15
+      - generic [ref=e39]:
+        - generic [ref=e40]: Strategy Inputs
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - generic [ref=e106]: Fast EMA
+            - spinbutton "Fast EMA" [ref=e107]: "9"
+          - generic [ref=e108]:
+            - generic [ref=e109]: Slow EMA
+            - spinbutton "Slow EMA" [ref=e110]: "21"
+      - button "Run Backtest" [ref=e41] [cursor=pointer]
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - heading "Recent Runs" [level=3] [ref=e44]
+          - generic [ref=e45]: 1 saved
+        - button "BANKNIFTY 5m 2025-09-08 to 2025-10-15 -3,362.95 42 trades PF 0.91 01 Apr 2026, 04:03 am" [ref=e133]:
+          - generic [ref=e134]:
+            - strong [ref=e135]: BANKNIFTY
+            - generic [ref=e136]: 5m
+          - generic [ref=e137]: 2025-09-08 to 2025-10-15
+          - generic [ref=e138]:
+            - generic [ref=e139]: "-3,362.95"
+            - generic [ref=e140]: 42 trades
+            - generic [ref=e141]: PF 0.91
+          - generic [ref=e142]: 01 Apr 2026, 04:03 am
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - heading "BANKNIFTY 5m" [level=2] [ref=e123]
+          - paragraph [ref=e50]: Run aa481b48-73b0-4097-9fdb-dc64b78e2bde
+        - generic [ref=e143]:
+          - generic [ref=e144]:
+            - generic [ref=e145]: total pnl amount
+            - strong [ref=e146]: "-3,362.95"
+          - generic [ref=e147]:
+            - generic [ref=e148]: total pnl percent
+            - strong [ref=e149]: "-0.34"
+          - generic [ref=e150]:
+            - generic [ref=e151]: max equity drawdown amount
+            - strong [ref=e152]: 14,684.02
+          - generic [ref=e153]:
+            - generic [ref=e154]: max equity drawdown percent
+            - strong [ref=e155]: "1.47"
+          - generic [ref=e156]:
+            - generic [ref=e157]: total trades
+            - strong [ref=e158]: "42"
+          - generic [ref=e159]:
+            - generic [ref=e160]: profitable trades count
+            - strong [ref=e161]: "14"
+          - generic [ref=e162]:
+            - generic [ref=e163]: profitable trades percent
+            - strong [ref=e164]: "33.33"
+          - generic [ref=e165]:
+            - generic [ref=e166]: profit factor
+            - strong [ref=e167]: "0.91"
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - heading "Run Snapshot" [level=3] [ref=e54]
+            - generic [ref=e55]: 01 Apr 2026, 04:03 am
+          - generic [ref=e56]:
+            - generic [ref=e57]: Smoke Custom Strategy
+            - generic [ref=e58]: pine
+            - generic [ref=e59]: v1
+            - generic [ref=e60]: 2025-09-08 to 2025-10-15
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - heading "Indicators" [level=3] [ref=e63]
+            - generic [ref=e64]: 2 active
+          - generic [ref=e65]:
+            - generic [ref=e168]: fast_ma 56,804.85
+            - generic [ref=e170]: slow_ma 56,805.22
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - heading "Selected Trade" [level=3] [ref=e69]
+            - generic [ref=e70]: No trade selected
+          - generic [ref=e71]: Select a row in the trade ledger to focus the chart on that position window.
+      - table [ref=e74]:
+        - row "Charting by TradingView" [ref=e75]:
+          - cell [ref=e172]
+          - cell "Charting by TradingView" [ref=e76]:
+            - link "Charting by TradingView" [ref=e80] [cursor=pointer]:
+              - /url: https://www.tradingview.com/?utm_medium=lwc-link&utm_campaign=lwc-chart&utm_source=127.0.0.1/
+              - img [ref=e81]
+          - cell [ref=e176]
+        - row [ref=e85]:
+          - cell [ref=e180]
+          - cell [ref=e86]
+          - cell [ref=e183]
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - button "Overview" [ref=e92] [cursor=pointer]
+          - button "Metrics" [ref=e93] [cursor=pointer]
+          - button "List of trades" [ref=e94] [cursor=pointer]
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - heading "Run Context" [level=3] [ref=e126]
+            - generic [ref=e127]: "{ \"strategy_id\": \"ff74079d-b380-4b76-876c-19b3ded9d7c9\", \"strategy_version_id\": \"dfacf724-fd85-4d43-94aa-258b07f7cfba\", \"language\": \"pine\", \"underlying_segment\": \"INDEX\", \"instrument_selection\": { \"symbol\": \"BANKNIFTY\", \"segment\": \"INDEX\", \"exchange\": \"NSE\", \"benchmark_symbol\": null }, \"timeframe\": \"5m\", \"date_range\": { \"start\": \"2025-09-08\", \"end\": \"2025-10-15\" }, \"chart_timezone\": \"Asia/Kolkata\", \"execution_model\": \"cash\", \"benchmark_symbol\": \"BANKNIFTY\" }"
+          - generic [ref=e128]:
+            - heading "Strategy Snapshot" [level=3] [ref=e129]
+            - generic [ref=e130]: "{ \"fast\": 9, \"slow\": 21 }"
+          - generic [ref=e131]:
+            - heading "Performance" [level=3] [ref=e132]
+            - generic [ref=e186]:
+              - generic [ref=e187]:
+                - heading "performance" [level=4] [ref=e188]
+                - table [ref=e189]:
+                  - rowgroup [ref=e190]:
+                    - row "initial capital 1000000" [ref=e191]:
+                      - rowheader "initial capital" [ref=e192]
+                      - cell "1000000" [ref=e193]
+                    - row "open pnl 0" [ref=e194]:
+                      - rowheader "open pnl" [ref=e195]
+                      - cell "0" [ref=e196]
+                    - row "net pnl -3362.95" [ref=e197]:
+                      - rowheader "net pnl" [ref=e198]
+                      - cell "-3362.95" [ref=e199]
+                    - row "gross profit 33262" [ref=e200]:
+                      - rowheader "gross profit" [ref=e201]
+                      - cell "33262" [ref=e202]
+                    - row "gross loss 36624.95" [ref=e203]:
+                      - rowheader "gross loss" [ref=e204]
+                      - cell "36624.95" [ref=e205]
+                    - row "commission paid 0" [ref=e206]:
+                      - rowheader "commission paid" [ref=e207]
+                      - cell "0" [ref=e208]
+                    - row "expected payoff -80.07" [ref=e209]:
+                      - rowheader "expected payoff" [ref=e210]
+                      - cell "-80.07" [ref=e211]
+              - generic [ref=e212]:
+                - heading "benchmarking" [level=4] [ref=e213]
+                - table [ref=e214]:
+                  - rowgroup [ref=e215]:
+                    - row "buy and hold return 22733" [ref=e216]:
+                      - rowheader "buy and hold return" [ref=e217]
+                      - cell "22733" [ref=e218]
+                    - row "buy and hold percent gain 2.27" [ref=e219]:
+                      - rowheader "buy and hold percent gain" [ref=e220]
+                      - cell "2.27" [ref=e221]
+                    - row "strategy outperformance -26095.95" [ref=e222]:
+                      - rowheader "strategy outperformance" [ref=e223]
+                      - cell "-26095.95" [ref=e224]
+              - generic [ref=e225]:
+                - heading "risk adjusted" [level=4] [ref=e226]
+                - table [ref=e227]:
+                  - rowgroup [ref=e228]:
+                    - row "sharpe -0.226" [ref=e229]:
+                      - rowheader "sharpe" [ref=e230]
+                      - cell "-0.226" [ref=e231]
+                    - row "sortino -0.681" [ref=e232]:
+                      - rowheader "sortino" [ref=e233]
+                      - cell "-0.681" [ref=e234]
+              - generic [ref=e235]:
+                - heading "trade analysis" [level=4] [ref=e236]
+                - table [ref=e237]:
+                  - rowgroup [ref=e238]:
+                    - row "wins 14" [ref=e239]:
+                      - rowheader "wins" [ref=e240]
+                      - cell "14" [ref=e241]
+                    - row "losses 28" [ref=e242]:
+                      - rowheader "losses" [ref=e243]
+                      - cell "28" [ref=e244]
+                    - row "break even count 0" [ref=e245]:
+                      - rowheader "break even count" [ref=e246]
+                      - cell "0" [ref=e247]
+                    - row "avg pnl -80.07" [ref=e248]:
+                      - rowheader "avg pnl" [ref=e249]
+                      - cell "-80.07" [ref=e250]
+                    - row "avg winning trade 2375.86" [ref=e251]:
+                      - rowheader "avg winning trade" [ref=e252]
+                      - cell "2375.86" [ref=e253]
+                    - row "avg losing trade 1308.03" [ref=e254]:
+                      - rowheader "avg losing trade" [ref=e255]
+                      - cell "1308.03" [ref=e256]
+                    - row "avg win loss ratio 1.816" [ref=e257]:
+                      - rowheader "avg win loss ratio" [ref=e258]
+                      - cell "1.816" [ref=e259]
+                    - row "largest winner 11525.4" [ref=e260]:
+                      - rowheader "largest winner" [ref=e261]
+                      - cell "11525.4" [ref=e262]
+                    - row "largest loser 4387.5" [ref=e263]:
+                      - rowheader "largest loser" [ref=e264]
+                      - cell "4387.5" [ref=e265]
+                    - row "avg bars in trade 19.19" [ref=e266]:
+                      - rowheader "avg bars in trade" [ref=e267]
+                      - cell "19.19" [ref=e268]
+                    - row "avg bars in winning trade 37.93" [ref=e269]:
+                      - rowheader "avg bars in winning trade" [ref=e270]
+                      - cell "37.93" [ref=e271]
+                    - row "avg bars in losing trade 9.82" [ref=e272]:
+                      - rowheader "avg bars in losing trade" [ref=e273]
+                      - cell "9.82" [ref=e274]
+              - generic [ref=e275]:
+                - heading "capital efficiency" [level=4] [ref=e276]
+                - table [ref=e277]:
+                  - rowgroup [ref=e278]:
+                    - row "cagr -0.34" [ref=e279]:
+                      - rowheader "cagr" [ref=e280]
+                      - cell "-0.34" [ref=e281]
+                    - row "return on initial capital -0.34" [ref=e282]:
+                      - rowheader "return on initial capital" [ref=e283]
+                      - cell "-0.34" [ref=e284]
+                    - row "account size required 1000000" [ref=e285]:
+                      - rowheader "account size required" [ref=e286]
+                      - cell "1000000" [ref=e287]
+                    - row "return on required account size -0.34" [ref=e288]:
+                      - rowheader "return on required account size" [ref=e289]
+                      - cell "-0.34" [ref=e290]
+                    - row "net profit as percent of largest loss -76.65" [ref=e291]:
+                      - rowheader "net profit as percent of largest loss" [ref=e292]
+                      - cell "-76.65" [ref=e293]
+              - generic [ref=e294]:
+                - heading "margin usage" [level=4] [ref=e295]
+                - table [ref=e296]:
+                  - rowgroup [ref=e297]:
+                    - row "avg margin used 976759.72" [ref=e298]:
+                      - rowheader "avg margin used" [ref=e299]
+                      - cell "976759.72" [ref=e300]
+                    - row "max margin used 999725.4" [ref=e301]:
+                      - rowheader "max margin used" [ref=e302]
+                      - cell "999725.4" [ref=e303]
+                    - row "margin efficiency -0.0034" [ref=e304]:
+                      - rowheader "margin efficiency" [ref=e305]
+                      - cell "-0.0034" [ref=e306]
+                    - row "margin calls 0" [ref=e307]:
+                      - rowheader "margin calls" [ref=e308]
+                      - cell "0" [ref=e309]
+              - generic [ref=e310]:
+                - heading "run up and drawdown" [level=4] [ref=e311]
+                - table [ref=e312]:
+                  - rowgroup [ref=e313]:
+                    - row "avg equity run up close to close 6284.87" [ref=e314]:
+                      - rowheader "avg equity run up close to close" [ref=e315]
+                      - cell "6284.87" [ref=e316]
+                    - row "max equity run up close to close 18686.67" [ref=e317]:
+                      - rowheader "max equity run up close to close" [ref=e318]
+                      - cell "18686.67" [ref=e319]
+                    - row "max equity run up intrabar 14950.81" [ref=e320]:
+                      - rowheader "max equity run up intrabar" [ref=e321]
+                      - cell "14950.81" [ref=e322]
+                    - row "avg equity drawdown close to close 6420.33" [ref=e323]:
+                      - rowheader "avg equity drawdown close to close" [ref=e324]
+                      - cell "6420.33" [ref=e325]
+                    - row "max equity drawdown close to close 14684.02" [ref=e326]:
+                      - rowheader "max equity drawdown close to close" [ref=e327]
+                      - cell "14684.02" [ref=e328]
+                    - row "max equity drawdown intrabar 5173.2" [ref=e329]:
+                      - rowheader "max equity drawdown intrabar" [ref=e330]
+                      - cell "5173.2" [ref=e331]
+                    - row "return over max drawdown -0.229" [ref=e332]:
+                      - rowheader "return over max drawdown" [ref=e333]
+                      - cell "-0.229" [ref=e334]

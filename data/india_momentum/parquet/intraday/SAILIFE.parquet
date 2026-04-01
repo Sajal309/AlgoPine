@@ -1,0 +1,7502 @@
+[
+  {
+    "timestamp": "2025-12-22T09:15:00",
+    "open": 914.0,
+    "high": 914.0,
+    "low": 905.1,
+    "close": 911.3,
+    "volume": 4120.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:16:00",
+    "open": 910.7,
+    "high": 910.7,
+    "low": 905.15,
+    "close": 908.25,
+    "volume": 3459.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:17:00",
+    "open": 907.05,
+    "high": 908.65,
+    "low": 906.55,
+    "close": 908.4,
+    "volume": 1176.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:18:00",
+    "open": 908.4,
+    "high": 908.4,
+    "low": 906.4,
+    "close": 907.9,
+    "volume": 2578.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:19:00",
+    "open": 908.1,
+    "high": 909.3,
+    "low": 906.1,
+    "close": 906.1,
+    "volume": 2249.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:20:00",
+    "open": 906.95,
+    "high": 907.7,
+    "low": 906.0,
+    "close": 906.8,
+    "volume": 4519.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:21:00",
+    "open": 906.65,
+    "high": 906.95,
+    "low": 906.15,
+    "close": 906.4,
+    "volume": 1687.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:22:00",
+    "open": 906.65,
+    "high": 907.3,
+    "low": 905.0,
+    "close": 905.05,
+    "volume": 2821.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:23:00",
+    "open": 905.05,
+    "high": 905.05,
+    "low": 903.3,
+    "close": 903.3,
+    "volume": 756.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:24:00",
+    "open": 903.3,
+    "high": 904.15,
+    "low": 902.35,
+    "close": 904.05,
+    "volume": 1669.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:25:00",
+    "open": 903.85,
+    "high": 903.85,
+    "low": 903.0,
+    "close": 903.5,
+    "volume": 717.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:26:00",
+    "open": 903.0,
+    "high": 903.55,
+    "low": 901.0,
+    "close": 903.1,
+    "volume": 1996.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:27:00",
+    "open": 902.95,
+    "high": 903.55,
+    "low": 902.7,
+    "close": 903.0,
+    "volume": 1413.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:28:00",
+    "open": 903.25,
+    "high": 903.55,
+    "low": 902.3,
+    "close": 902.35,
+    "volume": 2303.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:29:00",
+    "open": 902.35,
+    "high": 902.5,
+    "low": 902.0,
+    "close": 902.0,
+    "volume": 1834.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:30:00",
+    "open": 902.0,
+    "high": 902.35,
+    "low": 901.4,
+    "close": 901.75,
+    "volume": 588.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:31:00",
+    "open": 901.35,
+    "high": 903.45,
+    "low": 901.35,
+    "close": 903.45,
+    "volume": 3043.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:32:00",
+    "open": 903.05,
+    "high": 903.7,
+    "low": 902.7,
+    "close": 903.1,
+    "volume": 2376.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:33:00",
+    "open": 903.05,
+    "high": 905.9,
+    "low": 903.05,
+    "close": 905.5,
+    "volume": 354.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:34:00",
+    "open": 905.75,
+    "high": 906.6,
+    "low": 905.4,
+    "close": 905.4,
+    "volume": 2193.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:35:00",
+    "open": 905.4,
+    "high": 905.4,
+    "low": 904.05,
+    "close": 904.55,
+    "volume": 2895.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:36:00",
+    "open": 904.55,
+    "high": 906.95,
+    "low": 904.55,
+    "close": 905.7,
+    "volume": 3008.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:37:00",
+    "open": 905.5,
+    "high": 906.75,
+    "low": 905.2,
+    "close": 905.2,
+    "volume": 5565.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:38:00",
+    "open": 905.1,
+    "high": 905.1,
+    "low": 904.15,
+    "close": 904.5,
+    "volume": 512.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:39:00",
+    "open": 904.15,
+    "high": 904.15,
+    "low": 902.6,
+    "close": 903.35,
+    "volume": 1723.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:40:00",
+    "open": 903.25,
+    "high": 904.2,
+    "low": 903.25,
+    "close": 903.8,
+    "volume": 372.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:41:00",
+    "open": 903.25,
+    "high": 904.55,
+    "low": 903.25,
+    "close": 904.55,
+    "volume": 1060.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:42:00",
+    "open": 904.7,
+    "high": 905.9,
+    "low": 904.65,
+    "close": 905.35,
+    "volume": 299.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:43:00",
+    "open": 905.25,
+    "high": 905.75,
+    "low": 905.1,
+    "close": 905.3,
+    "volume": 292.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:44:00",
+    "open": 905.6,
+    "high": 905.6,
+    "low": 905.0,
+    "close": 905.0,
+    "volume": 25.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:45:00",
+    "open": 905.5,
+    "high": 905.5,
+    "low": 904.55,
+    "close": 905.0,
+    "volume": 245.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:46:00",
+    "open": 905.0,
+    "high": 905.65,
+    "low": 904.4,
+    "close": 905.4,
+    "volume": 497.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:47:00",
+    "open": 905.2,
+    "high": 906.9,
+    "low": 905.2,
+    "close": 905.65,
+    "volume": 377.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:48:00",
+    "open": 905.75,
+    "high": 906.55,
+    "low": 905.3,
+    "close": 905.65,
+    "volume": 471.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:49:00",
+    "open": 905.55,
+    "high": 905.75,
+    "low": 905.15,
+    "close": 905.2,
+    "volume": 465.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:50:00",
+    "open": 905.2,
+    "high": 905.6,
+    "low": 905.2,
+    "close": 905.2,
+    "volume": 6.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:51:00",
+    "open": 905.0,
+    "high": 905.0,
+    "low": 904.3,
+    "close": 904.6,
+    "volume": 1372.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:52:00",
+    "open": 904.95,
+    "high": 905.4,
+    "low": 904.95,
+    "close": 905.1,
+    "volume": 772.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:53:00",
+    "open": 905.05,
+    "high": 905.4,
+    "low": 905.0,
+    "close": 905.1,
+    "volume": 206.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:54:00",
+    "open": 905.1,
+    "high": 905.1,
+    "low": 905.1,
+    "close": 905.1,
+    "volume": 49.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:55:00",
+    "open": 905.0,
+    "high": 905.15,
+    "low": 905.0,
+    "close": 905.05,
+    "volume": 590.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:56:00",
+    "open": 905.0,
+    "high": 905.15,
+    "low": 904.85,
+    "close": 904.85,
+    "volume": 479.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:57:00",
+    "open": 904.6,
+    "high": 904.6,
+    "low": 904.3,
+    "close": 904.3,
+    "volume": 234.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:58:00",
+    "open": 904.3,
+    "high": 904.3,
+    "low": 904.0,
+    "close": 904.15,
+    "volume": 378.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T09:59:00",
+    "open": 904.15,
+    "high": 904.2,
+    "low": 903.55,
+    "close": 903.55,
+    "volume": 388.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:00:00",
+    "open": 904.0,
+    "high": 904.0,
+    "low": 903.3,
+    "close": 903.3,
+    "volume": 357.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:01:00",
+    "open": 903.45,
+    "high": 903.8,
+    "low": 903.4,
+    "close": 903.45,
+    "volume": 186.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:02:00",
+    "open": 903.7,
+    "high": 903.7,
+    "low": 903.4,
+    "close": 903.5,
+    "volume": 214.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:03:00",
+    "open": 903.5,
+    "high": 905.15,
+    "low": 903.4,
+    "close": 904.3,
+    "volume": 321.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:04:00",
+    "open": 904.15,
+    "high": 905.4,
+    "low": 904.15,
+    "close": 904.6,
+    "volume": 367.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:05:00",
+    "open": 904.05,
+    "high": 904.7,
+    "low": 903.85,
+    "close": 904.65,
+    "volume": 85.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:06:00",
+    "open": 904.65,
+    "high": 904.7,
+    "low": 904.25,
+    "close": 904.4,
+    "volume": 106.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:07:00",
+    "open": 904.4,
+    "high": 904.55,
+    "low": 904.05,
+    "close": 904.55,
+    "volume": 90.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:08:00",
+    "open": 904.4,
+    "high": 904.55,
+    "low": 904.0,
+    "close": 904.0,
+    "volume": 601.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:09:00",
+    "open": 904.8,
+    "high": 904.8,
+    "low": 904.25,
+    "close": 904.3,
+    "volume": 818.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:10:00",
+    "open": 904.35,
+    "high": 904.7,
+    "low": 904.35,
+    "close": 904.7,
+    "volume": 70.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:11:00",
+    "open": 904.7,
+    "high": 904.7,
+    "low": 904.15,
+    "close": 904.2,
+    "volume": 80.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:12:00",
+    "open": 904.2,
+    "high": 904.2,
+    "low": 904.2,
+    "close": 904.2,
+    "volume": 96.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:13:00",
+    "open": 904.0,
+    "high": 904.1,
+    "low": 903.5,
+    "close": 904.05,
+    "volume": 138.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:14:00",
+    "open": 904.0,
+    "high": 905.4,
+    "low": 904.0,
+    "close": 904.8,
+    "volume": 3553.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:15:00",
+    "open": 904.2,
+    "high": 904.55,
+    "low": 903.95,
+    "close": 904.55,
+    "volume": 88.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:16:00",
+    "open": 904.15,
+    "high": 904.4,
+    "low": 904.0,
+    "close": 904.4,
+    "volume": 133.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:17:00",
+    "open": 904.7,
+    "high": 904.75,
+    "low": 904.35,
+    "close": 904.35,
+    "volume": 637.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:18:00",
+    "open": 904.7,
+    "high": 904.7,
+    "low": 904.3,
+    "close": 904.3,
+    "volume": 152.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:19:00",
+    "open": 904.15,
+    "high": 904.65,
+    "low": 904.15,
+    "close": 904.3,
+    "volume": 208.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:20:00",
+    "open": 904.3,
+    "high": 904.65,
+    "low": 904.0,
+    "close": 904.0,
+    "volume": 648.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:21:00",
+    "open": 904.35,
+    "high": 905.8,
+    "low": 903.95,
+    "close": 905.45,
+    "volume": 599.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:22:00",
+    "open": 905.3,
+    "high": 906.9,
+    "low": 905.3,
+    "close": 906.9,
+    "volume": 477.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:23:00",
+    "open": 906.65,
+    "high": 906.65,
+    "low": 905.5,
+    "close": 906.6,
+    "volume": 2163.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:24:00",
+    "open": 906.1,
+    "high": 906.55,
+    "low": 906.1,
+    "close": 906.55,
+    "volume": 34.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:25:00",
+    "open": 906.0,
+    "high": 906.0,
+    "low": 905.1,
+    "close": 905.1,
+    "volume": 62.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:26:00",
+    "open": 905.05,
+    "high": 905.05,
+    "low": 905.0,
+    "close": 905.0,
+    "volume": 152.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:27:00",
+    "open": 905.0,
+    "high": 905.45,
+    "low": 905.0,
+    "close": 905.45,
+    "volume": 37.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:28:00",
+    "open": 905.0,
+    "high": 905.5,
+    "low": 905.0,
+    "close": 905.0,
+    "volume": 214.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:29:00",
+    "open": 905.45,
+    "high": 905.45,
+    "low": 904.7,
+    "close": 904.7,
+    "volume": 107.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:30:00",
+    "open": 904.75,
+    "high": 905.35,
+    "low": 904.75,
+    "close": 905.0,
+    "volume": 44.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:31:00",
+    "open": 905.0,
+    "high": 905.75,
+    "low": 905.0,
+    "close": 905.1,
+    "volume": 125.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:32:00",
+    "open": 905.1,
+    "high": 905.1,
+    "low": 905.1,
+    "close": 905.1,
+    "volume": 0.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:33:00",
+    "open": 905.1,
+    "high": 905.1,
+    "low": 905.1,
+    "close": 905.1,
+    "volume": 0.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:34:00",
+    "open": 905.1,
+    "high": 905.35,
+    "low": 905.1,
+    "close": 905.35,
+    "volume": 85.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:35:00",
+    "open": 905.35,
+    "high": 905.35,
+    "low": 905.35,
+    "close": 905.35,
+    "volume": 146.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:36:00",
+    "open": 905.1,
+    "high": 905.35,
+    "low": 905.0,
+    "close": 905.0,
+    "volume": 145.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:37:00",
+    "open": 904.7,
+    "high": 904.7,
+    "low": 904.7,
+    "close": 904.7,
+    "volume": 63.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:38:00",
+    "open": 904.05,
+    "high": 904.55,
+    "low": 904.0,
+    "close": 904.15,
+    "volume": 562.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:39:00",
+    "open": 904.5,
+    "high": 905.95,
+    "low": 904.5,
+    "close": 905.8,
+    "volume": 207.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:40:00",
+    "open": 905.55,
+    "high": 905.55,
+    "low": 905.55,
+    "close": 905.55,
+    "volume": 14.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:41:00",
+    "open": 905.15,
+    "high": 905.6,
+    "low": 905.1,
+    "close": 905.45,
+    "volume": 106.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:42:00",
+    "open": 905.4,
+    "high": 905.4,
+    "low": 905.4,
+    "close": 905.4,
+    "volume": 114.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:43:00",
+    "open": 905.7,
+    "high": 905.9,
+    "low": 905.4,
+    "close": 905.4,
+    "volume": 640.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:44:00",
+    "open": 905.55,
+    "high": 905.9,
+    "low": 905.2,
+    "close": 905.9,
+    "volume": 241.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:45:00",
+    "open": 905.4,
+    "high": 905.85,
+    "low": 905.4,
+    "close": 905.85,
+    "volume": 16.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:46:00",
+    "open": 905.85,
+    "high": 905.85,
+    "low": 905.4,
+    "close": 905.4,
+    "volume": 160.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:47:00",
+    "open": 905.75,
+    "high": 905.75,
+    "low": 905.75,
+    "close": 905.75,
+    "volume": 55.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:48:00",
+    "open": 905.75,
+    "high": 905.85,
+    "low": 905.75,
+    "close": 905.8,
+    "volume": 356.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:49:00",
+    "open": 905.8,
+    "high": 905.95,
+    "low": 905.8,
+    "close": 905.8,
+    "volume": 89.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:50:00",
+    "open": 905.7,
+    "high": 905.7,
+    "low": 905.0,
+    "close": 905.0,
+    "volume": 528.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:51:00",
+    "open": 904.6,
+    "high": 905.15,
+    "low": 904.6,
+    "close": 905.15,
+    "volume": 308.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:52:00",
+    "open": 905.15,
+    "high": 905.15,
+    "low": 905.15,
+    "close": 905.15,
+    "volume": 0.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:53:00",
+    "open": 905.1,
+    "high": 905.1,
+    "low": 904.55,
+    "close": 905.05,
+    "volume": 85.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:54:00",
+    "open": 904.6,
+    "high": 904.85,
+    "low": 904.6,
+    "close": 904.8,
+    "volume": 63.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:55:00",
+    "open": 904.8,
+    "high": 904.8,
+    "low": 904.2,
+    "close": 904.2,
+    "volume": 150.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:56:00",
+    "open": 904.0,
+    "high": 904.05,
+    "low": 903.4,
+    "close": 904.05,
+    "volume": 45.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:57:00",
+    "open": 904.0,
+    "high": 904.8,
+    "low": 903.5,
+    "close": 904.8,
+    "volume": 447.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:58:00",
+    "open": 904.75,
+    "high": 904.75,
+    "low": 904.75,
+    "close": 904.75,
+    "volume": 42.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T10:59:00",
+    "open": 904.6,
+    "high": 905.05,
+    "low": 904.55,
+    "close": 904.85,
+    "volume": 273.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:00:00",
+    "open": 905.4,
+    "high": 905.4,
+    "low": 904.15,
+    "close": 904.85,
+    "volume": 42.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:01:00",
+    "open": 904.85,
+    "high": 904.85,
+    "low": 904.4,
+    "close": 904.85,
+    "volume": 67.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:02:00",
+    "open": 904.85,
+    "high": 904.85,
+    "low": 904.45,
+    "close": 904.45,
+    "volume": 44.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:03:00",
+    "open": 904.3,
+    "high": 904.3,
+    "low": 904.15,
+    "close": 904.15,
+    "volume": 533.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:04:00",
+    "open": 904.15,
+    "high": 904.3,
+    "low": 904.15,
+    "close": 904.15,
+    "volume": 95.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:05:00",
+    "open": 904.3,
+    "high": 904.3,
+    "low": 903.5,
+    "close": 903.55,
+    "volume": 108.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:06:00",
+    "open": 903.5,
+    "high": 903.5,
+    "low": 903.5,
+    "close": 903.5,
+    "volume": 29.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:07:00",
+    "open": 903.5,
+    "high": 903.65,
+    "low": 903.5,
+    "close": 903.65,
+    "volume": 37.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:08:00",
+    "open": 903.5,
+    "high": 903.65,
+    "low": 903.4,
+    "close": 903.55,
+    "volume": 127.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:09:00",
+    "open": 903.45,
+    "high": 903.55,
+    "low": 903.45,
+    "close": 903.55,
+    "volume": 33.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:10:00",
+    "open": 903.55,
+    "high": 903.55,
+    "low": 903.45,
+    "close": 903.55,
+    "volume": 109.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:11:00",
+    "open": 903.55,
+    "high": 903.55,
+    "low": 903.45,
+    "close": 903.45,
+    "volume": 42.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:12:00",
+    "open": 903.55,
+    "high": 903.85,
+    "low": 903.55,
+    "close": 903.55,
+    "volume": 328.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:13:00",
+    "open": 903.6,
+    "high": 903.6,
+    "low": 903.6,
+    "close": 903.6,
+    "volume": 1.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:14:00",
+    "open": 903.8,
+    "high": 903.8,
+    "low": 903.55,
+    "close": 903.55,
+    "volume": 129.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:15:00",
+    "open": 903.05,
+    "high": 903.55,
+    "low": 903.0,
+    "close": 903.05,
+    "volume": 445.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:16:00",
+    "open": 902.95,
+    "high": 903.05,
+    "low": 902.4,
+    "close": 902.5,
+    "volume": 127.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:17:00",
+    "open": 902.5,
+    "high": 902.5,
+    "low": 902.5,
+    "close": 902.5,
+    "volume": 0.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:18:00",
+    "open": 902.55,
+    "high": 902.8,
+    "low": 902.5,
+    "close": 902.5,
+    "volume": 198.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:19:00",
+    "open": 902.5,
+    "high": 902.5,
+    "low": 902.35,
+    "close": 902.5,
+    "volume": 162.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:20:00",
+    "open": 902.5,
+    "high": 902.5,
+    "low": 902.5,
+    "close": 902.5,
+    "volume": 94.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:21:00",
+    "open": 902.5,
+    "high": 902.5,
+    "low": 902.1,
+    "close": 902.1,
+    "volume": 427.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:22:00",
+    "open": 902.45,
+    "high": 903.15,
+    "low": 902.0,
+    "close": 903.15,
+    "volume": 1622.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:23:00",
+    "open": 903.2,
+    "high": 904.3,
+    "low": 903.2,
+    "close": 904.3,
+    "volume": 496.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:24:00",
+    "open": 903.9,
+    "high": 904.65,
+    "low": 903.9,
+    "close": 904.25,
+    "volume": 535.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:25:00",
+    "open": 904.1,
+    "high": 904.1,
+    "low": 903.9,
+    "close": 904.05,
+    "volume": 190.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:26:00",
+    "open": 904.05,
+    "high": 904.7,
+    "low": 904.05,
+    "close": 904.7,
+    "volume": 222.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:27:00",
+    "open": 904.7,
+    "high": 905.3,
+    "low": 904.7,
+    "close": 905.0,
+    "volume": 912.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:28:00",
+    "open": 905.0,
+    "high": 905.0,
+    "low": 905.0,
+    "close": 905.0,
+    "volume": 6.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:29:00",
+    "open": 905.1,
+    "high": 905.1,
+    "low": 905.0,
+    "close": 905.1,
+    "volume": 18.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:30:00",
+    "open": 905.0,
+    "high": 905.0,
+    "low": 904.9,
+    "close": 905.0,
+    "volume": 85.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:31:00",
+    "open": 904.9,
+    "high": 905.2,
+    "low": 904.9,
+    "close": 904.9,
+    "volume": 280.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:32:00",
+    "open": 904.9,
+    "high": 904.9,
+    "low": 904.9,
+    "close": 904.9,
+    "volume": 25.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:33:00",
+    "open": 904.3,
+    "high": 904.75,
+    "low": 904.3,
+    "close": 904.3,
+    "volume": 891.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:34:00",
+    "open": 904.3,
+    "high": 904.3,
+    "low": 904.2,
+    "close": 904.25,
+    "volume": 318.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:35:00",
+    "open": 904.25,
+    "high": 904.25,
+    "low": 904.25,
+    "close": 904.25,
+    "volume": 11.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:36:00",
+    "open": 904.75,
+    "high": 905.0,
+    "low": 904.75,
+    "close": 905.0,
+    "volume": 415.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:37:00",
+    "open": 904.55,
+    "high": 904.55,
+    "low": 904.25,
+    "close": 904.25,
+    "volume": 119.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:38:00",
+    "open": 904.25,
+    "high": 904.25,
+    "low": 904.05,
+    "close": 904.2,
+    "volume": 98.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:39:00",
+    "open": 904.05,
+    "high": 904.45,
+    "low": 904.05,
+    "close": 904.05,
+    "volume": 808.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:40:00",
+    "open": 904.45,
+    "high": 904.45,
+    "low": 904.05,
+    "close": 904.15,
+    "volume": 213.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:41:00",
+    "open": 904.15,
+    "high": 904.15,
+    "low": 904.15,
+    "close": 904.15,
+    "volume": 55.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:42:00",
+    "open": 904.15,
+    "high": 904.25,
+    "low": 904.15,
+    "close": 904.25,
+    "volume": 50.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:43:00",
+    "open": 904.3,
+    "high": 904.35,
+    "low": 904.2,
+    "close": 904.25,
+    "volume": 174.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:44:00",
+    "open": 904.25,
+    "high": 904.25,
+    "low": 904.25,
+    "close": 904.25,
+    "volume": 2.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:45:00",
+    "open": 904.25,
+    "high": 904.25,
+    "low": 904.05,
+    "close": 904.05,
+    "volume": 127.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:46:00",
+    "open": 904.05,
+    "high": 904.25,
+    "low": 904.05,
+    "close": 904.05,
+    "volume": 72.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:47:00",
+    "open": 904.0,
+    "high": 904.0,
+    "low": 903.25,
+    "close": 903.25,
+    "volume": 92.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:48:00",
+    "open": 903.0,
+    "high": 903.5,
+    "low": 903.0,
+    "close": 903.1,
+    "volume": 1013.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:49:00",
+    "open": 903.0,
+    "high": 903.05,
+    "low": 903.0,
+    "close": 903.05,
+    "volume": 197.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:50:00",
+    "open": 903.05,
+    "high": 905.0,
+    "low": 903.05,
+    "close": 904.6,
+    "volume": 938.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:51:00",
+    "open": 904.8,
+    "high": 904.8,
+    "low": 904.8,
+    "close": 904.8,
+    "volume": 1.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:52:00",
+    "open": 904.6,
+    "high": 904.6,
+    "low": 904.6,
+    "close": 904.6,
+    "volume": 20.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:53:00",
+    "open": 904.6,
+    "high": 904.6,
+    "low": 903.45,
+    "close": 903.9,
+    "volume": 454.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:54:00",
+    "open": 903.95,
+    "high": 904.4,
+    "low": 903.95,
+    "close": 904.4,
+    "volume": 968.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:55:00",
+    "open": 904.2,
+    "high": 905.15,
+    "low": 904.2,
+    "close": 904.5,
+    "volume": 294.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:56:00",
+    "open": 905.15,
+    "high": 905.8,
+    "low": 904.75,
+    "close": 905.1,
+    "volume": 569.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:57:00",
+    "open": 905.7,
+    "high": 905.7,
+    "low": 904.45,
+    "close": 904.85,
+    "volume": 299.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:58:00",
+    "open": 904.6,
+    "high": 904.6,
+    "low": 903.85,
+    "close": 904.6,
+    "volume": 1433.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T11:59:00",
+    "open": 904.6,
+    "high": 904.6,
+    "low": 903.7,
+    "close": 904.1,
+    "volume": 132.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:00:00",
+    "open": 903.7,
+    "high": 904.95,
+    "low": 903.65,
+    "close": 904.95,
+    "volume": 393.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:01:00",
+    "open": 904.65,
+    "high": 905.0,
+    "low": 904.25,
+    "close": 905.0,
+    "volume": 128.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:02:00",
+    "open": 905.0,
+    "high": 905.0,
+    "low": 904.65,
+    "close": 904.65,
+    "volume": 949.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:03:00",
+    "open": 904.3,
+    "high": 904.3,
+    "low": 904.0,
+    "close": 904.15,
+    "volume": 96.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:04:00",
+    "open": 904.0,
+    "high": 904.95,
+    "low": 903.15,
+    "close": 904.25,
+    "volume": 948.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:05:00",
+    "open": 903.65,
+    "high": 904.25,
+    "low": 903.0,
+    "close": 903.7,
+    "volume": 230.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:06:00",
+    "open": 903.7,
+    "high": 903.7,
+    "low": 903.15,
+    "close": 903.15,
+    "volume": 77.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:07:00",
+    "open": 903.1,
+    "high": 903.6,
+    "low": 903.1,
+    "close": 903.15,
+    "volume": 129.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:08:00",
+    "open": 903.55,
+    "high": 904.05,
+    "low": 903.0,
+    "close": 903.65,
+    "volume": 1196.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:09:00",
+    "open": 903.1,
+    "high": 903.65,
+    "low": 903.1,
+    "close": 903.3,
+    "volume": 184.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:10:00",
+    "open": 903.25,
+    "high": 903.25,
+    "low": 903.15,
+    "close": 903.15,
+    "volume": 94.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:11:00",
+    "open": 903.15,
+    "high": 903.65,
+    "low": 903.0,
+    "close": 903.1,
+    "volume": 326.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:12:00",
+    "open": 903.85,
+    "high": 903.85,
+    "low": 903.05,
+    "close": 903.65,
+    "volume": 371.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:13:00",
+    "open": 903.25,
+    "high": 903.55,
+    "low": 903.1,
+    "close": 903.25,
+    "volume": 400.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:14:00",
+    "open": 903.25,
+    "high": 904.2,
+    "low": 903.0,
+    "close": 904.2,
+    "volume": 726.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:15:00",
+    "open": 903.65,
+    "high": 904.0,
+    "low": 903.55,
+    "close": 903.55,
+    "volume": 64.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:16:00",
+    "open": 903.55,
+    "high": 903.55,
+    "low": 903.15,
+    "close": 903.2,
+    "volume": 152.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:17:00",
+    "open": 903.7,
+    "high": 905.0,
+    "low": 903.1,
+    "close": 904.5,
+    "volume": 1360.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:18:00",
+    "open": 903.9,
+    "high": 904.1,
+    "low": 903.7,
+    "close": 903.7,
+    "volume": 87.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:19:00",
+    "open": 904.1,
+    "high": 904.1,
+    "low": 903.7,
+    "close": 903.85,
+    "volume": 144.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:20:00",
+    "open": 903.7,
+    "high": 903.9,
+    "low": 903.35,
+    "close": 903.35,
+    "volume": 339.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:21:00",
+    "open": 903.4,
+    "high": 903.7,
+    "low": 903.3,
+    "close": 903.3,
+    "volume": 88.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:22:00",
+    "open": 903.35,
+    "high": 903.65,
+    "low": 903.0,
+    "close": 903.65,
+    "volume": 236.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:23:00",
+    "open": 903.7,
+    "high": 903.7,
+    "low": 903.15,
+    "close": 903.4,
+    "volume": 285.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:24:00",
+    "open": 903.65,
+    "high": 903.65,
+    "low": 903.2,
+    "close": 903.3,
+    "volume": 132.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:25:00",
+    "open": 903.3,
+    "high": 903.85,
+    "low": 903.3,
+    "close": 903.55,
+    "volume": 150.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:26:00",
+    "open": 903.55,
+    "high": 903.6,
+    "low": 903.05,
+    "close": 903.35,
+    "volume": 155.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:27:00",
+    "open": 903.35,
+    "high": 903.6,
+    "low": 903.0,
+    "close": 903.6,
+    "volume": 169.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:28:00",
+    "open": 903.15,
+    "high": 903.7,
+    "low": 903.05,
+    "close": 903.45,
+    "volume": 240.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:29:00",
+    "open": 903.45,
+    "high": 903.5,
+    "low": 903.1,
+    "close": 903.25,
+    "volume": 119.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:30:00",
+    "open": 903.25,
+    "high": 903.25,
+    "low": 903.1,
+    "close": 903.1,
+    "volume": 82.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:31:00",
+    "open": 903.1,
+    "high": 903.5,
+    "low": 903.1,
+    "close": 903.15,
+    "volume": 211.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:32:00",
+    "open": 903.15,
+    "high": 903.3,
+    "low": 903.15,
+    "close": 903.3,
+    "volume": 207.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:33:00",
+    "open": 903.15,
+    "high": 903.35,
+    "low": 903.1,
+    "close": 903.2,
+    "volume": 192.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:34:00",
+    "open": 903.15,
+    "high": 903.4,
+    "low": 903.1,
+    "close": 903.1,
+    "volume": 71.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:35:00",
+    "open": 903.05,
+    "high": 903.35,
+    "low": 903.0,
+    "close": 903.35,
+    "volume": 1017.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:36:00",
+    "open": 903.2,
+    "high": 903.4,
+    "low": 903.05,
+    "close": 903.05,
+    "volume": 61.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:37:00",
+    "open": 903.05,
+    "high": 903.35,
+    "low": 903.0,
+    "close": 903.0,
+    "volume": 148.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:38:00",
+    "open": 903.0,
+    "high": 903.05,
+    "low": 903.0,
+    "close": 903.05,
+    "volume": 88.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:39:00",
+    "open": 903.05,
+    "high": 903.35,
+    "low": 903.05,
+    "close": 903.05,
+    "volume": 89.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:40:00",
+    "open": 903.1,
+    "high": 903.1,
+    "low": 903.05,
+    "close": 903.05,
+    "volume": 84.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:41:00",
+    "open": 903.05,
+    "high": 903.05,
+    "low": 903.05,
+    "close": 903.05,
+    "volume": 80.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:42:00",
+    "open": 903.05,
+    "high": 903.15,
+    "low": 903.0,
+    "close": 903.05,
+    "volume": 3174.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:43:00",
+    "open": 903.0,
+    "high": 903.15,
+    "low": 903.0,
+    "close": 903.05,
+    "volume": 3212.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:44:00",
+    "open": 903.0,
+    "high": 903.3,
+    "low": 903.0,
+    "close": 903.1,
+    "volume": 1531.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:45:00",
+    "open": 903.3,
+    "high": 903.8,
+    "low": 903.1,
+    "close": 903.15,
+    "volume": 399.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:46:00",
+    "open": 903.15,
+    "high": 903.15,
+    "low": 903.05,
+    "close": 903.05,
+    "volume": 124.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:47:00",
+    "open": 903.05,
+    "high": 903.2,
+    "low": 903.0,
+    "close": 903.0,
+    "volume": 1767.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:48:00",
+    "open": 903.0,
+    "high": 903.0,
+    "low": 902.25,
+    "close": 902.4,
+    "volume": 360.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:49:00",
+    "open": 902.4,
+    "high": 902.95,
+    "low": 902.35,
+    "close": 902.75,
+    "volume": 734.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:50:00",
+    "open": 902.75,
+    "high": 902.75,
+    "low": 902.4,
+    "close": 902.4,
+    "volume": 81.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:51:00",
+    "open": 902.4,
+    "high": 903.05,
+    "low": 902.4,
+    "close": 902.9,
+    "volume": 612.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:52:00",
+    "open": 903.05,
+    "high": 903.05,
+    "low": 902.15,
+    "close": 902.35,
+    "volume": 232.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:53:00",
+    "open": 902.1,
+    "high": 902.45,
+    "low": 902.1,
+    "close": 902.1,
+    "volume": 167.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:54:00",
+    "open": 902.15,
+    "high": 902.65,
+    "low": 902.05,
+    "close": 902.4,
+    "volume": 208.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:55:00",
+    "open": 902.4,
+    "high": 902.5,
+    "low": 902.0,
+    "close": 902.45,
+    "volume": 973.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:56:00",
+    "open": 902.05,
+    "high": 902.3,
+    "low": 902.0,
+    "close": 902.0,
+    "volume": 69.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:57:00",
+    "open": 901.5,
+    "high": 902.0,
+    "low": 901.35,
+    "close": 901.35,
+    "volume": 611.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:58:00",
+    "open": 901.4,
+    "high": 901.4,
+    "low": 901.3,
+    "close": 901.4,
+    "volume": 53.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T12:59:00",
+    "open": 901.35,
+    "high": 901.5,
+    "low": 901.1,
+    "close": 901.1,
+    "volume": 233.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:00:00",
+    "open": 901.1,
+    "high": 902.5,
+    "low": 901.1,
+    "close": 901.25,
+    "volume": 711.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:01:00",
+    "open": 901.3,
+    "high": 901.6,
+    "low": 901.15,
+    "close": 901.6,
+    "volume": 177.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:02:00",
+    "open": 901.3,
+    "high": 901.3,
+    "low": 901.1,
+    "close": 901.25,
+    "volume": 55.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:03:00",
+    "open": 901.25,
+    "high": 901.55,
+    "low": 901.2,
+    "close": 901.45,
+    "volume": 235.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:04:00",
+    "open": 901.2,
+    "high": 901.35,
+    "low": 901.1,
+    "close": 901.1,
+    "volume": 162.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:05:00",
+    "open": 901.5,
+    "high": 901.5,
+    "low": 901.15,
+    "close": 901.15,
+    "volume": 129.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:06:00",
+    "open": 901.4,
+    "high": 901.95,
+    "low": 901.0,
+    "close": 901.5,
+    "volume": 1145.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:07:00",
+    "open": 901.5,
+    "high": 901.85,
+    "low": 901.5,
+    "close": 901.5,
+    "volume": 116.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:08:00",
+    "open": 901.5,
+    "high": 901.5,
+    "low": 901.5,
+    "close": 901.5,
+    "volume": 65.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:09:00",
+    "open": 901.5,
+    "high": 901.5,
+    "low": 901.05,
+    "close": 901.45,
+    "volume": 147.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:10:00",
+    "open": 901.1,
+    "high": 901.5,
+    "low": 901.0,
+    "close": 901.15,
+    "volume": 375.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:11:00",
+    "open": 901.15,
+    "high": 901.35,
+    "low": 900.9,
+    "close": 900.9,
+    "volume": 458.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:12:00",
+    "open": 900.7,
+    "high": 901.0,
+    "low": 900.45,
+    "close": 900.85,
+    "volume": 264.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:13:00",
+    "open": 900.55,
+    "high": 900.85,
+    "low": 900.2,
+    "close": 900.6,
+    "volume": 558.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:14:00",
+    "open": 900.8,
+    "high": 901.9,
+    "low": 900.5,
+    "close": 901.1,
+    "volume": 539.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:15:00",
+    "open": 900.85,
+    "high": 901.95,
+    "low": 900.45,
+    "close": 901.25,
+    "volume": 270.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:16:00",
+    "open": 901.4,
+    "high": 901.7,
+    "low": 900.55,
+    "close": 900.55,
+    "volume": 163.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:17:00",
+    "open": 900.75,
+    "high": 900.75,
+    "low": 900.45,
+    "close": 900.5,
+    "volume": 75.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:18:00",
+    "open": 900.7,
+    "high": 900.7,
+    "low": 900.45,
+    "close": 900.5,
+    "volume": 154.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:19:00",
+    "open": 900.45,
+    "high": 901.1,
+    "low": 900.45,
+    "close": 901.1,
+    "volume": 313.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:20:00",
+    "open": 900.85,
+    "high": 901.15,
+    "low": 900.85,
+    "close": 900.9,
+    "volume": 82.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:21:00",
+    "open": 900.9,
+    "high": 900.95,
+    "low": 900.65,
+    "close": 900.65,
+    "volume": 615.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:22:00",
+    "open": 900.55,
+    "high": 900.55,
+    "low": 900.4,
+    "close": 900.4,
+    "volume": 139.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:23:00",
+    "open": 900.45,
+    "high": 900.45,
+    "low": 900.4,
+    "close": 900.4,
+    "volume": 84.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:24:00",
+    "open": 900.2,
+    "high": 900.7,
+    "low": 900.1,
+    "close": 900.5,
+    "volume": 932.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:25:00",
+    "open": 900.45,
+    "high": 901.2,
+    "low": 900.0,
+    "close": 900.55,
+    "volume": 1265.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:26:00",
+    "open": 900.5,
+    "high": 900.55,
+    "low": 900.5,
+    "close": 900.5,
+    "volume": 264.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:27:00",
+    "open": 900.5,
+    "high": 900.55,
+    "low": 900.5,
+    "close": 900.55,
+    "volume": 110.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:28:00",
+    "open": 900.5,
+    "high": 900.55,
+    "low": 900.5,
+    "close": 900.55,
+    "volume": 139.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:29:00",
+    "open": 900.5,
+    "high": 900.5,
+    "low": 900.0,
+    "close": 900.05,
+    "volume": 1439.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:30:00",
+    "open": 900.0,
+    "high": 900.1,
+    "low": 900.0,
+    "close": 900.1,
+    "volume": 169.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:31:00",
+    "open": 900.1,
+    "high": 902.25,
+    "low": 900.1,
+    "close": 901.45,
+    "volume": 1698.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:32:00",
+    "open": 901.45,
+    "high": 901.7,
+    "low": 901.35,
+    "close": 901.35,
+    "volume": 137.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:33:00",
+    "open": 901.35,
+    "high": 901.65,
+    "low": 900.95,
+    "close": 901.35,
+    "volume": 437.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:34:00",
+    "open": 901.05,
+    "high": 901.05,
+    "low": 901.0,
+    "close": 901.0,
+    "volume": 60.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:35:00",
+    "open": 901.0,
+    "high": 901.0,
+    "low": 900.6,
+    "close": 900.6,
+    "volume": 78.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:36:00",
+    "open": 900.6,
+    "high": 900.6,
+    "low": 900.2,
+    "close": 900.2,
+    "volume": 58.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:37:00",
+    "open": 900.2,
+    "high": 900.4,
+    "low": 900.1,
+    "close": 900.1,
+    "volume": 105.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:38:00",
+    "open": 900.1,
+    "high": 900.5,
+    "low": 900.05,
+    "close": 900.05,
+    "volume": 318.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:39:00",
+    "open": 900.05,
+    "high": 900.05,
+    "low": 900.05,
+    "close": 900.05,
+    "volume": 59.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:40:00",
+    "open": 900.05,
+    "high": 900.3,
+    "low": 900.05,
+    "close": 900.05,
+    "volume": 227.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:41:00",
+    "open": 900.05,
+    "high": 900.05,
+    "low": 900.05,
+    "close": 900.05,
+    "volume": 72.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:42:00",
+    "open": 900.05,
+    "high": 901.3,
+    "low": 900.05,
+    "close": 900.9,
+    "volume": 484.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:43:00",
+    "open": 900.35,
+    "high": 900.85,
+    "low": 900.15,
+    "close": 900.15,
+    "volume": 108.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:44:00",
+    "open": 900.0,
+    "high": 901.2,
+    "low": 900.0,
+    "close": 901.2,
+    "volume": 387.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:45:00",
+    "open": 900.55,
+    "high": 901.2,
+    "low": 900.35,
+    "close": 901.2,
+    "volume": 69.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:46:00",
+    "open": 900.7,
+    "high": 902.55,
+    "low": 900.7,
+    "close": 902.1,
+    "volume": 782.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:47:00",
+    "open": 902.1,
+    "high": 902.1,
+    "low": 902.0,
+    "close": 902.1,
+    "volume": 92.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:48:00",
+    "open": 902.05,
+    "high": 902.35,
+    "low": 902.05,
+    "close": 902.15,
+    "volume": 166.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:49:00",
+    "open": 902.1,
+    "high": 903.6,
+    "low": 902.05,
+    "close": 903.55,
+    "volume": 882.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:50:00",
+    "open": 903.55,
+    "high": 903.55,
+    "low": 903.05,
+    "close": 903.2,
+    "volume": 74.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:51:00",
+    "open": 903.2,
+    "high": 904.75,
+    "low": 903.0,
+    "close": 903.3,
+    "volume": 638.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:52:00",
+    "open": 904.05,
+    "high": 904.05,
+    "low": 903.1,
+    "close": 903.45,
+    "volume": 131.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:53:00",
+    "open": 903.05,
+    "high": 903.05,
+    "low": 902.5,
+    "close": 902.5,
+    "volume": 104.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:54:00",
+    "open": 902.55,
+    "high": 902.85,
+    "low": 902.2,
+    "close": 902.2,
+    "volume": 202.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:55:00",
+    "open": 902.25,
+    "high": 902.85,
+    "low": 902.2,
+    "close": 902.35,
+    "volume": 191.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:56:00",
+    "open": 902.35,
+    "high": 902.55,
+    "low": 902.05,
+    "close": 902.55,
+    "volume": 124.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:57:00",
+    "open": 902.55,
+    "high": 902.55,
+    "low": 902.1,
+    "close": 902.15,
+    "volume": 79.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:58:00",
+    "open": 902.2,
+    "high": 902.2,
+    "low": 902.05,
+    "close": 902.05,
+    "volume": 167.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T13:59:00",
+    "open": 902.1,
+    "high": 902.45,
+    "low": 902.05,
+    "close": 902.4,
+    "volume": 300.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:00:00",
+    "open": 902.45,
+    "high": 902.45,
+    "low": 902.05,
+    "close": 902.05,
+    "volume": 133.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:01:00",
+    "open": 902.05,
+    "high": 902.05,
+    "low": 902.05,
+    "close": 902.05,
+    "volume": 64.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:02:00",
+    "open": 902.05,
+    "high": 902.05,
+    "low": 901.6,
+    "close": 902.0,
+    "volume": 234.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:03:00",
+    "open": 901.5,
+    "high": 901.9,
+    "low": 901.5,
+    "close": 901.9,
+    "volume": 287.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:04:00",
+    "open": 901.65,
+    "high": 901.9,
+    "low": 901.6,
+    "close": 901.6,
+    "volume": 101.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:05:00",
+    "open": 901.6,
+    "high": 901.9,
+    "low": 901.6,
+    "close": 901.9,
+    "volume": 69.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:06:00",
+    "open": 902.2,
+    "high": 902.9,
+    "low": 901.7,
+    "close": 902.35,
+    "volume": 627.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:07:00",
+    "open": 902.1,
+    "high": 902.1,
+    "low": 901.95,
+    "close": 902.1,
+    "volume": 211.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:08:00",
+    "open": 902.1,
+    "high": 903.0,
+    "low": 902.05,
+    "close": 902.5,
+    "volume": 287.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:09:00",
+    "open": 902.5,
+    "high": 902.85,
+    "low": 902.5,
+    "close": 902.55,
+    "volume": 101.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:10:00",
+    "open": 902.55,
+    "high": 902.55,
+    "low": 902.55,
+    "close": 902.55,
+    "volume": 54.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:11:00",
+    "open": 902.8,
+    "high": 902.8,
+    "low": 902.1,
+    "close": 902.1,
+    "volume": 146.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:12:00",
+    "open": 902.1,
+    "high": 903.15,
+    "low": 902.1,
+    "close": 902.4,
+    "volume": 555.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:13:00",
+    "open": 902.4,
+    "high": 902.7,
+    "low": 902.25,
+    "close": 902.25,
+    "volume": 94.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:14:00",
+    "open": 902.2,
+    "high": 902.5,
+    "low": 902.1,
+    "close": 902.2,
+    "volume": 286.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:15:00",
+    "open": 902.2,
+    "high": 902.2,
+    "low": 902.1,
+    "close": 902.1,
+    "volume": 66.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:16:00",
+    "open": 902.15,
+    "high": 902.6,
+    "low": 902.1,
+    "close": 902.6,
+    "volume": 398.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:17:00",
+    "open": 902.95,
+    "high": 903.1,
+    "low": 902.95,
+    "close": 903.05,
+    "volume": 977.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:18:00",
+    "open": 903.05,
+    "high": 903.05,
+    "low": 903.0,
+    "close": 903.0,
+    "volume": 53.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:19:00",
+    "open": 903.0,
+    "high": 903.05,
+    "low": 903.0,
+    "close": 903.05,
+    "volume": 144.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:20:00",
+    "open": 903.05,
+    "high": 903.6,
+    "low": 903.0,
+    "close": 903.6,
+    "volume": 1303.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:21:00",
+    "open": 903.55,
+    "high": 903.55,
+    "low": 903.3,
+    "close": 903.3,
+    "volume": 84.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:22:00",
+    "open": 903.3,
+    "high": 904.0,
+    "low": 903.25,
+    "close": 903.7,
+    "volume": 435.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:23:00",
+    "open": 903.7,
+    "high": 904.0,
+    "low": 903.7,
+    "close": 904.0,
+    "volume": 302.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:24:00",
+    "open": 903.65,
+    "high": 903.7,
+    "low": 903.6,
+    "close": 903.65,
+    "volume": 116.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:25:00",
+    "open": 903.65,
+    "high": 903.95,
+    "low": 903.5,
+    "close": 903.5,
+    "volume": 63.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:26:00",
+    "open": 903.3,
+    "high": 906.5,
+    "low": 903.0,
+    "close": 906.0,
+    "volume": 3881.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:27:00",
+    "open": 905.9,
+    "high": 905.95,
+    "low": 905.2,
+    "close": 905.45,
+    "volume": 459.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:28:00",
+    "open": 905.4,
+    "high": 905.4,
+    "low": 905.35,
+    "close": 905.35,
+    "volume": 80.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:29:00",
+    "open": 905.65,
+    "high": 905.65,
+    "low": 905.6,
+    "close": 905.6,
+    "volume": 91.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:30:00",
+    "open": 905.35,
+    "high": 905.6,
+    "low": 905.0,
+    "close": 905.6,
+    "volume": 304.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:31:00",
+    "open": 905.7,
+    "high": 907.0,
+    "low": 905.7,
+    "close": 905.95,
+    "volume": 1499.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:32:00",
+    "open": 907.25,
+    "high": 907.25,
+    "low": 906.25,
+    "close": 906.25,
+    "volume": 4768.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:33:00",
+    "open": 906.6,
+    "high": 906.6,
+    "low": 906.25,
+    "close": 906.25,
+    "volume": 20.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:34:00",
+    "open": 906.55,
+    "high": 906.6,
+    "low": 906.45,
+    "close": 906.45,
+    "volume": 240.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:35:00",
+    "open": 907.1,
+    "high": 907.25,
+    "low": 907.0,
+    "close": 907.0,
+    "volume": 304.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:36:00",
+    "open": 906.85,
+    "high": 907.05,
+    "low": 905.8,
+    "close": 906.85,
+    "volume": 1208.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:37:00",
+    "open": 906.1,
+    "high": 907.7,
+    "low": 906.1,
+    "close": 907.7,
+    "volume": 1156.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:38:00",
+    "open": 907.4,
+    "high": 908.5,
+    "low": 907.4,
+    "close": 908.5,
+    "volume": 1162.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:39:00",
+    "open": 908.2,
+    "high": 910.2,
+    "low": 908.2,
+    "close": 909.9,
+    "volume": 1838.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:40:00",
+    "open": 909.4,
+    "high": 910.0,
+    "low": 909.4,
+    "close": 909.95,
+    "volume": 1929.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:41:00",
+    "open": 909.85,
+    "high": 910.0,
+    "low": 909.85,
+    "close": 909.85,
+    "volume": 573.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:42:00",
+    "open": 909.9,
+    "high": 910.05,
+    "low": 909.9,
+    "close": 910.0,
+    "volume": 728.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:43:00",
+    "open": 910.05,
+    "high": 910.05,
+    "low": 909.7,
+    "close": 909.7,
+    "volume": 556.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:44:00",
+    "open": 909.65,
+    "high": 910.0,
+    "low": 909.0,
+    "close": 909.85,
+    "volume": 429.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:45:00",
+    "open": 909.9,
+    "high": 910.5,
+    "low": 909.9,
+    "close": 910.2,
+    "volume": 1193.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:46:00",
+    "open": 910.2,
+    "high": 910.2,
+    "low": 910.0,
+    "close": 910.0,
+    "volume": 759.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:47:00",
+    "open": 910.0,
+    "high": 910.2,
+    "low": 910.0,
+    "close": 910.0,
+    "volume": 56.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:48:00",
+    "open": 910.05,
+    "high": 910.05,
+    "low": 910.0,
+    "close": 910.05,
+    "volume": 127.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:49:00",
+    "open": 910.0,
+    "high": 910.25,
+    "low": 910.0,
+    "close": 910.2,
+    "volume": 312.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:50:00",
+    "open": 910.4,
+    "high": 911.85,
+    "low": 910.35,
+    "close": 911.85,
+    "volume": 1148.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:51:00",
+    "open": 911.05,
+    "high": 912.0,
+    "low": 910.45,
+    "close": 911.7,
+    "volume": 2913.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:52:00",
+    "open": 911.65,
+    "high": 911.65,
+    "low": 911.25,
+    "close": 911.25,
+    "volume": 342.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:53:00",
+    "open": 911.3,
+    "high": 911.3,
+    "low": 910.2,
+    "close": 910.3,
+    "volume": 648.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:54:00",
+    "open": 911.0,
+    "high": 911.3,
+    "low": 910.85,
+    "close": 910.85,
+    "volume": 753.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:55:00",
+    "open": 910.8,
+    "high": 910.8,
+    "low": 910.8,
+    "close": 910.8,
+    "volume": 49.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:56:00",
+    "open": 910.8,
+    "high": 910.8,
+    "low": 910.4,
+    "close": 910.4,
+    "volume": 616.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:57:00",
+    "open": 910.35,
+    "high": 910.35,
+    "low": 910.3,
+    "close": 910.3,
+    "volume": 72.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:58:00",
+    "open": 910.05,
+    "high": 910.35,
+    "low": 910.05,
+    "close": 910.2,
+    "volume": 1377.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T14:59:00",
+    "open": 910.0,
+    "high": 911.15,
+    "low": 910.0,
+    "close": 910.7,
+    "volume": 5081.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:00:00",
+    "open": 910.65,
+    "high": 912.15,
+    "low": 910.35,
+    "close": 910.55,
+    "volume": 1124.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:01:00",
+    "open": 911.1,
+    "high": 911.1,
+    "low": 910.65,
+    "close": 910.65,
+    "volume": 200.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:02:00",
+    "open": 910.6,
+    "high": 911.0,
+    "low": 910.55,
+    "close": 911.0,
+    "volume": 441.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:03:00",
+    "open": 911.0,
+    "high": 911.05,
+    "low": 910.8,
+    "close": 911.0,
+    "volume": 701.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:04:00",
+    "open": 910.85,
+    "high": 910.95,
+    "low": 910.85,
+    "close": 910.95,
+    "volume": 69.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:05:00",
+    "open": 910.85,
+    "high": 910.95,
+    "low": 910.85,
+    "close": 910.85,
+    "volume": 133.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:06:00",
+    "open": 910.85,
+    "high": 910.95,
+    "low": 910.65,
+    "close": 910.65,
+    "volume": 433.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:07:00",
+    "open": 910.55,
+    "high": 910.65,
+    "low": 910.45,
+    "close": 910.45,
+    "volume": 122.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:08:00",
+    "open": 910.3,
+    "high": 910.45,
+    "low": 909.45,
+    "close": 909.85,
+    "volume": 2555.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:09:00",
+    "open": 909.85,
+    "high": 910.4,
+    "low": 909.5,
+    "close": 910.4,
+    "volume": 2482.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:10:00",
+    "open": 910.4,
+    "high": 910.45,
+    "low": 910.15,
+    "close": 910.4,
+    "volume": 151.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:11:00",
+    "open": 910.15,
+    "high": 910.4,
+    "low": 910.15,
+    "close": 910.4,
+    "volume": 68.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:12:00",
+    "open": 910.35,
+    "high": 911.2,
+    "low": 910.35,
+    "close": 910.6,
+    "volume": 800.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:13:00",
+    "open": 910.6,
+    "high": 911.15,
+    "low": 910.4,
+    "close": 910.5,
+    "volume": 176.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:14:00",
+    "open": 910.95,
+    "high": 911.05,
+    "low": 910.5,
+    "close": 910.9,
+    "volume": 241.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:15:00",
+    "open": 910.9,
+    "high": 912.0,
+    "low": 910.85,
+    "close": 911.6,
+    "volume": 1254.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:16:00",
+    "open": 911.7,
+    "high": 912.7,
+    "low": 911.6,
+    "close": 912.25,
+    "volume": 850.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:17:00",
+    "open": 912.5,
+    "high": 912.5,
+    "low": 912.05,
+    "close": 912.35,
+    "volume": 1028.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:18:00",
+    "open": 912.35,
+    "high": 912.35,
+    "low": 911.95,
+    "close": 912.15,
+    "volume": 3657.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:19:00",
+    "open": 912.1,
+    "high": 912.35,
+    "low": 912.0,
+    "close": 912.25,
+    "volume": 924.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:20:00",
+    "open": 912.2,
+    "high": 912.35,
+    "low": 912.2,
+    "close": 912.25,
+    "volume": 359.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:21:00",
+    "open": 912.35,
+    "high": 915.0,
+    "low": 912.15,
+    "close": 912.7,
+    "volume": 3077.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:22:00",
+    "open": 913.3,
+    "high": 913.5,
+    "low": 911.6,
+    "close": 911.6,
+    "volume": 1011.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:23:00",
+    "open": 911.55,
+    "high": 912.15,
+    "low": 911.5,
+    "close": 911.7,
+    "volume": 118.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:24:00",
+    "open": 911.05,
+    "high": 912.05,
+    "low": 910.95,
+    "close": 912.0,
+    "volume": 520.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:25:00",
+    "open": 911.8,
+    "high": 912.65,
+    "low": 911.6,
+    "close": 911.65,
+    "volume": 892.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:26:00",
+    "open": 911.6,
+    "high": 912.6,
+    "low": 911.45,
+    "close": 912.0,
+    "volume": 2520.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:27:00",
+    "open": 912.5,
+    "high": 914.0,
+    "low": 909.0,
+    "close": 909.0,
+    "volume": 1755.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:28:00",
+    "open": 909.85,
+    "high": 914.0,
+    "low": 909.85,
+    "close": 913.9,
+    "volume": 741.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-22T15:29:00",
+    "open": 909.85,
+    "high": 913.0,
+    "low": 909.85,
+    "close": 911.05,
+    "volume": 343.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:15:00",
+    "open": 1058.75,
+    "high": 1058.75,
+    "low": 1046.15,
+    "close": 1049.4,
+    "volume": 35881.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:16:00",
+    "open": 1047.8,
+    "high": 1047.8,
+    "low": 1039.7,
+    "close": 1046.2,
+    "volume": 19776.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:17:00",
+    "open": 1044.8,
+    "high": 1044.8,
+    "low": 1041.45,
+    "close": 1043.6,
+    "volume": 3677.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:18:00",
+    "open": 1043.15,
+    "high": 1046.2,
+    "low": 1042.45,
+    "close": 1045.15,
+    "volume": 8026.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:19:00",
+    "open": 1044.25,
+    "high": 1049.0,
+    "low": 1038.3,
+    "close": 1039.55,
+    "volume": 12313.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:20:00",
+    "open": 1039.55,
+    "high": 1040.55,
+    "low": 1037.0,
+    "close": 1037.0,
+    "volume": 10072.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:21:00",
+    "open": 1037.65,
+    "high": 1040.95,
+    "low": 1036.55,
+    "close": 1040.95,
+    "volume": 3420.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:22:00",
+    "open": 1041.8,
+    "high": 1041.8,
+    "low": 1038.05,
+    "close": 1038.05,
+    "volume": 4484.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:23:00",
+    "open": 1037.7,
+    "high": 1039.1,
+    "low": 1037.15,
+    "close": 1038.2,
+    "volume": 3888.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:24:00",
+    "open": 1038.25,
+    "high": 1039.55,
+    "low": 1037.2,
+    "close": 1037.9,
+    "volume": 2594.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:25:00",
+    "open": 1037.9,
+    "high": 1039.9,
+    "low": 1037.2,
+    "close": 1038.95,
+    "volume": 5149.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:26:00",
+    "open": 1038.95,
+    "high": 1040.2,
+    "low": 1037.85,
+    "close": 1038.75,
+    "volume": 2832.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:27:00",
+    "open": 1037.65,
+    "high": 1038.6,
+    "low": 1037.2,
+    "close": 1037.6,
+    "volume": 1789.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:28:00",
+    "open": 1038.0,
+    "high": 1038.0,
+    "low": 1037.5,
+    "close": 1037.6,
+    "volume": 2112.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:29:00",
+    "open": 1037.8,
+    "high": 1038.05,
+    "low": 1035.2,
+    "close": 1035.85,
+    "volume": 4317.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:30:00",
+    "open": 1036.7,
+    "high": 1037.65,
+    "low": 1035.8,
+    "close": 1035.8,
+    "volume": 1581.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:31:00",
+    "open": 1035.8,
+    "high": 1037.3,
+    "low": 1035.8,
+    "close": 1036.9,
+    "volume": 1137.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:32:00",
+    "open": 1036.95,
+    "high": 1037.85,
+    "low": 1030.05,
+    "close": 1030.05,
+    "volume": 8019.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:33:00",
+    "open": 1031.15,
+    "high": 1034.85,
+    "low": 1030.35,
+    "close": 1034.0,
+    "volume": 4413.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:34:00",
+    "open": 1034.0,
+    "high": 1034.4,
+    "low": 1031.3,
+    "close": 1031.3,
+    "volume": 6480.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:35:00",
+    "open": 1031.3,
+    "high": 1031.75,
+    "low": 1030.0,
+    "close": 1031.35,
+    "volume": 3310.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:36:00",
+    "open": 1031.35,
+    "high": 1039.5,
+    "low": 1031.0,
+    "close": 1039.0,
+    "volume": 19185.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:37:00",
+    "open": 1038.2,
+    "high": 1040.35,
+    "low": 1036.85,
+    "close": 1038.0,
+    "volume": 23415.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:38:00",
+    "open": 1038.65,
+    "high": 1040.0,
+    "low": 1036.5,
+    "close": 1037.4,
+    "volume": 12986.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:39:00",
+    "open": 1037.9,
+    "high": 1038.25,
+    "low": 1035.8,
+    "close": 1037.15,
+    "volume": 3337.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:40:00",
+    "open": 1037.5,
+    "high": 1038.0,
+    "low": 1036.45,
+    "close": 1037.15,
+    "volume": 4302.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:41:00",
+    "open": 1037.15,
+    "high": 1039.0,
+    "low": 1037.15,
+    "close": 1039.0,
+    "volume": 3547.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:42:00",
+    "open": 1038.8,
+    "high": 1039.9,
+    "low": 1037.95,
+    "close": 1038.15,
+    "volume": 6363.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:43:00",
+    "open": 1038.85,
+    "high": 1040.0,
+    "low": 1038.0,
+    "close": 1039.2,
+    "volume": 1869.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:44:00",
+    "open": 1039.9,
+    "high": 1040.0,
+    "low": 1038.95,
+    "close": 1039.75,
+    "volume": 992.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:45:00",
+    "open": 1039.2,
+    "high": 1039.9,
+    "low": 1039.2,
+    "close": 1039.45,
+    "volume": 415.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:46:00",
+    "open": 1039.25,
+    "high": 1039.5,
+    "low": 1036.75,
+    "close": 1037.55,
+    "volume": 3815.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:47:00",
+    "open": 1037.8,
+    "high": 1038.0,
+    "low": 1036.9,
+    "close": 1037.85,
+    "volume": 2169.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:48:00",
+    "open": 1037.85,
+    "high": 1037.85,
+    "low": 1037.5,
+    "close": 1037.5,
+    "volume": 422.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:49:00",
+    "open": 1037.5,
+    "high": 1037.5,
+    "low": 1035.7,
+    "close": 1036.5,
+    "volume": 2972.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:50:00",
+    "open": 1035.85,
+    "high": 1036.3,
+    "low": 1035.8,
+    "close": 1035.9,
+    "volume": 1805.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:51:00",
+    "open": 1035.85,
+    "high": 1037.4,
+    "low": 1035.85,
+    "close": 1037.1,
+    "volume": 1413.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:52:00",
+    "open": 1037.2,
+    "high": 1037.3,
+    "low": 1036.2,
+    "close": 1036.35,
+    "volume": 167.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:53:00",
+    "open": 1036.95,
+    "high": 1036.95,
+    "low": 1036.5,
+    "close": 1036.5,
+    "volume": 279.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:54:00",
+    "open": 1036.5,
+    "high": 1036.5,
+    "low": 1034.75,
+    "close": 1036.05,
+    "volume": 3189.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:55:00",
+    "open": 1034.85,
+    "high": 1035.6,
+    "low": 1034.0,
+    "close": 1034.55,
+    "volume": 2086.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:56:00",
+    "open": 1034.6,
+    "high": 1034.6,
+    "low": 1034.05,
+    "close": 1034.2,
+    "volume": 1512.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:57:00",
+    "open": 1034.6,
+    "high": 1035.25,
+    "low": 1034.15,
+    "close": 1034.4,
+    "volume": 995.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:58:00",
+    "open": 1034.3,
+    "high": 1034.85,
+    "low": 1034.1,
+    "close": 1034.2,
+    "volume": 388.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T09:59:00",
+    "open": 1034.7,
+    "high": 1034.85,
+    "low": 1033.9,
+    "close": 1034.0,
+    "volume": 1445.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:00:00",
+    "open": 1033.95,
+    "high": 1034.4,
+    "low": 1033.65,
+    "close": 1033.95,
+    "volume": 696.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:01:00",
+    "open": 1033.95,
+    "high": 1033.95,
+    "low": 1033.3,
+    "close": 1033.3,
+    "volume": 447.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:02:00",
+    "open": 1033.15,
+    "high": 1033.15,
+    "low": 1032.2,
+    "close": 1032.2,
+    "volume": 843.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:03:00",
+    "open": 1032.2,
+    "high": 1033.6,
+    "low": 1032.1,
+    "close": 1032.95,
+    "volume": 2268.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:04:00",
+    "open": 1032.2,
+    "high": 1033.25,
+    "low": 1031.25,
+    "close": 1032.6,
+    "volume": 3302.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:05:00",
+    "open": 1032.6,
+    "high": 1033.7,
+    "low": 1032.2,
+    "close": 1032.75,
+    "volume": 2203.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:06:00",
+    "open": 1033.6,
+    "high": 1033.6,
+    "low": 1032.2,
+    "close": 1033.0,
+    "volume": 285.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:07:00",
+    "open": 1032.9,
+    "high": 1033.6,
+    "low": 1032.45,
+    "close": 1033.05,
+    "volume": 613.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:08:00",
+    "open": 1033.05,
+    "high": 1034.4,
+    "low": 1033.05,
+    "close": 1034.4,
+    "volume": 915.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:09:00",
+    "open": 1034.4,
+    "high": 1035.5,
+    "low": 1034.1,
+    "close": 1034.8,
+    "volume": 2883.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:10:00",
+    "open": 1034.8,
+    "high": 1035.3,
+    "low": 1034.1,
+    "close": 1035.1,
+    "volume": 695.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:11:00",
+    "open": 1035.0,
+    "high": 1035.5,
+    "low": 1034.8,
+    "close": 1034.9,
+    "volume": 609.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:12:00",
+    "open": 1034.6,
+    "high": 1035.0,
+    "low": 1034.55,
+    "close": 1034.8,
+    "volume": 243.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:13:00",
+    "open": 1034.55,
+    "high": 1034.7,
+    "low": 1034.3,
+    "close": 1034.3,
+    "volume": 302.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:14:00",
+    "open": 1034.3,
+    "high": 1034.5,
+    "low": 1034.0,
+    "close": 1034.05,
+    "volume": 434.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:15:00",
+    "open": 1034.0,
+    "high": 1035.8,
+    "low": 1034.0,
+    "close": 1035.05,
+    "volume": 1042.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:16:00",
+    "open": 1035.35,
+    "high": 1035.4,
+    "low": 1034.75,
+    "close": 1035.0,
+    "volume": 257.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:17:00",
+    "open": 1034.7,
+    "high": 1035.65,
+    "low": 1034.65,
+    "close": 1034.9,
+    "volume": 366.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:18:00",
+    "open": 1035.0,
+    "high": 1035.0,
+    "low": 1034.65,
+    "close": 1034.65,
+    "volume": 159.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:19:00",
+    "open": 1034.65,
+    "high": 1034.7,
+    "low": 1034.65,
+    "close": 1034.65,
+    "volume": 181.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:20:00",
+    "open": 1034.65,
+    "high": 1035.75,
+    "low": 1034.5,
+    "close": 1034.5,
+    "volume": 1014.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:21:00",
+    "open": 1034.5,
+    "high": 1034.9,
+    "low": 1034.1,
+    "close": 1034.3,
+    "volume": 933.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:22:00",
+    "open": 1034.25,
+    "high": 1034.25,
+    "low": 1034.0,
+    "close": 1034.0,
+    "volume": 798.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:23:00",
+    "open": 1034.05,
+    "high": 1034.05,
+    "low": 1034.0,
+    "close": 1034.0,
+    "volume": 457.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:24:00",
+    "open": 1034.0,
+    "high": 1034.05,
+    "low": 1034.0,
+    "close": 1034.0,
+    "volume": 155.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:25:00",
+    "open": 1034.0,
+    "high": 1034.55,
+    "low": 1034.0,
+    "close": 1034.4,
+    "volume": 1123.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:26:00",
+    "open": 1034.1,
+    "high": 1034.5,
+    "low": 1034.1,
+    "close": 1034.15,
+    "volume": 132.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:27:00",
+    "open": 1034.15,
+    "high": 1034.4,
+    "low": 1034.15,
+    "close": 1034.2,
+    "volume": 201.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:28:00",
+    "open": 1034.15,
+    "high": 1034.3,
+    "low": 1034.15,
+    "close": 1034.15,
+    "volume": 343.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:29:00",
+    "open": 1034.15,
+    "high": 1034.4,
+    "low": 1034.0,
+    "close": 1034.2,
+    "volume": 517.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:30:00",
+    "open": 1034.0,
+    "high": 1040.0,
+    "low": 1033.0,
+    "close": 1040.0,
+    "volume": 4920.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:31:00",
+    "open": 1038.85,
+    "high": 1040.0,
+    "low": 1038.85,
+    "close": 1039.15,
+    "volume": 4707.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:32:00",
+    "open": 1039.05,
+    "high": 1039.7,
+    "low": 1037.75,
+    "close": 1037.75,
+    "volume": 415.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:33:00",
+    "open": 1037.75,
+    "high": 1037.8,
+    "low": 1036.5,
+    "close": 1036.75,
+    "volume": 611.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:34:00",
+    "open": 1037.4,
+    "high": 1037.65,
+    "low": 1036.6,
+    "close": 1036.65,
+    "volume": 579.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:35:00",
+    "open": 1036.6,
+    "high": 1036.6,
+    "low": 1035.4,
+    "close": 1035.4,
+    "volume": 745.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:36:00",
+    "open": 1035.4,
+    "high": 1035.75,
+    "low": 1035.4,
+    "close": 1035.6,
+    "volume": 201.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:37:00",
+    "open": 1035.0,
+    "high": 1035.35,
+    "low": 1034.05,
+    "close": 1034.75,
+    "volume": 1244.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:38:00",
+    "open": 1034.75,
+    "high": 1034.75,
+    "low": 1034.25,
+    "close": 1034.25,
+    "volume": 285.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:39:00",
+    "open": 1034.25,
+    "high": 1034.8,
+    "low": 1034.25,
+    "close": 1034.3,
+    "volume": 93.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:40:00",
+    "open": 1034.25,
+    "high": 1034.25,
+    "low": 1034.25,
+    "close": 1034.25,
+    "volume": 180.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:41:00",
+    "open": 1034.25,
+    "high": 1034.3,
+    "low": 1034.25,
+    "close": 1034.25,
+    "volume": 183.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:42:00",
+    "open": 1034.25,
+    "high": 1034.3,
+    "low": 1034.25,
+    "close": 1034.25,
+    "volume": 118.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:43:00",
+    "open": 1034.25,
+    "high": 1034.3,
+    "low": 1034.25,
+    "close": 1034.25,
+    "volume": 444.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:44:00",
+    "open": 1034.25,
+    "high": 1035.05,
+    "low": 1034.25,
+    "close": 1035.0,
+    "volume": 625.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:45:00",
+    "open": 1035.0,
+    "high": 1035.05,
+    "low": 1035.0,
+    "close": 1035.0,
+    "volume": 134.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:46:00",
+    "open": 1035.0,
+    "high": 1035.4,
+    "low": 1035.0,
+    "close": 1035.0,
+    "volume": 595.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:47:00",
+    "open": 1035.0,
+    "high": 1035.5,
+    "low": 1035.0,
+    "close": 1035.05,
+    "volume": 430.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:48:00",
+    "open": 1035.05,
+    "high": 1035.45,
+    "low": 1035.05,
+    "close": 1035.05,
+    "volume": 365.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:49:00",
+    "open": 1035.05,
+    "high": 1035.05,
+    "low": 1030.65,
+    "close": 1031.85,
+    "volume": 7412.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:50:00",
+    "open": 1031.95,
+    "high": 1033.85,
+    "low": 1031.8,
+    "close": 1033.6,
+    "volume": 753.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:51:00",
+    "open": 1033.6,
+    "high": 1035.5,
+    "low": 1033.6,
+    "close": 1035.0,
+    "volume": 811.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:52:00",
+    "open": 1035.5,
+    "high": 1035.8,
+    "low": 1035.0,
+    "close": 1035.0,
+    "volume": 468.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:53:00",
+    "open": 1035.0,
+    "high": 1035.1,
+    "low": 1034.65,
+    "close": 1034.65,
+    "volume": 278.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:54:00",
+    "open": 1034.55,
+    "high": 1034.55,
+    "low": 1034.55,
+    "close": 1034.55,
+    "volume": 491.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:55:00",
+    "open": 1034.55,
+    "high": 1034.55,
+    "low": 1033.6,
+    "close": 1033.85,
+    "volume": 804.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:56:00",
+    "open": 1033.85,
+    "high": 1034.1,
+    "low": 1033.55,
+    "close": 1033.55,
+    "volume": 533.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:57:00",
+    "open": 1033.55,
+    "high": 1033.6,
+    "low": 1033.1,
+    "close": 1033.1,
+    "volume": 642.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:58:00",
+    "open": 1033.15,
+    "high": 1033.15,
+    "low": 1032.65,
+    "close": 1032.65,
+    "volume": 651.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T10:59:00",
+    "open": 1032.65,
+    "high": 1036.6,
+    "low": 1031.7,
+    "close": 1036.6,
+    "volume": 2926.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:00:00",
+    "open": 1036.35,
+    "high": 1037.8,
+    "low": 1036.05,
+    "close": 1036.45,
+    "volume": 561.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:01:00",
+    "open": 1036.45,
+    "high": 1037.45,
+    "low": 1036.45,
+    "close": 1037.0,
+    "volume": 1381.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:02:00",
+    "open": 1037.0,
+    "high": 1037.3,
+    "low": 1037.0,
+    "close": 1037.0,
+    "volume": 445.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:03:00",
+    "open": 1037.1,
+    "high": 1037.1,
+    "low": 1036.55,
+    "close": 1036.55,
+    "volume": 701.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:04:00",
+    "open": 1036.55,
+    "high": 1036.55,
+    "low": 1035.3,
+    "close": 1035.3,
+    "volume": 394.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:05:00",
+    "open": 1035.1,
+    "high": 1035.1,
+    "low": 1035.1,
+    "close": 1035.1,
+    "volume": 227.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:06:00",
+    "open": 1035.1,
+    "high": 1035.2,
+    "low": 1035.1,
+    "close": 1035.1,
+    "volume": 309.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:07:00",
+    "open": 1035.1,
+    "high": 1035.1,
+    "low": 1033.95,
+    "close": 1034.6,
+    "volume": 2356.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:08:00",
+    "open": 1034.5,
+    "high": 1035.5,
+    "low": 1034.25,
+    "close": 1034.85,
+    "volume": 475.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:09:00",
+    "open": 1034.85,
+    "high": 1035.0,
+    "low": 1033.9,
+    "close": 1035.0,
+    "volume": 957.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:10:00",
+    "open": 1034.75,
+    "high": 1035.0,
+    "low": 1034.1,
+    "close": 1034.3,
+    "volume": 704.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:11:00",
+    "open": 1034.3,
+    "high": 1034.7,
+    "low": 1034.3,
+    "close": 1034.3,
+    "volume": 170.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:12:00",
+    "open": 1034.3,
+    "high": 1034.75,
+    "low": 1033.75,
+    "close": 1034.25,
+    "volume": 353.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:13:00",
+    "open": 1034.15,
+    "high": 1034.3,
+    "low": 1033.55,
+    "close": 1033.55,
+    "volume": 198.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:14:00",
+    "open": 1033.55,
+    "high": 1035.1,
+    "low": 1033.45,
+    "close": 1034.85,
+    "volume": 102582.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:15:00",
+    "open": 1034.85,
+    "high": 1035.15,
+    "low": 1034.35,
+    "close": 1035.15,
+    "volume": 791.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:16:00",
+    "open": 1035.2,
+    "high": 1035.55,
+    "low": 1035.1,
+    "close": 1035.55,
+    "volume": 1384.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:17:00",
+    "open": 1035.55,
+    "high": 1036.0,
+    "low": 1034.0,
+    "close": 1035.5,
+    "volume": 5831.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:18:00",
+    "open": 1036.2,
+    "high": 1041.7,
+    "low": 1036.2,
+    "close": 1039.85,
+    "volume": 6964.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:19:00",
+    "open": 1039.75,
+    "high": 1040.05,
+    "low": 1037.8,
+    "close": 1037.8,
+    "volume": 1354.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:20:00",
+    "open": 1038.15,
+    "high": 1038.15,
+    "low": 1037.2,
+    "close": 1037.2,
+    "volume": 135.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:21:00",
+    "open": 1037.25,
+    "high": 1037.85,
+    "low": 1037.2,
+    "close": 1037.35,
+    "volume": 911.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:22:00",
+    "open": 1037.25,
+    "high": 1037.8,
+    "low": 1037.2,
+    "close": 1037.2,
+    "volume": 387.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:23:00",
+    "open": 1037.0,
+    "high": 1037.5,
+    "low": 1036.0,
+    "close": 1036.05,
+    "volume": 1068.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:24:00",
+    "open": 1036.8,
+    "high": 1036.8,
+    "low": 1036.1,
+    "close": 1036.5,
+    "volume": 366.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:25:00",
+    "open": 1036.55,
+    "high": 1036.9,
+    "low": 1036.55,
+    "close": 1036.55,
+    "volume": 267.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:26:00",
+    "open": 1036.55,
+    "high": 1036.8,
+    "low": 1036.55,
+    "close": 1036.8,
+    "volume": 301.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:27:00",
+    "open": 1036.7,
+    "high": 1037.8,
+    "low": 1036.65,
+    "close": 1037.75,
+    "volume": 1133.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:28:00",
+    "open": 1037.75,
+    "high": 1037.75,
+    "low": 1037.2,
+    "close": 1037.2,
+    "volume": 300.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:29:00",
+    "open": 1037.2,
+    "high": 1037.2,
+    "low": 1036.25,
+    "close": 1036.25,
+    "volume": 666.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:30:00",
+    "open": 1036.25,
+    "high": 1036.55,
+    "low": 1036.25,
+    "close": 1036.25,
+    "volume": 855.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:31:00",
+    "open": 1036.25,
+    "high": 1036.25,
+    "low": 1034.2,
+    "close": 1034.3,
+    "volume": 351.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:32:00",
+    "open": 1034.4,
+    "high": 1036.3,
+    "low": 1034.4,
+    "close": 1035.6,
+    "volume": 2122.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:33:00",
+    "open": 1035.6,
+    "high": 1036.0,
+    "low": 1035.6,
+    "close": 1035.9,
+    "volume": 252.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:34:00",
+    "open": 1035.9,
+    "high": 1035.95,
+    "low": 1035.6,
+    "close": 1035.6,
+    "volume": 93.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:35:00",
+    "open": 1035.6,
+    "high": 1035.95,
+    "low": 1035.6,
+    "close": 1035.6,
+    "volume": 94.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:36:00",
+    "open": 1035.7,
+    "high": 1035.75,
+    "low": 1035.6,
+    "close": 1035.75,
+    "volume": 264.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:37:00",
+    "open": 1035.7,
+    "high": 1036.05,
+    "low": 1035.6,
+    "close": 1035.6,
+    "volume": 161.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:38:00",
+    "open": 1035.6,
+    "high": 1037.3,
+    "low": 1035.6,
+    "close": 1036.55,
+    "volume": 54051.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:39:00",
+    "open": 1036.55,
+    "high": 1036.9,
+    "low": 1036.0,
+    "close": 1036.1,
+    "volume": 570.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:40:00",
+    "open": 1036.0,
+    "high": 1036.5,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 186.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:41:00",
+    "open": 1036.0,
+    "high": 1036.05,
+    "low": 1035.85,
+    "close": 1035.85,
+    "volume": 140.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:42:00",
+    "open": 1035.85,
+    "high": 1035.95,
+    "low": 1035.75,
+    "close": 1035.75,
+    "volume": 319.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:43:00",
+    "open": 1035.7,
+    "high": 1035.7,
+    "low": 1035.0,
+    "close": 1035.0,
+    "volume": 585.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:44:00",
+    "open": 1034.5,
+    "high": 1034.85,
+    "low": 1034.4,
+    "close": 1034.4,
+    "volume": 162.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:45:00",
+    "open": 1034.4,
+    "high": 1034.4,
+    "low": 1033.65,
+    "close": 1033.65,
+    "volume": 228.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:46:00",
+    "open": 1033.65,
+    "high": 1035.9,
+    "low": 1033.65,
+    "close": 1035.25,
+    "volume": 924.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:47:00",
+    "open": 1035.25,
+    "high": 1035.95,
+    "low": 1035.25,
+    "close": 1035.25,
+    "volume": 83.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:48:00",
+    "open": 1035.3,
+    "high": 1035.3,
+    "low": 1034.95,
+    "close": 1034.95,
+    "volume": 153.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:49:00",
+    "open": 1034.95,
+    "high": 1035.15,
+    "low": 1034.9,
+    "close": 1034.9,
+    "volume": 173.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:50:00",
+    "open": 1035.85,
+    "high": 1035.85,
+    "low": 1035.1,
+    "close": 1035.1,
+    "volume": 274.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:51:00",
+    "open": 1035.1,
+    "high": 1035.7,
+    "low": 1035.1,
+    "close": 1035.1,
+    "volume": 170.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:52:00",
+    "open": 1035.1,
+    "high": 1035.95,
+    "low": 1035.0,
+    "close": 1035.1,
+    "volume": 551.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:53:00",
+    "open": 1035.5,
+    "high": 1036.5,
+    "low": 1035.0,
+    "close": 1036.15,
+    "volume": 830.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:54:00",
+    "open": 1036.0,
+    "high": 1036.65,
+    "low": 1035.0,
+    "close": 1036.65,
+    "volume": 2366.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:55:00",
+    "open": 1036.2,
+    "high": 1036.8,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 132.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:56:00",
+    "open": 1036.0,
+    "high": 1036.5,
+    "low": 1035.85,
+    "close": 1035.85,
+    "volume": 184.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:57:00",
+    "open": 1035.85,
+    "high": 1036.05,
+    "low": 1035.8,
+    "close": 1035.8,
+    "volume": 196.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:58:00",
+    "open": 1035.8,
+    "high": 1035.9,
+    "low": 1035.8,
+    "close": 1035.8,
+    "volume": 173.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T11:59:00",
+    "open": 1035.8,
+    "high": 1035.85,
+    "low": 1035.05,
+    "close": 1035.05,
+    "volume": 95.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:00:00",
+    "open": 1035.1,
+    "high": 1036.5,
+    "low": 1035.1,
+    "close": 1036.5,
+    "volume": 313.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:01:00",
+    "open": 1036.1,
+    "high": 1036.95,
+    "low": 1036.05,
+    "close": 1036.1,
+    "volume": 92.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:02:00",
+    "open": 1036.55,
+    "high": 1036.55,
+    "low": 1035.8,
+    "close": 1035.8,
+    "volume": 83.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:03:00",
+    "open": 1036.1,
+    "high": 1036.85,
+    "low": 1035.95,
+    "close": 1036.2,
+    "volume": 393.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:04:00",
+    "open": 1036.05,
+    "high": 1036.35,
+    "low": 1035.9,
+    "close": 1035.9,
+    "volume": 214.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:05:00",
+    "open": 1035.8,
+    "high": 1036.0,
+    "low": 1035.8,
+    "close": 1036.0,
+    "volume": 108.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:06:00",
+    "open": 1035.8,
+    "high": 1040.0,
+    "low": 1035.8,
+    "close": 1038.25,
+    "volume": 2552.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:07:00",
+    "open": 1038.4,
+    "high": 1039.6,
+    "low": 1038.4,
+    "close": 1038.75,
+    "volume": 812.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:08:00",
+    "open": 1038.05,
+    "high": 1038.85,
+    "low": 1038.0,
+    "close": 1038.85,
+    "volume": 1111.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:09:00",
+    "open": 1038.05,
+    "high": 1039.0,
+    "low": 1038.05,
+    "close": 1038.05,
+    "volume": 542.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:10:00",
+    "open": 1038.1,
+    "high": 1038.7,
+    "low": 1037.1,
+    "close": 1037.85,
+    "volume": 348.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:11:00",
+    "open": 1037.8,
+    "high": 1038.7,
+    "low": 1037.15,
+    "close": 1038.15,
+    "volume": 988.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:12:00",
+    "open": 1037.95,
+    "high": 1038.55,
+    "low": 1037.8,
+    "close": 1037.8,
+    "volume": 126.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:13:00",
+    "open": 1037.8,
+    "high": 1038.3,
+    "low": 1037.8,
+    "close": 1037.8,
+    "volume": 250.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:14:00",
+    "open": 1037.8,
+    "high": 1038.6,
+    "low": 1037.8,
+    "close": 1037.8,
+    "volume": 297.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:15:00",
+    "open": 1037.8,
+    "high": 1038.45,
+    "low": 1037.8,
+    "close": 1038.45,
+    "volume": 253.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:16:00",
+    "open": 1038.95,
+    "high": 1039.35,
+    "low": 1037.8,
+    "close": 1037.8,
+    "volume": 480.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:17:00",
+    "open": 1037.9,
+    "high": 1038.85,
+    "low": 1037.9,
+    "close": 1038.05,
+    "volume": 226.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:18:00",
+    "open": 1038.05,
+    "high": 1038.95,
+    "low": 1038.0,
+    "close": 1038.95,
+    "volume": 296.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:19:00",
+    "open": 1038.5,
+    "high": 1040.05,
+    "low": 1037.8,
+    "close": 1037.9,
+    "volume": 5463.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:20:00",
+    "open": 1038.0,
+    "high": 1038.05,
+    "low": 1037.95,
+    "close": 1038.05,
+    "volume": 171.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:21:00",
+    "open": 1038.5,
+    "high": 1038.5,
+    "low": 1038.05,
+    "close": 1038.05,
+    "volume": 89.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:22:00",
+    "open": 1038.15,
+    "high": 1038.15,
+    "low": 1037.85,
+    "close": 1037.85,
+    "volume": 173.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:23:00",
+    "open": 1037.8,
+    "high": 1038.0,
+    "low": 1037.8,
+    "close": 1037.8,
+    "volume": 306.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:24:00",
+    "open": 1037.25,
+    "high": 1037.25,
+    "low": 1037.0,
+    "close": 1037.0,
+    "volume": 105.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:25:00",
+    "open": 1036.9,
+    "high": 1037.1,
+    "low": 1036.9,
+    "close": 1036.9,
+    "volume": 251.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:26:00",
+    "open": 1036.9,
+    "high": 1037.2,
+    "low": 1035.55,
+    "close": 1037.2,
+    "volume": 6120.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:27:00",
+    "open": 1036.35,
+    "high": 1036.7,
+    "low": 1036.35,
+    "close": 1036.5,
+    "volume": 159.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:28:00",
+    "open": 1036.5,
+    "high": 1037.4,
+    "low": 1036.5,
+    "close": 1036.65,
+    "volume": 7276.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:29:00",
+    "open": 1036.65,
+    "high": 1036.9,
+    "low": 1036.6,
+    "close": 1036.7,
+    "volume": 236.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:30:00",
+    "open": 1036.7,
+    "high": 1036.8,
+    "low": 1036.45,
+    "close": 1036.5,
+    "volume": 428.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:31:00",
+    "open": 1036.5,
+    "high": 1037.4,
+    "low": 1036.45,
+    "close": 1036.45,
+    "volume": 560.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:32:00",
+    "open": 1036.45,
+    "high": 1036.45,
+    "low": 1035.45,
+    "close": 1035.65,
+    "volume": 648.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:33:00",
+    "open": 1035.5,
+    "high": 1036.65,
+    "low": 1035.5,
+    "close": 1036.05,
+    "volume": 188.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:34:00",
+    "open": 1035.9,
+    "high": 1036.05,
+    "low": 1035.9,
+    "close": 1035.9,
+    "volume": 408.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:35:00",
+    "open": 1035.9,
+    "high": 1035.95,
+    "low": 1035.9,
+    "close": 1035.95,
+    "volume": 154.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:36:00",
+    "open": 1035.9,
+    "high": 1036.0,
+    "low": 1035.9,
+    "close": 1035.95,
+    "volume": 156.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:37:00",
+    "open": 1035.9,
+    "high": 1036.15,
+    "low": 1035.9,
+    "close": 1035.9,
+    "volume": 247.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:38:00",
+    "open": 1035.9,
+    "high": 1036.15,
+    "low": 1035.45,
+    "close": 1035.65,
+    "volume": 2098.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:39:00",
+    "open": 1035.65,
+    "high": 1036.15,
+    "low": 1035.65,
+    "close": 1036.15,
+    "volume": 247.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:40:00",
+    "open": 1036.05,
+    "high": 1036.5,
+    "low": 1035.9,
+    "close": 1036.15,
+    "volume": 347.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:41:00",
+    "open": 1036.0,
+    "high": 1036.75,
+    "low": 1036.0,
+    "close": 1036.25,
+    "volume": 267.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:42:00",
+    "open": 1036.2,
+    "high": 1036.8,
+    "low": 1036.2,
+    "close": 1036.35,
+    "volume": 182.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:43:00",
+    "open": 1036.9,
+    "high": 1036.9,
+    "low": 1036.2,
+    "close": 1036.45,
+    "volume": 239.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:44:00",
+    "open": 1036.7,
+    "high": 1037.45,
+    "low": 1036.25,
+    "close": 1036.5,
+    "volume": 491.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:45:00",
+    "open": 1036.25,
+    "high": 1036.75,
+    "low": 1036.25,
+    "close": 1036.25,
+    "volume": 81.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:46:00",
+    "open": 1037.35,
+    "high": 1037.5,
+    "low": 1036.55,
+    "close": 1036.7,
+    "volume": 262.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:47:00",
+    "open": 1036.35,
+    "high": 1036.8,
+    "low": 1036.25,
+    "close": 1036.25,
+    "volume": 236.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:48:00",
+    "open": 1036.25,
+    "high": 1037.1,
+    "low": 1036.25,
+    "close": 1036.7,
+    "volume": 292.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:49:00",
+    "open": 1036.75,
+    "high": 1037.1,
+    "low": 1036.55,
+    "close": 1036.6,
+    "volume": 113.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:50:00",
+    "open": 1036.6,
+    "high": 1037.35,
+    "low": 1036.6,
+    "close": 1036.7,
+    "volume": 646.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:51:00",
+    "open": 1036.8,
+    "high": 1037.25,
+    "low": 1036.7,
+    "close": 1036.7,
+    "volume": 622.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:52:00",
+    "open": 1036.8,
+    "high": 1036.85,
+    "low": 1036.7,
+    "close": 1036.7,
+    "volume": 231.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:53:00",
+    "open": 1036.85,
+    "high": 1037.9,
+    "low": 1036.85,
+    "close": 1037.1,
+    "volume": 219.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:54:00",
+    "open": 1037.1,
+    "high": 1037.55,
+    "low": 1037.1,
+    "close": 1037.2,
+    "volume": 175.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:55:00",
+    "open": 1037.2,
+    "high": 1037.2,
+    "low": 1037.1,
+    "close": 1037.1,
+    "volume": 93.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:56:00",
+    "open": 1037.1,
+    "high": 1037.25,
+    "low": 1037.1,
+    "close": 1037.1,
+    "volume": 277.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:57:00",
+    "open": 1037.1,
+    "high": 1037.2,
+    "low": 1037.1,
+    "close": 1037.1,
+    "volume": 122.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:58:00",
+    "open": 1037.1,
+    "high": 1038.0,
+    "low": 1037.1,
+    "close": 1037.5,
+    "volume": 623.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T12:59:00",
+    "open": 1037.5,
+    "high": 1037.75,
+    "low": 1037.5,
+    "close": 1037.5,
+    "volume": 141.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:00:00",
+    "open": 1038.45,
+    "high": 1039.65,
+    "low": 1038.05,
+    "close": 1038.3,
+    "volume": 464.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:01:00",
+    "open": 1038.25,
+    "high": 1039.45,
+    "low": 1038.25,
+    "close": 1038.7,
+    "volume": 256.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:02:00",
+    "open": 1038.7,
+    "high": 1039.0,
+    "low": 1038.7,
+    "close": 1038.7,
+    "volume": 191.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:03:00",
+    "open": 1038.6,
+    "high": 1038.6,
+    "low": 1036.7,
+    "close": 1036.7,
+    "volume": 1945.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:04:00",
+    "open": 1036.7,
+    "high": 1037.95,
+    "low": 1036.7,
+    "close": 1037.55,
+    "volume": 419.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:05:00",
+    "open": 1037.7,
+    "high": 1037.7,
+    "low": 1037.1,
+    "close": 1037.1,
+    "volume": 118.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:06:00",
+    "open": 1037.05,
+    "high": 1037.75,
+    "low": 1036.7,
+    "close": 1036.7,
+    "volume": 1341.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:07:00",
+    "open": 1037.7,
+    "high": 1037.7,
+    "low": 1036.75,
+    "close": 1037.1,
+    "volume": 472.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:08:00",
+    "open": 1037.1,
+    "high": 1038.1,
+    "low": 1037.1,
+    "close": 1038.0,
+    "volume": 286.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:09:00",
+    "open": 1038.0,
+    "high": 1038.55,
+    "low": 1038.0,
+    "close": 1038.55,
+    "volume": 165.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:10:00",
+    "open": 1038.55,
+    "high": 1041.0,
+    "low": 1038.55,
+    "close": 1039.55,
+    "volume": 1837.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:11:00",
+    "open": 1039.75,
+    "high": 1040.0,
+    "low": 1039.4,
+    "close": 1039.65,
+    "volume": 375.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:12:00",
+    "open": 1039.65,
+    "high": 1039.65,
+    "low": 1038.0,
+    "close": 1038.15,
+    "volume": 1469.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:13:00",
+    "open": 1038.15,
+    "high": 1038.15,
+    "low": 1038.1,
+    "close": 1038.15,
+    "volume": 82.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:14:00",
+    "open": 1038.1,
+    "high": 1038.55,
+    "low": 1037.9,
+    "close": 1038.55,
+    "volume": 469.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:15:00",
+    "open": 1037.9,
+    "high": 1037.9,
+    "low": 1037.9,
+    "close": 1037.9,
+    "volume": 83.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:16:00",
+    "open": 1037.9,
+    "high": 1039.1,
+    "low": 1037.9,
+    "close": 1038.85,
+    "volume": 459.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:17:00",
+    "open": 1038.85,
+    "high": 1039.9,
+    "low": 1038.85,
+    "close": 1039.9,
+    "volume": 561.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:18:00",
+    "open": 1038.95,
+    "high": 1039.85,
+    "low": 1038.7,
+    "close": 1039.6,
+    "volume": 1088.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:19:00",
+    "open": 1039.55,
+    "high": 1039.9,
+    "low": 1039.55,
+    "close": 1039.55,
+    "volume": 178.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:20:00",
+    "open": 1039.55,
+    "high": 1039.8,
+    "low": 1039.55,
+    "close": 1039.55,
+    "volume": 182.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:21:00",
+    "open": 1039.85,
+    "high": 1039.85,
+    "low": 1039.55,
+    "close": 1039.55,
+    "volume": 73.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:22:00",
+    "open": 1039.55,
+    "high": 1039.75,
+    "low": 1039.25,
+    "close": 1039.25,
+    "volume": 472.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:23:00",
+    "open": 1039.45,
+    "high": 1039.45,
+    "low": 1038.1,
+    "close": 1038.85,
+    "volume": 650.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:24:00",
+    "open": 1038.35,
+    "high": 1039.3,
+    "low": 1038.1,
+    "close": 1038.8,
+    "volume": 611.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:25:00",
+    "open": 1039.0,
+    "high": 1039.0,
+    "low": 1038.75,
+    "close": 1038.75,
+    "volume": 133.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:26:00",
+    "open": 1038.75,
+    "high": 1039.0,
+    "low": 1038.75,
+    "close": 1038.75,
+    "volume": 546.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:27:00",
+    "open": 1038.85,
+    "high": 1038.85,
+    "low": 1038.75,
+    "close": 1038.75,
+    "volume": 262.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:28:00",
+    "open": 1038.8,
+    "high": 1038.8,
+    "low": 1038.75,
+    "close": 1038.8,
+    "volume": 190.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:29:00",
+    "open": 1038.75,
+    "high": 1038.75,
+    "low": 1038.75,
+    "close": 1038.75,
+    "volume": 73.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:30:00",
+    "open": 1038.8,
+    "high": 1038.8,
+    "low": 1038.3,
+    "close": 1038.3,
+    "volume": 315.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:31:00",
+    "open": 1038.3,
+    "high": 1038.75,
+    "low": 1037.3,
+    "close": 1038.2,
+    "volume": 5043.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:32:00",
+    "open": 1039.05,
+    "high": 1039.05,
+    "low": 1038.65,
+    "close": 1038.8,
+    "volume": 420.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:33:00",
+    "open": 1039.3,
+    "high": 1039.3,
+    "low": 1038.75,
+    "close": 1039.2,
+    "volume": 247.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:34:00",
+    "open": 1038.8,
+    "high": 1038.8,
+    "low": 1038.8,
+    "close": 1038.8,
+    "volume": 71.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:35:00",
+    "open": 1038.8,
+    "high": 1039.1,
+    "low": 1038.65,
+    "close": 1038.65,
+    "volume": 400.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:36:00",
+    "open": 1038.65,
+    "high": 1038.65,
+    "low": 1038.65,
+    "close": 1038.65,
+    "volume": 71.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:37:00",
+    "open": 1038.65,
+    "high": 1038.7,
+    "low": 1038.6,
+    "close": 1038.7,
+    "volume": 268.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:38:00",
+    "open": 1038.7,
+    "high": 1039.0,
+    "low": 1038.7,
+    "close": 1038.7,
+    "volume": 87.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:39:00",
+    "open": 1038.7,
+    "high": 1038.85,
+    "low": 1038.7,
+    "close": 1038.7,
+    "volume": 152.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:40:00",
+    "open": 1038.7,
+    "high": 1038.75,
+    "low": 1038.7,
+    "close": 1038.7,
+    "volume": 198.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:41:00",
+    "open": 1038.7,
+    "high": 1038.7,
+    "low": 1038.65,
+    "close": 1038.65,
+    "volume": 251.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:42:00",
+    "open": 1038.65,
+    "high": 1038.65,
+    "low": 1038.65,
+    "close": 1038.65,
+    "volume": 79.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:43:00",
+    "open": 1038.65,
+    "high": 1039.05,
+    "low": 1038.65,
+    "close": 1039.05,
+    "volume": 503.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:44:00",
+    "open": 1039.05,
+    "high": 1039.75,
+    "low": 1039.05,
+    "close": 1039.4,
+    "volume": 773.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:45:00",
+    "open": 1039.25,
+    "high": 1039.45,
+    "low": 1039.0,
+    "close": 1039.0,
+    "volume": 590.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:46:00",
+    "open": 1039.0,
+    "high": 1039.05,
+    "low": 1038.8,
+    "close": 1038.8,
+    "volume": 96.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:47:00",
+    "open": 1038.8,
+    "high": 1038.85,
+    "low": 1038.8,
+    "close": 1038.8,
+    "volume": 218.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:48:00",
+    "open": 1038.8,
+    "high": 1038.8,
+    "low": 1038.8,
+    "close": 1038.8,
+    "volume": 73.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:49:00",
+    "open": 1038.8,
+    "high": 1038.8,
+    "low": 1036.25,
+    "close": 1036.25,
+    "volume": 4004.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:50:00",
+    "open": 1036.25,
+    "high": 1036.25,
+    "low": 1035.25,
+    "close": 1035.25,
+    "volume": 2898.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:51:00",
+    "open": 1035.25,
+    "high": 1035.3,
+    "low": 1035.25,
+    "close": 1035.3,
+    "volume": 267.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:52:00",
+    "open": 1035.25,
+    "high": 1035.4,
+    "low": 1034.0,
+    "close": 1034.65,
+    "volume": 2745.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:53:00",
+    "open": 1034.1,
+    "high": 1034.65,
+    "low": 1034.05,
+    "close": 1034.1,
+    "volume": 137.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:54:00",
+    "open": 1034.05,
+    "high": 1034.75,
+    "low": 1034.05,
+    "close": 1034.3,
+    "volume": 321.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:55:00",
+    "open": 1034.75,
+    "high": 1035.35,
+    "low": 1034.3,
+    "close": 1034.85,
+    "volume": 294.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:56:00",
+    "open": 1034.85,
+    "high": 1035.25,
+    "low": 1034.85,
+    "close": 1035.0,
+    "volume": 170.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:57:00",
+    "open": 1035.0,
+    "high": 1035.0,
+    "low": 1034.85,
+    "close": 1034.85,
+    "volume": 197.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:58:00",
+    "open": 1034.85,
+    "high": 1034.95,
+    "low": 1034.85,
+    "close": 1034.85,
+    "volume": 463.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T13:59:00",
+    "open": 1034.85,
+    "high": 1034.9,
+    "low": 1034.85,
+    "close": 1034.85,
+    "volume": 244.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:00:00",
+    "open": 1034.85,
+    "high": 1035.0,
+    "low": 1034.85,
+    "close": 1034.85,
+    "volume": 286.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:01:00",
+    "open": 1034.85,
+    "high": 1035.15,
+    "low": 1034.55,
+    "close": 1035.15,
+    "volume": 750.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:02:00",
+    "open": 1035.0,
+    "high": 1036.3,
+    "low": 1035.0,
+    "close": 1036.2,
+    "volume": 418.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:03:00",
+    "open": 1036.85,
+    "high": 1036.85,
+    "low": 1036.15,
+    "close": 1036.5,
+    "volume": 431.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:04:00",
+    "open": 1036.5,
+    "high": 1036.5,
+    "low": 1035.9,
+    "close": 1035.9,
+    "volume": 253.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:05:00",
+    "open": 1035.9,
+    "high": 1035.95,
+    "low": 1035.35,
+    "close": 1035.35,
+    "volume": 616.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:06:00",
+    "open": 1035.35,
+    "high": 1035.4,
+    "low": 1035.0,
+    "close": 1035.35,
+    "volume": 577.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:07:00",
+    "open": 1035.35,
+    "high": 1035.4,
+    "low": 1035.0,
+    "close": 1035.0,
+    "volume": 456.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:08:00",
+    "open": 1035.0,
+    "high": 1036.55,
+    "low": 1035.0,
+    "close": 1036.1,
+    "volume": 956.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:09:00",
+    "open": 1036.0,
+    "high": 1036.65,
+    "low": 1036.0,
+    "close": 1036.15,
+    "volume": 267.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:10:00",
+    "open": 1036.15,
+    "high": 1036.2,
+    "low": 1036.15,
+    "close": 1036.15,
+    "volume": 145.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:11:00",
+    "open": 1036.15,
+    "high": 1036.7,
+    "low": 1036.15,
+    "close": 1036.2,
+    "volume": 469.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:12:00",
+    "open": 1036.25,
+    "high": 1036.25,
+    "low": 1036.2,
+    "close": 1036.2,
+    "volume": 100.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:13:00",
+    "open": 1036.2,
+    "high": 1036.2,
+    "low": 1036.2,
+    "close": 1036.2,
+    "volume": 181.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:14:00",
+    "open": 1036.2,
+    "high": 1036.25,
+    "low": 1036.05,
+    "close": 1036.05,
+    "volume": 415.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:15:00",
+    "open": 1036.05,
+    "high": 1036.1,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 254.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:16:00",
+    "open": 1036.0,
+    "high": 1036.05,
+    "low": 1035.6,
+    "close": 1035.6,
+    "volume": 431.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:17:00",
+    "open": 1036.0,
+    "high": 1036.05,
+    "low": 1035.45,
+    "close": 1035.7,
+    "volume": 350.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:18:00",
+    "open": 1035.7,
+    "high": 1036.05,
+    "low": 1035.7,
+    "close": 1035.7,
+    "volume": 179.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:19:00",
+    "open": 1035.7,
+    "high": 1036.5,
+    "low": 1035.65,
+    "close": 1035.85,
+    "volume": 921.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:20:00",
+    "open": 1036.05,
+    "high": 1036.5,
+    "low": 1035.7,
+    "close": 1035.7,
+    "volume": 187.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:21:00",
+    "open": 1035.7,
+    "high": 1035.7,
+    "low": 1035.2,
+    "close": 1035.2,
+    "volume": 304.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:22:00",
+    "open": 1035.25,
+    "high": 1035.8,
+    "low": 1035.15,
+    "close": 1035.3,
+    "volume": 401.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:23:00",
+    "open": 1035.3,
+    "high": 1036.05,
+    "low": 1035.2,
+    "close": 1035.5,
+    "volume": 373.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:24:00",
+    "open": 1035.55,
+    "high": 1036.05,
+    "low": 1035.3,
+    "close": 1035.3,
+    "volume": 261.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:25:00",
+    "open": 1035.05,
+    "high": 1035.8,
+    "low": 1035.0,
+    "close": 1035.6,
+    "volume": 469.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:26:00",
+    "open": 1035.65,
+    "high": 1036.0,
+    "low": 1035.05,
+    "close": 1035.05,
+    "volume": 933.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:27:00",
+    "open": 1035.05,
+    "high": 1035.2,
+    "low": 1035.0,
+    "close": 1035.0,
+    "volume": 191.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:28:00",
+    "open": 1035.15,
+    "high": 1035.15,
+    "low": 1035.0,
+    "close": 1035.0,
+    "volume": 305.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:29:00",
+    "open": 1035.4,
+    "high": 1036.0,
+    "low": 1035.2,
+    "close": 1036.0,
+    "volume": 761.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:30:00",
+    "open": 1036.0,
+    "high": 1036.25,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 257.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:31:00",
+    "open": 1036.0,
+    "high": 1036.0,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 137.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:32:00",
+    "open": 1036.0,
+    "high": 1036.7,
+    "low": 1036.0,
+    "close": 1036.15,
+    "volume": 417.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:33:00",
+    "open": 1036.15,
+    "high": 1036.9,
+    "low": 1036.15,
+    "close": 1036.15,
+    "volume": 559.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:34:00",
+    "open": 1036.7,
+    "high": 1036.7,
+    "low": 1036.05,
+    "close": 1036.05,
+    "volume": 112.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:35:00",
+    "open": 1036.0,
+    "high": 1036.15,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 670.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:36:00",
+    "open": 1036.0,
+    "high": 1036.4,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 758.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:37:00",
+    "open": 1036.3,
+    "high": 1036.9,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 806.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:38:00",
+    "open": 1036.0,
+    "high": 1036.15,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 166.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:39:00",
+    "open": 1036.0,
+    "high": 1036.55,
+    "low": 1035.75,
+    "close": 1035.75,
+    "volume": 920.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:40:00",
+    "open": 1035.75,
+    "high": 1035.85,
+    "low": 1035.5,
+    "close": 1035.7,
+    "volume": 876.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:41:00",
+    "open": 1035.5,
+    "high": 1036.0,
+    "low": 1035.5,
+    "close": 1035.8,
+    "volume": 916.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:42:00",
+    "open": 1035.6,
+    "high": 1035.8,
+    "low": 1035.6,
+    "close": 1035.6,
+    "volume": 125.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:43:00",
+    "open": 1035.6,
+    "high": 1036.0,
+    "low": 1035.6,
+    "close": 1035.9,
+    "volume": 611.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:44:00",
+    "open": 1035.9,
+    "high": 1036.05,
+    "low": 1035.7,
+    "close": 1036.05,
+    "volume": 460.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:45:00",
+    "open": 1035.8,
+    "high": 1036.6,
+    "low": 1035.7,
+    "close": 1035.8,
+    "volume": 409.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:46:00",
+    "open": 1035.8,
+    "high": 1036.85,
+    "low": 1035.4,
+    "close": 1035.4,
+    "volume": 7897.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:47:00",
+    "open": 1035.4,
+    "high": 1036.55,
+    "low": 1035.3,
+    "close": 1035.75,
+    "volume": 1623.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:48:00",
+    "open": 1035.55,
+    "high": 1035.9,
+    "low": 1034.6,
+    "close": 1035.9,
+    "volume": 6795.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:49:00",
+    "open": 1035.4,
+    "high": 1036.95,
+    "low": 1034.6,
+    "close": 1036.95,
+    "volume": 2619.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:50:00",
+    "open": 1034.55,
+    "high": 1035.35,
+    "low": 1034.55,
+    "close": 1035.0,
+    "volume": 2495.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:51:00",
+    "open": 1035.5,
+    "high": 1036.05,
+    "low": 1035.15,
+    "close": 1035.85,
+    "volume": 1990.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:52:00",
+    "open": 1035.85,
+    "high": 1036.4,
+    "low": 1035.3,
+    "close": 1036.4,
+    "volume": 287.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:53:00",
+    "open": 1036.1,
+    "high": 1036.4,
+    "low": 1035.45,
+    "close": 1035.6,
+    "volume": 841.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:54:00",
+    "open": 1035.6,
+    "high": 1036.0,
+    "low": 1035.3,
+    "close": 1036.0,
+    "volume": 982.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:55:00",
+    "open": 1036.0,
+    "high": 1036.05,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 371.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:56:00",
+    "open": 1036.0,
+    "high": 1036.2,
+    "low": 1036.0,
+    "close": 1036.15,
+    "volume": 691.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:57:00",
+    "open": 1036.0,
+    "high": 1036.4,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 367.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:58:00",
+    "open": 1036.0,
+    "high": 1036.55,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 1389.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T14:59:00",
+    "open": 1036.0,
+    "high": 1036.55,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 1162.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:00:00",
+    "open": 1036.45,
+    "high": 1036.85,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 1301.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:01:00",
+    "open": 1036.0,
+    "high": 1036.5,
+    "low": 1035.9,
+    "close": 1036.0,
+    "volume": 1915.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:02:00",
+    "open": 1036.25,
+    "high": 1037.4,
+    "low": 1036.25,
+    "close": 1036.5,
+    "volume": 3186.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:03:00",
+    "open": 1037.3,
+    "high": 1037.65,
+    "low": 1036.65,
+    "close": 1036.65,
+    "volume": 3206.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:04:00",
+    "open": 1036.65,
+    "high": 1037.1,
+    "low": 1036.6,
+    "close": 1036.6,
+    "volume": 1843.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:05:00",
+    "open": 1036.7,
+    "high": 1036.75,
+    "low": 1036.0,
+    "close": 1036.1,
+    "volume": 1894.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:06:00",
+    "open": 1036.0,
+    "high": 1036.1,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 445.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:07:00",
+    "open": 1036.0,
+    "high": 1036.65,
+    "low": 1035.85,
+    "close": 1036.4,
+    "volume": 5377.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:08:00",
+    "open": 1036.4,
+    "high": 1036.4,
+    "low": 1036.0,
+    "close": 1036.0,
+    "volume": 1537.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:09:00",
+    "open": 1036.0,
+    "high": 1037.65,
+    "low": 1036.0,
+    "close": 1037.65,
+    "volume": 6635.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:10:00",
+    "open": 1036.6,
+    "high": 1037.0,
+    "low": 1036.3,
+    "close": 1036.3,
+    "volume": 4383.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:11:00",
+    "open": 1036.3,
+    "high": 1037.5,
+    "low": 1036.3,
+    "close": 1036.85,
+    "volume": 2914.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:12:00",
+    "open": 1036.65,
+    "high": 1037.85,
+    "low": 1036.65,
+    "close": 1036.8,
+    "volume": 4097.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:13:00",
+    "open": 1036.8,
+    "high": 1037.3,
+    "low": 1036.7,
+    "close": 1036.8,
+    "volume": 390.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:14:00",
+    "open": 1036.8,
+    "high": 1039.85,
+    "low": 1036.8,
+    "close": 1038.2,
+    "volume": 6021.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:15:00",
+    "open": 1038.8,
+    "high": 1038.8,
+    "low": 1038.15,
+    "close": 1038.35,
+    "volume": 3532.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:16:00",
+    "open": 1038.35,
+    "high": 1038.95,
+    "low": 1037.35,
+    "close": 1038.2,
+    "volume": 3141.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:17:00",
+    "open": 1038.1,
+    "high": 1038.35,
+    "low": 1037.65,
+    "close": 1037.65,
+    "volume": 1121.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:18:00",
+    "open": 1037.65,
+    "high": 1037.7,
+    "low": 1036.7,
+    "close": 1036.95,
+    "volume": 6031.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:19:00",
+    "open": 1036.9,
+    "high": 1037.7,
+    "low": 1035.85,
+    "close": 1037.05,
+    "volume": 18963.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:20:00",
+    "open": 1037.1,
+    "high": 1037.45,
+    "low": 1036.3,
+    "close": 1036.65,
+    "volume": 2525.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:21:00",
+    "open": 1037.0,
+    "high": 1038.45,
+    "low": 1037.0,
+    "close": 1037.0,
+    "volume": 3333.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:22:00",
+    "open": 1037.0,
+    "high": 1037.1,
+    "low": 1036.05,
+    "close": 1036.05,
+    "volume": 5476.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:23:00",
+    "open": 1036.1,
+    "high": 1038.6,
+    "low": 1036.1,
+    "close": 1036.95,
+    "volume": 4106.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:24:00",
+    "open": 1036.9,
+    "high": 1038.0,
+    "low": 1036.3,
+    "close": 1037.0,
+    "volume": 3677.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:25:00",
+    "open": 1038.0,
+    "high": 1038.65,
+    "low": 1037.0,
+    "close": 1038.0,
+    "volume": 5169.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:26:00",
+    "open": 1038.75,
+    "high": 1038.8,
+    "low": 1037.3,
+    "close": 1037.5,
+    "volume": 1593.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:27:00",
+    "open": 1037.55,
+    "high": 1037.55,
+    "low": 1037.0,
+    "close": 1037.05,
+    "volume": 1976.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:28:00",
+    "open": 1037.05,
+    "high": 1037.05,
+    "low": 1036.95,
+    "close": 1037.0,
+    "volume": 2428.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-03-06T15:29:00",
+    "open": 1037.05,
+    "high": 1039.8,
+    "low": 1036.95,
+    "close": 1039.8,
+    "volume": 4931.0,
+    "symbol": "SAILIFE",
+    "source": "dhan_intraday_1m"
+  }
+]

@@ -1,0 +1,3752 @@
+[
+  {
+    "timestamp": "2025-12-18T09:15:00",
+    "open": 1176.9,
+    "high": 1183.6,
+    "low": 1174.7,
+    "close": 1180.1,
+    "volume": 41696.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:16:00",
+    "open": 1181.2,
+    "high": 1181.6,
+    "low": 1178.2,
+    "close": 1181.6,
+    "volume": 3282.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:17:00",
+    "open": 1181.5,
+    "high": 1182.4,
+    "low": 1180.5,
+    "close": 1181.7,
+    "volume": 2301.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:18:00",
+    "open": 1181.7,
+    "high": 1181.7,
+    "low": 1179.4,
+    "close": 1179.4,
+    "volume": 3754.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:19:00",
+    "open": 1180.5,
+    "high": 1180.9,
+    "low": 1180.2,
+    "close": 1180.9,
+    "volume": 1262.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:20:00",
+    "open": 1180.9,
+    "high": 1180.9,
+    "low": 1179.0,
+    "close": 1179.0,
+    "volume": 1447.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:21:00",
+    "open": 1179.3,
+    "high": 1180.8,
+    "low": 1178.9,
+    "close": 1179.7,
+    "volume": 1495.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:22:00",
+    "open": 1180.4,
+    "high": 1180.5,
+    "low": 1177.7,
+    "close": 1177.8,
+    "volume": 1177.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:23:00",
+    "open": 1177.7,
+    "high": 1179.6,
+    "low": 1177.7,
+    "close": 1178.0,
+    "volume": 664.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:24:00",
+    "open": 1178.7,
+    "high": 1179.6,
+    "low": 1178.0,
+    "close": 1178.5,
+    "volume": 948.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:25:00",
+    "open": 1178.1,
+    "high": 1178.9,
+    "low": 1177.7,
+    "close": 1178.8,
+    "volume": 1070.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:26:00",
+    "open": 1178.3,
+    "high": 1179.2,
+    "low": 1178.2,
+    "close": 1179.2,
+    "volume": 645.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:27:00",
+    "open": 1179.2,
+    "high": 1180.8,
+    "low": 1178.7,
+    "close": 1180.8,
+    "volume": 1460.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:28:00",
+    "open": 1180.7,
+    "high": 1181.8,
+    "low": 1180.3,
+    "close": 1181.8,
+    "volume": 588.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:29:00",
+    "open": 1181.8,
+    "high": 1182.0,
+    "low": 1181.4,
+    "close": 1181.4,
+    "volume": 738.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:30:00",
+    "open": 1180.4,
+    "high": 1181.4,
+    "low": 1180.4,
+    "close": 1181.1,
+    "volume": 313.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:31:00",
+    "open": 1180.7,
+    "high": 1180.8,
+    "low": 1179.5,
+    "close": 1179.5,
+    "volume": 682.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:32:00",
+    "open": 1179.5,
+    "high": 1179.5,
+    "low": 1178.0,
+    "close": 1178.0,
+    "volume": 467.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:33:00",
+    "open": 1178.2,
+    "high": 1178.2,
+    "low": 1177.4,
+    "close": 1177.7,
+    "volume": 365.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:34:00",
+    "open": 1177.7,
+    "high": 1177.7,
+    "low": 1177.3,
+    "close": 1177.3,
+    "volume": 165.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:35:00",
+    "open": 1177.5,
+    "high": 1177.5,
+    "low": 1176.4,
+    "close": 1176.6,
+    "volume": 346.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:36:00",
+    "open": 1176.6,
+    "high": 1177.8,
+    "low": 1176.2,
+    "close": 1177.4,
+    "volume": 2872.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:37:00",
+    "open": 1177.5,
+    "high": 1177.8,
+    "low": 1176.2,
+    "close": 1176.5,
+    "volume": 602.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:38:00",
+    "open": 1176.5,
+    "high": 1176.5,
+    "low": 1174.6,
+    "close": 1174.7,
+    "volume": 509.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:39:00",
+    "open": 1174.9,
+    "high": 1175.0,
+    "low": 1174.2,
+    "close": 1174.2,
+    "volume": 357.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:40:00",
+    "open": 1174.7,
+    "high": 1175.7,
+    "low": 1174.2,
+    "close": 1175.5,
+    "volume": 2949.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:41:00",
+    "open": 1175.2,
+    "high": 1175.5,
+    "low": 1174.8,
+    "close": 1175.0,
+    "volume": 673.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:42:00",
+    "open": 1174.8,
+    "high": 1175.2,
+    "low": 1174.4,
+    "close": 1174.9,
+    "volume": 754.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:43:00",
+    "open": 1174.8,
+    "high": 1175.5,
+    "low": 1174.2,
+    "close": 1175.5,
+    "volume": 1844.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:44:00",
+    "open": 1175.3,
+    "high": 1175.5,
+    "low": 1174.3,
+    "close": 1174.8,
+    "volume": 323.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:45:00",
+    "open": 1174.6,
+    "high": 1174.7,
+    "low": 1174.0,
+    "close": 1174.6,
+    "volume": 1450.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:46:00",
+    "open": 1174.2,
+    "high": 1174.9,
+    "low": 1174.0,
+    "close": 1174.7,
+    "volume": 588.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:47:00",
+    "open": 1174.3,
+    "high": 1175.0,
+    "low": 1174.3,
+    "close": 1175.0,
+    "volume": 523.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:48:00",
+    "open": 1175.0,
+    "high": 1175.7,
+    "low": 1174.9,
+    "close": 1175.5,
+    "volume": 984.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:49:00",
+    "open": 1175.0,
+    "high": 1175.8,
+    "low": 1175.0,
+    "close": 1175.2,
+    "volume": 777.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:50:00",
+    "open": 1175.8,
+    "high": 1177.4,
+    "low": 1175.2,
+    "close": 1177.3,
+    "volume": 6682.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:51:00",
+    "open": 1176.6,
+    "high": 1177.5,
+    "low": 1176.1,
+    "close": 1176.3,
+    "volume": 4097.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:52:00",
+    "open": 1176.8,
+    "high": 1177.5,
+    "low": 1176.1,
+    "close": 1176.1,
+    "volume": 3551.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:53:00",
+    "open": 1176.6,
+    "high": 1177.0,
+    "low": 1176.1,
+    "close": 1176.6,
+    "volume": 1003.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:54:00",
+    "open": 1176.7,
+    "high": 1176.7,
+    "low": 1174.5,
+    "close": 1174.8,
+    "volume": 4116.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:55:00",
+    "open": 1174.8,
+    "high": 1175.3,
+    "low": 1173.4,
+    "close": 1173.4,
+    "volume": 2809.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:56:00",
+    "open": 1174.0,
+    "high": 1174.0,
+    "low": 1172.4,
+    "close": 1172.9,
+    "volume": 2147.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:57:00",
+    "open": 1172.9,
+    "high": 1172.9,
+    "low": 1172.0,
+    "close": 1172.1,
+    "volume": 1442.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:58:00",
+    "open": 1172.5,
+    "high": 1173.0,
+    "low": 1172.0,
+    "close": 1173.0,
+    "volume": 926.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T09:59:00",
+    "open": 1173.0,
+    "high": 1173.7,
+    "low": 1172.6,
+    "close": 1173.2,
+    "volume": 530.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:00:00",
+    "open": 1173.5,
+    "high": 1174.0,
+    "low": 1173.2,
+    "close": 1173.7,
+    "volume": 1600.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:01:00",
+    "open": 1173.4,
+    "high": 1173.7,
+    "low": 1173.0,
+    "close": 1173.5,
+    "volume": 1137.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:02:00",
+    "open": 1173.5,
+    "high": 1173.5,
+    "low": 1172.8,
+    "close": 1173.1,
+    "volume": 398.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:03:00",
+    "open": 1173.1,
+    "high": 1173.1,
+    "low": 1172.2,
+    "close": 1172.5,
+    "volume": 666.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:04:00",
+    "open": 1172.2,
+    "high": 1172.6,
+    "low": 1171.7,
+    "close": 1172.2,
+    "volume": 1143.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:05:00",
+    "open": 1172.0,
+    "high": 1173.1,
+    "low": 1171.7,
+    "close": 1173.1,
+    "volume": 1063.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:06:00",
+    "open": 1173.1,
+    "high": 1173.9,
+    "low": 1172.8,
+    "close": 1173.6,
+    "volume": 2436.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:07:00",
+    "open": 1173.8,
+    "high": 1174.0,
+    "low": 1173.1,
+    "close": 1173.1,
+    "volume": 496.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:08:00",
+    "open": 1173.1,
+    "high": 1173.9,
+    "low": 1173.1,
+    "close": 1173.9,
+    "volume": 484.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:09:00",
+    "open": 1173.9,
+    "high": 1173.9,
+    "low": 1173.3,
+    "close": 1173.8,
+    "volume": 200.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:10:00",
+    "open": 1173.8,
+    "high": 1173.9,
+    "low": 1173.4,
+    "close": 1173.9,
+    "volume": 370.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:11:00",
+    "open": 1173.9,
+    "high": 1174.0,
+    "low": 1173.6,
+    "close": 1173.8,
+    "volume": 393.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:12:00",
+    "open": 1174.0,
+    "high": 1174.6,
+    "low": 1173.8,
+    "close": 1174.6,
+    "volume": 3104.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:13:00",
+    "open": 1174.5,
+    "high": 1176.1,
+    "low": 1174.2,
+    "close": 1175.5,
+    "volume": 1699.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:14:00",
+    "open": 1175.9,
+    "high": 1176.2,
+    "low": 1175.4,
+    "close": 1176.0,
+    "volume": 1388.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:15:00",
+    "open": 1175.7,
+    "high": 1176.0,
+    "low": 1175.3,
+    "close": 1175.9,
+    "volume": 229.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:16:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.6,
+    "close": 1175.9,
+    "volume": 447.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:17:00",
+    "open": 1175.9,
+    "high": 1178.0,
+    "low": 1175.6,
+    "close": 1177.6,
+    "volume": 3189.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:18:00",
+    "open": 1178.0,
+    "high": 1178.4,
+    "low": 1177.6,
+    "close": 1178.3,
+    "volume": 2531.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:19:00",
+    "open": 1178.9,
+    "high": 1179.0,
+    "low": 1178.0,
+    "close": 1178.7,
+    "volume": 862.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:20:00",
+    "open": 1178.8,
+    "high": 1178.8,
+    "low": 1177.1,
+    "close": 1177.8,
+    "volume": 2322.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:21:00",
+    "open": 1177.3,
+    "high": 1177.9,
+    "low": 1177.1,
+    "close": 1177.9,
+    "volume": 594.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:22:00",
+    "open": 1177.9,
+    "high": 1178.2,
+    "low": 1177.5,
+    "close": 1178.2,
+    "volume": 514.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:23:00",
+    "open": 1178.0,
+    "high": 1178.9,
+    "low": 1178.0,
+    "close": 1178.5,
+    "volume": 7129.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:24:00",
+    "open": 1178.7,
+    "high": 1178.7,
+    "low": 1178.0,
+    "close": 1178.5,
+    "volume": 284.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:25:00",
+    "open": 1178.0,
+    "high": 1178.2,
+    "low": 1178.0,
+    "close": 1178.2,
+    "volume": 153.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:26:00",
+    "open": 1178.0,
+    "high": 1178.5,
+    "low": 1177.5,
+    "close": 1177.5,
+    "volume": 1181.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:27:00",
+    "open": 1177.6,
+    "high": 1177.9,
+    "low": 1176.9,
+    "close": 1177.9,
+    "volume": 1103.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:28:00",
+    "open": 1177.9,
+    "high": 1177.9,
+    "low": 1176.7,
+    "close": 1177.4,
+    "volume": 1898.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:29:00",
+    "open": 1177.4,
+    "high": 1178.7,
+    "low": 1177.4,
+    "close": 1177.9,
+    "volume": 2305.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:30:00",
+    "open": 1178.2,
+    "high": 1178.2,
+    "low": 1176.7,
+    "close": 1176.7,
+    "volume": 22454.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:31:00",
+    "open": 1177.2,
+    "high": 1178.3,
+    "low": 1176.7,
+    "close": 1177.3,
+    "volume": 1296.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:32:00",
+    "open": 1178.2,
+    "high": 1178.6,
+    "low": 1177.8,
+    "close": 1178.3,
+    "volume": 1408.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:33:00",
+    "open": 1178.7,
+    "high": 1178.8,
+    "low": 1178.0,
+    "close": 1178.3,
+    "volume": 815.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:34:00",
+    "open": 1178.7,
+    "high": 1180.6,
+    "low": 1178.7,
+    "close": 1180.6,
+    "volume": 2418.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:35:00",
+    "open": 1180.3,
+    "high": 1180.3,
+    "low": 1178.5,
+    "close": 1179.3,
+    "volume": 1897.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:36:00",
+    "open": 1179.0,
+    "high": 1179.4,
+    "low": 1178.9,
+    "close": 1178.9,
+    "volume": 496.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:37:00",
+    "open": 1179.0,
+    "high": 1179.0,
+    "low": 1178.7,
+    "close": 1179.0,
+    "volume": 171.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:38:00",
+    "open": 1178.9,
+    "high": 1179.0,
+    "low": 1178.7,
+    "close": 1179.0,
+    "volume": 170.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:39:00",
+    "open": 1179.0,
+    "high": 1179.3,
+    "low": 1178.7,
+    "close": 1179.3,
+    "volume": 895.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:40:00",
+    "open": 1179.3,
+    "high": 1179.4,
+    "low": 1178.8,
+    "close": 1179.0,
+    "volume": 237.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:41:00",
+    "open": 1179.7,
+    "high": 1180.4,
+    "low": 1179.2,
+    "close": 1180.1,
+    "volume": 815.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:42:00",
+    "open": 1180.1,
+    "high": 1180.6,
+    "low": 1179.5,
+    "close": 1179.5,
+    "volume": 1329.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:43:00",
+    "open": 1179.5,
+    "high": 1180.0,
+    "low": 1178.7,
+    "close": 1179.5,
+    "volume": 1283.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:44:00",
+    "open": 1179.5,
+    "high": 1179.6,
+    "low": 1178.5,
+    "close": 1178.5,
+    "volume": 244.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:45:00",
+    "open": 1178.8,
+    "high": 1179.9,
+    "low": 1178.8,
+    "close": 1179.6,
+    "volume": 1043.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:46:00",
+    "open": 1179.9,
+    "high": 1179.9,
+    "low": 1178.4,
+    "close": 1178.7,
+    "volume": 336.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:47:00",
+    "open": 1178.7,
+    "high": 1179.1,
+    "low": 1178.4,
+    "close": 1179.1,
+    "volume": 170.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:48:00",
+    "open": 1179.1,
+    "high": 1179.6,
+    "low": 1179.0,
+    "close": 1179.0,
+    "volume": 358.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:49:00",
+    "open": 1179.3,
+    "high": 1179.3,
+    "low": 1178.8,
+    "close": 1178.8,
+    "volume": 317.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:50:00",
+    "open": 1178.4,
+    "high": 1179.0,
+    "low": 1178.4,
+    "close": 1178.9,
+    "volume": 284.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:51:00",
+    "open": 1178.9,
+    "high": 1179.1,
+    "low": 1178.0,
+    "close": 1178.5,
+    "volume": 1960.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:52:00",
+    "open": 1178.5,
+    "high": 1178.6,
+    "low": 1177.6,
+    "close": 1178.3,
+    "volume": 1381.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:53:00",
+    "open": 1178.1,
+    "high": 1180.2,
+    "low": 1177.9,
+    "close": 1179.9,
+    "volume": 1980.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:54:00",
+    "open": 1179.9,
+    "high": 1180.7,
+    "low": 1179.6,
+    "close": 1180.6,
+    "volume": 993.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:55:00",
+    "open": 1180.5,
+    "high": 1180.6,
+    "low": 1179.3,
+    "close": 1180.0,
+    "volume": 549.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:56:00",
+    "open": 1180.0,
+    "high": 1180.4,
+    "low": 1179.6,
+    "close": 1180.4,
+    "volume": 192.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:57:00",
+    "open": 1180.3,
+    "high": 1180.6,
+    "low": 1180.0,
+    "close": 1180.6,
+    "volume": 322.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:58:00",
+    "open": 1180.6,
+    "high": 1180.7,
+    "low": 1179.7,
+    "close": 1180.4,
+    "volume": 596.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T10:59:00",
+    "open": 1180.4,
+    "high": 1180.5,
+    "low": 1179.6,
+    "close": 1180.4,
+    "volume": 291.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:00:00",
+    "open": 1180.4,
+    "high": 1180.9,
+    "low": 1180.2,
+    "close": 1180.9,
+    "volume": 310.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:01:00",
+    "open": 1180.9,
+    "high": 1180.9,
+    "low": 1180.5,
+    "close": 1180.9,
+    "volume": 457.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:02:00",
+    "open": 1180.9,
+    "high": 1181.0,
+    "low": 1179.5,
+    "close": 1180.6,
+    "volume": 1368.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:03:00",
+    "open": 1180.6,
+    "high": 1180.6,
+    "low": 1179.6,
+    "close": 1179.6,
+    "volume": 605.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:04:00",
+    "open": 1180.2,
+    "high": 1180.2,
+    "low": 1178.8,
+    "close": 1179.0,
+    "volume": 143.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:05:00",
+    "open": 1179.0,
+    "high": 1179.6,
+    "low": 1179.0,
+    "close": 1179.3,
+    "volume": 748.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:06:00",
+    "open": 1179.5,
+    "high": 1179.5,
+    "low": 1178.2,
+    "close": 1178.4,
+    "volume": 1247.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:07:00",
+    "open": 1178.4,
+    "high": 1178.4,
+    "low": 1177.6,
+    "close": 1177.6,
+    "volume": 876.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:08:00",
+    "open": 1177.7,
+    "high": 1177.7,
+    "low": 1177.2,
+    "close": 1177.5,
+    "volume": 539.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:09:00",
+    "open": 1177.5,
+    "high": 1177.5,
+    "low": 1177.5,
+    "close": 1177.5,
+    "volume": 117.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:10:00",
+    "open": 1177.5,
+    "high": 1177.5,
+    "low": 1177.1,
+    "close": 1177.5,
+    "volume": 339.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:11:00",
+    "open": 1177.1,
+    "high": 1177.5,
+    "low": 1175.9,
+    "close": 1176.7,
+    "volume": 3883.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:12:00",
+    "open": 1176.5,
+    "high": 1176.6,
+    "low": 1176.3,
+    "close": 1176.6,
+    "volume": 209.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:13:00",
+    "open": 1176.5,
+    "high": 1176.6,
+    "low": 1175.8,
+    "close": 1176.0,
+    "volume": 633.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:14:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1174.3,
+    "close": 1174.8,
+    "volume": 1165.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:15:00",
+    "open": 1174.6,
+    "high": 1174.6,
+    "low": 1174.0,
+    "close": 1174.3,
+    "volume": 311.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:16:00",
+    "open": 1174.0,
+    "high": 1174.5,
+    "low": 1172.6,
+    "close": 1173.3,
+    "volume": 2099.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:17:00",
+    "open": 1173.3,
+    "high": 1173.8,
+    "low": 1173.0,
+    "close": 1173.8,
+    "volume": 205.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:18:00",
+    "open": 1173.8,
+    "high": 1174.5,
+    "low": 1173.5,
+    "close": 1174.5,
+    "volume": 575.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:19:00",
+    "open": 1174.5,
+    "high": 1174.7,
+    "low": 1174.2,
+    "close": 1174.7,
+    "volume": 201.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:20:00",
+    "open": 1174.7,
+    "high": 1175.0,
+    "low": 1173.6,
+    "close": 1174.3,
+    "volume": 840.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:21:00",
+    "open": 1174.3,
+    "high": 1174.8,
+    "low": 1174.0,
+    "close": 1174.8,
+    "volume": 311.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:22:00",
+    "open": 1174.9,
+    "high": 1174.9,
+    "low": 1174.3,
+    "close": 1174.4,
+    "volume": 780.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:23:00",
+    "open": 1174.4,
+    "high": 1175.0,
+    "low": 1174.3,
+    "close": 1174.7,
+    "volume": 945.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:24:00",
+    "open": 1174.7,
+    "high": 1174.9,
+    "low": 1174.2,
+    "close": 1174.9,
+    "volume": 912.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:25:00",
+    "open": 1174.9,
+    "high": 1175.0,
+    "low": 1174.7,
+    "close": 1175.0,
+    "volume": 759.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:26:00",
+    "open": 1174.7,
+    "high": 1175.1,
+    "low": 1174.7,
+    "close": 1175.0,
+    "volume": 204.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:27:00",
+    "open": 1175.0,
+    "high": 1175.0,
+    "low": 1174.2,
+    "close": 1174.7,
+    "volume": 245.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:28:00",
+    "open": 1174.6,
+    "high": 1174.7,
+    "low": 1174.1,
+    "close": 1174.4,
+    "volume": 279.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:29:00",
+    "open": 1174.4,
+    "high": 1174.4,
+    "low": 1173.9,
+    "close": 1174.4,
+    "volume": 143.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:30:00",
+    "open": 1174.4,
+    "high": 1174.5,
+    "low": 1174.4,
+    "close": 1174.5,
+    "volume": 166.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:31:00",
+    "open": 1174.5,
+    "high": 1174.6,
+    "low": 1174.0,
+    "close": 1174.2,
+    "volume": 310.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:32:00",
+    "open": 1174.2,
+    "high": 1174.6,
+    "low": 1174.0,
+    "close": 1174.1,
+    "volume": 196.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:33:00",
+    "open": 1174.6,
+    "high": 1174.9,
+    "low": 1174.3,
+    "close": 1174.8,
+    "volume": 733.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:34:00",
+    "open": 1174.8,
+    "high": 1175.0,
+    "low": 1174.4,
+    "close": 1175.0,
+    "volume": 285.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:35:00",
+    "open": 1174.9,
+    "high": 1175.0,
+    "low": 1174.6,
+    "close": 1175.0,
+    "volume": 255.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:36:00",
+    "open": 1175.0,
+    "high": 1175.0,
+    "low": 1174.6,
+    "close": 1174.6,
+    "volume": 291.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:37:00",
+    "open": 1174.6,
+    "high": 1175.0,
+    "low": 1174.6,
+    "close": 1174.9,
+    "volume": 605.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:38:00",
+    "open": 1174.8,
+    "high": 1175.1,
+    "low": 1174.8,
+    "close": 1175.1,
+    "volume": 348.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:39:00",
+    "open": 1175.1,
+    "high": 1175.2,
+    "low": 1174.9,
+    "close": 1175.2,
+    "volume": 2874.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:40:00",
+    "open": 1175.2,
+    "high": 1175.4,
+    "low": 1175.1,
+    "close": 1175.4,
+    "volume": 353.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:41:00",
+    "open": 1175.4,
+    "high": 1175.5,
+    "low": 1175.3,
+    "close": 1175.5,
+    "volume": 270.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:42:00",
+    "open": 1175.3,
+    "high": 1175.4,
+    "low": 1175.3,
+    "close": 1175.4,
+    "volume": 747.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:43:00",
+    "open": 1175.3,
+    "high": 1176.0,
+    "low": 1175.3,
+    "close": 1175.8,
+    "volume": 783.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:44:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.5,
+    "close": 1175.8,
+    "volume": 592.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:45:00",
+    "open": 1175.7,
+    "high": 1175.9,
+    "low": 1175.5,
+    "close": 1175.5,
+    "volume": 397.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:46:00",
+    "open": 1175.7,
+    "high": 1175.7,
+    "low": 1174.5,
+    "close": 1174.5,
+    "volume": 787.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:47:00",
+    "open": 1175.0,
+    "high": 1175.0,
+    "low": 1175.0,
+    "close": 1175.0,
+    "volume": 183.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:48:00",
+    "open": 1174.7,
+    "high": 1175.0,
+    "low": 1174.6,
+    "close": 1175.0,
+    "volume": 409.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:49:00",
+    "open": 1175.0,
+    "high": 1175.0,
+    "low": 1174.7,
+    "close": 1174.8,
+    "volume": 211.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:50:00",
+    "open": 1175.0,
+    "high": 1175.3,
+    "low": 1174.8,
+    "close": 1175.3,
+    "volume": 354.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:51:00",
+    "open": 1175.3,
+    "high": 1175.7,
+    "low": 1175.0,
+    "close": 1175.6,
+    "volume": 691.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:52:00",
+    "open": 1175.6,
+    "high": 1176.0,
+    "low": 1175.4,
+    "close": 1176.0,
+    "volume": 322.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:53:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.7,
+    "close": 1176.0,
+    "volume": 218.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:54:00",
+    "open": 1176.0,
+    "high": 1176.7,
+    "low": 1176.0,
+    "close": 1176.7,
+    "volume": 1945.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:55:00",
+    "open": 1176.6,
+    "high": 1176.9,
+    "low": 1176.2,
+    "close": 1176.9,
+    "volume": 663.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:56:00",
+    "open": 1176.6,
+    "high": 1176.9,
+    "low": 1176.4,
+    "close": 1176.6,
+    "volume": 185.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:57:00",
+    "open": 1176.6,
+    "high": 1176.6,
+    "low": 1176.4,
+    "close": 1176.5,
+    "volume": 348.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:58:00",
+    "open": 1176.2,
+    "high": 1176.5,
+    "low": 1175.5,
+    "close": 1176.5,
+    "volume": 2118.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T11:59:00",
+    "open": 1176.5,
+    "high": 1176.5,
+    "low": 1176.0,
+    "close": 1176.5,
+    "volume": 398.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:00:00",
+    "open": 1176.5,
+    "high": 1176.5,
+    "low": 1175.5,
+    "close": 1176.0,
+    "volume": 586.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:01:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.9,
+    "close": 1176.0,
+    "volume": 336.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:02:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.9,
+    "close": 1176.0,
+    "volume": 641.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:03:00",
+    "open": 1176.2,
+    "high": 1176.7,
+    "low": 1176.2,
+    "close": 1176.7,
+    "volume": 693.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:04:00",
+    "open": 1176.7,
+    "high": 1176.9,
+    "low": 1176.0,
+    "close": 1176.6,
+    "volume": 456.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:05:00",
+    "open": 1176.6,
+    "high": 1176.6,
+    "low": 1175.7,
+    "close": 1176.0,
+    "volume": 388.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:06:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.7,
+    "close": 1176.0,
+    "volume": 388.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:07:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.1,
+    "close": 1176.0,
+    "volume": 1095.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:08:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.7,
+    "close": 1176.0,
+    "volume": 154.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:09:00",
+    "open": 1175.7,
+    "high": 1176.0,
+    "low": 1175.7,
+    "close": 1176.0,
+    "volume": 227.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:10:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.8,
+    "close": 1175.8,
+    "volume": 384.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:11:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.8,
+    "close": 1176.0,
+    "volume": 143.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:12:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.0,
+    "close": 1175.2,
+    "volume": 282.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:13:00",
+    "open": 1175.0,
+    "high": 1175.4,
+    "low": 1175.0,
+    "close": 1175.3,
+    "volume": 135.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:14:00",
+    "open": 1175.4,
+    "high": 1175.5,
+    "low": 1174.6,
+    "close": 1175.2,
+    "volume": 447.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:15:00",
+    "open": 1175.2,
+    "high": 1175.4,
+    "low": 1174.8,
+    "close": 1175.3,
+    "volume": 252.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:16:00",
+    "open": 1175.3,
+    "high": 1175.3,
+    "low": 1174.8,
+    "close": 1175.2,
+    "volume": 194.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:17:00",
+    "open": 1175.2,
+    "high": 1175.3,
+    "low": 1174.8,
+    "close": 1175.3,
+    "volume": 220.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:18:00",
+    "open": 1175.0,
+    "high": 1175.3,
+    "low": 1175.0,
+    "close": 1175.3,
+    "volume": 472.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:19:00",
+    "open": 1175.3,
+    "high": 1175.4,
+    "low": 1175.1,
+    "close": 1175.4,
+    "volume": 287.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:20:00",
+    "open": 1175.4,
+    "high": 1175.8,
+    "low": 1175.3,
+    "close": 1175.3,
+    "volume": 190.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:21:00",
+    "open": 1175.8,
+    "high": 1176.0,
+    "low": 1175.5,
+    "close": 1176.0,
+    "volume": 330.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:22:00",
+    "open": 1175.9,
+    "high": 1176.0,
+    "low": 1175.6,
+    "close": 1176.0,
+    "volume": 243.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:23:00",
+    "open": 1175.6,
+    "high": 1176.0,
+    "low": 1175.2,
+    "close": 1176.0,
+    "volume": 1180.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:24:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.1,
+    "close": 1175.4,
+    "volume": 295.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:25:00",
+    "open": 1175.4,
+    "high": 1175.6,
+    "low": 1174.8,
+    "close": 1175.6,
+    "volume": 308.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:26:00",
+    "open": 1175.6,
+    "high": 1175.9,
+    "low": 1175.4,
+    "close": 1175.4,
+    "volume": 153.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:27:00",
+    "open": 1175.7,
+    "high": 1175.8,
+    "low": 1175.3,
+    "close": 1175.7,
+    "volume": 244.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:28:00",
+    "open": 1175.9,
+    "high": 1176.0,
+    "low": 1175.5,
+    "close": 1176.0,
+    "volume": 214.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:29:00",
+    "open": 1175.9,
+    "high": 1176.0,
+    "low": 1175.5,
+    "close": 1175.9,
+    "volume": 222.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:30:00",
+    "open": 1175.5,
+    "high": 1176.3,
+    "low": 1175.5,
+    "close": 1176.3,
+    "volume": 366.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:31:00",
+    "open": 1175.8,
+    "high": 1176.4,
+    "low": 1175.8,
+    "close": 1176.2,
+    "volume": 285.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:32:00",
+    "open": 1176.3,
+    "high": 1176.5,
+    "low": 1175.8,
+    "close": 1176.2,
+    "volume": 224.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:33:00",
+    "open": 1176.2,
+    "high": 1176.5,
+    "low": 1175.9,
+    "close": 1175.9,
+    "volume": 273.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:34:00",
+    "open": 1176.4,
+    "high": 1176.8,
+    "low": 1176.1,
+    "close": 1176.8,
+    "volume": 367.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:35:00",
+    "open": 1176.9,
+    "high": 1176.9,
+    "low": 1176.4,
+    "close": 1176.9,
+    "volume": 341.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:36:00",
+    "open": 1176.9,
+    "high": 1177.0,
+    "low": 1176.6,
+    "close": 1177.0,
+    "volume": 346.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:37:00",
+    "open": 1177.0,
+    "high": 1178.9,
+    "low": 1176.9,
+    "close": 1178.9,
+    "volume": 899.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:38:00",
+    "open": 1178.9,
+    "high": 1179.0,
+    "low": 1178.4,
+    "close": 1179.0,
+    "volume": 355.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:39:00",
+    "open": 1179.0,
+    "high": 1179.0,
+    "low": 1178.8,
+    "close": 1179.0,
+    "volume": 278.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:40:00",
+    "open": 1179.0,
+    "high": 1179.0,
+    "low": 1177.5,
+    "close": 1178.0,
+    "volume": 691.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:41:00",
+    "open": 1178.0,
+    "high": 1178.0,
+    "low": 1177.6,
+    "close": 1178.0,
+    "volume": 233.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:42:00",
+    "open": 1178.0,
+    "high": 1178.7,
+    "low": 1177.8,
+    "close": 1178.7,
+    "volume": 332.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:43:00",
+    "open": 1178.4,
+    "high": 1178.9,
+    "low": 1178.0,
+    "close": 1178.6,
+    "volume": 568.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:44:00",
+    "open": 1178.6,
+    "high": 1178.9,
+    "low": 1178.5,
+    "close": 1178.9,
+    "volume": 207.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:45:00",
+    "open": 1179.0,
+    "high": 1179.0,
+    "low": 1178.5,
+    "close": 1179.0,
+    "volume": 217.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:46:00",
+    "open": 1179.1,
+    "high": 1179.1,
+    "low": 1178.6,
+    "close": 1178.9,
+    "volume": 442.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:47:00",
+    "open": 1178.9,
+    "high": 1178.9,
+    "low": 1177.3,
+    "close": 1178.1,
+    "volume": 549.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:48:00",
+    "open": 1178.1,
+    "high": 1178.6,
+    "low": 1177.9,
+    "close": 1178.6,
+    "volume": 575.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:49:00",
+    "open": 1178.5,
+    "high": 1178.7,
+    "low": 1177.5,
+    "close": 1178.7,
+    "volume": 1092.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:50:00",
+    "open": 1178.8,
+    "high": 1179.0,
+    "low": 1178.3,
+    "close": 1178.7,
+    "volume": 362.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:51:00",
+    "open": 1178.7,
+    "high": 1178.9,
+    "low": 1178.2,
+    "close": 1178.9,
+    "volume": 218.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:52:00",
+    "open": 1178.9,
+    "high": 1179.0,
+    "low": 1178.4,
+    "close": 1178.9,
+    "volume": 833.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:53:00",
+    "open": 1178.9,
+    "high": 1179.0,
+    "low": 1178.2,
+    "close": 1178.2,
+    "volume": 343.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:54:00",
+    "open": 1178.7,
+    "high": 1179.0,
+    "low": 1178.7,
+    "close": 1179.0,
+    "volume": 181.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:55:00",
+    "open": 1179.0,
+    "high": 1179.7,
+    "low": 1178.9,
+    "close": 1179.7,
+    "volume": 595.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:56:00",
+    "open": 1179.7,
+    "high": 1179.9,
+    "low": 1179.2,
+    "close": 1179.7,
+    "volume": 517.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:57:00",
+    "open": 1179.7,
+    "high": 1180.0,
+    "low": 1179.6,
+    "close": 1179.7,
+    "volume": 295.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:58:00",
+    "open": 1179.7,
+    "high": 1179.9,
+    "low": 1179.3,
+    "close": 1179.9,
+    "volume": 195.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T12:59:00",
+    "open": 1179.9,
+    "high": 1180.0,
+    "low": 1179.8,
+    "close": 1180.0,
+    "volume": 342.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:00:00",
+    "open": 1180.0,
+    "high": 1180.2,
+    "low": 1179.8,
+    "close": 1180.2,
+    "volume": 493.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:01:00",
+    "open": 1180.2,
+    "high": 1180.3,
+    "low": 1179.7,
+    "close": 1180.1,
+    "volume": 608.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:02:00",
+    "open": 1180.1,
+    "high": 1180.4,
+    "low": 1180.1,
+    "close": 1180.3,
+    "volume": 283.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:03:00",
+    "open": 1180.4,
+    "high": 1180.5,
+    "low": 1179.7,
+    "close": 1180.3,
+    "volume": 867.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:04:00",
+    "open": 1180.3,
+    "high": 1180.5,
+    "low": 1180.2,
+    "close": 1180.5,
+    "volume": 207.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:05:00",
+    "open": 1180.4,
+    "high": 1180.5,
+    "low": 1180.0,
+    "close": 1180.2,
+    "volume": 478.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:06:00",
+    "open": 1180.2,
+    "high": 1180.2,
+    "low": 1180.0,
+    "close": 1180.1,
+    "volume": 190.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:07:00",
+    "open": 1180.1,
+    "high": 1180.3,
+    "low": 1180.0,
+    "close": 1180.3,
+    "volume": 314.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:08:00",
+    "open": 1180.3,
+    "high": 1180.3,
+    "low": 1179.2,
+    "close": 1179.4,
+    "volume": 953.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:09:00",
+    "open": 1179.4,
+    "high": 1180.0,
+    "low": 1179.3,
+    "close": 1179.9,
+    "volume": 209.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:10:00",
+    "open": 1180.0,
+    "high": 1180.1,
+    "low": 1179.2,
+    "close": 1179.9,
+    "volume": 793.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:11:00",
+    "open": 1179.7,
+    "high": 1179.8,
+    "low": 1179.0,
+    "close": 1179.0,
+    "volume": 482.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:12:00",
+    "open": 1179.0,
+    "high": 1179.4,
+    "low": 1178.7,
+    "close": 1179.3,
+    "volume": 787.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:13:00",
+    "open": 1179.1,
+    "high": 1179.2,
+    "low": 1178.7,
+    "close": 1178.7,
+    "volume": 369.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:14:00",
+    "open": 1179.2,
+    "high": 1179.3,
+    "low": 1179.1,
+    "close": 1179.3,
+    "volume": 192.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:15:00",
+    "open": 1179.3,
+    "high": 1179.5,
+    "low": 1178.9,
+    "close": 1179.0,
+    "volume": 911.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:16:00",
+    "open": 1179.0,
+    "high": 1179.1,
+    "low": 1178.6,
+    "close": 1179.1,
+    "volume": 311.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:17:00",
+    "open": 1179.1,
+    "high": 1179.6,
+    "low": 1178.7,
+    "close": 1179.6,
+    "volume": 304.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:18:00",
+    "open": 1179.6,
+    "high": 1179.8,
+    "low": 1179.1,
+    "close": 1179.6,
+    "volume": 302.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:19:00",
+    "open": 1179.6,
+    "high": 1179.7,
+    "low": 1179.3,
+    "close": 1179.3,
+    "volume": 119.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:20:00",
+    "open": 1179.7,
+    "high": 1179.9,
+    "low": 1179.3,
+    "close": 1179.5,
+    "volume": 423.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:21:00",
+    "open": 1179.5,
+    "high": 1179.6,
+    "low": 1179.2,
+    "close": 1179.3,
+    "volume": 245.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:22:00",
+    "open": 1179.3,
+    "high": 1179.7,
+    "low": 1179.3,
+    "close": 1179.6,
+    "volume": 330.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:23:00",
+    "open": 1179.6,
+    "high": 1180.0,
+    "low": 1179.4,
+    "close": 1179.4,
+    "volume": 421.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:24:00",
+    "open": 1179.5,
+    "high": 1179.8,
+    "low": 1179.5,
+    "close": 1179.6,
+    "volume": 124.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:25:00",
+    "open": 1179.6,
+    "high": 1179.6,
+    "low": 1179.6,
+    "close": 1179.6,
+    "volume": 230.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:26:00",
+    "open": 1179.4,
+    "high": 1179.8,
+    "low": 1179.4,
+    "close": 1179.8,
+    "volume": 247.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:27:00",
+    "open": 1179.8,
+    "high": 1179.8,
+    "low": 1177.7,
+    "close": 1177.7,
+    "volume": 1177.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:28:00",
+    "open": 1178.0,
+    "high": 1178.0,
+    "low": 1176.8,
+    "close": 1177.2,
+    "volume": 586.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:29:00",
+    "open": 1177.2,
+    "high": 1177.2,
+    "low": 1176.8,
+    "close": 1177.0,
+    "volume": 241.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:30:00",
+    "open": 1177.0,
+    "high": 1177.4,
+    "low": 1176.8,
+    "close": 1177.2,
+    "volume": 653.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:31:00",
+    "open": 1177.2,
+    "high": 1177.5,
+    "low": 1176.8,
+    "close": 1177.5,
+    "volume": 200.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:32:00",
+    "open": 1177.4,
+    "high": 1177.8,
+    "low": 1177.1,
+    "close": 1177.7,
+    "volume": 1295.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:33:00",
+    "open": 1177.7,
+    "high": 1177.7,
+    "low": 1177.2,
+    "close": 1177.2,
+    "volume": 434.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:34:00",
+    "open": 1177.3,
+    "high": 1177.3,
+    "low": 1177.0,
+    "close": 1177.3,
+    "volume": 338.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:35:00",
+    "open": 1177.3,
+    "high": 1177.4,
+    "low": 1177.0,
+    "close": 1177.4,
+    "volume": 248.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:36:00",
+    "open": 1177.0,
+    "high": 1177.1,
+    "low": 1176.8,
+    "close": 1177.1,
+    "volume": 454.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:37:00",
+    "open": 1177.1,
+    "high": 1177.5,
+    "low": 1176.9,
+    "close": 1177.5,
+    "volume": 210.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:38:00",
+    "open": 1177.3,
+    "high": 1177.8,
+    "low": 1177.0,
+    "close": 1177.8,
+    "volume": 930.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:39:00",
+    "open": 1177.6,
+    "high": 1177.6,
+    "low": 1177.1,
+    "close": 1177.5,
+    "volume": 164.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:40:00",
+    "open": 1177.5,
+    "high": 1177.8,
+    "low": 1177.3,
+    "close": 1177.6,
+    "volume": 348.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:41:00",
+    "open": 1177.3,
+    "high": 1177.8,
+    "low": 1177.3,
+    "close": 1177.4,
+    "volume": 348.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:42:00",
+    "open": 1177.4,
+    "high": 1177.7,
+    "low": 1177.3,
+    "close": 1177.7,
+    "volume": 245.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:43:00",
+    "open": 1177.5,
+    "high": 1177.7,
+    "low": 1177.3,
+    "close": 1177.7,
+    "volume": 269.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:44:00",
+    "open": 1177.5,
+    "high": 1177.6,
+    "low": 1177.0,
+    "close": 1177.5,
+    "volume": 183.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:45:00",
+    "open": 1177.5,
+    "high": 1177.5,
+    "low": 1177.0,
+    "close": 1177.4,
+    "volume": 317.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:46:00",
+    "open": 1177.4,
+    "high": 1177.7,
+    "low": 1177.0,
+    "close": 1177.6,
+    "volume": 207.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:47:00",
+    "open": 1177.6,
+    "high": 1177.7,
+    "low": 1177.1,
+    "close": 1177.5,
+    "volume": 220.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:48:00",
+    "open": 1177.5,
+    "high": 1177.5,
+    "low": 1177.0,
+    "close": 1177.4,
+    "volume": 342.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:49:00",
+    "open": 1177.2,
+    "high": 1177.4,
+    "low": 1176.5,
+    "close": 1177.0,
+    "volume": 386.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:50:00",
+    "open": 1176.9,
+    "high": 1177.1,
+    "low": 1176.5,
+    "close": 1177.1,
+    "volume": 274.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:51:00",
+    "open": 1177.1,
+    "high": 1177.1,
+    "low": 1176.7,
+    "close": 1177.1,
+    "volume": 229.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:52:00",
+    "open": 1177.1,
+    "high": 1177.2,
+    "low": 1176.6,
+    "close": 1177.1,
+    "volume": 221.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:53:00",
+    "open": 1177.1,
+    "high": 1177.4,
+    "low": 1176.6,
+    "close": 1176.9,
+    "volume": 516.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:54:00",
+    "open": 1177.3,
+    "high": 1177.3,
+    "low": 1176.7,
+    "close": 1176.9,
+    "volume": 270.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:55:00",
+    "open": 1177.0,
+    "high": 1177.1,
+    "low": 1176.0,
+    "close": 1176.5,
+    "volume": 1329.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:56:00",
+    "open": 1176.5,
+    "high": 1176.8,
+    "low": 1176.2,
+    "close": 1176.8,
+    "volume": 226.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:57:00",
+    "open": 1176.7,
+    "high": 1176.8,
+    "low": 1176.3,
+    "close": 1176.3,
+    "volume": 300.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:58:00",
+    "open": 1176.6,
+    "high": 1176.6,
+    "low": 1176.0,
+    "close": 1176.5,
+    "volume": 370.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T13:59:00",
+    "open": 1176.5,
+    "high": 1176.5,
+    "low": 1175.9,
+    "close": 1176.1,
+    "volume": 804.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:00:00",
+    "open": 1176.1,
+    "high": 1176.5,
+    "low": 1176.0,
+    "close": 1176.4,
+    "volume": 353.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:01:00",
+    "open": 1176.4,
+    "high": 1176.9,
+    "low": 1176.1,
+    "close": 1176.8,
+    "volume": 374.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:02:00",
+    "open": 1176.8,
+    "high": 1176.8,
+    "low": 1176.1,
+    "close": 1176.5,
+    "volume": 465.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:03:00",
+    "open": 1176.4,
+    "high": 1176.4,
+    "low": 1176.1,
+    "close": 1176.4,
+    "volume": 385.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:04:00",
+    "open": 1176.4,
+    "high": 1176.4,
+    "low": 1175.8,
+    "close": 1175.8,
+    "volume": 400.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:05:00",
+    "open": 1176.0,
+    "high": 1176.0,
+    "low": 1175.4,
+    "close": 1176.0,
+    "volume": 1101.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:06:00",
+    "open": 1175.8,
+    "high": 1176.0,
+    "low": 1175.7,
+    "close": 1175.8,
+    "volume": 493.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:07:00",
+    "open": 1175.8,
+    "high": 1176.0,
+    "low": 1175.2,
+    "close": 1175.7,
+    "volume": 6195.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:08:00",
+    "open": 1175.7,
+    "high": 1175.7,
+    "low": 1175.0,
+    "close": 1175.7,
+    "volume": 808.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:09:00",
+    "open": 1175.7,
+    "high": 1175.7,
+    "low": 1174.3,
+    "close": 1175.0,
+    "volume": 5359.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:10:00",
+    "open": 1174.9,
+    "high": 1175.0,
+    "low": 1174.6,
+    "close": 1174.6,
+    "volume": 337.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:11:00",
+    "open": 1175.0,
+    "high": 1175.0,
+    "low": 1173.4,
+    "close": 1173.5,
+    "volume": 1542.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:12:00",
+    "open": 1173.5,
+    "high": 1173.9,
+    "low": 1173.4,
+    "close": 1173.8,
+    "volume": 669.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:13:00",
+    "open": 1173.8,
+    "high": 1173.8,
+    "low": 1173.4,
+    "close": 1173.8,
+    "volume": 324.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:14:00",
+    "open": 1173.8,
+    "high": 1173.9,
+    "low": 1173.0,
+    "close": 1173.1,
+    "volume": 4520.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:15:00",
+    "open": 1173.5,
+    "high": 1173.5,
+    "low": 1173.0,
+    "close": 1173.3,
+    "volume": 772.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:16:00",
+    "open": 1173.3,
+    "high": 1173.4,
+    "low": 1173.0,
+    "close": 1173.3,
+    "volume": 341.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:17:00",
+    "open": 1173.2,
+    "high": 1173.3,
+    "low": 1172.9,
+    "close": 1173.2,
+    "volume": 377.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:18:00",
+    "open": 1173.2,
+    "high": 1173.5,
+    "low": 1173.0,
+    "close": 1173.5,
+    "volume": 292.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:19:00",
+    "open": 1173.4,
+    "high": 1173.4,
+    "low": 1172.8,
+    "close": 1172.9,
+    "volume": 378.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:20:00",
+    "open": 1172.9,
+    "high": 1173.1,
+    "low": 1172.7,
+    "close": 1173.1,
+    "volume": 435.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:21:00",
+    "open": 1173.1,
+    "high": 1173.1,
+    "low": 1171.9,
+    "close": 1172.5,
+    "volume": 2507.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:22:00",
+    "open": 1172.5,
+    "high": 1173.1,
+    "low": 1172.0,
+    "close": 1173.1,
+    "volume": 321.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:23:00",
+    "open": 1173.1,
+    "high": 1173.3,
+    "low": 1172.4,
+    "close": 1172.4,
+    "volume": 1307.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:24:00",
+    "open": 1172.8,
+    "high": 1172.8,
+    "low": 1172.0,
+    "close": 1172.4,
+    "volume": 2566.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:25:00",
+    "open": 1172.4,
+    "high": 1172.8,
+    "low": 1172.2,
+    "close": 1172.7,
+    "volume": 550.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:26:00",
+    "open": 1172.8,
+    "high": 1172.9,
+    "low": 1171.7,
+    "close": 1172.0,
+    "volume": 2034.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:27:00",
+    "open": 1172.0,
+    "high": 1172.7,
+    "low": 1172.0,
+    "close": 1172.7,
+    "volume": 2031.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:28:00",
+    "open": 1172.9,
+    "high": 1173.3,
+    "low": 1172.7,
+    "close": 1172.7,
+    "volume": 590.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:29:00",
+    "open": 1172.7,
+    "high": 1172.7,
+    "low": 1172.0,
+    "close": 1172.5,
+    "volume": 2264.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:30:00",
+    "open": 1172.7,
+    "high": 1174.0,
+    "low": 1172.1,
+    "close": 1173.8,
+    "volume": 2980.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:31:00",
+    "open": 1174.0,
+    "high": 1174.9,
+    "low": 1173.1,
+    "close": 1174.9,
+    "volume": 5715.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:32:00",
+    "open": 1174.4,
+    "high": 1174.9,
+    "low": 1173.0,
+    "close": 1174.6,
+    "volume": 6776.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:33:00",
+    "open": 1174.6,
+    "high": 1175.2,
+    "low": 1174.1,
+    "close": 1174.6,
+    "volume": 9726.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:34:00",
+    "open": 1174.5,
+    "high": 1174.8,
+    "low": 1173.9,
+    "close": 1174.4,
+    "volume": 2799.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:35:00",
+    "open": 1173.8,
+    "high": 1173.8,
+    "low": 1172.8,
+    "close": 1173.1,
+    "volume": 525.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:36:00",
+    "open": 1173.0,
+    "high": 1173.3,
+    "low": 1172.2,
+    "close": 1172.5,
+    "volume": 3079.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:37:00",
+    "open": 1172.5,
+    "high": 1172.7,
+    "low": 1171.3,
+    "close": 1171.6,
+    "volume": 2757.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:38:00",
+    "open": 1171.6,
+    "high": 1171.6,
+    "low": 1170.1,
+    "close": 1170.5,
+    "volume": 3362.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:39:00",
+    "open": 1171.0,
+    "high": 1171.0,
+    "low": 1170.5,
+    "close": 1171.0,
+    "volume": 370.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:40:00",
+    "open": 1170.9,
+    "high": 1171.1,
+    "low": 1169.9,
+    "close": 1170.4,
+    "volume": 2735.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:41:00",
+    "open": 1170.0,
+    "high": 1170.8,
+    "low": 1168.8,
+    "close": 1170.0,
+    "volume": 4585.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:42:00",
+    "open": 1170.0,
+    "high": 1170.1,
+    "low": 1169.7,
+    "close": 1170.0,
+    "volume": 660.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:43:00",
+    "open": 1170.0,
+    "high": 1170.1,
+    "low": 1169.5,
+    "close": 1170.0,
+    "volume": 574.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:44:00",
+    "open": 1170.0,
+    "high": 1170.2,
+    "low": 1169.7,
+    "close": 1170.2,
+    "volume": 1676.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:45:00",
+    "open": 1170.1,
+    "high": 1170.2,
+    "low": 1169.5,
+    "close": 1169.9,
+    "volume": 608.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:46:00",
+    "open": 1169.9,
+    "high": 1170.7,
+    "low": 1169.9,
+    "close": 1170.6,
+    "volume": 1038.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:47:00",
+    "open": 1170.6,
+    "high": 1170.8,
+    "low": 1170.3,
+    "close": 1170.7,
+    "volume": 576.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:48:00",
+    "open": 1170.7,
+    "high": 1171.2,
+    "low": 1170.4,
+    "close": 1170.8,
+    "volume": 1036.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:49:00",
+    "open": 1170.8,
+    "high": 1171.0,
+    "low": 1170.5,
+    "close": 1170.7,
+    "volume": 889.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:50:00",
+    "open": 1170.8,
+    "high": 1171.1,
+    "low": 1169.5,
+    "close": 1170.0,
+    "volume": 2509.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:51:00",
+    "open": 1169.5,
+    "high": 1169.9,
+    "low": 1168.3,
+    "close": 1169.0,
+    "volume": 5302.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:52:00",
+    "open": 1169.1,
+    "high": 1169.4,
+    "low": 1168.7,
+    "close": 1169.4,
+    "volume": 5696.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:53:00",
+    "open": 1169.1,
+    "high": 1169.1,
+    "low": 1168.0,
+    "close": 1168.4,
+    "volume": 5014.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:54:00",
+    "open": 1168.5,
+    "high": 1169.1,
+    "low": 1168.1,
+    "close": 1169.0,
+    "volume": 4382.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:55:00",
+    "open": 1169.0,
+    "high": 1169.2,
+    "low": 1168.7,
+    "close": 1169.2,
+    "volume": 501.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:56:00",
+    "open": 1169.2,
+    "high": 1169.5,
+    "low": 1168.5,
+    "close": 1169.2,
+    "volume": 1383.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:57:00",
+    "open": 1169.2,
+    "high": 1169.7,
+    "low": 1168.6,
+    "close": 1168.8,
+    "volume": 734.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:58:00",
+    "open": 1169.0,
+    "high": 1169.9,
+    "low": 1169.0,
+    "close": 1169.7,
+    "volume": 2301.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T14:59:00",
+    "open": 1169.7,
+    "high": 1169.8,
+    "low": 1168.7,
+    "close": 1169.0,
+    "volume": 1035.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:00:00",
+    "open": 1169.8,
+    "high": 1171.5,
+    "low": 1169.2,
+    "close": 1171.3,
+    "volume": 5254.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:01:00",
+    "open": 1171.3,
+    "high": 1173.4,
+    "low": 1171.3,
+    "close": 1172.5,
+    "volume": 4273.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:02:00",
+    "open": 1172.4,
+    "high": 1173.2,
+    "low": 1172.0,
+    "close": 1172.7,
+    "volume": 6269.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:03:00",
+    "open": 1173.0,
+    "high": 1174.0,
+    "low": 1172.7,
+    "close": 1174.0,
+    "volume": 4189.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:04:00",
+    "open": 1174.0,
+    "high": 1174.0,
+    "low": 1173.0,
+    "close": 1173.6,
+    "volume": 5456.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:05:00",
+    "open": 1173.6,
+    "high": 1174.1,
+    "low": 1173.4,
+    "close": 1173.9,
+    "volume": 2589.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:06:00",
+    "open": 1173.9,
+    "high": 1174.2,
+    "low": 1172.5,
+    "close": 1172.5,
+    "volume": 2684.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:07:00",
+    "open": 1172.5,
+    "high": 1172.9,
+    "low": 1171.5,
+    "close": 1172.7,
+    "volume": 3492.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:08:00",
+    "open": 1172.9,
+    "high": 1173.0,
+    "low": 1172.3,
+    "close": 1172.9,
+    "volume": 1769.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:09:00",
+    "open": 1172.9,
+    "high": 1172.9,
+    "low": 1171.9,
+    "close": 1172.7,
+    "volume": 2953.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:10:00",
+    "open": 1172.7,
+    "high": 1173.0,
+    "low": 1171.8,
+    "close": 1172.0,
+    "volume": 2664.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:11:00",
+    "open": 1172.0,
+    "high": 1172.0,
+    "low": 1171.9,
+    "close": 1172.0,
+    "volume": 1760.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:12:00",
+    "open": 1172.0,
+    "high": 1172.4,
+    "low": 1171.8,
+    "close": 1172.1,
+    "volume": 1891.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:13:00",
+    "open": 1172.1,
+    "high": 1172.3,
+    "low": 1171.4,
+    "close": 1172.2,
+    "volume": 4544.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:14:00",
+    "open": 1172.1,
+    "high": 1172.4,
+    "low": 1171.6,
+    "close": 1172.3,
+    "volume": 6705.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:15:00",
+    "open": 1172.2,
+    "high": 1172.9,
+    "low": 1171.6,
+    "close": 1172.7,
+    "volume": 6353.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:16:00",
+    "open": 1172.7,
+    "high": 1172.7,
+    "low": 1171.7,
+    "close": 1172.2,
+    "volume": 8807.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:17:00",
+    "open": 1172.2,
+    "high": 1172.4,
+    "low": 1171.0,
+    "close": 1171.8,
+    "volume": 2344.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:18:00",
+    "open": 1171.9,
+    "high": 1172.0,
+    "low": 1171.0,
+    "close": 1171.4,
+    "volume": 4861.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:19:00",
+    "open": 1171.8,
+    "high": 1171.9,
+    "low": 1171.0,
+    "close": 1171.5,
+    "volume": 4651.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:20:00",
+    "open": 1171.6,
+    "high": 1172.4,
+    "low": 1171.3,
+    "close": 1171.9,
+    "volume": 7393.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:21:00",
+    "open": 1172.2,
+    "high": 1172.4,
+    "low": 1170.5,
+    "close": 1170.5,
+    "volume": 12659.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:22:00",
+    "open": 1170.8,
+    "high": 1171.4,
+    "low": 1170.4,
+    "close": 1171.1,
+    "volume": 8499.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:23:00",
+    "open": 1171.1,
+    "high": 1171.2,
+    "low": 1170.0,
+    "close": 1170.6,
+    "volume": 13841.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:24:00",
+    "open": 1170.6,
+    "high": 1171.0,
+    "low": 1170.6,
+    "close": 1170.8,
+    "volume": 3811.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:25:00",
+    "open": 1170.6,
+    "high": 1170.9,
+    "low": 1170.0,
+    "close": 1170.3,
+    "volume": 5830.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:26:00",
+    "open": 1169.4,
+    "high": 1171.3,
+    "low": 1169.3,
+    "close": 1171.3,
+    "volume": 6825.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:27:00",
+    "open": 1171.2,
+    "high": 1171.2,
+    "low": 1169.6,
+    "close": 1170.0,
+    "volume": 10409.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:28:00",
+    "open": 1169.9,
+    "high": 1170.9,
+    "low": 1169.9,
+    "close": 1170.9,
+    "volume": 4170.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-18T15:29:00",
+    "open": 1170.3,
+    "high": 1171.0,
+    "low": 1169.0,
+    "close": 1169.0,
+    "volume": 2120.0,
+    "symbol": "TATACONSUM",
+    "source": "dhan_intraday_1m"
+  }
+]

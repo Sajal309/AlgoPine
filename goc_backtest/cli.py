@@ -8,7 +8,7 @@ from typing import Iterable
 
 from .browser import EdgeLiveBrowser, GoChartingBrowser, build_trade_exception
 from .models import ExtractedOptionTrade, RunResult, TradeException
-from .resolver import UNDERLYING_SPECS, ResolutionError, resolve_option_contract, round_to_atm
+from .resolver import UNDERLYING_SPECS, ResolutionError, resolve_option_contract, strike_for_trade
 from .tradingview import infer_underlying, parse_tradingview_csv
 
 
@@ -37,6 +37,7 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--session", default="gocharting-run")
     run.add_argument("--headful", action="store_true")
     run.add_argument("--limit", type=int)
+    run.add_argument("--interval", default="5m", choices=["1m", "5m"])
     run.add_argument("--edge-live", action="store_true", help="Use the frontmost live Microsoft Edge GoCharting tab.")
     run.set_defaults(func=command_run)
     return parser
@@ -71,9 +72,10 @@ def command_run(args: argparse.Namespace) -> None:
     exceptions: list[TradeException] = []
 
     for trade in trades:
-        requested_strike = round_to_atm(
+        requested_strike = strike_for_trade(
             trade.entry_spot_price,
             UNDERLYING_SPECS[trade.underlying].strike_step,
+            trade.option_side,
         )
         try:
             contract = resolve_option_contract(trade)
@@ -82,7 +84,7 @@ def command_run(args: argparse.Namespace) -> None:
             continue
 
         try:
-            result = browser.extract_trade(trade, contract)
+            result = browser.extract_trade(trade, contract, desired_interval=args.interval)
             results.append(result)
         except Exception as error:  # noqa: BLE001
             exceptions.append(build_trade_exception(trade, requested_strike, "extract_chart", error))
@@ -148,7 +150,9 @@ def write_exceptions_csv(path: Path, exceptions: Iterable[TradeException]) -> No
 def build_output_row(result: ExtractedOptionTrade) -> dict[str, object]:
     trade = result.trade
     contract = result.contract
-    lot_size = UNDERLYING_SPECS[trade.underlying].lot_size
+    spec = UNDERLYING_SPECS[trade.underlying]
+    lot_size = spec.lot_size
+    requested_strike = strike_for_trade(trade.entry_spot_price, spec.strike_step, trade.option_side)
     option_pnl_inr_1lot = round(result.option_points_captured * lot_size, 4)
     option_mfe_inr_1lot = round(result.option_points_mfe * lot_size, 4)
     option_mae_inr_1lot = round(result.option_points_mae * lot_size, 4)
@@ -156,10 +160,15 @@ def build_output_row(result: ExtractedOptionTrade) -> dict[str, object]:
         "trade_no": trade.trade_no,
         "underlying": trade.underlying,
         "direction": trade.direction,
+        "trade_quantity": trade.quantity,
+        "requested_option_strike": requested_strike,
         "option_symbol": contract.symbol,
+        "contract_name": contract.name,
         "option_expiry": contract.expiry,
         "option_strike": contract.strike_price,
         "option_side": contract.option_type,
+        "resolution_method": contract.resolution_method,
+        "source_query": contract.source_query,
         "entry_time": trade.entry_time.isoformat(sep=" "),
         "exit_time": trade.exit_time.isoformat(sep=" "),
         "chart_interval": result.chart_interval,
@@ -175,6 +184,7 @@ def build_output_row(result: ExtractedOptionTrade) -> dict[str, object]:
         "option_mfe_inr_1lot": option_mfe_inr_1lot,
         "option_mae_inr_1lot": option_mae_inr_1lot,
         "option_profitable": result.option_profitable,
+        "notes": result.notes,
     }
 
 
@@ -183,10 +193,15 @@ def default_output_fieldnames() -> list[str]:
         "trade_no",
         "underlying",
         "direction",
+        "trade_quantity",
+        "requested_option_strike",
         "option_symbol",
+        "contract_name",
         "option_expiry",
         "option_strike",
         "option_side",
+        "resolution_method",
+        "source_query",
         "entry_time",
         "exit_time",
         "chart_interval",
@@ -202,6 +217,7 @@ def default_output_fieldnames() -> list[str]:
         "option_mfe_inr_1lot",
         "option_mae_inr_1lot",
         "option_profitable",
+        "notes",
     ]
 
 

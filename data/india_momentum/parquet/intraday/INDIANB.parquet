@@ -1,0 +1,3752 @@
+[
+  {
+    "timestamp": "2026-01-23T09:15:00",
+    "open": 903.45,
+    "high": 904.8,
+    "low": 888.05,
+    "close": 891.0,
+    "volume": 94399.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:16:00",
+    "open": 891.0,
+    "high": 891.75,
+    "low": 887.5,
+    "close": 891.15,
+    "volume": 72214.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:17:00",
+    "open": 892.8,
+    "high": 893.65,
+    "low": 890.8,
+    "close": 893.15,
+    "volume": 31022.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:18:00",
+    "open": 893.05,
+    "high": 894.55,
+    "low": 891.5,
+    "close": 894.1,
+    "volume": 22887.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:19:00",
+    "open": 894.1,
+    "high": 896.0,
+    "low": 893.25,
+    "close": 895.4,
+    "volume": 15055.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:20:00",
+    "open": 895.3,
+    "high": 895.5,
+    "low": 893.0,
+    "close": 893.75,
+    "volume": 16627.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:21:00",
+    "open": 893.75,
+    "high": 895.05,
+    "low": 893.65,
+    "close": 894.55,
+    "volume": 15527.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:22:00",
+    "open": 894.55,
+    "high": 895.45,
+    "low": 893.6,
+    "close": 894.65,
+    "volume": 38259.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:23:00",
+    "open": 894.6,
+    "high": 896.55,
+    "low": 894.6,
+    "close": 896.55,
+    "volume": 15677.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:24:00",
+    "open": 896.15,
+    "high": 899.65,
+    "low": 896.15,
+    "close": 898.75,
+    "volume": 18329.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:25:00",
+    "open": 898.85,
+    "high": 899.95,
+    "low": 897.3,
+    "close": 897.55,
+    "volume": 37811.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:26:00",
+    "open": 897.55,
+    "high": 898.75,
+    "low": 896.5,
+    "close": 897.45,
+    "volume": 23806.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:27:00",
+    "open": 897.85,
+    "high": 898.0,
+    "low": 893.7,
+    "close": 895.95,
+    "volume": 25529.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:28:00",
+    "open": 895.0,
+    "high": 896.0,
+    "low": 893.75,
+    "close": 893.75,
+    "volume": 16846.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:29:00",
+    "open": 894.4,
+    "high": 895.3,
+    "low": 894.1,
+    "close": 894.65,
+    "volume": 7560.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:30:00",
+    "open": 894.85,
+    "high": 897.75,
+    "low": 894.85,
+    "close": 897.45,
+    "volume": 10166.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:31:00",
+    "open": 897.55,
+    "high": 897.9,
+    "low": 896.15,
+    "close": 897.45,
+    "volume": 16708.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:32:00",
+    "open": 897.35,
+    "high": 898.85,
+    "low": 897.0,
+    "close": 897.05,
+    "volume": 11619.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:33:00",
+    "open": 898.25,
+    "high": 898.75,
+    "low": 896.0,
+    "close": 896.0,
+    "volume": 14150.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:34:00",
+    "open": 895.95,
+    "high": 895.95,
+    "low": 894.6,
+    "close": 894.7,
+    "volume": 8035.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:35:00",
+    "open": 894.8,
+    "high": 895.5,
+    "low": 891.6,
+    "close": 892.5,
+    "volume": 24155.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:36:00",
+    "open": 892.75,
+    "high": 896.5,
+    "low": 892.7,
+    "close": 896.5,
+    "volume": 16661.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:37:00",
+    "open": 896.25,
+    "high": 898.4,
+    "low": 896.25,
+    "close": 897.2,
+    "volume": 7611.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:38:00",
+    "open": 897.05,
+    "high": 897.6,
+    "low": 895.6,
+    "close": 896.9,
+    "volume": 9526.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:39:00",
+    "open": 896.7,
+    "high": 897.25,
+    "low": 895.55,
+    "close": 896.65,
+    "volume": 5996.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:40:00",
+    "open": 896.65,
+    "high": 897.95,
+    "low": 896.25,
+    "close": 897.05,
+    "volume": 9721.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:41:00",
+    "open": 896.65,
+    "high": 897.55,
+    "low": 896.0,
+    "close": 897.4,
+    "volume": 13305.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:42:00",
+    "open": 897.2,
+    "high": 897.5,
+    "low": 894.1,
+    "close": 894.1,
+    "volume": 12904.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:43:00",
+    "open": 894.5,
+    "high": 894.65,
+    "low": 892.0,
+    "close": 893.95,
+    "volume": 17795.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:44:00",
+    "open": 893.85,
+    "high": 894.0,
+    "low": 892.15,
+    "close": 893.05,
+    "volume": 23340.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:45:00",
+    "open": 892.9,
+    "high": 893.75,
+    "low": 892.9,
+    "close": 893.75,
+    "volume": 3579.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:46:00",
+    "open": 893.75,
+    "high": 896.65,
+    "low": 893.75,
+    "close": 896.65,
+    "volume": 13392.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:47:00",
+    "open": 897.0,
+    "high": 897.8,
+    "low": 897.0,
+    "close": 897.35,
+    "volume": 7789.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:48:00",
+    "open": 896.75,
+    "high": 897.0,
+    "low": 896.0,
+    "close": 896.45,
+    "volume": 5929.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:49:00",
+    "open": 896.0,
+    "high": 896.8,
+    "low": 895.25,
+    "close": 896.15,
+    "volume": 3842.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:50:00",
+    "open": 895.85,
+    "high": 896.8,
+    "low": 895.85,
+    "close": 896.5,
+    "volume": 3466.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:51:00",
+    "open": 896.65,
+    "high": 896.65,
+    "low": 895.8,
+    "close": 895.8,
+    "volume": 3626.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:52:00",
+    "open": 896.0,
+    "high": 897.15,
+    "low": 895.8,
+    "close": 896.75,
+    "volume": 7143.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:53:00",
+    "open": 896.45,
+    "high": 896.8,
+    "low": 894.95,
+    "close": 895.5,
+    "volume": 12110.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:54:00",
+    "open": 895.5,
+    "high": 895.6,
+    "low": 893.3,
+    "close": 893.3,
+    "volume": 6581.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:55:00",
+    "open": 893.3,
+    "high": 893.7,
+    "low": 893.2,
+    "close": 893.4,
+    "volume": 3111.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:56:00",
+    "open": 893.45,
+    "high": 896.6,
+    "low": 892.8,
+    "close": 895.8,
+    "volume": 19897.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:57:00",
+    "open": 895.8,
+    "high": 896.1,
+    "low": 894.2,
+    "close": 894.45,
+    "volume": 7109.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:58:00",
+    "open": 894.45,
+    "high": 894.45,
+    "low": 893.15,
+    "close": 894.0,
+    "volume": 3964.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T09:59:00",
+    "open": 893.9,
+    "high": 894.2,
+    "low": 892.65,
+    "close": 893.05,
+    "volume": 5923.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:00:00",
+    "open": 893.25,
+    "high": 893.75,
+    "low": 892.45,
+    "close": 892.45,
+    "volume": 6706.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:01:00",
+    "open": 892.3,
+    "high": 893.6,
+    "low": 892.0,
+    "close": 893.4,
+    "volume": 8080.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:02:00",
+    "open": 893.1,
+    "high": 894.4,
+    "low": 892.5,
+    "close": 894.4,
+    "volume": 7278.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:03:00",
+    "open": 894.5,
+    "high": 895.1,
+    "low": 893.95,
+    "close": 895.0,
+    "volume": 5793.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:04:00",
+    "open": 894.65,
+    "high": 894.95,
+    "low": 893.45,
+    "close": 894.85,
+    "volume": 8465.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:05:00",
+    "open": 895.1,
+    "high": 897.0,
+    "low": 894.65,
+    "close": 897.0,
+    "volume": 7984.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:06:00",
+    "open": 897.0,
+    "high": 897.4,
+    "low": 897.0,
+    "close": 897.2,
+    "volume": 9806.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:07:00",
+    "open": 897.4,
+    "high": 897.4,
+    "low": 896.05,
+    "close": 896.15,
+    "volume": 3172.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:08:00",
+    "open": 896.05,
+    "high": 896.6,
+    "low": 895.7,
+    "close": 896.55,
+    "volume": 8105.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:09:00",
+    "open": 896.75,
+    "high": 897.9,
+    "low": 896.75,
+    "close": 897.3,
+    "volume": 7975.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:10:00",
+    "open": 897.0,
+    "high": 897.8,
+    "low": 896.5,
+    "close": 897.2,
+    "volume": 18153.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:11:00",
+    "open": 897.2,
+    "high": 898.5,
+    "low": 897.1,
+    "close": 898.5,
+    "volume": 6417.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:12:00",
+    "open": 898.5,
+    "high": 898.55,
+    "low": 897.4,
+    "close": 897.4,
+    "volume": 5119.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:13:00",
+    "open": 897.4,
+    "high": 898.3,
+    "low": 897.4,
+    "close": 897.95,
+    "volume": 6950.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:14:00",
+    "open": 897.8,
+    "high": 898.3,
+    "low": 897.5,
+    "close": 897.75,
+    "volume": 3688.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:15:00",
+    "open": 897.75,
+    "high": 899.85,
+    "low": 897.75,
+    "close": 899.0,
+    "volume": 19215.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:16:00",
+    "open": 898.95,
+    "high": 899.95,
+    "low": 898.8,
+    "close": 899.25,
+    "volume": 17107.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:17:00",
+    "open": 899.25,
+    "high": 899.7,
+    "low": 898.0,
+    "close": 898.4,
+    "volume": 19256.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:18:00",
+    "open": 898.1,
+    "high": 899.05,
+    "low": 898.1,
+    "close": 899.05,
+    "volume": 9587.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:19:00",
+    "open": 898.7,
+    "high": 899.4,
+    "low": 898.15,
+    "close": 899.0,
+    "volume": 5203.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:20:00",
+    "open": 898.7,
+    "high": 898.95,
+    "low": 897.0,
+    "close": 897.4,
+    "volume": 9996.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:21:00",
+    "open": 897.0,
+    "high": 897.5,
+    "low": 896.7,
+    "close": 897.5,
+    "volume": 7568.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:22:00",
+    "open": 897.25,
+    "high": 897.9,
+    "low": 897.1,
+    "close": 897.4,
+    "volume": 8057.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:23:00",
+    "open": 897.4,
+    "high": 897.55,
+    "low": 897.1,
+    "close": 897.4,
+    "volume": 2676.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:24:00",
+    "open": 897.05,
+    "high": 897.4,
+    "low": 896.7,
+    "close": 897.2,
+    "volume": 4148.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:25:00",
+    "open": 896.7,
+    "high": 897.0,
+    "low": 896.0,
+    "close": 896.9,
+    "volume": 5878.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:26:00",
+    "open": 896.35,
+    "high": 897.4,
+    "low": 895.8,
+    "close": 897.35,
+    "volume": 3991.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:27:00",
+    "open": 896.5,
+    "high": 897.1,
+    "low": 896.3,
+    "close": 896.95,
+    "volume": 2535.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:28:00",
+    "open": 896.95,
+    "high": 897.65,
+    "low": 896.9,
+    "close": 897.55,
+    "volume": 5133.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:29:00",
+    "open": 897.7,
+    "high": 899.25,
+    "low": 897.55,
+    "close": 898.4,
+    "volume": 8380.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:30:00",
+    "open": 898.2,
+    "high": 899.2,
+    "low": 898.2,
+    "close": 899.2,
+    "volume": 4314.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:31:00",
+    "open": 899.0,
+    "high": 901.9,
+    "low": 899.0,
+    "close": 901.9,
+    "volume": 27482.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:32:00",
+    "open": 901.9,
+    "high": 902.7,
+    "low": 901.35,
+    "close": 901.65,
+    "volume": 19240.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:33:00",
+    "open": 901.95,
+    "high": 901.95,
+    "low": 900.05,
+    "close": 900.5,
+    "volume": 5678.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:34:00",
+    "open": 900.5,
+    "high": 900.65,
+    "low": 900.0,
+    "close": 900.45,
+    "volume": 5838.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:35:00",
+    "open": 900.15,
+    "high": 901.7,
+    "low": 900.15,
+    "close": 901.7,
+    "volume": 4315.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:36:00",
+    "open": 901.25,
+    "high": 902.2,
+    "low": 901.25,
+    "close": 902.0,
+    "volume": 5685.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:37:00",
+    "open": 902.2,
+    "high": 902.2,
+    "low": 901.3,
+    "close": 901.85,
+    "volume": 4824.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:38:00",
+    "open": 901.85,
+    "high": 903.25,
+    "low": 901.75,
+    "close": 903.0,
+    "volume": 12215.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:39:00",
+    "open": 903.0,
+    "high": 903.25,
+    "low": 901.95,
+    "close": 902.15,
+    "volume": 9093.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:40:00",
+    "open": 902.7,
+    "high": 902.7,
+    "low": 901.75,
+    "close": 902.05,
+    "volume": 8167.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:41:00",
+    "open": 901.95,
+    "high": 901.95,
+    "low": 901.25,
+    "close": 901.4,
+    "volume": 6073.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:42:00",
+    "open": 901.4,
+    "high": 902.4,
+    "low": 901.25,
+    "close": 901.75,
+    "volume": 7759.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:43:00",
+    "open": 901.35,
+    "high": 902.9,
+    "low": 900.7,
+    "close": 902.9,
+    "volume": 13427.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:44:00",
+    "open": 902.8,
+    "high": 903.25,
+    "low": 902.25,
+    "close": 902.7,
+    "volume": 6640.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:45:00",
+    "open": 903.0,
+    "high": 903.1,
+    "low": 900.85,
+    "close": 901.05,
+    "volume": 20500.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:46:00",
+    "open": 900.65,
+    "high": 900.65,
+    "low": 895.85,
+    "close": 898.7,
+    "volume": 37460.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:47:00",
+    "open": 898.75,
+    "high": 899.4,
+    "low": 898.5,
+    "close": 899.15,
+    "volume": 3601.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:48:00",
+    "open": 899.3,
+    "high": 899.35,
+    "low": 898.1,
+    "close": 898.6,
+    "volume": 11087.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:49:00",
+    "open": 898.6,
+    "high": 899.3,
+    "low": 897.45,
+    "close": 899.3,
+    "volume": 5806.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:50:00",
+    "open": 899.0,
+    "high": 899.75,
+    "low": 898.8,
+    "close": 899.55,
+    "volume": 3771.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:51:00",
+    "open": 899.3,
+    "high": 899.6,
+    "low": 898.2,
+    "close": 898.45,
+    "volume": 6093.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:52:00",
+    "open": 898.4,
+    "high": 898.4,
+    "low": 897.2,
+    "close": 897.6,
+    "volume": 5615.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:53:00",
+    "open": 897.3,
+    "high": 899.2,
+    "low": 897.3,
+    "close": 899.2,
+    "volume": 6080.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:54:00",
+    "open": 899.3,
+    "high": 899.7,
+    "low": 898.8,
+    "close": 899.6,
+    "volume": 3970.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:55:00",
+    "open": 899.4,
+    "high": 899.9,
+    "low": 899.4,
+    "close": 899.7,
+    "volume": 1987.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:56:00",
+    "open": 899.5,
+    "high": 899.7,
+    "low": 899.0,
+    "close": 899.5,
+    "volume": 5172.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:57:00",
+    "open": 899.4,
+    "high": 900.55,
+    "low": 899.4,
+    "close": 899.95,
+    "volume": 7049.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:58:00",
+    "open": 900.0,
+    "high": 900.0,
+    "low": 898.6,
+    "close": 898.6,
+    "volume": 6787.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T10:59:00",
+    "open": 898.6,
+    "high": 899.25,
+    "low": 898.5,
+    "close": 899.2,
+    "volume": 3461.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:00:00",
+    "open": 899.25,
+    "high": 899.55,
+    "low": 898.55,
+    "close": 899.45,
+    "volume": 5730.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:01:00",
+    "open": 899.0,
+    "high": 899.0,
+    "low": 898.5,
+    "close": 898.95,
+    "volume": 2846.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:02:00",
+    "open": 899.05,
+    "high": 899.05,
+    "low": 897.55,
+    "close": 897.85,
+    "volume": 11867.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:03:00",
+    "open": 897.6,
+    "high": 898.1,
+    "low": 897.3,
+    "close": 897.9,
+    "volume": 6543.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:04:00",
+    "open": 897.9,
+    "high": 899.3,
+    "low": 897.9,
+    "close": 898.7,
+    "volume": 5516.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:05:00",
+    "open": 898.75,
+    "high": 899.45,
+    "low": 898.35,
+    "close": 899.45,
+    "volume": 6619.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:06:00",
+    "open": 899.15,
+    "high": 899.8,
+    "low": 899.0,
+    "close": 899.7,
+    "volume": 3905.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:07:00",
+    "open": 899.25,
+    "high": 899.6,
+    "low": 898.75,
+    "close": 898.75,
+    "volume": 2917.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:08:00",
+    "open": 899.3,
+    "high": 899.3,
+    "low": 898.75,
+    "close": 899.25,
+    "volume": 4155.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:09:00",
+    "open": 898.9,
+    "high": 899.25,
+    "low": 898.5,
+    "close": 898.55,
+    "volume": 4554.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:10:00",
+    "open": 898.8,
+    "high": 900.0,
+    "low": 898.5,
+    "close": 899.85,
+    "volume": 4228.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:11:00",
+    "open": 900.0,
+    "high": 900.0,
+    "low": 899.5,
+    "close": 899.9,
+    "volume": 2903.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:12:00",
+    "open": 899.5,
+    "high": 900.5,
+    "low": 899.5,
+    "close": 900.4,
+    "volume": 4726.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:13:00",
+    "open": 900.1,
+    "high": 900.35,
+    "low": 900.1,
+    "close": 900.35,
+    "volume": 899.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:14:00",
+    "open": 899.3,
+    "high": 899.8,
+    "low": 899.3,
+    "close": 899.35,
+    "volume": 4880.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:15:00",
+    "open": 899.55,
+    "high": 899.75,
+    "low": 899.3,
+    "close": 899.35,
+    "volume": 4041.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:16:00",
+    "open": 899.35,
+    "high": 899.75,
+    "low": 899.2,
+    "close": 899.7,
+    "volume": 3249.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:17:00",
+    "open": 899.4,
+    "high": 899.7,
+    "low": 899.4,
+    "close": 899.7,
+    "volume": 2741.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:18:00",
+    "open": 899.75,
+    "high": 900.5,
+    "low": 899.55,
+    "close": 900.25,
+    "volume": 15166.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:19:00",
+    "open": 900.25,
+    "high": 900.35,
+    "low": 899.5,
+    "close": 899.65,
+    "volume": 4223.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:20:00",
+    "open": 899.6,
+    "high": 899.65,
+    "low": 899.1,
+    "close": 899.1,
+    "volume": 6199.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:21:00",
+    "open": 898.85,
+    "high": 898.85,
+    "low": 896.45,
+    "close": 896.95,
+    "volume": 17422.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:22:00",
+    "open": 897.55,
+    "high": 898.65,
+    "low": 897.55,
+    "close": 898.3,
+    "volume": 6210.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:23:00",
+    "open": 897.9,
+    "high": 898.6,
+    "low": 897.9,
+    "close": 898.25,
+    "volume": 2452.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:24:00",
+    "open": 898.25,
+    "high": 899.0,
+    "low": 898.0,
+    "close": 898.25,
+    "volume": 4211.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:25:00",
+    "open": 898.2,
+    "high": 898.85,
+    "low": 898.2,
+    "close": 898.25,
+    "volume": 2764.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:26:00",
+    "open": 898.05,
+    "high": 898.6,
+    "low": 898.05,
+    "close": 898.5,
+    "volume": 1314.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:27:00",
+    "open": 898.55,
+    "high": 898.7,
+    "low": 898.15,
+    "close": 898.7,
+    "volume": 3026.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:28:00",
+    "open": 897.8,
+    "high": 897.95,
+    "low": 897.65,
+    "close": 897.8,
+    "volume": 5838.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:29:00",
+    "open": 897.65,
+    "high": 897.95,
+    "low": 897.25,
+    "close": 897.55,
+    "volume": 3226.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:30:00",
+    "open": 897.55,
+    "high": 897.55,
+    "low": 896.6,
+    "close": 897.5,
+    "volume": 7155.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:31:00",
+    "open": 897.45,
+    "high": 897.45,
+    "low": 896.8,
+    "close": 896.9,
+    "volume": 3563.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:32:00",
+    "open": 896.7,
+    "high": 898.25,
+    "low": 896.65,
+    "close": 897.6,
+    "volume": 11093.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:33:00",
+    "open": 897.55,
+    "high": 897.55,
+    "low": 896.5,
+    "close": 896.6,
+    "volume": 3342.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:34:00",
+    "open": 896.5,
+    "high": 896.85,
+    "low": 896.0,
+    "close": 896.25,
+    "volume": 5210.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:35:00",
+    "open": 896.1,
+    "high": 896.25,
+    "low": 895.9,
+    "close": 895.9,
+    "volume": 5044.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:36:00",
+    "open": 895.9,
+    "high": 895.95,
+    "low": 894.25,
+    "close": 895.0,
+    "volume": 16252.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:37:00",
+    "open": 895.05,
+    "high": 895.4,
+    "low": 893.8,
+    "close": 894.2,
+    "volume": 6703.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:38:00",
+    "open": 893.2,
+    "high": 894.2,
+    "low": 893.0,
+    "close": 893.7,
+    "volume": 9969.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:39:00",
+    "open": 893.55,
+    "high": 894.25,
+    "low": 893.0,
+    "close": 893.65,
+    "volume": 4387.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:40:00",
+    "open": 893.6,
+    "high": 894.0,
+    "low": 893.15,
+    "close": 894.0,
+    "volume": 5770.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:41:00",
+    "open": 894.2,
+    "high": 894.95,
+    "low": 893.15,
+    "close": 894.95,
+    "volume": 12535.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:42:00",
+    "open": 894.75,
+    "high": 895.95,
+    "low": 894.45,
+    "close": 895.4,
+    "volume": 9241.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:43:00",
+    "open": 894.7,
+    "high": 897.35,
+    "low": 894.7,
+    "close": 897.25,
+    "volume": 6575.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:44:00",
+    "open": 897.25,
+    "high": 897.95,
+    "low": 897.05,
+    "close": 897.8,
+    "volume": 7485.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:45:00",
+    "open": 897.9,
+    "high": 898.35,
+    "low": 897.4,
+    "close": 898.0,
+    "volume": 7979.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:46:00",
+    "open": 897.75,
+    "high": 898.9,
+    "low": 897.0,
+    "close": 898.9,
+    "volume": 6296.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:47:00",
+    "open": 898.9,
+    "high": 899.7,
+    "low": 898.75,
+    "close": 899.4,
+    "volume": 6126.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:48:00",
+    "open": 899.4,
+    "high": 899.9,
+    "low": 899.4,
+    "close": 899.85,
+    "volume": 7372.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:49:00",
+    "open": 899.85,
+    "high": 899.85,
+    "low": 898.35,
+    "close": 898.55,
+    "volume": 9740.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:50:00",
+    "open": 898.5,
+    "high": 898.95,
+    "low": 898.05,
+    "close": 898.15,
+    "volume": 7840.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:51:00",
+    "open": 898.05,
+    "high": 898.8,
+    "low": 898.0,
+    "close": 898.45,
+    "volume": 8033.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:52:00",
+    "open": 898.3,
+    "high": 899.5,
+    "low": 898.3,
+    "close": 899.4,
+    "volume": 7131.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:53:00",
+    "open": 899.4,
+    "high": 900.4,
+    "low": 899.05,
+    "close": 900.1,
+    "volume": 13719.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:54:00",
+    "open": 900.2,
+    "high": 900.2,
+    "low": 899.6,
+    "close": 899.9,
+    "volume": 7567.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:55:00",
+    "open": 899.9,
+    "high": 900.2,
+    "low": 899.9,
+    "close": 900.2,
+    "volume": 7750.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:56:00",
+    "open": 900.1,
+    "high": 900.2,
+    "low": 899.45,
+    "close": 899.95,
+    "volume": 10296.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:57:00",
+    "open": 899.7,
+    "high": 899.95,
+    "low": 899.0,
+    "close": 899.0,
+    "volume": 9742.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:58:00",
+    "open": 898.65,
+    "high": 899.75,
+    "low": 898.6,
+    "close": 899.75,
+    "volume": 8238.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T11:59:00",
+    "open": 899.35,
+    "high": 899.8,
+    "low": 898.3,
+    "close": 898.8,
+    "volume": 8544.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:00:00",
+    "open": 898.8,
+    "high": 899.45,
+    "low": 897.55,
+    "close": 897.55,
+    "volume": 10851.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:01:00",
+    "open": 897.55,
+    "high": 899.05,
+    "low": 897.55,
+    "close": 898.3,
+    "volume": 9749.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:02:00",
+    "open": 898.2,
+    "high": 898.8,
+    "low": 897.8,
+    "close": 898.2,
+    "volume": 8247.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:03:00",
+    "open": 898.1,
+    "high": 898.9,
+    "low": 898.1,
+    "close": 898.85,
+    "volume": 5172.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:04:00",
+    "open": 898.65,
+    "high": 899.85,
+    "low": 898.65,
+    "close": 899.5,
+    "volume": 10926.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:05:00",
+    "open": 899.7,
+    "high": 899.85,
+    "low": 899.3,
+    "close": 899.65,
+    "volume": 5461.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:06:00",
+    "open": 899.35,
+    "high": 900.0,
+    "low": 899.2,
+    "close": 900.0,
+    "volume": 7400.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:07:00",
+    "open": 899.95,
+    "high": 900.05,
+    "low": 898.5,
+    "close": 898.6,
+    "volume": 11912.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:08:00",
+    "open": 898.95,
+    "high": 899.2,
+    "low": 898.2,
+    "close": 898.3,
+    "volume": 12569.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:09:00",
+    "open": 898.0,
+    "high": 899.0,
+    "low": 897.95,
+    "close": 898.25,
+    "volume": 9615.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:10:00",
+    "open": 898.25,
+    "high": 899.25,
+    "low": 898.15,
+    "close": 898.55,
+    "volume": 9903.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:11:00",
+    "open": 898.6,
+    "high": 899.35,
+    "low": 898.45,
+    "close": 899.0,
+    "volume": 7881.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:12:00",
+    "open": 898.75,
+    "high": 899.3,
+    "low": 898.35,
+    "close": 898.8,
+    "volume": 7108.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:13:00",
+    "open": 898.45,
+    "high": 899.0,
+    "low": 898.15,
+    "close": 898.5,
+    "volume": 8900.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:14:00",
+    "open": 898.9,
+    "high": 900.2,
+    "low": 898.8,
+    "close": 900.2,
+    "volume": 5008.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:15:00",
+    "open": 899.65,
+    "high": 900.5,
+    "low": 899.6,
+    "close": 900.25,
+    "volume": 8238.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:16:00",
+    "open": 900.25,
+    "high": 900.95,
+    "low": 899.95,
+    "close": 900.75,
+    "volume": 7323.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:17:00",
+    "open": 900.0,
+    "high": 900.3,
+    "low": 900.0,
+    "close": 900.3,
+    "volume": 7052.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:18:00",
+    "open": 900.7,
+    "high": 901.65,
+    "low": 900.3,
+    "close": 901.55,
+    "volume": 10615.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:19:00",
+    "open": 901.5,
+    "high": 903.0,
+    "low": 901.5,
+    "close": 902.95,
+    "volume": 14190.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:20:00",
+    "open": 902.95,
+    "high": 903.4,
+    "low": 902.05,
+    "close": 902.35,
+    "volume": 17336.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:21:00",
+    "open": 902.35,
+    "high": 902.8,
+    "low": 901.4,
+    "close": 901.65,
+    "volume": 5540.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:22:00",
+    "open": 901.6,
+    "high": 902.4,
+    "low": 901.6,
+    "close": 902.0,
+    "volume": 8716.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:23:00",
+    "open": 902.05,
+    "high": 902.95,
+    "low": 902.0,
+    "close": 902.6,
+    "volume": 6087.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:24:00",
+    "open": 902.6,
+    "high": 902.95,
+    "low": 901.1,
+    "close": 901.1,
+    "volume": 8605.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:25:00",
+    "open": 901.35,
+    "high": 902.55,
+    "low": 901.35,
+    "close": 902.55,
+    "volume": 3870.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:26:00",
+    "open": 902.1,
+    "high": 903.7,
+    "low": 901.7,
+    "close": 902.25,
+    "volume": 18206.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:27:00",
+    "open": 902.2,
+    "high": 902.55,
+    "low": 901.8,
+    "close": 902.55,
+    "volume": 9381.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:28:00",
+    "open": 902.4,
+    "high": 903.2,
+    "low": 902.25,
+    "close": 903.0,
+    "volume": 10101.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:29:00",
+    "open": 903.2,
+    "high": 903.25,
+    "low": 900.6,
+    "close": 901.25,
+    "volume": 16756.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:30:00",
+    "open": 901.45,
+    "high": 901.5,
+    "low": 897.65,
+    "close": 897.65,
+    "volume": 30374.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:31:00",
+    "open": 897.6,
+    "high": 897.9,
+    "low": 896.25,
+    "close": 896.25,
+    "volume": 10118.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:32:00",
+    "open": 896.45,
+    "high": 896.45,
+    "low": 894.95,
+    "close": 896.4,
+    "volume": 16541.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:33:00",
+    "open": 896.4,
+    "high": 896.8,
+    "low": 895.8,
+    "close": 895.9,
+    "volume": 8750.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:34:00",
+    "open": 895.9,
+    "high": 896.5,
+    "low": 895.45,
+    "close": 895.6,
+    "volume": 5771.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:35:00",
+    "open": 895.5,
+    "high": 896.25,
+    "low": 895.2,
+    "close": 895.25,
+    "volume": 2156.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:36:00",
+    "open": 895.2,
+    "high": 895.9,
+    "low": 895.2,
+    "close": 895.9,
+    "volume": 854.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:37:00",
+    "open": 895.9,
+    "high": 896.35,
+    "low": 894.35,
+    "close": 894.5,
+    "volume": 7055.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:38:00",
+    "open": 894.4,
+    "high": 894.8,
+    "low": 893.5,
+    "close": 893.85,
+    "volume": 2675.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:39:00",
+    "open": 893.8,
+    "high": 894.4,
+    "low": 893.8,
+    "close": 894.0,
+    "volume": 3100.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:40:00",
+    "open": 894.25,
+    "high": 894.25,
+    "low": 893.05,
+    "close": 893.05,
+    "volume": 5653.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:41:00",
+    "open": 893.05,
+    "high": 893.9,
+    "low": 893.05,
+    "close": 893.9,
+    "volume": 6973.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:42:00",
+    "open": 894.05,
+    "high": 895.1,
+    "low": 893.9,
+    "close": 894.6,
+    "volume": 5644.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:43:00",
+    "open": 894.6,
+    "high": 895.05,
+    "low": 894.2,
+    "close": 894.2,
+    "volume": 2914.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:44:00",
+    "open": 894.05,
+    "high": 894.35,
+    "low": 893.05,
+    "close": 893.1,
+    "volume": 6105.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:45:00",
+    "open": 892.8,
+    "high": 894.2,
+    "low": 892.75,
+    "close": 894.2,
+    "volume": 17237.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:46:00",
+    "open": 893.6,
+    "high": 893.95,
+    "low": 893.5,
+    "close": 893.6,
+    "volume": 3017.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:47:00",
+    "open": 893.6,
+    "high": 894.2,
+    "low": 893.55,
+    "close": 893.65,
+    "volume": 3913.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:48:00",
+    "open": 893.55,
+    "high": 894.1,
+    "low": 893.55,
+    "close": 893.85,
+    "volume": 2449.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:49:00",
+    "open": 893.8,
+    "high": 893.85,
+    "low": 893.65,
+    "close": 893.85,
+    "volume": 1834.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:50:00",
+    "open": 894.1,
+    "high": 894.1,
+    "low": 893.8,
+    "close": 893.85,
+    "volume": 1905.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:51:00",
+    "open": 893.85,
+    "high": 893.9,
+    "low": 893.1,
+    "close": 893.25,
+    "volume": 5241.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:52:00",
+    "open": 893.3,
+    "high": 893.9,
+    "low": 893.25,
+    "close": 893.6,
+    "volume": 1865.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:53:00",
+    "open": 893.35,
+    "high": 893.95,
+    "low": 893.35,
+    "close": 893.9,
+    "volume": 2530.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:54:00",
+    "open": 893.5,
+    "high": 894.25,
+    "low": 893.4,
+    "close": 894.25,
+    "volume": 14668.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:55:00",
+    "open": 893.95,
+    "high": 894.25,
+    "low": 893.35,
+    "close": 893.45,
+    "volume": 5171.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:56:00",
+    "open": 893.3,
+    "high": 894.1,
+    "low": 893.3,
+    "close": 893.7,
+    "volume": 5917.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:57:00",
+    "open": 893.35,
+    "high": 893.65,
+    "low": 892.45,
+    "close": 892.45,
+    "volume": 17191.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:58:00",
+    "open": 892.5,
+    "high": 892.55,
+    "low": 892.3,
+    "close": 892.4,
+    "volume": 1827.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T12:59:00",
+    "open": 892.5,
+    "high": 892.6,
+    "low": 891.0,
+    "close": 891.45,
+    "volume": 11161.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:00:00",
+    "open": 891.7,
+    "high": 891.7,
+    "low": 890.8,
+    "close": 891.3,
+    "volume": 8795.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:01:00",
+    "open": 891.0,
+    "high": 891.0,
+    "low": 889.45,
+    "close": 890.75,
+    "volume": 19054.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:02:00",
+    "open": 890.1,
+    "high": 892.75,
+    "low": 890.1,
+    "close": 892.5,
+    "volume": 5810.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:03:00",
+    "open": 893.25,
+    "high": 893.7,
+    "low": 892.05,
+    "close": 892.15,
+    "volume": 8668.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:04:00",
+    "open": 892.05,
+    "high": 892.45,
+    "low": 890.75,
+    "close": 891.05,
+    "volume": 4945.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:05:00",
+    "open": 891.05,
+    "high": 891.5,
+    "low": 890.6,
+    "close": 890.75,
+    "volume": 4317.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:06:00",
+    "open": 890.5,
+    "high": 890.95,
+    "low": 890.3,
+    "close": 890.45,
+    "volume": 5934.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:07:00",
+    "open": 890.1,
+    "high": 890.7,
+    "low": 889.5,
+    "close": 890.2,
+    "volume": 7091.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:08:00",
+    "open": 890.2,
+    "high": 890.35,
+    "low": 889.15,
+    "close": 889.15,
+    "volume": 4105.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:09:00",
+    "open": 889.3,
+    "high": 889.9,
+    "low": 889.1,
+    "close": 889.25,
+    "volume": 7626.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:10:00",
+    "open": 889.05,
+    "high": 889.3,
+    "low": 885.9,
+    "close": 887.15,
+    "volume": 31796.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:11:00",
+    "open": 887.25,
+    "high": 889.4,
+    "low": 887.05,
+    "close": 888.95,
+    "volume": 15442.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:12:00",
+    "open": 888.5,
+    "high": 888.8,
+    "low": 887.7,
+    "close": 888.5,
+    "volume": 7443.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:13:00",
+    "open": 888.75,
+    "high": 889.1,
+    "low": 888.5,
+    "close": 888.95,
+    "volume": 5869.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:14:00",
+    "open": 888.95,
+    "high": 889.2,
+    "low": 888.6,
+    "close": 888.95,
+    "volume": 6194.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:15:00",
+    "open": 889.0,
+    "high": 889.15,
+    "low": 887.85,
+    "close": 888.0,
+    "volume": 9830.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:16:00",
+    "open": 888.1,
+    "high": 888.8,
+    "low": 887.7,
+    "close": 887.85,
+    "volume": 9406.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:17:00",
+    "open": 887.9,
+    "high": 887.95,
+    "low": 887.3,
+    "close": 887.35,
+    "volume": 3874.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:18:00",
+    "open": 887.3,
+    "high": 888.55,
+    "low": 887.3,
+    "close": 888.55,
+    "volume": 9957.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:19:00",
+    "open": 888.5,
+    "high": 890.2,
+    "low": 888.5,
+    "close": 889.35,
+    "volume": 49227.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:20:00",
+    "open": 888.9,
+    "high": 889.15,
+    "low": 888.45,
+    "close": 888.6,
+    "volume": 2613.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:21:00",
+    "open": 888.45,
+    "high": 888.65,
+    "low": 887.4,
+    "close": 887.4,
+    "volume": 4756.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:22:00",
+    "open": 887.2,
+    "high": 887.65,
+    "low": 886.5,
+    "close": 886.65,
+    "volume": 6271.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:23:00",
+    "open": 887.0,
+    "high": 887.45,
+    "low": 886.5,
+    "close": 886.5,
+    "volume": 3339.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:24:00",
+    "open": 886.5,
+    "high": 886.75,
+    "low": 886.5,
+    "close": 886.55,
+    "volume": 2489.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:25:00",
+    "open": 887.35,
+    "high": 888.6,
+    "low": 887.35,
+    "close": 887.75,
+    "volume": 9795.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:26:00",
+    "open": 887.8,
+    "high": 888.95,
+    "low": 887.8,
+    "close": 888.2,
+    "volume": 3893.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:27:00",
+    "open": 888.25,
+    "high": 888.7,
+    "low": 887.4,
+    "close": 888.7,
+    "volume": 6027.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:28:00",
+    "open": 889.15,
+    "high": 889.15,
+    "low": 888.7,
+    "close": 889.0,
+    "volume": 4865.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:29:00",
+    "open": 889.35,
+    "high": 889.45,
+    "low": 888.9,
+    "close": 889.1,
+    "volume": 1763.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:30:00",
+    "open": 889.25,
+    "high": 889.25,
+    "low": 888.5,
+    "close": 888.65,
+    "volume": 5547.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:31:00",
+    "open": 888.55,
+    "high": 888.8,
+    "low": 887.55,
+    "close": 887.55,
+    "volume": 6807.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:32:00",
+    "open": 888.15,
+    "high": 888.15,
+    "low": 887.3,
+    "close": 887.55,
+    "volume": 4781.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:33:00",
+    "open": 887.55,
+    "high": 888.3,
+    "low": 887.5,
+    "close": 887.5,
+    "volume": 1714.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:34:00",
+    "open": 887.5,
+    "high": 887.5,
+    "low": 886.5,
+    "close": 886.6,
+    "volume": 5168.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:35:00",
+    "open": 886.8,
+    "high": 887.4,
+    "low": 886.6,
+    "close": 887.2,
+    "volume": 3295.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:36:00",
+    "open": 887.1,
+    "high": 887.55,
+    "low": 886.5,
+    "close": 886.55,
+    "volume": 12274.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:37:00",
+    "open": 886.5,
+    "high": 887.3,
+    "low": 886.45,
+    "close": 887.3,
+    "volume": 4554.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:38:00",
+    "open": 887.3,
+    "high": 887.3,
+    "low": 884.5,
+    "close": 884.8,
+    "volume": 20551.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:39:00",
+    "open": 884.8,
+    "high": 884.8,
+    "low": 884.05,
+    "close": 884.25,
+    "volume": 3444.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:40:00",
+    "open": 884.2,
+    "high": 885.0,
+    "low": 884.0,
+    "close": 884.6,
+    "volume": 4423.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:41:00",
+    "open": 884.6,
+    "high": 885.1,
+    "low": 884.5,
+    "close": 884.85,
+    "volume": 2941.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:42:00",
+    "open": 884.85,
+    "high": 885.0,
+    "low": 884.2,
+    "close": 884.6,
+    "volume": 2358.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:43:00",
+    "open": 884.7,
+    "high": 884.95,
+    "low": 883.85,
+    "close": 884.2,
+    "volume": 10796.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:44:00",
+    "open": 884.25,
+    "high": 884.85,
+    "low": 883.75,
+    "close": 883.75,
+    "volume": 1463.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:45:00",
+    "open": 883.9,
+    "high": 883.9,
+    "low": 882.5,
+    "close": 883.65,
+    "volume": 5960.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:46:00",
+    "open": 884.05,
+    "high": 884.5,
+    "low": 883.0,
+    "close": 883.25,
+    "volume": 2618.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:47:00",
+    "open": 883.25,
+    "high": 884.05,
+    "low": 883.25,
+    "close": 883.3,
+    "volume": 3532.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:48:00",
+    "open": 883.3,
+    "high": 884.5,
+    "low": 883.3,
+    "close": 884.5,
+    "volume": 3815.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:49:00",
+    "open": 884.7,
+    "high": 885.15,
+    "low": 883.55,
+    "close": 883.55,
+    "volume": 5339.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:50:00",
+    "open": 883.55,
+    "high": 883.95,
+    "low": 883.55,
+    "close": 883.55,
+    "volume": 1231.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:51:00",
+    "open": 883.55,
+    "high": 883.55,
+    "low": 883.1,
+    "close": 883.15,
+    "volume": 3074.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:52:00",
+    "open": 883.1,
+    "high": 883.75,
+    "low": 883.1,
+    "close": 883.5,
+    "volume": 1696.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:53:00",
+    "open": 883.3,
+    "high": 884.45,
+    "low": 883.25,
+    "close": 883.5,
+    "volume": 1942.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:54:00",
+    "open": 883.5,
+    "high": 884.1,
+    "low": 883.25,
+    "close": 883.25,
+    "volume": 1994.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:55:00",
+    "open": 883.25,
+    "high": 883.5,
+    "low": 882.0,
+    "close": 882.05,
+    "volume": 8300.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:56:00",
+    "open": 882.05,
+    "high": 882.95,
+    "low": 882.05,
+    "close": 882.7,
+    "volume": 2914.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:57:00",
+    "open": 882.7,
+    "high": 882.7,
+    "low": 881.45,
+    "close": 881.8,
+    "volume": 9361.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:58:00",
+    "open": 881.7,
+    "high": 881.95,
+    "low": 881.55,
+    "close": 881.7,
+    "volume": 2731.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T13:59:00",
+    "open": 881.6,
+    "high": 882.25,
+    "low": 881.55,
+    "close": 882.1,
+    "volume": 1961.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:00:00",
+    "open": 882.0,
+    "high": 882.85,
+    "low": 880.95,
+    "close": 882.85,
+    "volume": 6072.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:01:00",
+    "open": 882.25,
+    "high": 882.55,
+    "low": 882.0,
+    "close": 882.25,
+    "volume": 1775.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:02:00",
+    "open": 882.55,
+    "high": 883.6,
+    "low": 882.55,
+    "close": 882.75,
+    "volume": 2966.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:03:00",
+    "open": 882.8,
+    "high": 884.0,
+    "low": 882.8,
+    "close": 883.95,
+    "volume": 1794.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:04:00",
+    "open": 883.55,
+    "high": 884.5,
+    "low": 883.1,
+    "close": 884.0,
+    "volume": 9363.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:05:00",
+    "open": 884.0,
+    "high": 884.35,
+    "low": 883.55,
+    "close": 883.7,
+    "volume": 4081.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:06:00",
+    "open": 883.65,
+    "high": 883.65,
+    "low": 882.6,
+    "close": 882.85,
+    "volume": 4864.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:07:00",
+    "open": 883.0,
+    "high": 883.25,
+    "low": 882.3,
+    "close": 882.95,
+    "volume": 2560.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:08:00",
+    "open": 882.8,
+    "high": 882.95,
+    "low": 882.55,
+    "close": 882.95,
+    "volume": 1073.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:09:00",
+    "open": 882.75,
+    "high": 882.95,
+    "low": 882.55,
+    "close": 882.6,
+    "volume": 3567.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:10:00",
+    "open": 882.7,
+    "high": 882.7,
+    "low": 881.7,
+    "close": 881.7,
+    "volume": 4059.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:11:00",
+    "open": 881.7,
+    "high": 882.85,
+    "low": 881.7,
+    "close": 882.1,
+    "volume": 2333.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:12:00",
+    "open": 882.1,
+    "high": 883.2,
+    "low": 882.0,
+    "close": 882.95,
+    "volume": 4427.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:13:00",
+    "open": 883.0,
+    "high": 883.2,
+    "low": 882.4,
+    "close": 883.2,
+    "volume": 2410.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:14:00",
+    "open": 883.2,
+    "high": 884.05,
+    "low": 883.0,
+    "close": 884.05,
+    "volume": 3081.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:15:00",
+    "open": 883.55,
+    "high": 883.8,
+    "low": 882.95,
+    "close": 883.7,
+    "volume": 3441.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:16:00",
+    "open": 883.65,
+    "high": 884.25,
+    "low": 882.15,
+    "close": 883.0,
+    "volume": 10488.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:17:00",
+    "open": 882.6,
+    "high": 882.95,
+    "low": 882.15,
+    "close": 882.15,
+    "volume": 5080.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:18:00",
+    "open": 882.15,
+    "high": 882.2,
+    "low": 881.4,
+    "close": 881.9,
+    "volume": 2068.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:19:00",
+    "open": 881.8,
+    "high": 882.55,
+    "low": 881.75,
+    "close": 882.45,
+    "volume": 6263.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:20:00",
+    "open": 882.5,
+    "high": 882.95,
+    "low": 882.4,
+    "close": 882.7,
+    "volume": 6324.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:21:00",
+    "open": 882.55,
+    "high": 882.55,
+    "low": 881.8,
+    "close": 881.85,
+    "volume": 6135.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:22:00",
+    "open": 881.8,
+    "high": 881.8,
+    "low": 880.3,
+    "close": 880.4,
+    "volume": 5989.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:23:00",
+    "open": 880.35,
+    "high": 881.65,
+    "low": 880.2,
+    "close": 881.55,
+    "volume": 1911.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:24:00",
+    "open": 881.45,
+    "high": 881.9,
+    "low": 881.35,
+    "close": 881.35,
+    "volume": 1748.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:25:00",
+    "open": 881.1,
+    "high": 881.6,
+    "low": 880.9,
+    "close": 880.95,
+    "volume": 3047.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:26:00",
+    "open": 880.65,
+    "high": 882.25,
+    "low": 880.5,
+    "close": 882.05,
+    "volume": 4492.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:27:00",
+    "open": 882.05,
+    "high": 882.35,
+    "low": 881.45,
+    "close": 882.05,
+    "volume": 3251.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:28:00",
+    "open": 882.35,
+    "high": 882.55,
+    "low": 881.6,
+    "close": 881.95,
+    "volume": 6799.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:29:00",
+    "open": 882.2,
+    "high": 882.2,
+    "low": 881.2,
+    "close": 881.2,
+    "volume": 3975.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:30:00",
+    "open": 881.2,
+    "high": 881.95,
+    "low": 880.85,
+    "close": 881.95,
+    "volume": 22123.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:31:00",
+    "open": 881.6,
+    "high": 882.4,
+    "low": 881.6,
+    "close": 881.8,
+    "volume": 3745.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:32:00",
+    "open": 881.6,
+    "high": 882.0,
+    "low": 881.3,
+    "close": 881.8,
+    "volume": 7101.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:33:00",
+    "open": 881.7,
+    "high": 883.6,
+    "low": 881.7,
+    "close": 882.6,
+    "volume": 20943.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:34:00",
+    "open": 882.6,
+    "high": 883.45,
+    "low": 882.6,
+    "close": 882.75,
+    "volume": 5029.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:35:00",
+    "open": 882.7,
+    "high": 883.0,
+    "low": 882.25,
+    "close": 882.35,
+    "volume": 4812.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:36:00",
+    "open": 882.8,
+    "high": 882.8,
+    "low": 882.05,
+    "close": 882.25,
+    "volume": 7162.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:37:00",
+    "open": 882.15,
+    "high": 882.6,
+    "low": 882.15,
+    "close": 882.25,
+    "volume": 6966.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:38:00",
+    "open": 882.2,
+    "high": 882.45,
+    "low": 881.4,
+    "close": 881.5,
+    "volume": 6958.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:39:00",
+    "open": 881.45,
+    "high": 881.95,
+    "low": 881.45,
+    "close": 881.7,
+    "volume": 1101.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:40:00",
+    "open": 881.9,
+    "high": 882.5,
+    "low": 881.9,
+    "close": 882.3,
+    "volume": 9003.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:41:00",
+    "open": 882.3,
+    "high": 883.15,
+    "low": 882.15,
+    "close": 882.9,
+    "volume": 9834.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:42:00",
+    "open": 883.0,
+    "high": 883.45,
+    "low": 881.1,
+    "close": 881.3,
+    "volume": 11417.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:43:00",
+    "open": 881.3,
+    "high": 882.45,
+    "low": 880.65,
+    "close": 882.0,
+    "volume": 5113.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:44:00",
+    "open": 881.8,
+    "high": 882.0,
+    "low": 880.8,
+    "close": 880.8,
+    "volume": 2266.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:45:00",
+    "open": 881.0,
+    "high": 881.0,
+    "low": 879.25,
+    "close": 880.15,
+    "volume": 10763.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:46:00",
+    "open": 880.15,
+    "high": 881.0,
+    "low": 880.15,
+    "close": 880.75,
+    "volume": 1938.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:47:00",
+    "open": 880.75,
+    "high": 880.8,
+    "low": 880.35,
+    "close": 880.45,
+    "volume": 3408.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:48:00",
+    "open": 880.45,
+    "high": 880.75,
+    "low": 879.65,
+    "close": 879.95,
+    "volume": 4055.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:49:00",
+    "open": 879.75,
+    "high": 880.0,
+    "low": 878.3,
+    "close": 878.55,
+    "volume": 5740.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:50:00",
+    "open": 878.05,
+    "high": 878.4,
+    "low": 877.0,
+    "close": 877.05,
+    "volume": 9510.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:51:00",
+    "open": 877.05,
+    "high": 879.05,
+    "low": 877.0,
+    "close": 878.35,
+    "volume": 18911.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:52:00",
+    "open": 878.7,
+    "high": 879.2,
+    "low": 878.35,
+    "close": 878.9,
+    "volume": 3365.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:53:00",
+    "open": 878.45,
+    "high": 879.1,
+    "low": 877.9,
+    "close": 878.65,
+    "volume": 4272.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:54:00",
+    "open": 878.55,
+    "high": 879.85,
+    "low": 878.45,
+    "close": 879.85,
+    "volume": 2808.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:55:00",
+    "open": 880.5,
+    "high": 881.15,
+    "low": 879.5,
+    "close": 879.6,
+    "volume": 7667.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:56:00",
+    "open": 879.5,
+    "high": 879.85,
+    "low": 879.0,
+    "close": 879.75,
+    "volume": 3490.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:57:00",
+    "open": 879.75,
+    "high": 880.6,
+    "low": 879.25,
+    "close": 880.6,
+    "volume": 6151.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:58:00",
+    "open": 880.5,
+    "high": 880.55,
+    "low": 879.95,
+    "close": 879.95,
+    "volume": 3830.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T14:59:00",
+    "open": 879.8,
+    "high": 880.25,
+    "low": 879.45,
+    "close": 879.65,
+    "volume": 4231.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:00:00",
+    "open": 879.65,
+    "high": 882.65,
+    "low": 879.0,
+    "close": 880.7,
+    "volume": 13513.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:01:00",
+    "open": 880.6,
+    "high": 880.95,
+    "low": 879.6,
+    "close": 880.0,
+    "volume": 7354.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:02:00",
+    "open": 879.95,
+    "high": 880.45,
+    "low": 879.95,
+    "close": 880.15,
+    "volume": 5813.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:03:00",
+    "open": 880.45,
+    "high": 880.7,
+    "low": 880.15,
+    "close": 880.6,
+    "volume": 4116.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:04:00",
+    "open": 880.4,
+    "high": 880.65,
+    "low": 879.7,
+    "close": 879.85,
+    "volume": 18218.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:05:00",
+    "open": 879.55,
+    "high": 880.0,
+    "low": 879.5,
+    "close": 880.0,
+    "volume": 7487.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:06:00",
+    "open": 880.0,
+    "high": 880.0,
+    "low": 879.8,
+    "close": 880.0,
+    "volume": 15633.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:07:00",
+    "open": 880.0,
+    "high": 881.5,
+    "low": 879.95,
+    "close": 880.8,
+    "volume": 12174.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:08:00",
+    "open": 880.9,
+    "high": 881.0,
+    "low": 880.05,
+    "close": 880.2,
+    "volume": 15863.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:09:00",
+    "open": 880.05,
+    "high": 880.1,
+    "low": 879.0,
+    "close": 879.0,
+    "volume": 6544.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:10:00",
+    "open": 879.2,
+    "high": 879.6,
+    "low": 878.25,
+    "close": 879.6,
+    "volume": 9261.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:11:00",
+    "open": 879.35,
+    "high": 879.6,
+    "low": 878.8,
+    "close": 878.95,
+    "volume": 4189.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:12:00",
+    "open": 878.95,
+    "high": 878.95,
+    "low": 877.75,
+    "close": 878.6,
+    "volume": 10045.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:13:00",
+    "open": 878.55,
+    "high": 878.95,
+    "low": 878.05,
+    "close": 878.45,
+    "volume": 5776.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:14:00",
+    "open": 878.7,
+    "high": 879.3,
+    "low": 876.3,
+    "close": 876.5,
+    "volume": 13216.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:15:00",
+    "open": 876.75,
+    "high": 876.9,
+    "low": 876.1,
+    "close": 876.7,
+    "volume": 11944.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:16:00",
+    "open": 876.9,
+    "high": 876.9,
+    "low": 875.7,
+    "close": 875.9,
+    "volume": 12448.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:17:00",
+    "open": 875.8,
+    "high": 875.95,
+    "low": 874.9,
+    "close": 875.3,
+    "volume": 14597.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:18:00",
+    "open": 875.3,
+    "high": 875.3,
+    "low": 871.8,
+    "close": 872.5,
+    "volume": 16999.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:19:00",
+    "open": 872.9,
+    "high": 872.9,
+    "low": 871.9,
+    "close": 872.4,
+    "volume": 11729.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:20:00",
+    "open": 872.0,
+    "high": 872.3,
+    "low": 871.55,
+    "close": 872.3,
+    "volume": 19075.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:21:00",
+    "open": 872.4,
+    "high": 873.9,
+    "low": 872.4,
+    "close": 873.9,
+    "volume": 8561.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:22:00",
+    "open": 873.7,
+    "high": 874.0,
+    "low": 873.7,
+    "close": 873.95,
+    "volume": 8946.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:23:00",
+    "open": 873.95,
+    "high": 874.4,
+    "low": 873.75,
+    "close": 873.9,
+    "volume": 10290.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:24:00",
+    "open": 873.9,
+    "high": 874.05,
+    "low": 872.3,
+    "close": 872.8,
+    "volume": 12456.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:25:00",
+    "open": 872.7,
+    "high": 873.75,
+    "low": 872.35,
+    "close": 873.35,
+    "volume": 11115.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:26:00",
+    "open": 873.7,
+    "high": 873.7,
+    "low": 871.5,
+    "close": 871.5,
+    "volume": 14748.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:27:00",
+    "open": 872.0,
+    "high": 872.8,
+    "low": 871.5,
+    "close": 872.65,
+    "volume": 10154.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:28:00",
+    "open": 872.8,
+    "high": 874.75,
+    "low": 872.65,
+    "close": 873.85,
+    "volume": 7751.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-23T15:29:00",
+    "open": 873.85,
+    "high": 874.75,
+    "low": 873.25,
+    "close": 873.5,
+    "volume": 6362.0,
+    "symbol": "INDIANB",
+    "source": "dhan_intraday_1m"
+  }
+]

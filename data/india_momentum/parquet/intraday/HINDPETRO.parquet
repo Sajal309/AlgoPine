@@ -1,0 +1,3752 @@
+[
+  {
+    "timestamp": "2026-01-01T09:15:00",
+    "open": 499.75,
+    "high": 500.0,
+    "low": 496.0,
+    "close": 496.65,
+    "volume": 77647.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:16:00",
+    "open": 496.45,
+    "high": 497.5,
+    "low": 495.75,
+    "close": 497.5,
+    "volume": 42631.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:17:00",
+    "open": 497.55,
+    "high": 499.65,
+    "low": 497.5,
+    "close": 498.35,
+    "volume": 50702.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:18:00",
+    "open": 498.2,
+    "high": 499.0,
+    "low": 498.2,
+    "close": 498.65,
+    "volume": 23292.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:19:00",
+    "open": 498.6,
+    "high": 499.3,
+    "low": 498.35,
+    "close": 499.1,
+    "volume": 26467.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:20:00",
+    "open": 498.6,
+    "high": 499.1,
+    "low": 498.1,
+    "close": 498.4,
+    "volume": 24676.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:21:00",
+    "open": 498.3,
+    "high": 500.15,
+    "low": 498.3,
+    "close": 500.15,
+    "volume": 14115.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:22:00",
+    "open": 499.9,
+    "high": 500.25,
+    "low": 498.8,
+    "close": 499.0,
+    "volume": 20918.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:23:00",
+    "open": 498.85,
+    "high": 499.0,
+    "low": 498.05,
+    "close": 498.2,
+    "volume": 9805.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:24:00",
+    "open": 498.05,
+    "high": 498.5,
+    "low": 498.0,
+    "close": 498.2,
+    "volume": 11324.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:25:00",
+    "open": 498.2,
+    "high": 498.6,
+    "low": 498.0,
+    "close": 498.1,
+    "volume": 9172.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:26:00",
+    "open": 498.1,
+    "high": 498.85,
+    "low": 498.1,
+    "close": 498.35,
+    "volume": 7348.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:27:00",
+    "open": 498.15,
+    "high": 498.95,
+    "low": 498.15,
+    "close": 498.85,
+    "volume": 4265.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:28:00",
+    "open": 498.75,
+    "high": 499.6,
+    "low": 498.7,
+    "close": 499.55,
+    "volume": 17780.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:29:00",
+    "open": 499.85,
+    "high": 499.85,
+    "low": 499.25,
+    "close": 499.4,
+    "volume": 14147.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:30:00",
+    "open": 499.4,
+    "high": 502.15,
+    "low": 499.0,
+    "close": 501.95,
+    "volume": 100842.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:31:00",
+    "open": 501.5,
+    "high": 501.65,
+    "low": 500.5,
+    "close": 501.0,
+    "volume": 36277.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:32:00",
+    "open": 501.25,
+    "high": 501.5,
+    "low": 500.65,
+    "close": 500.7,
+    "volume": 37618.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:33:00",
+    "open": 500.6,
+    "high": 501.4,
+    "low": 500.6,
+    "close": 501.0,
+    "volume": 12764.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:34:00",
+    "open": 501.0,
+    "high": 501.25,
+    "low": 500.6,
+    "close": 501.1,
+    "volume": 19821.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:35:00",
+    "open": 501.1,
+    "high": 501.5,
+    "low": 501.0,
+    "close": 501.05,
+    "volume": 15623.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:36:00",
+    "open": 501.05,
+    "high": 501.25,
+    "low": 500.35,
+    "close": 500.55,
+    "volume": 25439.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:37:00",
+    "open": 500.75,
+    "high": 500.95,
+    "low": 500.5,
+    "close": 500.8,
+    "volume": 16037.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:38:00",
+    "open": 500.8,
+    "high": 501.0,
+    "low": 500.4,
+    "close": 500.8,
+    "volume": 7033.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:39:00",
+    "open": 500.8,
+    "high": 500.85,
+    "low": 500.5,
+    "close": 500.75,
+    "volume": 4653.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:40:00",
+    "open": 500.55,
+    "high": 500.65,
+    "low": 499.75,
+    "close": 500.1,
+    "volume": 20965.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:41:00",
+    "open": 500.1,
+    "high": 500.55,
+    "low": 500.05,
+    "close": 500.15,
+    "volume": 8339.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:42:00",
+    "open": 500.15,
+    "high": 500.9,
+    "low": 500.15,
+    "close": 500.5,
+    "volume": 21874.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:43:00",
+    "open": 500.75,
+    "high": 500.85,
+    "low": 500.45,
+    "close": 500.85,
+    "volume": 6975.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:44:00",
+    "open": 500.9,
+    "high": 500.9,
+    "low": 500.1,
+    "close": 500.1,
+    "volume": 3543.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:45:00",
+    "open": 500.25,
+    "high": 500.35,
+    "low": 499.7,
+    "close": 499.75,
+    "volume": 11570.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:46:00",
+    "open": 499.75,
+    "high": 499.95,
+    "low": 499.6,
+    "close": 499.7,
+    "volume": 9678.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:47:00",
+    "open": 499.85,
+    "high": 499.9,
+    "low": 499.6,
+    "close": 499.6,
+    "volume": 8092.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:48:00",
+    "open": 499.75,
+    "high": 499.9,
+    "low": 499.35,
+    "close": 499.5,
+    "volume": 11489.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:49:00",
+    "open": 499.8,
+    "high": 499.85,
+    "low": 499.45,
+    "close": 499.55,
+    "volume": 9691.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:50:00",
+    "open": 499.5,
+    "high": 499.75,
+    "low": 499.5,
+    "close": 499.6,
+    "volume": 4953.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:51:00",
+    "open": 499.65,
+    "high": 499.95,
+    "low": 499.6,
+    "close": 499.95,
+    "volume": 3095.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:52:00",
+    "open": 499.7,
+    "high": 500.2,
+    "low": 499.7,
+    "close": 500.2,
+    "volume": 6038.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:53:00",
+    "open": 500.3,
+    "high": 500.7,
+    "low": 500.0,
+    "close": 500.45,
+    "volume": 9531.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:54:00",
+    "open": 500.45,
+    "high": 500.8,
+    "low": 500.35,
+    "close": 500.5,
+    "volume": 6032.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:55:00",
+    "open": 500.65,
+    "high": 501.55,
+    "low": 500.5,
+    "close": 501.55,
+    "volume": 11850.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:56:00",
+    "open": 501.6,
+    "high": 501.7,
+    "low": 499.5,
+    "close": 499.5,
+    "volume": 35036.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:57:00",
+    "open": 500.0,
+    "high": 500.0,
+    "low": 499.6,
+    "close": 499.7,
+    "volume": 4834.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:58:00",
+    "open": 499.7,
+    "high": 499.8,
+    "low": 499.0,
+    "close": 499.1,
+    "volume": 15486.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T09:59:00",
+    "open": 499.1,
+    "high": 499.4,
+    "low": 498.75,
+    "close": 498.8,
+    "volume": 9959.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:00:00",
+    "open": 498.75,
+    "high": 499.1,
+    "low": 498.35,
+    "close": 498.5,
+    "volume": 20355.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:01:00",
+    "open": 498.8,
+    "high": 498.9,
+    "low": 497.6,
+    "close": 497.75,
+    "volume": 26969.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:02:00",
+    "open": 498.0,
+    "high": 498.0,
+    "low": 497.65,
+    "close": 497.75,
+    "volume": 6724.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:03:00",
+    "open": 497.75,
+    "high": 498.1,
+    "low": 497.75,
+    "close": 498.0,
+    "volume": 10483.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:04:00",
+    "open": 498.1,
+    "high": 498.6,
+    "low": 498.0,
+    "close": 498.1,
+    "volume": 8134.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:05:00",
+    "open": 498.4,
+    "high": 498.4,
+    "low": 497.75,
+    "close": 497.75,
+    "volume": 8278.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:06:00",
+    "open": 497.8,
+    "high": 497.9,
+    "low": 497.5,
+    "close": 497.85,
+    "volume": 5890.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:07:00",
+    "open": 498.0,
+    "high": 498.0,
+    "low": 497.65,
+    "close": 497.8,
+    "volume": 1247.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:08:00",
+    "open": 498.0,
+    "high": 498.05,
+    "low": 497.7,
+    "close": 497.95,
+    "volume": 8933.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:09:00",
+    "open": 497.85,
+    "high": 497.9,
+    "low": 497.4,
+    "close": 497.65,
+    "volume": 4521.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:10:00",
+    "open": 497.5,
+    "high": 497.75,
+    "low": 497.1,
+    "close": 497.2,
+    "volume": 6409.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:11:00",
+    "open": 497.25,
+    "high": 497.45,
+    "low": 497.1,
+    "close": 497.15,
+    "volume": 10620.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:12:00",
+    "open": 497.35,
+    "high": 497.8,
+    "low": 497.2,
+    "close": 497.65,
+    "volume": 3373.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:13:00",
+    "open": 497.5,
+    "high": 498.25,
+    "low": 497.2,
+    "close": 498.0,
+    "volume": 11018.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:14:00",
+    "open": 498.2,
+    "high": 498.2,
+    "low": 497.2,
+    "close": 497.35,
+    "volume": 3903.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:15:00",
+    "open": 497.4,
+    "high": 497.65,
+    "low": 497.25,
+    "close": 497.65,
+    "volume": 8897.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:16:00",
+    "open": 497.4,
+    "high": 497.6,
+    "low": 497.25,
+    "close": 497.25,
+    "volume": 1236.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:17:00",
+    "open": 497.35,
+    "high": 497.35,
+    "low": 497.0,
+    "close": 497.15,
+    "volume": 6268.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:18:00",
+    "open": 497.0,
+    "high": 497.25,
+    "low": 497.0,
+    "close": 497.0,
+    "volume": 8529.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:19:00",
+    "open": 497.0,
+    "high": 497.15,
+    "low": 496.2,
+    "close": 496.35,
+    "volume": 13622.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:20:00",
+    "open": 496.35,
+    "high": 496.55,
+    "low": 496.2,
+    "close": 496.2,
+    "volume": 6648.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:21:00",
+    "open": 496.2,
+    "high": 496.35,
+    "low": 495.0,
+    "close": 495.25,
+    "volume": 37023.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:22:00",
+    "open": 495.25,
+    "high": 495.35,
+    "low": 495.0,
+    "close": 495.0,
+    "volume": 12911.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:23:00",
+    "open": 495.05,
+    "high": 495.65,
+    "low": 495.05,
+    "close": 495.45,
+    "volume": 5694.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:24:00",
+    "open": 495.75,
+    "high": 495.8,
+    "low": 495.3,
+    "close": 495.5,
+    "volume": 2602.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:25:00",
+    "open": 495.75,
+    "high": 496.1,
+    "low": 495.6,
+    "close": 496.1,
+    "volume": 4335.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:26:00",
+    "open": 495.85,
+    "high": 496.65,
+    "low": 495.85,
+    "close": 496.4,
+    "volume": 8244.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:27:00",
+    "open": 496.2,
+    "high": 496.65,
+    "low": 496.2,
+    "close": 496.4,
+    "volume": 4707.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:28:00",
+    "open": 496.25,
+    "high": 496.65,
+    "low": 496.25,
+    "close": 496.65,
+    "volume": 1640.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:29:00",
+    "open": 496.5,
+    "high": 496.65,
+    "low": 496.05,
+    "close": 496.1,
+    "volume": 2370.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:30:00",
+    "open": 496.2,
+    "high": 496.2,
+    "low": 495.9,
+    "close": 495.95,
+    "volume": 1691.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:31:00",
+    "open": 495.9,
+    "high": 496.0,
+    "low": 495.35,
+    "close": 495.7,
+    "volume": 3732.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:32:00",
+    "open": 495.5,
+    "high": 495.95,
+    "low": 495.5,
+    "close": 495.8,
+    "volume": 4348.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:33:00",
+    "open": 496.1,
+    "high": 496.35,
+    "low": 496.0,
+    "close": 496.0,
+    "volume": 1598.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:34:00",
+    "open": 496.3,
+    "high": 496.3,
+    "low": 496.0,
+    "close": 496.3,
+    "volume": 2086.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:35:00",
+    "open": 496.1,
+    "high": 496.45,
+    "low": 495.8,
+    "close": 496.05,
+    "volume": 2699.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:36:00",
+    "open": 496.35,
+    "high": 496.35,
+    "low": 495.9,
+    "close": 496.0,
+    "volume": 672.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:37:00",
+    "open": 496.0,
+    "high": 496.25,
+    "low": 495.45,
+    "close": 495.7,
+    "volume": 7370.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:38:00",
+    "open": 495.55,
+    "high": 495.9,
+    "low": 495.4,
+    "close": 495.5,
+    "volume": 1490.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:39:00",
+    "open": 495.65,
+    "high": 496.0,
+    "low": 495.45,
+    "close": 495.5,
+    "volume": 4119.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:40:00",
+    "open": 495.75,
+    "high": 495.85,
+    "low": 495.5,
+    "close": 495.5,
+    "volume": 1813.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:41:00",
+    "open": 495.75,
+    "high": 496.0,
+    "low": 495.5,
+    "close": 496.0,
+    "volume": 3593.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:42:00",
+    "open": 495.8,
+    "high": 496.0,
+    "low": 495.5,
+    "close": 495.5,
+    "volume": 1424.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:43:00",
+    "open": 495.5,
+    "high": 495.7,
+    "low": 495.2,
+    "close": 495.2,
+    "volume": 4620.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:44:00",
+    "open": 495.55,
+    "high": 495.55,
+    "low": 495.2,
+    "close": 495.3,
+    "volume": 2219.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:45:00",
+    "open": 495.3,
+    "high": 495.85,
+    "low": 495.3,
+    "close": 495.55,
+    "volume": 3270.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:46:00",
+    "open": 495.8,
+    "high": 495.95,
+    "low": 495.5,
+    "close": 495.65,
+    "volume": 1056.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:47:00",
+    "open": 495.65,
+    "high": 495.9,
+    "low": 495.5,
+    "close": 495.6,
+    "volume": 1597.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:48:00",
+    "open": 495.9,
+    "high": 496.1,
+    "low": 495.65,
+    "close": 495.65,
+    "volume": 2087.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:49:00",
+    "open": 495.65,
+    "high": 497.25,
+    "low": 495.65,
+    "close": 496.2,
+    "volume": 12570.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:50:00",
+    "open": 496.1,
+    "high": 496.1,
+    "low": 495.3,
+    "close": 495.4,
+    "volume": 6754.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:51:00",
+    "open": 495.4,
+    "high": 495.8,
+    "low": 495.25,
+    "close": 495.8,
+    "volume": 3127.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:52:00",
+    "open": 495.6,
+    "high": 495.8,
+    "low": 495.5,
+    "close": 495.5,
+    "volume": 587.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:53:00",
+    "open": 495.7,
+    "high": 495.7,
+    "low": 495.15,
+    "close": 495.15,
+    "volume": 5271.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:54:00",
+    "open": 495.15,
+    "high": 495.35,
+    "low": 495.0,
+    "close": 495.15,
+    "volume": 4110.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:55:00",
+    "open": 495.1,
+    "high": 495.1,
+    "low": 494.55,
+    "close": 494.65,
+    "volume": 7904.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:56:00",
+    "open": 494.65,
+    "high": 494.8,
+    "low": 494.1,
+    "close": 494.5,
+    "volume": 17145.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:57:00",
+    "open": 494.6,
+    "high": 494.8,
+    "low": 494.2,
+    "close": 494.25,
+    "volume": 4936.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:58:00",
+    "open": 494.25,
+    "high": 494.25,
+    "low": 493.85,
+    "close": 494.0,
+    "volume": 7646.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T10:59:00",
+    "open": 494.0,
+    "high": 494.0,
+    "low": 493.75,
+    "close": 493.8,
+    "volume": 3059.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:00:00",
+    "open": 493.95,
+    "high": 494.1,
+    "low": 493.75,
+    "close": 494.0,
+    "volume": 8505.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:01:00",
+    "open": 494.0,
+    "high": 494.8,
+    "low": 494.0,
+    "close": 494.55,
+    "volume": 7529.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:02:00",
+    "open": 494.6,
+    "high": 494.9,
+    "low": 494.4,
+    "close": 494.65,
+    "volume": 2705.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:03:00",
+    "open": 494.65,
+    "high": 494.9,
+    "low": 494.65,
+    "close": 494.75,
+    "volume": 763.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:04:00",
+    "open": 494.65,
+    "high": 494.9,
+    "low": 494.4,
+    "close": 494.5,
+    "volume": 2353.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:05:00",
+    "open": 494.55,
+    "high": 494.85,
+    "low": 494.5,
+    "close": 494.7,
+    "volume": 803.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:06:00",
+    "open": 494.5,
+    "high": 494.8,
+    "low": 494.5,
+    "close": 494.6,
+    "volume": 554.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:07:00",
+    "open": 494.5,
+    "high": 494.7,
+    "low": 494.3,
+    "close": 494.45,
+    "volume": 2982.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:08:00",
+    "open": 494.45,
+    "high": 494.55,
+    "low": 494.1,
+    "close": 494.1,
+    "volume": 1735.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:09:00",
+    "open": 494.2,
+    "high": 494.2,
+    "low": 494.0,
+    "close": 494.2,
+    "volume": 1586.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:10:00",
+    "open": 494.0,
+    "high": 494.15,
+    "low": 494.0,
+    "close": 494.0,
+    "volume": 1139.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:11:00",
+    "open": 494.0,
+    "high": 494.15,
+    "low": 494.0,
+    "close": 494.1,
+    "volume": 2440.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:12:00",
+    "open": 494.1,
+    "high": 494.7,
+    "low": 494.0,
+    "close": 494.5,
+    "volume": 1261.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:13:00",
+    "open": 494.5,
+    "high": 494.8,
+    "low": 494.35,
+    "close": 494.35,
+    "volume": 894.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:14:00",
+    "open": 494.35,
+    "high": 494.6,
+    "low": 494.3,
+    "close": 494.35,
+    "volume": 1238.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:15:00",
+    "open": 494.3,
+    "high": 494.6,
+    "low": 494.1,
+    "close": 494.2,
+    "volume": 1291.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:16:00",
+    "open": 494.35,
+    "high": 494.45,
+    "low": 494.15,
+    "close": 494.3,
+    "volume": 773.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:17:00",
+    "open": 494.25,
+    "high": 494.35,
+    "low": 494.15,
+    "close": 494.15,
+    "volume": 806.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:18:00",
+    "open": 494.15,
+    "high": 494.35,
+    "low": 494.15,
+    "close": 494.2,
+    "volume": 1490.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:19:00",
+    "open": 494.2,
+    "high": 494.85,
+    "low": 494.2,
+    "close": 494.5,
+    "volume": 2413.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:20:00",
+    "open": 494.5,
+    "high": 494.65,
+    "low": 494.5,
+    "close": 494.5,
+    "volume": 1346.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:21:00",
+    "open": 494.6,
+    "high": 494.9,
+    "low": 494.5,
+    "close": 494.85,
+    "volume": 4778.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:22:00",
+    "open": 494.65,
+    "high": 494.9,
+    "low": 494.3,
+    "close": 494.3,
+    "volume": 3827.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:23:00",
+    "open": 494.35,
+    "high": 494.8,
+    "low": 494.3,
+    "close": 494.4,
+    "volume": 2928.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:24:00",
+    "open": 494.4,
+    "high": 494.6,
+    "low": 494.25,
+    "close": 494.45,
+    "volume": 923.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:25:00",
+    "open": 494.4,
+    "high": 494.85,
+    "low": 494.35,
+    "close": 494.5,
+    "volume": 1424.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:26:00",
+    "open": 494.55,
+    "high": 494.7,
+    "low": 494.45,
+    "close": 494.7,
+    "volume": 541.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:27:00",
+    "open": 494.75,
+    "high": 495.45,
+    "low": 494.75,
+    "close": 495.1,
+    "volume": 5595.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:28:00",
+    "open": 495.3,
+    "high": 495.45,
+    "low": 494.8,
+    "close": 494.85,
+    "volume": 3099.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:29:00",
+    "open": 494.85,
+    "high": 495.3,
+    "low": 494.85,
+    "close": 495.3,
+    "volume": 2445.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:30:00",
+    "open": 495.15,
+    "high": 495.25,
+    "low": 494.8,
+    "close": 494.85,
+    "volume": 889.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:31:00",
+    "open": 494.85,
+    "high": 495.15,
+    "low": 494.85,
+    "close": 494.9,
+    "volume": 668.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:32:00",
+    "open": 495.05,
+    "high": 495.05,
+    "low": 494.45,
+    "close": 494.55,
+    "volume": 1680.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:33:00",
+    "open": 494.55,
+    "high": 494.6,
+    "low": 493.6,
+    "close": 493.7,
+    "volume": 6544.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:34:00",
+    "open": 493.65,
+    "high": 493.8,
+    "low": 493.4,
+    "close": 493.4,
+    "volume": 5869.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:35:00",
+    "open": 493.35,
+    "high": 493.4,
+    "low": 493.0,
+    "close": 493.15,
+    "volume": 9307.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:36:00",
+    "open": 493.2,
+    "high": 493.5,
+    "low": 493.1,
+    "close": 493.25,
+    "volume": 2280.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:37:00",
+    "open": 493.1,
+    "high": 493.45,
+    "low": 493.1,
+    "close": 493.35,
+    "volume": 3440.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:38:00",
+    "open": 493.45,
+    "high": 493.7,
+    "low": 493.4,
+    "close": 493.5,
+    "volume": 2210.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:39:00",
+    "open": 493.5,
+    "high": 493.8,
+    "low": 493.5,
+    "close": 493.5,
+    "volume": 600.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:40:00",
+    "open": 493.5,
+    "high": 493.75,
+    "low": 493.5,
+    "close": 493.55,
+    "volume": 1681.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:41:00",
+    "open": 493.55,
+    "high": 493.9,
+    "low": 493.55,
+    "close": 493.8,
+    "volume": 696.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:42:00",
+    "open": 493.6,
+    "high": 494.4,
+    "low": 493.6,
+    "close": 494.4,
+    "volume": 7110.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:43:00",
+    "open": 494.3,
+    "high": 494.65,
+    "low": 493.85,
+    "close": 493.85,
+    "volume": 2241.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:44:00",
+    "open": 494.15,
+    "high": 494.2,
+    "low": 493.7,
+    "close": 493.95,
+    "volume": 4179.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:45:00",
+    "open": 493.95,
+    "high": 494.2,
+    "low": 493.85,
+    "close": 494.2,
+    "volume": 563.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:46:00",
+    "open": 494.0,
+    "high": 494.2,
+    "low": 493.85,
+    "close": 494.0,
+    "volume": 2203.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:47:00",
+    "open": 493.85,
+    "high": 493.9,
+    "low": 493.65,
+    "close": 493.8,
+    "volume": 1906.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:48:00",
+    "open": 493.85,
+    "high": 493.9,
+    "low": 493.6,
+    "close": 493.6,
+    "volume": 1957.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:49:00",
+    "open": 493.75,
+    "high": 494.3,
+    "low": 493.6,
+    "close": 494.0,
+    "volume": 1930.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:50:00",
+    "open": 493.95,
+    "high": 494.2,
+    "low": 493.85,
+    "close": 494.0,
+    "volume": 852.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:51:00",
+    "open": 494.0,
+    "high": 494.3,
+    "low": 493.9,
+    "close": 494.25,
+    "volume": 1966.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:52:00",
+    "open": 494.35,
+    "high": 494.55,
+    "low": 494.15,
+    "close": 494.55,
+    "volume": 4361.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:53:00",
+    "open": 494.4,
+    "high": 494.6,
+    "low": 494.3,
+    "close": 494.35,
+    "volume": 986.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:54:00",
+    "open": 494.35,
+    "high": 494.5,
+    "low": 494.3,
+    "close": 494.35,
+    "volume": 737.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:55:00",
+    "open": 494.35,
+    "high": 497.4,
+    "low": 494.35,
+    "close": 497.0,
+    "volume": 26173.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:56:00",
+    "open": 496.95,
+    "high": 497.1,
+    "low": 496.8,
+    "close": 496.95,
+    "volume": 4971.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:57:00",
+    "open": 496.9,
+    "high": 497.1,
+    "low": 496.9,
+    "close": 496.95,
+    "volume": 6297.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:58:00",
+    "open": 497.1,
+    "high": 497.1,
+    "low": 496.6,
+    "close": 496.7,
+    "volume": 6242.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T11:59:00",
+    "open": 496.8,
+    "high": 498.05,
+    "low": 496.8,
+    "close": 497.9,
+    "volume": 21547.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:00:00",
+    "open": 497.9,
+    "high": 498.0,
+    "low": 497.75,
+    "close": 497.95,
+    "volume": 3935.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:01:00",
+    "open": 497.95,
+    "high": 498.05,
+    "low": 497.5,
+    "close": 497.7,
+    "volume": 5323.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:02:00",
+    "open": 497.8,
+    "high": 498.0,
+    "low": 497.55,
+    "close": 497.75,
+    "volume": 2453.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:03:00",
+    "open": 497.75,
+    "high": 498.0,
+    "low": 497.7,
+    "close": 497.9,
+    "volume": 4654.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:04:00",
+    "open": 497.9,
+    "high": 498.4,
+    "low": 497.5,
+    "close": 498.15,
+    "volume": 11336.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:05:00",
+    "open": 498.2,
+    "high": 498.35,
+    "low": 498.0,
+    "close": 498.25,
+    "volume": 5970.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:06:00",
+    "open": 498.25,
+    "high": 498.35,
+    "low": 498.1,
+    "close": 498.25,
+    "volume": 2405.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:07:00",
+    "open": 498.2,
+    "high": 498.3,
+    "low": 498.0,
+    "close": 498.1,
+    "volume": 1831.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:08:00",
+    "open": 498.15,
+    "high": 498.15,
+    "low": 497.5,
+    "close": 498.0,
+    "volume": 6952.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:09:00",
+    "open": 498.0,
+    "high": 498.0,
+    "low": 497.75,
+    "close": 498.0,
+    "volume": 4908.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:10:00",
+    "open": 497.9,
+    "high": 498.0,
+    "low": 497.8,
+    "close": 497.9,
+    "volume": 1314.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:11:00",
+    "open": 497.95,
+    "high": 498.65,
+    "low": 497.8,
+    "close": 498.45,
+    "volume": 15820.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:12:00",
+    "open": 498.8,
+    "high": 498.95,
+    "low": 498.6,
+    "close": 498.75,
+    "volume": 13363.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:13:00",
+    "open": 498.9,
+    "high": 499.0,
+    "low": 498.2,
+    "close": 498.45,
+    "volume": 18189.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:14:00",
+    "open": 498.45,
+    "high": 498.5,
+    "low": 497.7,
+    "close": 497.7,
+    "volume": 27956.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:15:00",
+    "open": 497.7,
+    "high": 498.0,
+    "low": 497.35,
+    "close": 498.0,
+    "volume": 10464.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:16:00",
+    "open": 498.0,
+    "high": 498.0,
+    "low": 497.5,
+    "close": 497.8,
+    "volume": 3377.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:17:00",
+    "open": 497.8,
+    "high": 497.9,
+    "low": 497.5,
+    "close": 497.55,
+    "volume": 2285.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:18:00",
+    "open": 497.55,
+    "high": 497.7,
+    "low": 496.95,
+    "close": 497.0,
+    "volume": 6219.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:19:00",
+    "open": 497.0,
+    "high": 497.25,
+    "low": 496.85,
+    "close": 496.95,
+    "volume": 11101.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:20:00",
+    "open": 496.95,
+    "high": 497.1,
+    "low": 496.75,
+    "close": 497.0,
+    "volume": 3819.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:21:00",
+    "open": 497.0,
+    "high": 497.0,
+    "low": 496.75,
+    "close": 496.85,
+    "volume": 1600.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:22:00",
+    "open": 496.9,
+    "high": 496.95,
+    "low": 496.8,
+    "close": 496.8,
+    "volume": 1163.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:23:00",
+    "open": 496.85,
+    "high": 496.85,
+    "low": 496.5,
+    "close": 496.65,
+    "volume": 3058.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:24:00",
+    "open": 496.8,
+    "high": 496.85,
+    "low": 496.55,
+    "close": 496.6,
+    "volume": 997.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:25:00",
+    "open": 496.6,
+    "high": 496.85,
+    "low": 496.55,
+    "close": 496.65,
+    "volume": 3211.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:26:00",
+    "open": 496.75,
+    "high": 496.85,
+    "low": 496.6,
+    "close": 496.65,
+    "volume": 544.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:27:00",
+    "open": 496.8,
+    "high": 496.85,
+    "low": 496.65,
+    "close": 496.85,
+    "volume": 1652.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:28:00",
+    "open": 496.85,
+    "high": 497.0,
+    "low": 496.7,
+    "close": 497.0,
+    "volume": 1087.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:29:00",
+    "open": 497.0,
+    "high": 497.5,
+    "low": 496.8,
+    "close": 497.3,
+    "volume": 1922.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:30:00",
+    "open": 497.45,
+    "high": 497.6,
+    "low": 497.3,
+    "close": 497.6,
+    "volume": 2698.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:31:00",
+    "open": 497.7,
+    "high": 497.75,
+    "low": 497.25,
+    "close": 497.25,
+    "volume": 5573.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:32:00",
+    "open": 497.4,
+    "high": 497.5,
+    "low": 497.25,
+    "close": 497.25,
+    "volume": 900.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:33:00",
+    "open": 497.25,
+    "high": 497.35,
+    "low": 496.95,
+    "close": 497.3,
+    "volume": 3590.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:34:00",
+    "open": 497.05,
+    "high": 497.3,
+    "low": 496.9,
+    "close": 497.25,
+    "volume": 1747.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:35:00",
+    "open": 497.25,
+    "high": 497.4,
+    "low": 497.05,
+    "close": 497.4,
+    "volume": 1991.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:36:00",
+    "open": 497.4,
+    "high": 497.5,
+    "low": 497.0,
+    "close": 497.1,
+    "volume": 1860.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:37:00",
+    "open": 497.35,
+    "high": 497.35,
+    "low": 497.05,
+    "close": 497.05,
+    "volume": 1290.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:38:00",
+    "open": 497.2,
+    "high": 497.2,
+    "low": 495.65,
+    "close": 495.7,
+    "volume": 17516.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:39:00",
+    "open": 495.7,
+    "high": 495.8,
+    "low": 495.3,
+    "close": 495.5,
+    "volume": 3709.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:40:00",
+    "open": 495.5,
+    "high": 495.8,
+    "low": 495.35,
+    "close": 495.45,
+    "volume": 6964.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:41:00",
+    "open": 495.7,
+    "high": 495.75,
+    "low": 495.4,
+    "close": 495.45,
+    "volume": 3140.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:42:00",
+    "open": 495.6,
+    "high": 496.05,
+    "low": 495.4,
+    "close": 495.6,
+    "volume": 2295.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:43:00",
+    "open": 495.8,
+    "high": 495.8,
+    "low": 495.45,
+    "close": 495.45,
+    "volume": 3964.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:44:00",
+    "open": 495.6,
+    "high": 496.25,
+    "low": 495.5,
+    "close": 495.65,
+    "volume": 11810.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:45:00",
+    "open": 495.65,
+    "high": 496.0,
+    "low": 495.6,
+    "close": 495.7,
+    "volume": 3298.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:46:00",
+    "open": 495.65,
+    "high": 496.0,
+    "low": 495.6,
+    "close": 495.65,
+    "volume": 1798.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:47:00",
+    "open": 495.65,
+    "high": 495.95,
+    "low": 495.65,
+    "close": 495.75,
+    "volume": 6198.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:48:00",
+    "open": 495.85,
+    "high": 495.9,
+    "low": 495.6,
+    "close": 495.65,
+    "volume": 2068.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:49:00",
+    "open": 495.65,
+    "high": 495.85,
+    "low": 495.55,
+    "close": 495.55,
+    "volume": 1413.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:50:00",
+    "open": 495.75,
+    "high": 495.75,
+    "low": 495.45,
+    "close": 495.45,
+    "volume": 1291.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:51:00",
+    "open": 495.55,
+    "high": 495.75,
+    "low": 495.3,
+    "close": 495.65,
+    "volume": 1447.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:52:00",
+    "open": 495.55,
+    "high": 495.8,
+    "low": 495.4,
+    "close": 495.7,
+    "volume": 1622.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:53:00",
+    "open": 495.7,
+    "high": 495.75,
+    "low": 495.35,
+    "close": 495.6,
+    "volume": 1272.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:54:00",
+    "open": 495.75,
+    "high": 495.85,
+    "low": 495.55,
+    "close": 495.6,
+    "volume": 1300.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:55:00",
+    "open": 495.75,
+    "high": 495.8,
+    "low": 495.0,
+    "close": 495.0,
+    "volume": 37891.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:56:00",
+    "open": 495.0,
+    "high": 495.4,
+    "low": 494.8,
+    "close": 495.1,
+    "volume": 3811.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:57:00",
+    "open": 495.1,
+    "high": 495.15,
+    "low": 494.85,
+    "close": 495.05,
+    "volume": 2120.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:58:00",
+    "open": 495.05,
+    "high": 495.1,
+    "low": 494.8,
+    "close": 494.8,
+    "volume": 2211.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T12:59:00",
+    "open": 495.05,
+    "high": 495.05,
+    "low": 494.15,
+    "close": 494.35,
+    "volume": 8835.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:00:00",
+    "open": 494.5,
+    "high": 494.5,
+    "low": 494.3,
+    "close": 494.5,
+    "volume": 1837.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:01:00",
+    "open": 494.4,
+    "high": 494.9,
+    "low": 494.4,
+    "close": 494.5,
+    "volume": 3037.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:02:00",
+    "open": 494.5,
+    "high": 494.85,
+    "low": 494.5,
+    "close": 494.55,
+    "volume": 3567.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:03:00",
+    "open": 494.75,
+    "high": 494.8,
+    "low": 494.5,
+    "close": 494.5,
+    "volume": 1496.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:04:00",
+    "open": 494.55,
+    "high": 494.75,
+    "low": 494.35,
+    "close": 494.75,
+    "volume": 7242.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:05:00",
+    "open": 494.7,
+    "high": 494.75,
+    "low": 494.4,
+    "close": 494.4,
+    "volume": 2132.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:06:00",
+    "open": 494.4,
+    "high": 494.85,
+    "low": 494.35,
+    "close": 494.55,
+    "volume": 854.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:07:00",
+    "open": 494.55,
+    "high": 494.75,
+    "low": 494.5,
+    "close": 494.55,
+    "volume": 1549.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:08:00",
+    "open": 494.7,
+    "high": 494.75,
+    "low": 494.5,
+    "close": 494.7,
+    "volume": 1053.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:09:00",
+    "open": 494.7,
+    "high": 494.8,
+    "low": 494.45,
+    "close": 494.55,
+    "volume": 4910.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:10:00",
+    "open": 494.55,
+    "high": 494.9,
+    "low": 494.55,
+    "close": 494.6,
+    "volume": 1479.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:11:00",
+    "open": 494.65,
+    "high": 494.8,
+    "low": 494.5,
+    "close": 494.55,
+    "volume": 2478.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:12:00",
+    "open": 494.75,
+    "high": 494.75,
+    "low": 494.5,
+    "close": 494.55,
+    "volume": 1048.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:13:00",
+    "open": 494.5,
+    "high": 494.7,
+    "low": 494.45,
+    "close": 494.7,
+    "volume": 2612.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:14:00",
+    "open": 494.7,
+    "high": 494.7,
+    "low": 494.35,
+    "close": 494.4,
+    "volume": 1667.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:15:00",
+    "open": 494.4,
+    "high": 495.2,
+    "low": 494.4,
+    "close": 494.95,
+    "volume": 7703.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:16:00",
+    "open": 494.7,
+    "high": 495.0,
+    "low": 494.55,
+    "close": 494.95,
+    "volume": 3237.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:17:00",
+    "open": 494.95,
+    "high": 495.0,
+    "low": 494.75,
+    "close": 494.8,
+    "volume": 2085.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:18:00",
+    "open": 494.8,
+    "high": 495.25,
+    "low": 494.8,
+    "close": 494.95,
+    "volume": 1986.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:19:00",
+    "open": 494.8,
+    "high": 495.55,
+    "low": 494.75,
+    "close": 495.55,
+    "volume": 9419.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:20:00",
+    "open": 495.35,
+    "high": 495.6,
+    "low": 495.0,
+    "close": 495.15,
+    "volume": 3559.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:21:00",
+    "open": 495.0,
+    "high": 495.35,
+    "low": 495.0,
+    "close": 495.0,
+    "volume": 2911.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:22:00",
+    "open": 495.25,
+    "high": 495.4,
+    "low": 495.0,
+    "close": 495.2,
+    "volume": 2964.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:23:00",
+    "open": 495.4,
+    "high": 495.4,
+    "low": 495.0,
+    "close": 495.3,
+    "volume": 633.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:24:00",
+    "open": 495.05,
+    "high": 495.4,
+    "low": 495.0,
+    "close": 495.4,
+    "volume": 1510.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:25:00",
+    "open": 495.4,
+    "high": 495.6,
+    "low": 495.0,
+    "close": 495.05,
+    "volume": 1664.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:26:00",
+    "open": 495.05,
+    "high": 495.35,
+    "low": 495.0,
+    "close": 495.35,
+    "volume": 340.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:27:00",
+    "open": 495.45,
+    "high": 495.6,
+    "low": 495.15,
+    "close": 495.3,
+    "volume": 899.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:28:00",
+    "open": 495.3,
+    "high": 495.6,
+    "low": 495.3,
+    "close": 495.3,
+    "volume": 1274.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:29:00",
+    "open": 495.3,
+    "high": 495.6,
+    "low": 495.3,
+    "close": 495.55,
+    "volume": 669.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:30:00",
+    "open": 495.55,
+    "high": 495.6,
+    "low": 495.35,
+    "close": 495.45,
+    "volume": 361.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:31:00",
+    "open": 495.5,
+    "high": 495.6,
+    "low": 495.45,
+    "close": 495.55,
+    "volume": 1331.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:32:00",
+    "open": 495.55,
+    "high": 495.55,
+    "low": 495.45,
+    "close": 495.45,
+    "volume": 867.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:33:00",
+    "open": 495.45,
+    "high": 495.5,
+    "low": 495.05,
+    "close": 495.2,
+    "volume": 4639.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:34:00",
+    "open": 495.2,
+    "high": 495.5,
+    "low": 495.2,
+    "close": 495.2,
+    "volume": 1702.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:35:00",
+    "open": 495.4,
+    "high": 495.5,
+    "low": 495.2,
+    "close": 495.45,
+    "volume": 1205.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:36:00",
+    "open": 495.45,
+    "high": 495.6,
+    "low": 495.3,
+    "close": 495.3,
+    "volume": 628.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:37:00",
+    "open": 495.3,
+    "high": 495.6,
+    "low": 495.3,
+    "close": 495.3,
+    "volume": 330.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:38:00",
+    "open": 495.55,
+    "high": 495.6,
+    "low": 495.25,
+    "close": 495.55,
+    "volume": 704.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:39:00",
+    "open": 495.55,
+    "high": 495.55,
+    "low": 495.25,
+    "close": 495.5,
+    "volume": 293.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:40:00",
+    "open": 495.5,
+    "high": 495.55,
+    "low": 495.5,
+    "close": 495.55,
+    "volume": 582.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:41:00",
+    "open": 495.5,
+    "high": 495.6,
+    "low": 495.25,
+    "close": 495.4,
+    "volume": 768.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:42:00",
+    "open": 495.4,
+    "high": 495.6,
+    "low": 495.3,
+    "close": 495.55,
+    "volume": 777.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:43:00",
+    "open": 495.55,
+    "high": 495.6,
+    "low": 495.3,
+    "close": 495.3,
+    "volume": 799.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:44:00",
+    "open": 495.25,
+    "high": 495.9,
+    "low": 495.25,
+    "close": 495.9,
+    "volume": 2128.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:45:00",
+    "open": 496.0,
+    "high": 496.0,
+    "low": 495.8,
+    "close": 496.0,
+    "volume": 1602.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:46:00",
+    "open": 496.0,
+    "high": 496.0,
+    "low": 495.6,
+    "close": 495.8,
+    "volume": 2602.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:47:00",
+    "open": 495.7,
+    "high": 495.85,
+    "low": 495.6,
+    "close": 495.6,
+    "volume": 755.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:48:00",
+    "open": 495.6,
+    "high": 495.9,
+    "low": 495.35,
+    "close": 495.4,
+    "volume": 16589.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:49:00",
+    "open": 495.6,
+    "high": 495.6,
+    "low": 495.35,
+    "close": 495.55,
+    "volume": 1083.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:50:00",
+    "open": 495.6,
+    "high": 496.0,
+    "low": 495.5,
+    "close": 496.0,
+    "volume": 2989.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:51:00",
+    "open": 496.1,
+    "high": 496.45,
+    "low": 495.6,
+    "close": 495.6,
+    "volume": 3693.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:52:00",
+    "open": 495.55,
+    "high": 495.75,
+    "low": 495.35,
+    "close": 495.65,
+    "volume": 2649.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:53:00",
+    "open": 495.6,
+    "high": 495.6,
+    "low": 495.25,
+    "close": 495.3,
+    "volume": 602.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:54:00",
+    "open": 495.3,
+    "high": 495.55,
+    "low": 495.15,
+    "close": 495.15,
+    "volume": 653.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:55:00",
+    "open": 495.1,
+    "high": 495.6,
+    "low": 495.1,
+    "close": 495.6,
+    "volume": 758.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:56:00",
+    "open": 495.6,
+    "high": 495.6,
+    "low": 495.25,
+    "close": 495.45,
+    "volume": 1015.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:57:00",
+    "open": 495.45,
+    "high": 495.6,
+    "low": 495.25,
+    "close": 495.3,
+    "volume": 2873.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:58:00",
+    "open": 495.3,
+    "high": 495.6,
+    "low": 495.2,
+    "close": 495.2,
+    "volume": 1260.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T13:59:00",
+    "open": 495.45,
+    "high": 495.6,
+    "low": 495.25,
+    "close": 495.25,
+    "volume": 1922.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:00:00",
+    "open": 495.35,
+    "high": 496.0,
+    "low": 495.2,
+    "close": 495.7,
+    "volume": 7850.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:01:00",
+    "open": 495.9,
+    "high": 496.1,
+    "low": 495.65,
+    "close": 496.1,
+    "volume": 3678.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:02:00",
+    "open": 496.2,
+    "high": 496.25,
+    "low": 495.75,
+    "close": 496.1,
+    "volume": 18942.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:03:00",
+    "open": 496.2,
+    "high": 496.65,
+    "low": 496.15,
+    "close": 496.3,
+    "volume": 12145.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:04:00",
+    "open": 496.4,
+    "high": 496.75,
+    "low": 496.2,
+    "close": 496.4,
+    "volume": 2122.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:05:00",
+    "open": 496.55,
+    "high": 496.75,
+    "low": 496.4,
+    "close": 496.4,
+    "volume": 1865.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:06:00",
+    "open": 496.4,
+    "high": 497.2,
+    "low": 496.35,
+    "close": 497.0,
+    "volume": 7208.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:07:00",
+    "open": 497.2,
+    "high": 497.4,
+    "low": 496.6,
+    "close": 496.75,
+    "volume": 6780.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:08:00",
+    "open": 496.6,
+    "high": 496.85,
+    "low": 496.4,
+    "close": 496.75,
+    "volume": 17779.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:09:00",
+    "open": 496.75,
+    "high": 496.75,
+    "low": 496.3,
+    "close": 496.6,
+    "volume": 546.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:10:00",
+    "open": 496.3,
+    "high": 497.6,
+    "low": 496.3,
+    "close": 497.6,
+    "volume": 3802.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:11:00",
+    "open": 497.6,
+    "high": 497.95,
+    "low": 497.6,
+    "close": 497.6,
+    "volume": 1178.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:12:00",
+    "open": 497.75,
+    "high": 497.75,
+    "low": 497.3,
+    "close": 497.3,
+    "volume": 513.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:13:00",
+    "open": 497.3,
+    "high": 497.5,
+    "low": 497.0,
+    "close": 497.0,
+    "volume": 5756.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:14:00",
+    "open": 497.1,
+    "high": 497.25,
+    "low": 497.05,
+    "close": 497.2,
+    "volume": 2323.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:15:00",
+    "open": 497.25,
+    "high": 497.3,
+    "low": 497.0,
+    "close": 497.0,
+    "volume": 3544.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:16:00",
+    "open": 497.2,
+    "high": 497.45,
+    "low": 497.0,
+    "close": 497.15,
+    "volume": 2710.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:17:00",
+    "open": 497.4,
+    "high": 497.4,
+    "low": 497.15,
+    "close": 497.2,
+    "volume": 666.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:18:00",
+    "open": 497.15,
+    "high": 497.2,
+    "low": 496.6,
+    "close": 496.65,
+    "volume": 22601.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:19:00",
+    "open": 496.9,
+    "high": 497.2,
+    "low": 496.55,
+    "close": 496.95,
+    "volume": 16306.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:20:00",
+    "open": 497.05,
+    "high": 497.05,
+    "low": 496.5,
+    "close": 496.7,
+    "volume": 14316.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:21:00",
+    "open": 496.7,
+    "high": 496.85,
+    "low": 495.75,
+    "close": 495.95,
+    "volume": 5033.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:22:00",
+    "open": 495.7,
+    "high": 495.95,
+    "low": 495.6,
+    "close": 495.85,
+    "volume": 7447.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:23:00",
+    "open": 495.75,
+    "high": 496.2,
+    "low": 495.75,
+    "close": 496.0,
+    "volume": 7614.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:24:00",
+    "open": 496.0,
+    "high": 496.15,
+    "low": 495.7,
+    "close": 496.0,
+    "volume": 5902.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:25:00",
+    "open": 495.85,
+    "high": 496.05,
+    "low": 495.6,
+    "close": 495.8,
+    "volume": 6490.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:26:00",
+    "open": 495.8,
+    "high": 495.95,
+    "low": 495.65,
+    "close": 495.85,
+    "volume": 4253.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:27:00",
+    "open": 495.95,
+    "high": 496.0,
+    "low": 495.65,
+    "close": 495.85,
+    "volume": 4735.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:28:00",
+    "open": 495.85,
+    "high": 495.95,
+    "low": 495.6,
+    "close": 495.65,
+    "volume": 3387.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:29:00",
+    "open": 495.65,
+    "high": 496.0,
+    "low": 495.65,
+    "close": 495.7,
+    "volume": 5339.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:30:00",
+    "open": 495.7,
+    "high": 496.0,
+    "low": 495.65,
+    "close": 495.8,
+    "volume": 5630.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:31:00",
+    "open": 495.8,
+    "high": 496.1,
+    "low": 495.75,
+    "close": 495.75,
+    "volume": 3910.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:32:00",
+    "open": 495.75,
+    "high": 495.95,
+    "low": 495.6,
+    "close": 495.7,
+    "volume": 3911.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:33:00",
+    "open": 495.6,
+    "high": 495.95,
+    "low": 495.6,
+    "close": 495.75,
+    "volume": 7283.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:34:00",
+    "open": 495.75,
+    "high": 495.95,
+    "low": 495.65,
+    "close": 495.75,
+    "volume": 6741.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:35:00",
+    "open": 495.75,
+    "high": 495.9,
+    "low": 495.65,
+    "close": 495.75,
+    "volume": 3942.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:36:00",
+    "open": 495.8,
+    "high": 495.9,
+    "low": 495.2,
+    "close": 495.2,
+    "volume": 20043.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:37:00",
+    "open": 495.2,
+    "high": 495.25,
+    "low": 494.95,
+    "close": 494.95,
+    "volume": 9101.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:38:00",
+    "open": 494.95,
+    "high": 495.25,
+    "low": 494.9,
+    "close": 494.95,
+    "volume": 4332.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:39:00",
+    "open": 494.95,
+    "high": 495.0,
+    "low": 494.85,
+    "close": 494.95,
+    "volume": 1826.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:40:00",
+    "open": 495.0,
+    "high": 495.35,
+    "low": 494.95,
+    "close": 494.95,
+    "volume": 5809.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:41:00",
+    "open": 494.95,
+    "high": 495.0,
+    "low": 494.95,
+    "close": 495.0,
+    "volume": 3172.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:42:00",
+    "open": 495.0,
+    "high": 495.9,
+    "low": 494.95,
+    "close": 495.35,
+    "volume": 25435.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:43:00",
+    "open": 495.5,
+    "high": 495.95,
+    "low": 495.3,
+    "close": 495.75,
+    "volume": 44768.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:44:00",
+    "open": 496.4,
+    "high": 496.85,
+    "low": 496.15,
+    "close": 496.55,
+    "volume": 39335.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:45:00",
+    "open": 496.55,
+    "high": 496.95,
+    "low": 496.55,
+    "close": 496.95,
+    "volume": 12504.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:46:00",
+    "open": 496.95,
+    "high": 497.0,
+    "low": 496.45,
+    "close": 496.65,
+    "volume": 12863.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:47:00",
+    "open": 496.55,
+    "high": 496.8,
+    "low": 496.1,
+    "close": 496.75,
+    "volume": 11575.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:48:00",
+    "open": 496.75,
+    "high": 497.1,
+    "low": 496.75,
+    "close": 496.95,
+    "volume": 11738.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:49:00",
+    "open": 496.95,
+    "high": 497.2,
+    "low": 496.9,
+    "close": 497.0,
+    "volume": 20072.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:50:00",
+    "open": 496.95,
+    "high": 497.15,
+    "low": 496.85,
+    "close": 496.9,
+    "volume": 12242.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:51:00",
+    "open": 496.85,
+    "high": 497.15,
+    "low": 496.85,
+    "close": 496.85,
+    "volume": 17674.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:52:00",
+    "open": 497.0,
+    "high": 497.15,
+    "low": 496.9,
+    "close": 496.95,
+    "volume": 89404.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:53:00",
+    "open": 496.95,
+    "high": 497.7,
+    "low": 496.8,
+    "close": 497.7,
+    "volume": 23487.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:54:00",
+    "open": 497.4,
+    "high": 498.55,
+    "low": 497.35,
+    "close": 498.4,
+    "volume": 44058.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:55:00",
+    "open": 498.5,
+    "high": 498.85,
+    "low": 498.4,
+    "close": 498.4,
+    "volume": 19270.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:56:00",
+    "open": 498.4,
+    "high": 498.85,
+    "low": 498.4,
+    "close": 498.65,
+    "volume": 14956.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:57:00",
+    "open": 498.65,
+    "high": 498.7,
+    "low": 498.15,
+    "close": 498.7,
+    "volume": 12562.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:58:00",
+    "open": 498.7,
+    "high": 499.0,
+    "low": 498.6,
+    "close": 498.95,
+    "volume": 16243.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T14:59:00",
+    "open": 498.95,
+    "high": 499.2,
+    "low": 498.9,
+    "close": 499.05,
+    "volume": 15858.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:00:00",
+    "open": 499.05,
+    "high": 499.2,
+    "low": 498.8,
+    "close": 498.8,
+    "volume": 14565.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:01:00",
+    "open": 499.0,
+    "high": 499.15,
+    "low": 498.7,
+    "close": 499.0,
+    "volume": 11919.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:02:00",
+    "open": 499.0,
+    "high": 499.2,
+    "low": 498.55,
+    "close": 498.55,
+    "volume": 13875.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:03:00",
+    "open": 498.75,
+    "high": 498.85,
+    "low": 498.45,
+    "close": 498.8,
+    "volume": 15273.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:04:00",
+    "open": 498.95,
+    "high": 499.05,
+    "low": 498.7,
+    "close": 498.8,
+    "volume": 16486.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:05:00",
+    "open": 498.9,
+    "high": 499.2,
+    "low": 498.8,
+    "close": 498.85,
+    "volume": 21185.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:06:00",
+    "open": 498.9,
+    "high": 499.35,
+    "low": 498.6,
+    "close": 499.0,
+    "volume": 32166.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:07:00",
+    "open": 499.15,
+    "high": 499.35,
+    "low": 499.0,
+    "close": 499.1,
+    "volume": 13742.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:08:00",
+    "open": 499.1,
+    "high": 499.4,
+    "low": 499.1,
+    "close": 499.35,
+    "volume": 18436.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:09:00",
+    "open": 499.35,
+    "high": 499.35,
+    "low": 499.1,
+    "close": 499.25,
+    "volume": 14022.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:10:00",
+    "open": 499.1,
+    "high": 499.4,
+    "low": 498.8,
+    "close": 499.0,
+    "volume": 22629.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:11:00",
+    "open": 499.05,
+    "high": 499.35,
+    "low": 498.9,
+    "close": 499.2,
+    "volume": 18767.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:12:00",
+    "open": 499.1,
+    "high": 499.45,
+    "low": 499.1,
+    "close": 499.35,
+    "volume": 13533.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:13:00",
+    "open": 499.4,
+    "high": 499.4,
+    "low": 498.6,
+    "close": 498.85,
+    "volume": 26204.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:14:00",
+    "open": 498.95,
+    "high": 499.25,
+    "low": 498.7,
+    "close": 498.8,
+    "volume": 18837.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:15:00",
+    "open": 499.05,
+    "high": 499.15,
+    "low": 498.6,
+    "close": 498.75,
+    "volume": 26682.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:16:00",
+    "open": 498.7,
+    "high": 499.05,
+    "low": 498.2,
+    "close": 498.5,
+    "volume": 27156.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:17:00",
+    "open": 498.5,
+    "high": 498.75,
+    "low": 498.25,
+    "close": 498.65,
+    "volume": 16027.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:18:00",
+    "open": 498.5,
+    "high": 498.8,
+    "low": 498.25,
+    "close": 498.5,
+    "volume": 22308.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:19:00",
+    "open": 498.6,
+    "high": 498.8,
+    "low": 498.15,
+    "close": 498.15,
+    "volume": 29317.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:20:00",
+    "open": 498.35,
+    "high": 498.45,
+    "low": 498.05,
+    "close": 498.05,
+    "volume": 33727.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:21:00",
+    "open": 498.15,
+    "high": 498.55,
+    "low": 498.05,
+    "close": 498.05,
+    "volume": 17497.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:22:00",
+    "open": 498.3,
+    "high": 498.3,
+    "low": 498.0,
+    "close": 498.25,
+    "volume": 16104.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:23:00",
+    "open": 498.25,
+    "high": 498.5,
+    "low": 498.15,
+    "close": 498.25,
+    "volume": 30197.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:24:00",
+    "open": 498.25,
+    "high": 498.4,
+    "low": 497.45,
+    "close": 497.5,
+    "volume": 33523.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:25:00",
+    "open": 497.4,
+    "high": 497.9,
+    "low": 497.25,
+    "close": 497.7,
+    "volume": 27799.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:26:00",
+    "open": 497.95,
+    "high": 498.0,
+    "low": 497.5,
+    "close": 497.75,
+    "volume": 20680.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:27:00",
+    "open": 497.85,
+    "high": 498.85,
+    "low": 497.55,
+    "close": 498.65,
+    "volume": 31379.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:28:00",
+    "open": 498.65,
+    "high": 498.65,
+    "low": 497.35,
+    "close": 497.95,
+    "volume": 10667.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-01T15:29:00",
+    "open": 497.95,
+    "high": 498.2,
+    "low": 497.35,
+    "close": 497.45,
+    "volume": 6874.0,
+    "symbol": "HINDPETRO",
+    "source": "dhan_intraday_1m"
+  }
+]

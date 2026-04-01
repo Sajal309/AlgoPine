@@ -1,0 +1,10 @@
+scan_date,execution_date,symbol,setup_type,score,regime,risk_multiplier,trigger_price,stop_price
+2026-03-20,2026-03-23,BELRISE,potent_day,0.909397,weak,0.0,191.8,180.37
+2026-03-20,2026-03-23,PIRAMALFIN,ema_compression,0.886311,weak,0.0,1858.5,1791.2
+2026-03-20,2026-03-23,LUPIN,ema_compression,0.840951,weak,0.0,2337.8,2265.1
+2026-03-23,2026-03-24,PIRAMALFIN,ema_compression,0.902668,weak,0.0,1834.3,1739.2
+2026-03-24,2026-03-25,LINDEINDIA,potent_day,0.986239,weak,0.0,7515.0,6854.5
+2026-03-24,2026-03-25,LUPIN,ema_compression,0.900688,weak,0.0,2348.9,2280.5
+2026-03-24,2026-03-25,PIRAMALFIN,inside_day,0.870528,weak,0.0,1823.6,1780.0
+2026-03-24,2026-03-25,GRANULES,potent_day,0.84094,weak,0.0,610.0,574.55
+2026-03-24,2026-03-25,SYRMA,potent_day,0.801835,weak,0.0,801.05,755.0

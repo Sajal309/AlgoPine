@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 726.4,
+    "high": 732.9,
+    "low": 725.45,
+    "close": 731.4,
+    "volume": 1044767.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 731.6,
+    "high": 746.2,
+    "low": 731.5,
+    "close": 741.9,
+    "volume": 2961872.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 742.0,
+    "high": 742.95,
+    "low": 732.05,
+    "close": 734.75,
+    "volume": 1252252.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 754.75,
+    "high": 754.75,
+    "low": 734.8,
+    "close": 738.6,
+    "volume": 2251956.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 740.0,
+    "high": 740.45,
+    "low": 726.0,
+    "close": 731.7,
+    "volume": 1035892.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 730.8,
+    "high": 736.0,
+    "low": 728.7,
+    "close": 730.6,
+    "volume": 455182.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 731.2,
+    "high": 734.85,
+    "low": 724.45,
+    "close": 732.5,
+    "volume": 1455793.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 734.0,
+    "high": 737.7,
+    "low": 728.9,
+    "close": 734.55,
+    "volume": 2564874.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 736.45,
+    "high": 738.9,
+    "low": 729.9,
+    "close": 734.1,
+    "volume": 1297516.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 738.95,
+    "high": 738.95,
+    "low": 731.7,
+    "close": 734.55,
+    "volume": 1040773.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 734.05,
+    "high": 735.95,
+    "low": 724.05,
+    "close": 727.5,
+    "volume": 2023144.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 729.95,
+    "high": 731.75,
+    "low": 719.55,
+    "close": 723.9,
+    "volume": 1685896.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 730.0,
+    "high": 730.0,
+    "low": 709.95,
+    "close": 711.9,
+    "volume": 5946154.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 713.8,
+    "high": 724.1,
+    "low": 713.4,
+    "close": 719.75,
+    "volume": 1972919.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 721.0,
+    "high": 723.9,
+    "low": 716.0,
+    "close": 720.15,
+    "volume": 3589676.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 720.15,
+    "high": 729.15,
+    "low": 714.4,
+    "close": 716.85,
+    "volume": 1425905.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 720.4,
+    "high": 721.5,
+    "low": 704.5,
+    "close": 706.0,
+    "volume": 1832965.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 709.0,
+    "high": 713.75,
+    "low": 700.05,
+    "close": 707.55,
+    "volume": 2131661.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 710.4,
+    "high": 711.35,
+    "low": 702.1,
+    "close": 703.6,
+    "volume": 1751179.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 703.6,
+    "high": 704.75,
+    "low": 695.65,
+    "close": 698.35,
+    "volume": 2170529.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 695.1,
+    "high": 703.0,
+    "low": 690.3,
+    "close": 698.7,
+    "volume": 2398826.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 698.7,
+    "high": 702.15,
+    "low": 693.5,
+    "close": 697.4,
+    "volume": 1891260.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 697.0,
+    "high": 704.6,
+    "low": 691.3,
+    "close": 701.75,
+    "volume": 2015531.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 700.0,
+    "high": 712.75,
+    "low": 697.6,
+    "close": 710.95,
+    "volume": 1495780.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 715.0,
+    "high": 716.75,
+    "low": 703.95,
+    "close": 715.55,
+    "volume": 1988455.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 715.95,
+    "high": 721.95,
+    "low": 711.25,
+    "close": 714.95,
+    "volume": 1864614.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 710.0,
+    "high": 713.95,
+    "low": 707.0,
+    "close": 710.8,
+    "volume": 1546833.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 706.5,
+    "high": 717.85,
+    "low": 704.35,
+    "close": 715.85,
+    "volume": 1809553.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 717.5,
+    "high": 719.55,
+    "low": 712.5,
+    "close": 714.3,
+    "volume": 1412130.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 709.9,
+    "high": 716.9,
+    "low": 708.45,
+    "close": 713.35,
+    "volume": 1598740.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 713.35,
+    "high": 717.45,
+    "low": 707.0,
+    "close": 708.2,
+    "volume": 632893.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 708.25,
+    "high": 713.0,
+    "low": 705.2,
+    "close": 710.2,
+    "volume": 2960078.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 710.0,
+    "high": 726.95,
+    "low": 708.4,
+    "close": 725.7,
+    "volume": 1205842.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 728.5,
+    "high": 739.5,
+    "low": 726.95,
+    "close": 735.15,
+    "volume": 1707666.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 735.1,
+    "high": 742.0,
+    "low": 726.3,
+    "close": 727.35,
+    "volume": 1394719.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 729.1,
+    "high": 729.9,
+    "low": 718.0,
+    "close": 722.05,
+    "volume": 81792.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 722.0,
+    "high": 736.5,
+    "low": 720.2,
+    "close": 724.8,
+    "volume": 1679459.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 724.8,
+    "high": 727.9,
+    "low": 713.0,
+    "close": 725.85,
+    "volume": 1279440.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 725.95,
+    "high": 728.6,
+    "low": 717.0,
+    "close": 723.6,
+    "volume": 1032827.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 720.1,
+    "high": 730.0,
+    "low": 716.0,
+    "close": 720.05,
+    "volume": 2259608.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 720.1,
+    "high": 724.4,
+    "low": 718.85,
+    "close": 721.8,
+    "volume": 1943057.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 720.0,
+    "high": 724.7,
+    "low": 717.15,
+    "close": 721.5,
+    "volume": 1504657.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 721.5,
+    "high": 728.65,
+    "low": 718.65,
+    "close": 719.95,
+    "volume": 1185320.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 716.3,
+    "high": 724.9,
+    "low": 716.25,
+    "close": 722.2,
+    "volume": 713200.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 718.0,
+    "high": 720.8,
+    "low": 715.35,
+    "close": 717.3,
+    "volume": 605166.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 715.0,
+    "high": 720.5,
+    "low": 711.2,
+    "close": 713.15,
+    "volume": 670236.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 716.0,
+    "high": 716.0,
+    "low": 705.8,
+    "close": 711.6,
+    "volume": 453081.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 713.9,
+    "high": 720.9,
+    "low": 710.45,
+    "close": 719.25,
+    "volume": 337191.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 718.45,
+    "high": 718.45,
+    "low": 709.7,
+    "close": 713.0,
+    "volume": 2399280.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 713.5,
+    "high": 725.1,
+    "low": 706.75,
+    "close": 720.95,
+    "volume": 2394231.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 720.95,
+    "high": 727.15,
+    "low": 718.0,
+    "close": 722.0,
+    "volume": 698548.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 722.0,
+    "high": 741.85,
+    "low": 712.4,
+    "close": 738.7,
+    "volume": 2572321.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 753.5,
+    "high": 764.65,
+    "low": 750.2,
+    "close": 760.7,
+    "volume": 3726013.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 757.95,
+    "high": 765.3,
+    "low": 753.05,
+    "close": 756.45,
+    "volume": 2300354.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 753.9,
+    "high": 756.4,
+    "low": 745.85,
+    "close": 748.15,
+    "volume": 2500810.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 748.0,
+    "high": 751.9,
+    "low": 733.35,
+    "close": 736.15,
+    "volume": 1605550.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 733.35,
+    "high": 743.0,
+    "low": 733.0,
+    "close": 739.9,
+    "volume": 1754099.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 740.9,
+    "high": 742.9,
+    "low": 730.35,
+    "close": 735.95,
+    "volume": 4028756.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 735.0,
+    "high": 736.15,
+    "low": 728.0,
+    "close": 731.35,
+    "volume": 968184.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 731.05,
+    "high": 737.5,
+    "low": 727.4,
+    "close": 734.1,
+    "volume": 1984835.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 736.4,
+    "high": 738.5,
+    "low": 720.55,
+    "close": 727.4,
+    "volume": 1934840.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 727.4,
+    "high": 728.9,
+    "low": 715.0,
+    "close": 717.4,
+    "volume": 1314458.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 717.7,
+    "high": 721.35,
+    "low": 711.05,
+    "close": 718.95,
+    "volume": 2277267.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 720.5,
+    "high": 724.1,
+    "low": 713.05,
+    "close": 717.35,
+    "volume": 2439574.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 717.9,
+    "high": 719.65,
+    "low": 708.5,
+    "close": 710.65,
+    "volume": 1403587.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 711.8,
+    "high": 715.55,
+    "low": 707.25,
+    "close": 714.65,
+    "volume": 1425940.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 716.0,
+    "high": 737.8,
+    "low": 713.05,
+    "close": 736.65,
+    "volume": 2651174.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 737.8,
+    "high": 739.5,
+    "low": 726.1,
+    "close": 729.3,
+    "volume": 2300562.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 725.0,
+    "high": 735.0,
+    "low": 722.4,
+    "close": 730.5,
+    "volume": 1120548.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 730.5,
+    "high": 735.55,
+    "low": 721.55,
+    "close": 724.75,
+    "volume": 1196695.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 724.75,
+    "high": 730.3,
+    "low": 719.1,
+    "close": 724.7,
+    "volume": 1627878.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 726.95,
+    "high": 728.0,
+    "low": 718.7,
+    "close": 727.05,
+    "volume": 1794314.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 729.6,
+    "high": 738.75,
+    "low": 722.0,
+    "close": 737.65,
+    "volume": 1525769.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 740.0,
+    "high": 750.6,
+    "low": 736.25,
+    "close": 738.8,
+    "volume": 1942539.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 738.0,
+    "high": 741.35,
+    "low": 734.1,
+    "close": 738.15,
+    "volume": 877616.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 743.55,
+    "high": 743.55,
+    "low": 733.9,
+    "close": 742.45,
+    "volume": 1076550.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 743.45,
+    "high": 743.5,
+    "low": 732.6,
+    "close": 741.2,
+    "volume": 1082044.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 741.2,
+    "high": 743.45,
+    "low": 737.5,
+    "close": 739.25,
+    "volume": 1844499.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 739.7,
+    "high": 739.95,
+    "low": 727.7,
+    "close": 737.35,
+    "volume": 1215107.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 739.0,
+    "high": 740.25,
+    "low": 731.05,
+    "close": 734.75,
+    "volume": 921626.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 735.05,
+    "high": 746.5,
+    "low": 732.7,
+    "close": 743.3,
+    "volume": 996756.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 745.0,
+    "high": 755.0,
+    "low": 743.0,
+    "close": 753.1,
+    "volume": 1469144.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 753.4,
+    "high": 753.6,
+    "low": 736.35,
+    "close": 739.1,
+    "volume": 3422069.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 740.5,
+    "high": 752.7,
+    "low": 737.7,
+    "close": 750.6,
+    "volume": 578363.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 755.0,
+    "high": 762.85,
+    "low": 746.0,
+    "close": 760.45,
+    "volume": 710787.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 760.45,
+    "high": 765.25,
+    "low": 751.2,
+    "close": 757.75,
+    "volume": 933700.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 768.0,
+    "high": 775.2,
+    "low": 752.5,
+    "close": 773.05,
+    "volume": 2638604.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 776.0,
+    "high": 780.0,
+    "low": 767.05,
+    "close": 779.05,
+    "volume": 1894536.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 776.0,
+    "high": 779.15,
+    "low": 771.5,
+    "close": 773.8,
+    "volume": 2185434.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 773.55,
+    "high": 773.55,
+    "low": 756.35,
+    "close": 758.8,
+    "volume": 3203911.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 758.8,
+    "high": 764.7,
+    "low": 751.8,
+    "close": 753.45,
+    "volume": 1127242.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 753.45,
+    "high": 757.6,
+    "low": 748.85,
+    "close": 756.2,
+    "volume": 1042221.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 756.9,
+    "high": 760.5,
+    "low": 751.7,
+    "close": 756.05,
+    "volume": 1397021.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 753.15,
+    "high": 758.4,
+    "low": 747.1,
+    "close": 749.8,
+    "volume": 720895.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 758.15,
+    "high": 764.3,
+    "low": 749.8,
+    "close": 760.15,
+    "volume": 2731620.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 760.0,
+    "high": 765.05,
+    "low": 752.65,
+    "close": 760.6,
+    "volume": 1167269.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 762.0,
+    "high": 762.9,
+    "low": 746.75,
+    "close": 749.55,
+    "volume": 1100332.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 748.05,
+    "high": 752.7,
+    "low": 740.6,
+    "close": 747.95,
+    "volume": 1338880.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 750.0,
+    "high": 757.45,
+    "low": 747.0,
+    "close": 751.75,
+    "volume": 2527936.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 751.75,
+    "high": 754.0,
+    "low": 738.85,
+    "close": 740.95,
+    "volume": 1755248.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 752.7,
+    "high": 752.7,
+    "low": 741.05,
+    "close": 745.8,
+    "volume": 2681953.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 754.0,
+    "high": 756.0,
+    "low": 721.35,
+    "close": 736.65,
+    "volume": 5105125.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 734.0,
+    "high": 735.85,
+    "low": 725.1,
+    "close": 729.95,
+    "volume": 1159830.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 725.0,
+    "high": 735.0,
+    "low": 719.05,
+    "close": 729.8,
+    "volume": 4195864.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 733.3,
+    "high": 734.5,
+    "low": 716.8,
+    "close": 720.65,
+    "volume": 574440.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 725.0,
+    "high": 726.35,
+    "low": 708.3,
+    "close": 722.4,
+    "volume": 3074659.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 735.0,
+    "high": 742.65,
+    "low": 722.85,
+    "close": 732.85,
+    "volume": 2982558.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 731.85,
+    "high": 741.35,
+    "low": 724.65,
+    "close": 733.4,
+    "volume": 1287885.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 738.0,
+    "high": 749.65,
+    "low": 731.5,
+    "close": 748.3,
+    "volume": 2400386.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 752.2,
+    "high": 753.35,
+    "low": 740.6,
+    "close": 752.75,
+    "volume": 1737323.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 758.0,
+    "high": 758.0,
+    "low": 751.1,
+    "close": 754.85,
+    "volume": 1609570.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 755.7,
+    "high": 766.2,
+    "low": 749.4,
+    "close": 764.85,
+    "volume": 1514663.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 765.6,
+    "high": 772.25,
+    "low": 762.7,
+    "close": 770.4,
+    "volume": 1100783.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 770.4,
+    "high": 773.15,
+    "low": 768.1,
+    "close": 770.65,
+    "volume": 1374355.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 769.0,
+    "high": 771.85,
+    "low": 757.85,
+    "close": 760.15,
+    "volume": 966405.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 762.55,
+    "high": 774.0,
+    "low": 757.0,
+    "close": 772.85,
+    "volume": 731192.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 773.7,
+    "high": 776.75,
+    "low": 770.85,
+    "close": 774.6,
+    "volume": 684887.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 774.6,
+    "high": 798.0,
+    "low": 773.6,
+    "close": 795.95,
+    "volume": 2437994.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 795.95,
+    "high": 800.0,
+    "low": 776.1,
+    "close": 780.15,
+    "volume": 1689988.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 779.4,
+    "high": 793.6,
+    "low": 775.15,
+    "close": 788.2,
+    "volume": 974730.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 795.0,
+    "high": 804.95,
+    "low": 787.2,
+    "close": 801.45,
+    "volume": 1445444.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 802.55,
+    "high": 813.5,
+    "low": 801.0,
+    "close": 810.35,
+    "volume": 1949882.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 810.35,
+    "high": 811.6,
+    "low": 801.75,
+    "close": 806.35,
+    "volume": 1360182.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 808.0,
+    "high": 809.85,
+    "low": 798.8,
+    "close": 805.75,
+    "volume": 829778.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 805.75,
+    "high": 807.9,
+    "low": 786.75,
+    "close": 788.65,
+    "volume": 2505181.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 770.1,
+    "high": 789.2,
+    "low": 769.8,
+    "close": 779.15,
+    "volume": 752861.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 782.1,
+    "high": 785.95,
+    "low": 768.9,
+    "close": 771.85,
+    "volume": 1179796.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 772.2,
+    "high": 782.95,
+    "low": 769.8,
+    "close": 778.85,
+    "volume": 1014521.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 779.8,
+    "high": 790.6,
+    "low": 776.5,
+    "close": 785.25,
+    "volume": 2431135.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 783.05,
+    "high": 783.9,
+    "low": 770.8,
+    "close": 778.0,
+    "volume": 1743703.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 779.95,
+    "high": 792.75,
+    "low": 779.95,
+    "close": 789.9,
+    "volume": 1615258.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 790.0,
+    "high": 792.9,
+    "low": 759.3,
+    "close": 761.6,
+    "volume": 1027261.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 762.0,
+    "high": 764.3,
+    "low": 749.35,
+    "close": 757.15,
+    "volume": 4308894.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 754.0,
+    "high": 767.5,
+    "low": 750.35,
+    "close": 752.4,
+    "volume": 2232192.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 751.1,
+    "high": 752.95,
+    "low": 738.5,
+    "close": 750.1,
+    "volume": 1976708.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 750.1,
+    "high": 757.5,
+    "low": 742.8,
+    "close": 754.75,
+    "volume": 1054603.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 754.75,
+    "high": 759.45,
+    "low": 750.4,
+    "close": 756.0,
+    "volume": 1461880.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 746.1,
+    "high": 752.2,
+    "low": 734.0,
+    "close": 741.25,
+    "volume": 1305425.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 750.0,
+    "high": 750.0,
+    "low": 740.2,
+    "close": 744.3,
+    "volume": 1478190.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 734.8,
+    "high": 744.8,
+    "low": 723.55,
+    "close": 725.3,
+    "volume": 1774602.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 732.0,
+    "high": 745.4,
+    "low": 724.45,
+    "close": 739.1,
+    "volume": 1852576.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 747.9,
+    "high": 758.75,
+    "low": 743.1,
+    "close": 753.75,
+    "volume": 1755316.0,
+    "symbol": "MARICO",
+    "source": "dhan_daily"
+  }
+]

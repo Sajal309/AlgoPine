@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 331.2,
+    "high": 336.4,
+    "low": 331.05,
+    "close": 335.15,
+    "volume": 1345273.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 337.05,
+    "high": 337.5,
+    "low": 331.25,
+    "close": 333.7,
+    "volume": 1224187.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 335.0,
+    "high": 335.15,
+    "low": 330.7,
+    "close": 332.6,
+    "volume": 1280428.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 337.0,
+    "high": 337.0,
+    "low": 326.5,
+    "close": 327.85,
+    "volume": 1544039.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 327.8,
+    "high": 329.8,
+    "low": 325.25,
+    "close": 327.6,
+    "volume": 1589492.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 328.6,
+    "high": 335.0,
+    "low": 325.25,
+    "close": 327.0,
+    "volume": 1199089.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 328.0,
+    "high": 328.05,
+    "low": 321.0,
+    "close": 321.95,
+    "volume": 1939329.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 324.5,
+    "high": 325.4,
+    "low": 317.0,
+    "close": 317.8,
+    "volume": 3439176.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 319.0,
+    "high": 320.15,
+    "low": 314.25,
+    "close": 315.2,
+    "volume": 3190684.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 318.1,
+    "high": 318.1,
+    "low": 313.55,
+    "close": 314.45,
+    "volume": 1571326.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 315.15,
+    "high": 319.45,
+    "low": 309.6,
+    "close": 311.85,
+    "volume": 3227840.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 312.8,
+    "high": 315.0,
+    "low": 311.0,
+    "close": 313.95,
+    "volume": 1968239.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 315.6,
+    "high": 318.75,
+    "low": 313.65,
+    "close": 315.05,
+    "volume": 1842251.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 319.0,
+    "high": 319.0,
+    "low": 314.7,
+    "close": 316.85,
+    "volume": 1630108.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 317.95,
+    "high": 317.95,
+    "low": 313.0,
+    "close": 313.95,
+    "volume": 1453920.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 314.0,
+    "high": 314.5,
+    "low": 307.1,
+    "close": 308.75,
+    "volume": 2438609.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 309.3,
+    "high": 309.6,
+    "low": 302.5,
+    "close": 305.35,
+    "volume": 2832595.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 305.05,
+    "high": 306.6,
+    "low": 299.0,
+    "close": 300.05,
+    "volume": 2221061.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 300.0,
+    "high": 300.9,
+    "low": 295.4,
+    "close": 299.25,
+    "volume": 4969829.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 299.25,
+    "high": 300.05,
+    "low": 290.35,
+    "close": 292.6,
+    "volume": 5080459.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 294.9,
+    "high": 295.6,
+    "low": 292.1,
+    "close": 293.65,
+    "volume": 2414846.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 294.0,
+    "high": 295.5,
+    "low": 286.0,
+    "close": 291.3,
+    "volume": 4550209.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 291.35,
+    "high": 294.55,
+    "low": 289.3,
+    "close": 293.1,
+    "volume": 2403173.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 295.0,
+    "high": 296.05,
+    "low": 292.35,
+    "close": 295.2,
+    "volume": 2633199.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 297.85,
+    "high": 297.85,
+    "low": 288.1,
+    "close": 289.05,
+    "volume": 2671943.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 290.0,
+    "high": 291.1,
+    "low": 286.1,
+    "close": 287.5,
+    "volume": 2004020.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 289.8,
+    "high": 289.8,
+    "low": 285.0,
+    "close": 285.95,
+    "volume": 3609043.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 287.4,
+    "high": 287.95,
+    "low": 283.15,
+    "close": 284.55,
+    "volume": 4736898.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 286.4,
+    "high": 290.5,
+    "low": 284.8,
+    "close": 287.75,
+    "volume": 2686053.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 288.55,
+    "high": 288.55,
+    "low": 283.4,
+    "close": 284.5,
+    "volume": 2656931.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 285.2,
+    "high": 286.4,
+    "low": 278.0,
+    "close": 280.1,
+    "volume": 5279016.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 282.3,
+    "high": 288.95,
+    "low": 281.35,
+    "close": 288.4,
+    "volume": 3813531.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 290.0,
+    "high": 291.35,
+    "low": 285.35,
+    "close": 288.6,
+    "volume": 2388997.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 289.0,
+    "high": 291.3,
+    "low": 286.0,
+    "close": 287.5,
+    "volume": 1778582.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 289.05,
+    "high": 289.1,
+    "low": 285.85,
+    "close": 287.05,
+    "volume": 2852534.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 290.15,
+    "high": 290.3,
+    "low": 287.6,
+    "close": 288.6,
+    "volume": 318168.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 290.0,
+    "high": 293.05,
+    "low": 287.65,
+    "close": 290.95,
+    "volume": 2839746.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 292.75,
+    "high": 294.5,
+    "low": 289.0,
+    "close": 293.35,
+    "volume": 3224313.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 296.9,
+    "high": 296.9,
+    "low": 291.5,
+    "close": 292.05,
+    "volume": 3112928.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 292.8,
+    "high": 293.0,
+    "low": 287.5,
+    "close": 290.3,
+    "volume": 4533574.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 291.45,
+    "high": 292.5,
+    "low": 288.75,
+    "close": 291.05,
+    "volume": 2939138.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 291.0,
+    "high": 291.7,
+    "low": 284.7,
+    "close": 286.65,
+    "volume": 3894928.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 286.65,
+    "high": 289.3,
+    "low": 281.95,
+    "close": 282.7,
+    "volume": 4577706.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 282.7,
+    "high": 285.4,
+    "low": 280.85,
+    "close": 284.1,
+    "volume": 3215109.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 285.0,
+    "high": 286.0,
+    "low": 282.4,
+    "close": 283.25,
+    "volume": 2340525.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 283.5,
+    "high": 284.35,
+    "low": 276.4,
+    "close": 278.55,
+    "volume": 2344095.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 273.0,
+    "high": 279.8,
+    "low": 269.1,
+    "close": 277.15,
+    "volume": 6292556.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 277.15,
+    "high": 286.35,
+    "low": 276.05,
+    "close": 280.3,
+    "volume": 5652838.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 280.4,
+    "high": 280.95,
+    "low": 273.65,
+    "close": 279.1,
+    "volume": 2263086.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 280.15,
+    "high": 282.65,
+    "low": 278.3,
+    "close": 281.3,
+    "volume": 4617350.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 282.65,
+    "high": 282.7,
+    "low": 276.35,
+    "close": 278.6,
+    "volume": 2083208.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 278.45,
+    "high": 279.6,
+    "low": 274.35,
+    "close": 276.15,
+    "volume": 3368751.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 276.15,
+    "high": 278.2,
+    "low": 273.65,
+    "close": 274.35,
+    "volume": 1786175.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 274.45,
+    "high": 277.9,
+    "low": 271.15,
+    "close": 273.1,
+    "volume": 2176991.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 273.75,
+    "high": 275.25,
+    "low": 272.8,
+    "close": 274.3,
+    "volume": 2675917.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 275.95,
+    "high": 275.95,
+    "low": 268.9,
+    "close": 270.0,
+    "volume": 2348660.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 269.95,
+    "high": 271.25,
+    "low": 265.95,
+    "close": 267.35,
+    "volume": 1797104.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 267.95,
+    "high": 269.85,
+    "low": 265.0,
+    "close": 265.4,
+    "volume": 1795957.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 265.0,
+    "high": 265.55,
+    "low": 262.15,
+    "close": 265.05,
+    "volume": 2618236.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 265.95,
+    "high": 271.85,
+    "low": 264.4,
+    "close": 268.35,
+    "volume": 2945617.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 269.05,
+    "high": 269.25,
+    "low": 266.15,
+    "close": 266.65,
+    "volume": 1488268.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 266.75,
+    "high": 267.8,
+    "low": 264.6,
+    "close": 265.35,
+    "volume": 1077848.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 266.0,
+    "high": 267.15,
+    "low": 261.6,
+    "close": 262.45,
+    "volume": 2493309.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 263.75,
+    "high": 264.7,
+    "low": 260.25,
+    "close": 260.9,
+    "volume": 1457185.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 260.9,
+    "high": 261.8,
+    "low": 255.25,
+    "close": 255.85,
+    "volume": 4895978.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 255.1,
+    "high": 261.8,
+    "low": 255.1,
+    "close": 258.9,
+    "volume": 1906296.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 260.05,
+    "high": 263.35,
+    "low": 257.5,
+    "close": 260.1,
+    "volume": 2322140.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 260.1,
+    "high": 260.5,
+    "low": 251.55,
+    "close": 252.7,
+    "volume": 1788625.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 252.3,
+    "high": 254.85,
+    "low": 250.1,
+    "close": 253.15,
+    "volume": 1704967.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 253.5,
+    "high": 256.3,
+    "low": 249.0,
+    "close": 249.9,
+    "volume": 2069091.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 249.95,
+    "high": 252.55,
+    "low": 248.4,
+    "close": 251.5,
+    "volume": 1659999.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 251.9,
+    "high": 255.25,
+    "low": 250.3,
+    "close": 254.1,
+    "volume": 1205605.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 254.0,
+    "high": 254.0,
+    "low": 251.2,
+    "close": 253.05,
+    "volume": 757160.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 252.8,
+    "high": 254.7,
+    "low": 251.55,
+    "close": 252.45,
+    "volume": 1629647.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 253.15,
+    "high": 253.6,
+    "low": 248.0,
+    "close": 249.15,
+    "volume": 1706218.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 250.6,
+    "high": 264.3,
+    "low": 250.0,
+    "close": 255.65,
+    "volume": 15018319.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 255.65,
+    "high": 256.95,
+    "low": 250.75,
+    "close": 255.6,
+    "volume": 3766354.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 259.95,
+    "high": 260.6,
+    "low": 256.95,
+    "close": 259.1,
+    "volume": 3417868.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 260.9,
+    "high": 261.35,
+    "low": 257.45,
+    "close": 259.7,
+    "volume": 2771302.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 260.0,
+    "high": 261.0,
+    "low": 256.75,
+    "close": 257.4,
+    "volume": 1650819.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 257.4,
+    "high": 259.2,
+    "low": 255.75,
+    "close": 256.85,
+    "volume": 1421040.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 257.9,
+    "high": 258.0,
+    "low": 253.8,
+    "close": 255.4,
+    "volume": 1235378.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 255.0,
+    "high": 255.4,
+    "low": 250.6,
+    "close": 251.6,
+    "volume": 2674749.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 252.0,
+    "high": 253.6,
+    "low": 247.5,
+    "close": 252.25,
+    "volume": 3355281.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 252.3,
+    "high": 254.15,
+    "low": 248.3,
+    "close": 249.25,
+    "volume": 1673462.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 250.0,
+    "high": 255.9,
+    "low": 247.9,
+    "close": 252.1,
+    "volume": 7080593.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 252.7,
+    "high": 260.9,
+    "low": 250.5,
+    "close": 259.75,
+    "volume": 5740102.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 260.5,
+    "high": 262.85,
+    "low": 257.3,
+    "close": 259.9,
+    "volume": 3372581.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 261.0,
+    "high": 265.9,
+    "low": 259.3,
+    "close": 263.45,
+    "volume": 3737947.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 264.0,
+    "high": 266.0,
+    "low": 256.75,
+    "close": 257.65,
+    "volume": 2677012.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 257.75,
+    "high": 259.05,
+    "low": 250.0,
+    "close": 252.35,
+    "volume": 3912266.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 251.5,
+    "high": 252.85,
+    "low": 247.0,
+    "close": 251.15,
+    "volume": 2834350.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 251.9,
+    "high": 253.9,
+    "low": 248.15,
+    "close": 252.8,
+    "volume": 2258568.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 252.6,
+    "high": 256.0,
+    "low": 251.65,
+    "close": 254.7,
+    "volume": 1388641.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 255.0,
+    "high": 256.9,
+    "low": 250.0,
+    "close": 251.2,
+    "volume": 1899361.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 251.2,
+    "high": 251.35,
+    "low": 242.7,
+    "close": 243.2,
+    "volume": 2400212.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 243.35,
+    "high": 244.75,
+    "low": 232.05,
+    "close": 233.6,
+    "volume": 5202703.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 232.9,
+    "high": 235.55,
+    "low": 228.85,
+    "close": 232.25,
+    "volume": 4280088.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 235.95,
+    "high": 236.4,
+    "low": 229.0,
+    "close": 229.65,
+    "volume": 3048234.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 232.8,
+    "high": 232.8,
+    "low": 223.75,
+    "close": 225.3,
+    "volume": 3859058.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 226.0,
+    "high": 226.0,
+    "low": 219.5,
+    "close": 222.15,
+    "volume": 4314040.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 222.7,
+    "high": 227.15,
+    "low": 222.15,
+    "close": 225.4,
+    "volume": 4143799.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 226.9,
+    "high": 226.9,
+    "low": 218.7,
+    "close": 221.7,
+    "volume": 3914866.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 219.6,
+    "high": 222.75,
+    "low": 217.4,
+    "close": 221.45,
+    "volume": 4231737.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 222.95,
+    "high": 231.86,
+    "low": 221.2,
+    "close": 225.9,
+    "volume": 3034657.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 226.47,
+    "high": 227.0,
+    "low": 219.15,
+    "close": 225.41,
+    "volume": 3743357.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 234.97,
+    "high": 239.49,
+    "low": 229.48,
+    "close": 232.69,
+    "volume": 4511140.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 232.81,
+    "high": 246.7,
+    "low": 232.1,
+    "close": 244.06,
+    "volume": 9631168.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 245.74,
+    "high": 247.84,
+    "low": 241.71,
+    "close": 246.63,
+    "volume": 3565459.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 246.95,
+    "high": 247.55,
+    "low": 241.99,
+    "close": 245.03,
+    "volume": 2074085.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 245.06,
+    "high": 263.8,
+    "low": 243.05,
+    "close": 262.92,
+    "volume": 8983263.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 264.0,
+    "high": 269.2,
+    "low": 260.6,
+    "close": 261.66,
+    "volume": 5938522.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 261.99,
+    "high": 267.25,
+    "low": 261.07,
+    "close": 266.04,
+    "volume": 2779422.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 265.0,
+    "high": 267.69,
+    "low": 261.19,
+    "close": 264.4,
+    "volume": 3035533.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 264.0,
+    "high": 269.85,
+    "low": 255.9,
+    "close": 267.52,
+    "volume": 4504154.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 268.0,
+    "high": 274.25,
+    "low": 265.1,
+    "close": 272.66,
+    "volume": 5983086.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 273.0,
+    "high": 274.77,
+    "low": 268.0,
+    "close": 270.55,
+    "volume": 4061488.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 271.0,
+    "high": 273.07,
+    "low": 267.5,
+    "close": 272.52,
+    "volume": 1942687.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 273.0,
+    "high": 273.0,
+    "low": 265.0,
+    "close": 265.9,
+    "volume": 1943913.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 265.0,
+    "high": 271.57,
+    "low": 264.2,
+    "close": 265.43,
+    "volume": 1924449.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 269.5,
+    "high": 269.5,
+    "low": 263.35,
+    "close": 265.46,
+    "volume": 1685792.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 263.6,
+    "high": 264.91,
+    "low": 259.11,
+    "close": 262.43,
+    "volume": 1381957.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 264.0,
+    "high": 267.6,
+    "low": 260.56,
+    "close": 263.3,
+    "volume": 1630052.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 263.3,
+    "high": 265.41,
+    "low": 260.2,
+    "close": 262.5,
+    "volume": 1643704.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 262.8,
+    "high": 263.73,
+    "low": 255.8,
+    "close": 257.85,
+    "volume": 2045333.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 247.0,
+    "high": 256.4,
+    "low": 246.6,
+    "close": 253.45,
+    "volume": 3967184.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 248.0,
+    "high": 248.25,
+    "low": 243.15,
+    "close": 245.35,
+    "volume": 2658747.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 247.2,
+    "high": 251.1,
+    "low": 241.55,
+    "close": 250.1,
+    "volume": 1376955.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 249.9,
+    "high": 251.65,
+    "low": 247.05,
+    "close": 248.0,
+    "volume": 961019.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 239.15,
+    "high": 244.35,
+    "low": 238.75,
+    "close": 241.3,
+    "volume": 1559512.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 243.05,
+    "high": 247.1,
+    "low": 242.1,
+    "close": 245.25,
+    "volume": 1169549.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 245.8,
+    "high": 249.5,
+    "low": 245.25,
+    "close": 247.5,
+    "volume": 1348965.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 248.0,
+    "high": 254.5,
+    "low": 243.0,
+    "close": 247.2,
+    "volume": 2440630.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 246.6,
+    "high": 247.85,
+    "low": 239.0,
+    "close": 246.25,
+    "volume": 3034305.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 246.0,
+    "high": 248.8,
+    "low": 240.15,
+    "close": 247.15,
+    "volume": 1630711.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 248.45,
+    "high": 252.0,
+    "low": 245.5,
+    "close": 248.65,
+    "volume": 1547555.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 249.5,
+    "high": 254.0,
+    "low": 248.65,
+    "close": 250.15,
+    "volume": 1599160.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 248.95,
+    "high": 248.95,
+    "low": 241.1,
+    "close": 242.45,
+    "volume": 1685619.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 244.05,
+    "high": 247.75,
+    "low": 242.45,
+    "close": 243.15,
+    "volume": 1174291.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 241.8,
+    "high": 241.8,
+    "low": 230.35,
+    "close": 233.2,
+    "volume": 2243916.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 236.0,
+    "high": 239.7,
+    "low": 231.8,
+    "close": 237.55,
+    "volume": 2417807.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 238.0,
+    "high": 245.8,
+    "low": 238.0,
+    "close": 242.55,
+    "volume": 1968484.0,
+    "symbol": "CROMPTON",
+    "source": "dhan_daily"
+  }
+]

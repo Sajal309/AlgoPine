@@ -1,0 +1,381 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - heading "AlgoPine V1" [level=1] [ref=e6]
+    - paragraph [ref=e7]: Chart-first local backtesting with strategy authoring, historical run recall, and TradingView-style tester flow.
+  - generic [ref=e8]:
+    - complementary [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: New Strategy
+        - textbox "My custom strategy" [ref=e12]
+        - textbox "Short description" [ref=e13]
+        - generic [ref=e14]:
+          - combobox [ref=e15]:
+            - option "Pine" [selected]
+            - option "Python"
+          - button "Create Strategy" [ref=e16] [cursor=pointer]
+        - generic [ref=e17]: A template is created automatically, then you can paste your own script into the editor and save a new version.
+      - generic [ref=e18]:
+        - generic [ref=e19]: Strategy
+        - combobox [ref=e20]:
+          - option "User Pine Strategy" [selected]
+          - option "User Pine Strategy"
+          - option "User Pine Strategy"
+          - option "User Pine Strategy"
+          - option "User Pine Strategy"
+          - option "Rejection Wick Nifty 50"
+          - option "Smoke Custom Strategy"
+          - option "User Pine Strategy"
+          - option "EMA Crossover Pine"
+          - option "EMA Crossover Python"
+        - generic [ref=e128]: pine v2
+      - generic [ref=e21]:
+        - generic [ref=e22]: Source Editor
+        - textbox [ref=e23]: //@version=5 strategy("EMA Crossover", overlay=true) fast = input.int(9, "Fast EMA") slow = input.int(21, "Slow EMA") fast_ma = ta.ema(close, fast) slow_ma = ta.ema(close, slow) longCondition = ta.crossover(fast_ma, slow_ma) shortCondition = ta.crossunder(fast_ma, slow_ma) if longCondition strategy.entry("Long", strategy.long) if shortCondition strategy.entry("Short", strategy.short)
+        - button "Save as New Version" [ref=e25] [cursor=pointer]
+      - generic [ref=e26]:
+        - generic [ref=e27]: Segment
+        - combobox [ref=e28]:
+          - option "Index" [selected]
+          - option "Equity"
+          - option "Options"
+        - generic [ref=e29]: Instrument
+        - combobox [ref=e30]:
+          - option "BANKNIFTY"
+          - option "NIFTY" [selected]
+        - generic [ref=e31]: Timeframe
+        - combobox [ref=e32]:
+          - option "1m"
+          - option "3m"
+          - option "5m" [selected]
+          - option "15m"
+          - option "30m"
+          - option "45m"
+          - option "1h"
+          - option "1d"
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - text: Start
+            - textbox [ref=e35]: 2025-09-08
+          - generic [ref=e36]:
+            - text: End
+            - textbox [ref=e37]: 2025-10-15
+      - generic [ref=e38]:
+        - generic [ref=e39]: Strategy Inputs
+        - generic [ref=e129]:
+          - generic [ref=e130]:
+            - generic [ref=e131]: Fast EMA
+            - spinbutton "Fast EMA" [ref=e132]: "9"
+          - generic [ref=e133]:
+            - generic [ref=e134]: Slow EMA
+            - spinbutton "Slow EMA" [ref=e135]: "21"
+      - generic [ref=e40]:
+        - generic [ref=e41]: Robustness Checks
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]: Parameter Sensitivity
+            - checkbox "Parameter Sensitivity" [checked] [ref=e45]
+          - generic [ref=e46]:
+            - generic [ref=e47]: Walk-Forward
+            - checkbox "Walk-Forward" [checked] [ref=e48]
+          - generic [ref=e49]:
+            - generic [ref=e50]: Walk-Forward Folds
+            - spinbutton "Walk-Forward Folds" [ref=e51]: "3"
+          - generic [ref=e52]:
+            - generic [ref=e53]: Monte Carlo
+            - checkbox "Monte Carlo" [checked] [ref=e54]
+          - generic [ref=e55]:
+            - generic [ref=e56]: Monte Carlo Iterations
+            - spinbutton "Monte Carlo Iterations" [ref=e57]: "250"
+          - generic [ref=e58]:
+            - generic [ref=e59]: Return Distribution
+            - checkbox "Return Distribution" [checked] [ref=e60]
+        - generic [ref=e61]: "Video-derived robustness checks for user-edited strategies: sensitivity, walk-forward, Monte Carlo, and return distribution."
+      - button "Run Backtest" [ref=e62] [cursor=pointer]
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - heading "Recent Runs" [level=3] [ref=e65]
+          - generic [ref=e66]: 2 saved
+        - generic [ref=e67]:
+          - button "NIFTY 5m 2025-09-08 to 2025-10-15 +1,108.07 43 trades PF 1.03 02 Apr 2026, 03:07 am" [ref=e155]:
+            - generic [ref=e156]:
+              - strong [ref=e157]: NIFTY
+              - generic [ref=e158]: 5m
+            - generic [ref=e159]: 2025-09-08 to 2025-10-15
+            - generic [ref=e160]:
+              - generic [ref=e161]: +1,108.07
+              - generic [ref=e162]: 43 trades
+              - generic [ref=e163]: PF 1.03
+            - generic [ref=e164]: 02 Apr 2026, 03:07 am
+          - button "ABB 15m 2026-03-10 to 2026-03-27 0 0 trades PF 0 02 Apr 2026, 03:07 am" [ref=e136]:
+            - generic [ref=e137]:
+              - strong [ref=e138]: ABB
+              - generic [ref=e139]: 15m
+            - generic [ref=e140]: 2026-03-10 to 2026-03-27
+            - generic [ref=e141]:
+              - generic [ref=e142]: "0"
+              - generic [ref=e143]: 0 trades
+              - generic [ref=e144]: PF 0
+            - generic [ref=e145]: 02 Apr 2026, 03:07 am
+    - generic [ref=e69]:
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - heading "NIFTY 5m" [level=2] [ref=e72]
+          - paragraph [ref=e73]: Run 7b433761-6705-43ed-81ea-bf36f55dfc36
+        - generic [ref=e165]:
+          - generic [ref=e166]:
+            - generic [ref=e167]: total pnl amount
+            - strong [ref=e168]: 1,108.07
+          - generic [ref=e169]:
+            - generic [ref=e170]: total pnl percent
+            - strong [ref=e171]: "0.11"
+          - generic [ref=e172]:
+            - generic [ref=e173]: max equity drawdown amount
+            - strong [ref=e174]: 14,786.15
+          - generic [ref=e175]:
+            - generic [ref=e176]: max equity drawdown percent
+            - strong [ref=e177]: "1.48"
+          - generic [ref=e178]:
+            - generic [ref=e179]: total trades
+            - strong [ref=e180]: "43"
+          - generic [ref=e181]:
+            - generic [ref=e182]: profitable trades count
+            - strong [ref=e183]: "14"
+          - generic [ref=e184]:
+            - generic [ref=e185]: profitable trades percent
+            - strong [ref=e186]: "32.56"
+          - generic [ref=e187]:
+            - generic [ref=e188]: profit factor
+            - strong [ref=e189]: "1.03"
+      - generic [ref=e74]:
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - heading "Run Snapshot" [level=3] [ref=e77]
+            - generic [ref=e78]: 02 Apr 2026, 03:07 am
+          - generic [ref=e79]:
+            - generic [ref=e80]: User Pine Strategy
+            - generic [ref=e81]: pine
+            - generic [ref=e82]: v2
+            - generic [ref=e83]: 2025-09-08 to 2025-10-15
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - heading "Indicators" [level=3] [ref=e86]
+            - generic [ref=e87]: 2 active
+          - generic [ref=e88]:
+            - generic [ref=e190]: fast_ma 25,325.04
+            - generic [ref=e192]: slow_ma 25,325.07
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - heading "Selected Trade" [level=3] [ref=e92]
+            - generic [ref=e93]: No trade selected
+          - generic [ref=e94]: Select a row in the trade ledger to focus the chart on that position window.
+      - table [ref=e97]:
+        - row "Charting by TradingView" [ref=e98]:
+          - cell [ref=e194]
+          - cell "Charting by TradingView" [ref=e99]:
+            - link "Charting by TradingView" [ref=e103] [cursor=pointer]:
+              - /url: https://www.tradingview.com/?utm_medium=lwc-link&utm_campaign=lwc-chart&utm_source=127.0.0.1/
+              - img [ref=e104]
+          - cell [ref=e198]
+        - row [ref=e108]:
+          - cell [ref=e202]
+          - cell [ref=e109]
+          - cell [ref=e205]
+      - generic [ref=e113]:
+        - generic [ref=e114]:
+          - button "Overview" [ref=e115] [cursor=pointer]
+          - button "Metrics" [ref=e116] [cursor=pointer]
+          - button "List of trades" [ref=e117] [cursor=pointer]
+          - button "Robustness" [active] [ref=e118] [cursor=pointer]
+        - generic [ref=e357]:
+          - generic [ref=e358]:
+            - generic [ref=e359]:
+              - heading "Parameter Sensitivity" [level=3] [ref=e360]
+              - generic [ref=e361]: Ready
+            - generic [ref=e362]:
+              - generic [ref=e363]:
+                - generic [ref=e364]: Positive Samples
+                - strong [ref=e365]: 10/25
+              - generic [ref=e366]:
+                - generic [ref=e367]: Positive Ratio
+                - strong [ref=e368]: 40%
+              - generic [ref=e369]:
+                - generic [ref=e370]: Best P&L
+                - strong [ref=e371]: +2,464.72
+              - generic [ref=e372]:
+                - generic [ref=e373]: Worst P&L
+                - strong [ref=e374]: "-3,929.63"
+            - generic [ref=e375]:
+              - heading "Top Sensitivity Samples" [level=4] [ref=e377]
+              - img "Top Sensitivity Samples" [ref=e378]:
+                - generic [ref=e381]: F10/ S17
+                - generic [ref=e384]: F10/ S19
+                - generic [ref=e387]: F8/ S21
+                - generic [ref=e390]: F11/ S17
+                - generic [ref=e393]: F9/ S21
+                - generic [ref=e396]: F8/ S23
+                - generic [ref=e399]: F9/ S17
+                - generic [ref=e402]: F9/ S23
+            - table [ref=e404]:
+              - rowgroup [ref=e405]:
+                - row "Params Total P&L PF Trades" [ref=e406]:
+                  - columnheader "Params" [ref=e407]
+                  - columnheader "Total P&L" [ref=e408]
+                  - columnheader "PF" [ref=e409]
+                  - columnheader "Trades" [ref=e410]
+              - rowgroup [ref=e411]:
+                - row "fast=10, slow=17 +2,464.72 1.07 43" [ref=e412]:
+                  - cell "fast=10, slow=17" [ref=e413]
+                  - cell "+2,464.72" [ref=e414]
+                  - cell "1.07" [ref=e415]
+                  - cell "43" [ref=e416]
+                - row "fast=10, slow=19 +2,277.77 1.07 41" [ref=e417]:
+                  - cell "fast=10, slow=19" [ref=e418]
+                  - cell "+2,277.77" [ref=e419]
+                  - cell "1.07" [ref=e420]
+                  - cell "41" [ref=e421]
+                - row "fast=8, slow=21 +1,516.52 1.04 43" [ref=e422]:
+                  - cell "fast=8, slow=21" [ref=e423]
+                  - cell "+1,516.52" [ref=e424]
+                  - cell "1.04" [ref=e425]
+                  - cell "43" [ref=e426]
+                - row "fast=11, slow=17 +1,108.82 1.03 41" [ref=e427]:
+                  - cell "fast=11, slow=17" [ref=e428]
+                  - cell "+1,108.82" [ref=e429]
+                  - cell "1.03" [ref=e430]
+                  - cell "41" [ref=e431]
+                - row "fast=9, slow=21 +1,108.07 1.03 43" [ref=e432]:
+                  - cell "fast=9, slow=21" [ref=e433]
+                  - cell "+1,108.07" [ref=e434]
+                  - cell "1.03" [ref=e435]
+                  - cell "43" [ref=e436]
+                - row "fast=8, slow=23 +1,041.47 1.03 44" [ref=e437]:
+                  - cell "fast=8, slow=23" [ref=e438]
+                  - cell "+1,041.47" [ref=e439]
+                  - cell "1.03" [ref=e440]
+                  - cell "44" [ref=e441]
+                - row "fast=9, slow=17 +1,041.22 1.03 45" [ref=e442]:
+                  - cell "fast=9, slow=17" [ref=e443]
+                  - cell "+1,041.22" [ref=e444]
+                  - cell "1.03" [ref=e445]
+                  - cell "45" [ref=e446]
+                - row "fast=9, slow=23 +675.12 1.02 40" [ref=e447]:
+                  - cell "fast=9, slow=23" [ref=e448]
+                  - cell "+675.12" [ref=e449]
+                  - cell "1.02" [ref=e450]
+                  - cell "40" [ref=e451]
+          - generic [ref=e452]:
+            - generic [ref=e453]:
+              - heading "Walk-Forward" [level=3] [ref=e454]
+              - generic [ref=e455]: Ready
+            - generic [ref=e456]:
+              - generic [ref=e457]:
+                - generic [ref=e458]: Folds
+                - strong [ref=e459]: "3"
+              - generic [ref=e460]:
+                - generic [ref=e461]: Positive Folds
+                - strong [ref=e462]: "2"
+              - generic [ref=e463]:
+                - generic [ref=e464]: Total Test P&L
+                - strong [ref=e465]: +4,101.02
+              - generic [ref=e466]:
+                - generic [ref=e467]: Average Test P&L
+                - strong [ref=e468]: +1,367.01
+            - generic [ref=e469]:
+              - heading "Fold Test Results" [level=4] [ref=e471]
+              - img "Fold Test Results" [ref=e472]:
+                - generic [ref=e475]: F1
+                - generic [ref=e478]: F2
+                - generic [ref=e481]: F3
+            - table [ref=e483]:
+              - rowgroup [ref=e484]:
+                - row "Fold Selected Params Test P&L PF Trades" [ref=e485]:
+                  - columnheader "Fold" [ref=e486]
+                  - columnheader "Selected Params" [ref=e487]
+                  - columnheader "Test P&L" [ref=e488]
+                  - columnheader "PF" [ref=e489]
+                  - columnheader "Trades" [ref=e490]
+              - rowgroup [ref=e491]:
+                - row "1 fast=9, slow=25 +3,116.12 1.53 9" [ref=e492]:
+                  - cell "1" [ref=e493]
+                  - cell "fast=9, slow=25" [ref=e494]
+                  - cell "+3,116.12" [ref=e495]
+                  - cell "1.53" [ref=e496]
+                  - cell "9" [ref=e497]
+                - row "2 fast=10, slow=17 +2,736 1.37 11" [ref=e498]:
+                  - cell "2" [ref=e499]
+                  - cell "fast=10, slow=17" [ref=e500]
+                  - cell "+2,736" [ref=e501]
+                  - cell "1.37" [ref=e502]
+                  - cell "11" [ref=e503]
+                - row "3 fast=7, slow=19 -1,751.1 0.85 16" [ref=e504]:
+                  - cell "3" [ref=e505]
+                  - cell "fast=7, slow=19" [ref=e506]
+                  - cell "-1,751.1" [ref=e507]
+                  - cell "0.85" [ref=e508]
+                  - cell "16" [ref=e509]
+          - generic [ref=e510]:
+            - generic [ref=e511]:
+              - heading "Monte Carlo" [level=3] [ref=e512]
+              - generic [ref=e513]: Ready
+            - generic [ref=e514]:
+              - generic [ref=e515]:
+                - generic [ref=e516]: Iterations
+                - strong [ref=e517]: "250"
+              - generic [ref=e518]:
+                - generic [ref=e519]: Probability Of Profit
+                - strong [ref=e520]: 48.8%
+              - generic [ref=e521]:
+                - generic [ref=e522]: Probability Of Loss
+                - strong [ref=e523]: 51.2%
+              - generic [ref=e524]:
+                - generic [ref=e525]: Capital At Risk 95
+                - strong [ref=e526]: 9,77,165.1
+            - generic [ref=e527]:
+              - generic [ref=e528]:
+                - heading "Ending P&L Percentiles" [level=4] [ref=e530]
+                - generic [ref=e537]:
+                  - generic [ref=e538]: P5 -22,834.9
+                  - generic [ref=e539]: P50 -579.31
+                  - generic [ref=e540]: P95 +31,685.47
+              - generic [ref=e541]:
+                - heading "Max Drawdown Percentiles" [level=4] [ref=e543]
+                - generic [ref=e550]:
+                  - generic [ref=e551]: P5 +7,172.26
+                  - generic [ref=e552]: P50 +14,796.78
+                  - generic [ref=e553]: P95 +28,108.77
+          - generic [ref=e554]:
+            - generic [ref=e555]:
+              - heading "Return Distribution" [level=3] [ref=e556]
+              - generic [ref=e557]: Ready
+            - generic [ref=e558]:
+              - generic [ref=e559]:
+                - generic [ref=e560]: Mean Return %
+                - strong [ref=e561]: "+0"
+              - generic [ref=e562]:
+                - generic [ref=e563]: Median Return %
+                - strong [ref=e564]: "-0.07"
+              - generic [ref=e565]:
+                - generic [ref=e566]: Skewness
+                - strong [ref=e567]: "2.76"
+              - generic [ref=e568]:
+                - generic [ref=e569]: Excess Kurtosis
+                - strong [ref=e570]: "9.35"
+            - generic [ref=e571]:
+              - heading "Trade Return Percentiles" [level=4] [ref=e573]
+              - generic [ref=e580]:
+                - generic [ref=e581]: P5 -0.21
+                - generic [ref=e582]: P50 -0.07
+                - generic [ref=e583]: P95 +0.35
+            - generic [ref=e584]:
+              - generic [ref=e585]:
+                - generic [ref=e586]: Max Win Streak
+                - strong [ref=e587]: "6"
+              - generic [ref=e588]:
+                - generic [ref=e589]: Max Loss Streak
+                - strong [ref=e590]: "8"
+              - generic [ref=e591]:
+                - generic [ref=e592]: Largest Winner
+                - strong [ref=e593]: +11,618.1
+              - generic [ref=e594]:
+                - generic [ref=e595]: Largest Loser
+                - strong [ref=e596]: "-2,264"

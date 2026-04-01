@@ -1,0 +1,331 @@
+//@version=6
+// Use this strategy on a 5m chart. It evaluates the setup on closed 15m candles,
+// then waits for a later 5m retest of the confirmed Fibonacci pivot.
+strategy(
+     "VWAP Fib Pivot Mean Reversion MTF Strategy",
+     overlay=true,
+     calc_on_every_tick=true,
+     process_orders_on_close=true,
+     pyramiding=0,
+     initial_capital=100000
+)
+
+groupTrade = "Trade Direction"
+enableLong = input.bool(true, "Enable Long", group=groupTrade)
+enableShort = input.bool(true, "Enable Short", group=groupTrade)
+
+groupPivots = "Fib Pivots"
+enableFibS3 = input.bool(true, "Enable Fib S3", group=groupPivots)
+enableFibS2 = input.bool(true, "Enable Fib S2", group=groupPivots)
+enableFibS1 = input.bool(true, "Enable Fib S1", group=groupPivots)
+enableFibPivot = input.bool(true, "Enable Fib Pivot", group=groupPivots)
+enableFibR1 = input.bool(true, "Enable Fib R1", group=groupPivots)
+enableFibR2 = input.bool(true, "Enable Fib R2", group=groupPivots)
+enableFibR3 = input.bool(true, "Enable Fib R3", group=groupPivots)
+
+groupSessions = "Sessions"
+enableMorningSession = input.bool(true, "Enable Morning Session", group=groupSessions)
+sessionMorning = input.session("1000-1200", "Morning Session", group=groupSessions)
+enableAfternoonSession = input.bool(true, "Enable Afternoon Session", group=groupSessions)
+sessionAfternoon = input.session("1300-1430", "Afternoon Session", group=groupSessions)
+maxTradesPerSession = input.int(1, "Max Trades Per Session", minval=0, group=groupSessions)
+
+groupVWAP = "VWAP Stretch"
+minPriceVwapDistancePct = input.float(0.60, "Min Price-VWAP Distance %", minval=0.0, step=0.05, group=groupVWAP)
+
+groupRisk = "ATR Risk"
+atrLength = input.int(14, "ATR Length", minval=1, group=groupRisk)
+trailAtrMult = input.float(1.0, "Trailing ATR Multiplier", minval=0.1, step=0.1, group=groupRisk)
+initialAtrMult = input.float(1.0, "Initial ATR Multiplier", minval=0.1, step=0.1, group=groupRisk)
+
+groupGap = "Fib Gap Filter"
+enableFibGapFilter = input.bool(false, "Enable Fib Pivot Gap Filter", group=groupGap)
+minFibGapPoints = input.float(0.0, "Min Fib Pivot Gap", minval=0.0, step=0.05, group=groupGap)
+maxFibGapPoints = input.float(999999.0, "Max Fib Pivot Gap", minval=0.0, step=0.05, group=groupGap)
+
+groupExit = "EOD Exit"
+eodHour = input.int(15, "EOD Exit Hour", minval=0, maxval=23, group=groupExit)
+eodMinute = input.int(20, "EOD Exit Minute", minval=0, maxval=59, group=groupExit)
+
+isFiveMinuteChart = timeframe.isminutes and timeframe.multiplier == 5
+inMorningSession = enableMorningSession and not na(time(timeframe.period, sessionMorning))
+inAfternoonSession = enableAfternoonSession and not na(time(timeframe.period, sessionAfternoon))
+inEntrySession = inMorningSession or inAfternoonSession
+
+prevDayHigh = request.security(syminfo.tickerid, "D", high[1], lookahead=barmerge.lookahead_on)
+prevDayLow = request.security(syminfo.tickerid, "D", low[1], lookahead=barmerge.lookahead_on)
+prevDayClose = request.security(syminfo.tickerid, "D", close[1], lookahead=barmerge.lookahead_on)
+
+pp = (prevDayHigh + prevDayLow + prevDayClose) / 3.0
+dayRange = prevDayHigh - prevDayLow
+
+fibPivot = pp
+fibR1 = pp + 0.382 * dayRange
+fibR2 = pp + 0.618 * dayRange
+fibR3 = pp + 1.000 * dayRange
+fibS1 = pp - 0.382 * dayRange
+fibS2 = pp - 0.618 * dayRange
+fibS3 = pp - 1.000 * dayRange
+
+signalWindowTime = time("15")
+newSignalBar = ta.change(signalWindowTime) != 0
+
+// Long setup interpretation:
+// 1. Any prior closed 15m bar can create the below-VWAP stretch context.
+// 2. A later 15m bar crosses up through a chosen pivot.
+// 3. A later 15m bar retests that pivot and closes back above it.
+// Short logic is the exact inverse.
+high15Closed = request.security(syminfo.tickerid, "15", high[1], lookahead=barmerge.lookahead_on)
+low15Closed = request.security(syminfo.tickerid, "15", low[1], lookahead=barmerge.lookahead_on)
+close15Closed = request.security(syminfo.tickerid, "15", close[1], lookahead=barmerge.lookahead_on)
+prevClose15Closed = request.security(syminfo.tickerid, "15", close[2], lookahead=barmerge.lookahead_on)
+vwap15Closed = request.security(syminfo.tickerid, "15", ta.vwap(hlc3)[1], lookahead=barmerge.lookahead_on)
+
+liveVwap = ta.vwap(hlc3)
+atrValue = ta.atr(atrLength)
+minDistanceRatio = minPriceVwapDistancePct / 100.0
+
+pivotCount = 7
+float[] pivotLevels = array.from(fibS3, fibS2, fibS1, fibPivot, fibR1, fibR2, fibR3)
+bool[] pivotEnabled = array.from(enableFibS3, enableFibS2, enableFibS1, enableFibPivot, enableFibR1, enableFibR2, enableFibR3)
+
+var bool longStretchSeen = false
+var bool shortStretchSeen = false
+var bool[] longBreakoutSeen = array.new_bool(pivotCount, false)
+var bool[] shortBreakoutSeen = array.new_bool(pivotCount, false)
+
+var string armedDirection = ""
+var float armedPivot = na
+var int armedBarIndex = na
+var float entryPriceState = na
+var float extremeSinceEntry = na
+var float initialAtrStop = na
+var int morningTradeCount = 0
+var int afternoonTradeCount = 0
+
+newDay = ta.change(time("D")) != 0
+if newDay
+    for i = 0 to pivotCount - 1
+        array.set(longBreakoutSeen, i, false)
+        array.set(shortBreakoutSeen, i, false)
+    longStretchSeen := false
+    shortStretchSeen := false
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+    morningTradeCount := 0
+    afternoonTradeCount := 0
+
+if not inEntrySession and strategy.position_size == 0
+    for i = 0 to pivotCount - 1
+        array.set(longBreakoutSeen, i, false)
+        array.set(shortBreakoutSeen, i, false)
+    longStretchSeen := false
+    shortStretchSeen := false
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+
+canTradeCurrentSession = inMorningSession ? morningTradeCount < maxTradesPerSession : inAfternoonSession ? afternoonTradeCount < maxTradesPerSession : false
+
+if strategy.position_size == 0 and inEntrySession and not canTradeCurrentSession
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+
+float candidateLongPivot = na
+float candidateShortPivot = na
+
+closed15Ready = not na(high15Closed) and not na(low15Closed) and not na(close15Closed) and not na(prevClose15Closed) and not na(vwap15Closed) and vwap15Closed != 0
+// Use the 15m excursion from VWAP, not only the close, so valid stretched setups
+// are not missed when the candle mean-reverts before closing.
+longDistanceBar = closed15Ready and low15Closed < vwap15Closed and ((vwap15Closed - low15Closed) / vwap15Closed) >= minDistanceRatio
+shortDistanceBar = closed15Ready and high15Closed > vwap15Closed and ((high15Closed - vwap15Closed) / vwap15Closed) >= minDistanceRatio
+
+if newSignalBar and closed15Ready
+    bool longStretchWasSeen = longStretchSeen
+    bool shortStretchWasSeen = shortStretchSeen
+    bool anyLongBreakoutActive = false
+    bool anyShortBreakoutActive = false
+
+    for i = 0 to pivotCount - 1
+        float level = array.get(pivotLevels, i)
+        bool levelEnabled = array.get(pivotEnabled, i)
+        bool longBreakoutState = array.get(longBreakoutSeen, i)
+        bool shortBreakoutState = array.get(shortBreakoutSeen, i)
+        bool longBreakoutWasActive = longBreakoutState
+        bool shortBreakoutWasActive = shortBreakoutState
+
+        float nextHigher = i < pivotCount - 1 ? array.get(pivotLevels, i + 1) : na
+        float nextLower = i > 0 ? array.get(pivotLevels, i - 1) : na
+        float longGap = na(nextHigher) ? na : nextHigher - level
+        float shortGap = na(nextLower) ? na : level - nextLower
+        bool longGapValid = not enableFibGapFilter or (not na(longGap) and longGap >= minFibGapPoints and longGap <= maxFibGapPoints)
+        bool shortGapValid = not enableFibGapFilter or (not na(shortGap) and shortGap >= minFibGapPoints and shortGap <= maxFibGapPoints)
+
+        if not levelEnabled or not enableLong
+            longBreakoutState := false
+
+        if not levelEnabled or not enableShort
+            shortBreakoutState := false
+
+        if levelEnabled and enableLong
+            bool crossedAbovePivot = longStretchWasSeen and prevClose15Closed < level and high15Closed >= level
+            bool confirmedLongPivot = longBreakoutWasActive and low15Closed <= level and close15Closed > level and longGapValid
+
+            if confirmedLongPivot
+                candidateLongPivot := (na(candidateLongPivot) or level > candidateLongPivot) ? level : candidateLongPivot
+                longBreakoutState := false
+            else if not longBreakoutWasActive and crossedAbovePivot
+                longBreakoutState := true
+
+        if levelEnabled and enableShort
+            bool crossedBelowPivot = shortStretchWasSeen and prevClose15Closed > level and low15Closed <= level
+            bool confirmedShortPivot = shortBreakoutWasActive and high15Closed >= level and close15Closed < level and shortGapValid
+
+            if confirmedShortPivot
+                candidateShortPivot := (na(candidateShortPivot) or level < candidateShortPivot) ? level : candidateShortPivot
+                shortBreakoutState := false
+            else if not shortBreakoutWasActive and crossedBelowPivot
+                shortBreakoutState := true
+
+        array.set(longBreakoutSeen, i, longBreakoutState)
+        array.set(shortBreakoutSeen, i, shortBreakoutState)
+        anyLongBreakoutActive := anyLongBreakoutActive or longBreakoutState
+        anyShortBreakoutActive := anyShortBreakoutActive or shortBreakoutState
+
+    if enableLong
+        if longDistanceBar
+            longStretchSeen := true
+        else if not anyLongBreakoutActive
+            longStretchSeen := false
+    else
+        longStretchSeen := false
+
+    if enableShort
+        if shortDistanceBar
+            shortStretchSeen := true
+        else if not anyShortBreakoutActive
+            shortStretchSeen := false
+    else
+        shortStretchSeen := false
+
+    if strategy.position_size == 0
+        if inEntrySession and canTradeCurrentSession
+            if enableLong and not na(candidateLongPivot) and na(candidateShortPivot)
+                armedDirection := "long"
+                armedPivot := candidateLongPivot
+                armedBarIndex := bar_index
+                longStretchSeen := false
+                for i = 0 to pivotCount - 1
+                    array.set(longBreakoutSeen, i, false)
+            else if enableShort and not na(candidateShortPivot) and na(candidateLongPivot)
+                armedDirection := "short"
+                armedPivot := candidateShortPivot
+                armedBarIndex := bar_index
+                shortStretchSeen := false
+                for i = 0 to pivotCount - 1
+                    array.set(shortBreakoutSeen, i, false)
+            else if not na(candidateLongPivot) or not na(candidateShortPivot)
+                armedDirection := ""
+                armedPivot := na
+                armedBarIndex := na
+
+retestBarReady = not na(armedBarIndex) and bar_index > armedBarIndex
+longRetest = not na(armedPivot) and low <= armedPivot and close > armedPivot
+shortRetest = not na(armedPivot) and high >= armedPivot and close < armedPivot
+longEntryDistanceOk = not na(liveVwap) and liveVwap != 0 and low < liveVwap and ((liveVwap - low) / liveVwap) >= minDistanceRatio
+shortEntryDistanceOk = not na(liveVwap) and liveVwap != 0 and high > liveVwap and ((high - liveVwap) / liveVwap) >= minDistanceRatio
+
+allowLongEntry = isFiveMinuteChart and strategy.position_size == 0 and armedDirection == "long" and inEntrySession and canTradeCurrentSession and retestBarReady and longRetest and longEntryDistanceOk
+allowShortEntry = isFiveMinuteChart and strategy.position_size == 0 and armedDirection == "short" and inEntrySession and canTradeCurrentSession and retestBarReady and shortRetest and shortEntryDistanceOk
+
+if allowLongEntry
+    strategy.entry("Long", strategy.long)
+    entryPriceState := close
+    extremeSinceEntry := high
+    initialAtrStop := close - atrValue * initialAtrMult
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+    if inMorningSession
+        morningTradeCount += 1
+    if inAfternoonSession
+        afternoonTradeCount += 1
+
+if allowShortEntry
+    strategy.entry("Short", strategy.short)
+    entryPriceState := close
+    extremeSinceEntry := low
+    initialAtrStop := close + atrValue * initialAtrMult
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+    if inMorningSession
+        morningTradeCount += 1
+    if inAfternoonSession
+        afternoonTradeCount += 1
+
+float activeStopPlot = na
+inLongTrade = strategy.position_size > 0
+inShortTrade = strategy.position_size < 0
+
+if inLongTrade
+    extremeSinceEntry := na(extremeSinceEntry) ? high : math.max(extremeSinceEntry, high)
+    if na(entryPriceState)
+        entryPriceState := strategy.position_avg_price
+    if na(initialAtrStop)
+        initialAtrStop := entryPriceState - atrValue * initialAtrMult
+
+    float atrTrailLong = extremeSinceEntry - atrValue * trailAtrMult
+    float activeStopLong = math.max(initialAtrStop, atrTrailLong)
+    activeStopPlot := activeStopLong
+    strategy.exit("Long Exit", "Long", stop=activeStopLong)
+
+if inShortTrade
+    extremeSinceEntry := na(extremeSinceEntry) ? low : math.min(extremeSinceEntry, low)
+    if na(entryPriceState)
+        entryPriceState := strategy.position_avg_price
+    if na(initialAtrStop)
+        initialAtrStop := entryPriceState + atrValue * initialAtrMult
+
+    float atrTrailShort = extremeSinceEntry + atrValue * trailAtrMult
+    float activeStopShort = math.min(initialAtrStop, atrTrailShort)
+    activeStopPlot := activeStopShort
+    strategy.exit("Short Exit", "Short", stop=activeStopShort)
+
+eodReferenceTime = barstate.isrealtime ? timenow : time_close
+eodTimestamp = timestamp(
+     syminfo.timezone,
+     year(eodReferenceTime, syminfo.timezone),
+     month(eodReferenceTime, syminfo.timezone),
+     dayofmonth(eodReferenceTime, syminfo.timezone),
+     eodHour,
+     eodMinute
+)
+eodExitNow = eodReferenceTime >= eodTimestamp
+
+if inLongTrade and eodExitNow
+    strategy.close("Long", comment="EOD Exit", immediately=true)
+
+if inShortTrade and eodExitNow
+    strategy.close("Short", comment="EOD Exit", immediately=true)
+
+if strategy.position_size == 0
+    entryPriceState := na
+    extremeSinceEntry := na
+    initialAtrStop := na
+    activeStopPlot := na
+
+plot(liveVwap, "VWAP", color=color.new(color.blue, 0), linewidth=2)
+plot(enableFibPivot ? fibPivot : na, "Fib Pivot", color=color.yellow, linewidth=2)
+plot(enableFibR1 ? fibR1 : na, "Fib R1", color=color.new(color.green, 0))
+plot(enableFibR2 ? fibR2 : na, "Fib R2", color=color.new(color.green, 20))
+plot(enableFibR3 ? fibR3 : na, "Fib R3", color=color.new(color.green, 40))
+plot(enableFibS1 ? fibS1 : na, "Fib S1", color=color.new(color.red, 0))
+plot(enableFibS2 ? fibS2 : na, "Fib S2", color=color.new(color.red, 20))
+plot(enableFibS3 ? fibS3 : na, "Fib S3", color=color.new(color.red, 40))
+plot(armedPivot, "Armed Pivot", color=color.orange, linewidth=2, style=plot.style_linebr)
+plot(activeStopPlot, "Active ATR Stop", color=color.fuchsia, linewidth=2, style=plot.style_linebr)
+
+bgcolor(not isFiveMinuteChart ? color.new(color.red, 85) : na, title="Use 5m Chart")

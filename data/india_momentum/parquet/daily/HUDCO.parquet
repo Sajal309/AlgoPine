@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 205.0,
+    "high": 211.7,
+    "low": 204.45,
+    "close": 211.35,
+    "volume": 2359741.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 211.35,
+    "high": 219.3,
+    "low": 210.55,
+    "close": 216.31,
+    "volume": 4475208.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 216.39,
+    "high": 218.54,
+    "low": 215.76,
+    "close": 216.44,
+    "volume": 1676598.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 218.0,
+    "high": 218.45,
+    "low": 213.6,
+    "close": 214.2,
+    "volume": 1388424.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 215.9,
+    "high": 217.88,
+    "low": 213.26,
+    "close": 215.39,
+    "volume": 1749321.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 216.3,
+    "high": 218.3,
+    "low": 214.79,
+    "close": 217.07,
+    "volume": 2327782.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 220.0,
+    "high": 220.84,
+    "low": 215.0,
+    "close": 215.85,
+    "volume": 4562982.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 217.0,
+    "high": 218.65,
+    "low": 215.72,
+    "close": 216.38,
+    "volume": 2451144.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 216.8,
+    "high": 219.19,
+    "low": 216.0,
+    "close": 216.47,
+    "volume": 1992458.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 216.59,
+    "high": 218.4,
+    "low": 215.31,
+    "close": 216.48,
+    "volume": 1594741.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 217.08,
+    "high": 225.49,
+    "low": 216.63,
+    "close": 223.06,
+    "volume": 8759008.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 223.99,
+    "high": 224.84,
+    "low": 222.25,
+    "close": 224.17,
+    "volume": 2701642.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 225.6,
+    "high": 227.38,
+    "low": 223.14,
+    "close": 224.76,
+    "volume": 4878113.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 225.01,
+    "high": 226.98,
+    "low": 222.0,
+    "close": 223.03,
+    "volume": 2098793.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 223.1,
+    "high": 229.33,
+    "low": 222.6,
+    "close": 229.04,
+    "volume": 7607031.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 230.0,
+    "high": 240.35,
+    "low": 228.1,
+    "close": 239.96,
+    "volume": 18637185.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 240.0,
+    "high": 240.6,
+    "low": 235.0,
+    "close": 235.23,
+    "volume": 4416382.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 235.0,
+    "high": 237.7,
+    "low": 231.91,
+    "close": 232.54,
+    "volume": 2982315.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 232.3,
+    "high": 235.5,
+    "low": 227.8,
+    "close": 228.45,
+    "volume": 2543528.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 227.8,
+    "high": 228.26,
+    "low": 219.61,
+    "close": 220.05,
+    "volume": 2317537.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 221.0,
+    "high": 223.38,
+    "low": 219.15,
+    "close": 220.37,
+    "volume": 2199725.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 221.04,
+    "high": 224.69,
+    "low": 219.8,
+    "close": 223.63,
+    "volume": 2078810.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 225.0,
+    "high": 235.24,
+    "low": 225.0,
+    "close": 232.47,
+    "volume": 17224500.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 232.4,
+    "high": 237.45,
+    "low": 230.46,
+    "close": 233.79,
+    "volume": 5360460.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 233.8,
+    "high": 234.6,
+    "low": 230.09,
+    "close": 230.91,
+    "volume": 2277509.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 231.3,
+    "high": 233.33,
+    "low": 228.37,
+    "close": 231.43,
+    "volume": 3872670.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 231.4,
+    "high": 231.98,
+    "low": 225.0,
+    "close": 225.68,
+    "volume": 1978002.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 225.6,
+    "high": 230.25,
+    "low": 224.1,
+    "close": 229.47,
+    "volume": 2110994.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 229.36,
+    "high": 234.65,
+    "low": 228.99,
+    "close": 232.92,
+    "volume": 4408067.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 230.89,
+    "high": 232.4,
+    "low": 228.4,
+    "close": 230.41,
+    "volume": 1674737.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 230.44,
+    "high": 231.0,
+    "low": 224.26,
+    "close": 224.94,
+    "volume": 2369411.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 224.95,
+    "high": 230.94,
+    "low": 223.76,
+    "close": 228.76,
+    "volume": 2448221.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 229.8,
+    "high": 232.8,
+    "low": 227.6,
+    "close": 227.99,
+    "volume": 2252561.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 228.0,
+    "high": 228.48,
+    "low": 223.38,
+    "close": 224.56,
+    "volume": 2084301.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 225.81,
+    "high": 229.9,
+    "low": 225.26,
+    "close": 228.81,
+    "volume": 2306371.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 228.01,
+    "high": 229.79,
+    "low": 227.57,
+    "close": 228.2,
+    "volume": 419395.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 229.5,
+    "high": 230.76,
+    "low": 226.6,
+    "close": 228.76,
+    "volume": 4566954.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 229.0,
+    "high": 229.92,
+    "low": 225.9,
+    "close": 226.85,
+    "volume": 1769681.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 227.99,
+    "high": 229.5,
+    "low": 226.51,
+    "close": 227.01,
+    "volume": 3307939.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 227.5,
+    "high": 228.71,
+    "low": 224.51,
+    "close": 225.92,
+    "volume": 2939875.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 226.9,
+    "high": 236.7,
+    "low": 224.9,
+    "close": 235.68,
+    "volume": 8765779.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 235.66,
+    "high": 240.65,
+    "low": 233.4,
+    "close": 239.74,
+    "volume": 7489689.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 240.0,
+    "high": 241.95,
+    "low": 236.1,
+    "close": 237.0,
+    "volume": 6042631.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 236.9,
+    "high": 240.91,
+    "low": 235.1,
+    "close": 237.33,
+    "volume": 3311734.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 237.4,
+    "high": 238.0,
+    "low": 232.18,
+    "close": 233.04,
+    "volume": 2955700.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 233.0,
+    "high": 233.61,
+    "low": 226.5,
+    "close": 227.52,
+    "volume": 2660105.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 226.0,
+    "high": 231.5,
+    "low": 222.68,
+    "close": 230.69,
+    "volume": 3027164.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 231.0,
+    "high": 236.45,
+    "low": 230.2,
+    "close": 233.79,
+    "volume": 4276399.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 235.0,
+    "high": 235.89,
+    "low": 222.21,
+    "close": 230.7,
+    "volume": 10810753.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 231.0,
+    "high": 234.66,
+    "low": 226.2,
+    "close": 227.17,
+    "volume": 3675194.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 227.2,
+    "high": 229.11,
+    "low": 225.01,
+    "close": 225.39,
+    "volume": 2187588.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 225.0,
+    "high": 228.45,
+    "low": 224.25,
+    "close": 227.49,
+    "volume": 2301154.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 228.7,
+    "high": 241.25,
+    "low": 228.0,
+    "close": 239.14,
+    "volume": 10098250.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 241.0,
+    "high": 246.85,
+    "low": 238.44,
+    "close": 243.93,
+    "volume": 21167476.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 243.99,
+    "high": 244.33,
+    "low": 236.65,
+    "close": 237.28,
+    "volume": 4946076.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 237.5,
+    "high": 240.8,
+    "low": 235.15,
+    "close": 237.1,
+    "volume": 3717275.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 235.5,
+    "high": 236.9,
+    "low": 229.59,
+    "close": 230.02,
+    "volume": 3724237.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 231.01,
+    "high": 233.99,
+    "low": 227.43,
+    "close": 228.19,
+    "volume": 2668520.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 229.31,
+    "high": 232.14,
+    "low": 227.59,
+    "close": 230.76,
+    "volume": 2672788.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 232.0,
+    "high": 239.7,
+    "low": 231.51,
+    "close": 239.17,
+    "volume": 5617672.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 240.22,
+    "high": 241.88,
+    "low": 238.1,
+    "close": 239.57,
+    "volume": 3173418.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 238.99,
+    "high": 242.3,
+    "low": 238.0,
+    "close": 239.28,
+    "volume": 3543356.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 239.86,
+    "high": 240.9,
+    "low": 236.83,
+    "close": 238.52,
+    "volume": 2265729.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 238.52,
+    "high": 239.05,
+    "low": 235.05,
+    "close": 236.1,
+    "volume": 1702452.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 235.0,
+    "high": 235.49,
+    "low": 224.22,
+    "close": 225.39,
+    "volume": 4436819.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 225.46,
+    "high": 226.45,
+    "low": 220.55,
+    "close": 222.33,
+    "volume": 4714312.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 222.44,
+    "high": 225.75,
+    "low": 219.6,
+    "close": 225.22,
+    "volume": 3893777.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 224.0,
+    "high": 224.9,
+    "low": 210.93,
+    "close": 212.79,
+    "volume": 6122357.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 211.3,
+    "high": 215.7,
+    "low": 208.38,
+    "close": 213.48,
+    "volume": 4044264.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 213.48,
+    "high": 216.7,
+    "low": 210.35,
+    "close": 211.06,
+    "volume": 2235122.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 212.0,
+    "high": 214.2,
+    "low": 210.0,
+    "close": 212.53,
+    "volume": 2603672.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 213.8,
+    "high": 214.86,
+    "low": 211.78,
+    "close": 213.69,
+    "volume": 1672572.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 213.15,
+    "high": 215.9,
+    "low": 211.1,
+    "close": 214.85,
+    "volume": 1834671.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 214.5,
+    "high": 214.85,
+    "low": 209.97,
+    "close": 211.02,
+    "volume": 1655063.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 211.0,
+    "high": 212.45,
+    "low": 206.66,
+    "close": 207.91,
+    "volume": 2135640.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 207.91,
+    "high": 208.62,
+    "low": 204.05,
+    "close": 206.9,
+    "volume": 2684522.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 207.7,
+    "high": 212.25,
+    "low": 207.01,
+    "close": 211.27,
+    "volume": 2439449.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 212.5,
+    "high": 215.7,
+    "low": 212.0,
+    "close": 214.75,
+    "volume": 2609267.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 215.01,
+    "high": 218.1,
+    "low": 214.5,
+    "close": 216.07,
+    "volume": 3616892.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 216.15,
+    "high": 219.85,
+    "low": 215.77,
+    "close": 216.23,
+    "volume": 2843615.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 215.77,
+    "high": 222.44,
+    "low": 215.5,
+    "close": 221.63,
+    "volume": 5995250.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 222.95,
+    "high": 227.7,
+    "low": 222.22,
+    "close": 226.75,
+    "volume": 10244849.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 227.51,
+    "high": 229.39,
+    "low": 222.75,
+    "close": 223.99,
+    "volume": 4062015.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 225.1,
+    "high": 229.25,
+    "low": 225.0,
+    "close": 228.13,
+    "volume": 4000119.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 229.75,
+    "high": 231.09,
+    "low": 226.33,
+    "close": 227.58,
+    "volume": 2136513.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 227.8,
+    "high": 232.19,
+    "low": 225.6,
+    "close": 231.42,
+    "volume": 6854934.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 232.0,
+    "high": 232.34,
+    "low": 224.5,
+    "close": 226.32,
+    "volume": 4157442.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 226.7,
+    "high": 228.3,
+    "low": 223.3,
+    "close": 224.83,
+    "volume": 2286676.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 225.0,
+    "high": 228.41,
+    "low": 224.21,
+    "close": 226.82,
+    "volume": 2076178.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 228.4,
+    "high": 229.72,
+    "low": 215.59,
+    "close": 217.53,
+    "volume": 7971205.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 218.0,
+    "high": 221.47,
+    "low": 214.21,
+    "close": 214.91,
+    "volume": 3133294.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 214.99,
+    "high": 218.4,
+    "low": 210.93,
+    "close": 217.52,
+    "volume": 4724520.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 217.55,
+    "high": 219.47,
+    "low": 212.7,
+    "close": 215.04,
+    "volume": 2302407.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 215.0,
+    "high": 217.89,
+    "low": 214.4,
+    "close": 216.64,
+    "volume": 1713446.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 217.58,
+    "high": 219.13,
+    "low": 214.4,
+    "close": 215.27,
+    "volume": 1562525.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 215.0,
+    "high": 215.18,
+    "low": 211.99,
+    "close": 213.14,
+    "volume": 1966337.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 213.5,
+    "high": 213.55,
+    "low": 204.3,
+    "close": 205.81,
+    "volume": 3255149.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 206.0,
+    "high": 207.6,
+    "low": 201.3,
+    "close": 203.14,
+    "volume": 4198595.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 207.0,
+    "high": 209.99,
+    "low": 204.1,
+    "close": 207.11,
+    "volume": 2896592.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 207.25,
+    "high": 207.74,
+    "low": 193.96,
+    "close": 195.96,
+    "volume": 7327876.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 196.1,
+    "high": 199.95,
+    "low": 193.45,
+    "close": 198.13,
+    "volume": 7025304.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 198.99,
+    "high": 204.55,
+    "low": 196.76,
+    "close": 204.33,
+    "volume": 3826196.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 205.0,
+    "high": 207.3,
+    "low": 201.82,
+    "close": 203.97,
+    "volume": 3351539.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 197.9,
+    "high": 197.9,
+    "low": 188.63,
+    "close": 191.65,
+    "volume": 12256692.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 193.4,
+    "high": 200.71,
+    "low": 188.4,
+    "close": 192.5,
+    "volume": 8179865.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 192.0,
+    "high": 192.0,
+    "low": 178.0,
+    "close": 187.79,
+    "volume": 11857108.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 197.0,
+    "high": 197.78,
+    "low": 188.51,
+    "close": 191.52,
+    "volume": 5211799.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 191.52,
+    "high": 198.6,
+    "low": 190.1,
+    "close": 197.14,
+    "volume": 5746523.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 197.0,
+    "high": 198.5,
+    "low": 192.81,
+    "close": 194.74,
+    "volume": 2210358.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 193.0,
+    "high": 193.0,
+    "low": 187.25,
+    "close": 192.17,
+    "volume": 4861093.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 193.25,
+    "high": 195.55,
+    "low": 193.0,
+    "close": 194.87,
+    "volume": 2197501.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 195.2,
+    "high": 196.45,
+    "low": 193.0,
+    "close": 193.91,
+    "volume": 2218744.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 194.0,
+    "high": 194.41,
+    "low": 190.82,
+    "close": 193.24,
+    "volume": 2053871.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 192.0,
+    "high": 202.94,
+    "low": 191.5,
+    "close": 201.93,
+    "volume": 22244997.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 201.5,
+    "high": 201.5,
+    "low": 193.78,
+    "close": 195.77,
+    "volume": 10052817.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 195.0,
+    "high": 197.34,
+    "low": 193.05,
+    "close": 196.69,
+    "volume": 4351756.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 196.36,
+    "high": 197.52,
+    "low": 192.95,
+    "close": 193.58,
+    "volume": 4889441.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 194.0,
+    "high": 198.2,
+    "low": 194.0,
+    "close": 197.03,
+    "volume": 3991495.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 196.0,
+    "high": 199.5,
+    "low": 193.21,
+    "close": 194.87,
+    "volume": 4500279.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 194.9,
+    "high": 197.3,
+    "low": 193.22,
+    "close": 195.44,
+    "volume": 3597825.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 196.5,
+    "high": 198.39,
+    "low": 193.0,
+    "close": 194.1,
+    "volume": 2718891.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 194.0,
+    "high": 194.0,
+    "low": 188.36,
+    "close": 190.08,
+    "volume": 4069852.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 191.04,
+    "high": 191.86,
+    "low": 188.2,
+    "close": 190.45,
+    "volume": 2812044.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 190.83,
+    "high": 191.79,
+    "low": 186.71,
+    "close": 190.14,
+    "volume": 4643171.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 189.5,
+    "high": 190.19,
+    "low": 185.09,
+    "close": 186.75,
+    "volume": 3769121.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 175.0,
+    "high": 184.36,
+    "low": 175.0,
+    "close": 181.74,
+    "volume": 4396131.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 176.0,
+    "high": 178.38,
+    "low": 174.8,
+    "close": 176.15,
+    "volume": 3678743.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 178.78,
+    "high": 178.89,
+    "low": 174.48,
+    "close": 178.27,
+    "volume": 2910110.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 177.16,
+    "high": 182.16,
+    "low": 175.6,
+    "close": 176.29,
+    "volume": 2905206.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 173.0,
+    "high": 174.94,
+    "low": 167.44,
+    "close": 174.14,
+    "volume": 4568695.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 175.99,
+    "high": 180.45,
+    "low": 174.85,
+    "close": 179.7,
+    "volume": 2998059.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 179.55,
+    "high": 182.1,
+    "low": 176.88,
+    "close": 177.56,
+    "volume": 2401982.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 176.1,
+    "high": 179.47,
+    "low": 173.75,
+    "close": 176.66,
+    "volume": 2582752.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 176.0,
+    "high": 176.31,
+    "low": 172.06,
+    "close": 172.7,
+    "volume": 3007420.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 172.7,
+    "high": 173.55,
+    "low": 168.9,
+    "close": 172.12,
+    "volume": 3356606.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 173.8,
+    "high": 174.3,
+    "low": 169.9,
+    "close": 172.49,
+    "volume": 3060254.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 173.0,
+    "high": 180.0,
+    "low": 172.78,
+    "close": 178.86,
+    "volume": 3236407.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 176.0,
+    "high": 176.5,
+    "low": 170.52,
+    "close": 171.3,
+    "volume": 2767574.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 173.3,
+    "high": 176.93,
+    "low": 172.0,
+    "close": 172.48,
+    "volume": 2467871.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 170.0,
+    "high": 170.01,
+    "low": 164.0,
+    "close": 165.11,
+    "volume": 5959076.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 168.8,
+    "high": 169.69,
+    "low": 164.87,
+    "close": 169.16,
+    "volume": 3053825.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 171.26,
+    "high": 179.9,
+    "low": 171.17,
+    "close": 177.09,
+    "volume": 7776903.0,
+    "symbol": "HUDCO",
+    "source": "dhan_daily"
+  }
+]

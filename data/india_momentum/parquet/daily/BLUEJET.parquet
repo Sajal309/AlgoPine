@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 667.9,
+    "high": 674.95,
+    "low": 646.5,
+    "close": 651.75,
+    "volume": 760980.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 651.75,
+    "high": 684.3,
+    "low": 648.05,
+    "close": 684.3,
+    "volume": 1017556.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 695.0,
+    "high": 710.0,
+    "low": 680.5,
+    "close": 705.6,
+    "volume": 703524.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 724.0,
+    "high": 724.0,
+    "low": 706.0,
+    "close": 708.35,
+    "volume": 498979.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 707.05,
+    "high": 743.75,
+    "low": 705.55,
+    "close": 743.75,
+    "volume": 351617.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 743.75,
+    "high": 759.5,
+    "low": 723.0,
+    "close": 724.7,
+    "volume": 706673.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 724.7,
+    "high": 744.4,
+    "low": 724.7,
+    "close": 730.75,
+    "volume": 355504.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 709.1,
+    "high": 722.7,
+    "low": 695.0,
+    "close": 698.75,
+    "volume": 1747946.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 687.7,
+    "high": 690.85,
+    "low": 681.3,
+    "close": 682.85,
+    "volume": 2281932.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 685.5,
+    "high": 716.95,
+    "low": 685.0,
+    "close": 716.95,
+    "volume": 2391468.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 716.55,
+    "high": 721.0,
+    "low": 706.0,
+    "close": 713.85,
+    "volume": 816188.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 714.0,
+    "high": 717.0,
+    "low": 704.0,
+    "close": 715.05,
+    "volume": 592344.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 715.05,
+    "high": 715.15,
+    "low": 696.8,
+    "close": 698.35,
+    "volume": 1010581.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 702.95,
+    "high": 705.0,
+    "low": 681.5,
+    "close": 683.3,
+    "volume": 646404.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 686.35,
+    "high": 691.7,
+    "low": 671.85,
+    "close": 679.45,
+    "volume": 1117985.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 680.0,
+    "high": 691.85,
+    "low": 666.65,
+    "close": 668.85,
+    "volume": 458102.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 672.95,
+    "high": 684.65,
+    "low": 671.2,
+    "close": 680.9,
+    "volume": 525867.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 680.9,
+    "high": 683.15,
+    "low": 665.0,
+    "close": 672.5,
+    "volume": 413609.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 670.0,
+    "high": 672.95,
+    "low": 659.8,
+    "close": 664.85,
+    "volume": 307029.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 654.4,
+    "high": 656.2,
+    "low": 633.35,
+    "close": 645.9,
+    "volume": 775612.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 646.95,
+    "high": 647.8,
+    "low": 630.45,
+    "close": 640.05,
+    "volume": 778920.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 644.95,
+    "high": 651.0,
+    "low": 628.4,
+    "close": 630.15,
+    "volume": 368526.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 638.7,
+    "high": 661.65,
+    "low": 630.15,
+    "close": 661.65,
+    "volume": 407436.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 684.0,
+    "high": 684.0,
+    "low": 662.0,
+    "close": 663.35,
+    "volume": 560493.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 668.85,
+    "high": 684.0,
+    "low": 659.45,
+    "close": 682.35,
+    "volume": 495197.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 683.0,
+    "high": 686.8,
+    "low": 661.5,
+    "close": 673.95,
+    "volume": 424768.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 673.95,
+    "high": 682.0,
+    "low": 660.0,
+    "close": 663.55,
+    "volume": 246064.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 670.0,
+    "high": 671.7,
+    "low": 651.0,
+    "close": 653.5,
+    "volume": 316321.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 656.9,
+    "high": 692.9,
+    "low": 650.95,
+    "close": 677.8,
+    "volume": 916315.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 671.0,
+    "high": 684.9,
+    "low": 657.5,
+    "close": 663.85,
+    "volume": 512519.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 664.4,
+    "high": 666.05,
+    "low": 654.1,
+    "close": 657.1,
+    "volume": 267004.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 657.05,
+    "high": 670.45,
+    "low": 655.0,
+    "close": 661.85,
+    "volume": 179505.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 665.0,
+    "high": 679.95,
+    "low": 661.1,
+    "close": 671.5,
+    "volume": 281673.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 670.0,
+    "high": 674.8,
+    "low": 652.0,
+    "close": 653.3,
+    "volume": 283631.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 665.0,
+    "high": 665.0,
+    "low": 650.6,
+    "close": 661.15,
+    "volume": 244508.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 665.0,
+    "high": 668.0,
+    "low": 660.2,
+    "close": 662.8,
+    "volume": 74584.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 671.0,
+    "high": 673.35,
+    "low": 648.0,
+    "close": 651.0,
+    "volume": 293180.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 658.65,
+    "high": 658.65,
+    "low": 643.05,
+    "close": 644.7,
+    "volume": 213743.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 650.0,
+    "high": 650.0,
+    "low": 632.4,
+    "close": 635.3,
+    "volume": 215958.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 641.9,
+    "high": 648.0,
+    "low": 636.0,
+    "close": 638.8,
+    "volume": 267666.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 638.8,
+    "high": 654.7,
+    "low": 636.8,
+    "close": 651.65,
+    "volume": 214462.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 654.0,
+    "high": 657.7,
+    "low": 643.8,
+    "close": 647.35,
+    "volume": 162010.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 647.35,
+    "high": 661.5,
+    "low": 640.1,
+    "close": 656.4,
+    "volume": 212671.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 661.0,
+    "high": 678.4,
+    "low": 656.35,
+    "close": 674.05,
+    "volume": 520676.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 680.0,
+    "high": 688.5,
+    "low": 606.65,
+    "close": 606.65,
+    "volume": 2738354.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 585.05,
+    "high": 610.75,
+    "low": 556.1,
+    "close": 561.65,
+    "volume": 2567694.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 567.0,
+    "high": 609.5,
+    "low": 543.7,
+    "close": 598.15,
+    "volume": 1934229.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 599.0,
+    "high": 599.85,
+    "low": 583.45,
+    "close": 589.85,
+    "volume": 487448.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 591.15,
+    "high": 594.35,
+    "low": 575.0,
+    "close": 579.3,
+    "volume": 446599.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 580.9,
+    "high": 596.0,
+    "low": 580.2,
+    "close": 581.1,
+    "volume": 325207.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 584.0,
+    "high": 589.2,
+    "low": 576.0,
+    "close": 581.05,
+    "volume": 220934.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 580.0,
+    "high": 580.0,
+    "low": 562.2,
+    "close": 576.0,
+    "volume": 386348.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 579.2,
+    "high": 586.45,
+    "low": 577.0,
+    "close": 581.45,
+    "volume": 251064.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 578.65,
+    "high": 582.2,
+    "low": 570.1,
+    "close": 571.3,
+    "volume": 142018.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 571.0,
+    "high": 574.9,
+    "low": 565.0,
+    "close": 567.85,
+    "volume": 203444.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 568.0,
+    "high": 583.9,
+    "low": 567.7,
+    "close": 578.0,
+    "volume": 252767.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 574.65,
+    "high": 577.25,
+    "low": 552.8,
+    "close": 555.25,
+    "volume": 413766.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 555.25,
+    "high": 559.0,
+    "low": 539.25,
+    "close": 543.95,
+    "volume": 1297230.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 544.0,
+    "high": 577.0,
+    "low": 538.0,
+    "close": 564.4,
+    "volume": 1008140.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 563.05,
+    "high": 573.6,
+    "low": 558.25,
+    "close": 570.65,
+    "volume": 184726.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 571.85,
+    "high": 576.95,
+    "low": 568.6,
+    "close": 574.95,
+    "volume": 153360.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 574.0,
+    "high": 586.95,
+    "low": 570.0,
+    "close": 578.45,
+    "volume": 287313.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 578.4,
+    "high": 581.05,
+    "low": 563.9,
+    "close": 566.35,
+    "volume": 202537.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 566.0,
+    "high": 573.6,
+    "low": 559.8,
+    "close": 569.9,
+    "volume": 181064.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 569.9,
+    "high": 574.35,
+    "low": 564.2,
+    "close": 569.4,
+    "volume": 137665.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 570.0,
+    "high": 577.5,
+    "low": 552.0,
+    "close": 554.8,
+    "volume": 261844.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 552.05,
+    "high": 557.7,
+    "low": 541.1,
+    "close": 544.6,
+    "volume": 181910.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 544.65,
+    "high": 558.75,
+    "low": 532.25,
+    "close": 548.8,
+    "volume": 247012.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 544.9,
+    "high": 554.95,
+    "low": 533.25,
+    "close": 547.5,
+    "volume": 286990.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 547.05,
+    "high": 552.3,
+    "low": 534.95,
+    "close": 538.0,
+    "volume": 226421.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 540.9,
+    "high": 557.95,
+    "low": 537.3,
+    "close": 554.05,
+    "volume": 223932.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 556.0,
+    "high": 565.6,
+    "low": 550.5,
+    "close": 558.55,
+    "volume": 168508.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 558.55,
+    "high": 558.55,
+    "low": 543.0,
+    "close": 548.15,
+    "volume": 247038.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 548.15,
+    "high": 556.0,
+    "low": 540.35,
+    "close": 542.0,
+    "volume": 131848.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 541.0,
+    "high": 542.95,
+    "low": 529.45,
+    "close": 531.1,
+    "volume": 152159.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 529.85,
+    "high": 529.85,
+    "low": 512.4,
+    "close": 524.0,
+    "volume": 325914.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 525.0,
+    "high": 540.05,
+    "low": 515.2,
+    "close": 531.3,
+    "volume": 486869.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 534.95,
+    "high": 572.5,
+    "low": 528.6,
+    "close": 553.95,
+    "volume": 1125719.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 554.0,
+    "high": 561.0,
+    "low": 546.1,
+    "close": 549.55,
+    "volume": 235379.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 554.0,
+    "high": 555.0,
+    "low": 536.0,
+    "close": 538.5,
+    "volume": 150329.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 538.5,
+    "high": 539.65,
+    "low": 528.0,
+    "close": 529.1,
+    "volume": 155802.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 528.0,
+    "high": 532.8,
+    "low": 518.7,
+    "close": 520.65,
+    "volume": 176056.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 518.8,
+    "high": 523.45,
+    "low": 517.0,
+    "close": 519.8,
+    "volume": 132306.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 519.8,
+    "high": 532.0,
+    "low": 518.1,
+    "close": 530.2,
+    "volume": 175653.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 532.0,
+    "high": 532.0,
+    "low": 525.1,
+    "close": 529.0,
+    "volume": 82242.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 525.55,
+    "high": 537.3,
+    "low": 525.55,
+    "close": 531.1,
+    "volume": 151578.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 528.5,
+    "high": 534.95,
+    "low": 521.05,
+    "close": 524.75,
+    "volume": 192536.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 530.5,
+    "high": 541.15,
+    "low": 522.0,
+    "close": 526.2,
+    "volume": 249763.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 526.5,
+    "high": 533.25,
+    "low": 521.6,
+    "close": 526.85,
+    "volume": 188527.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 534.0,
+    "high": 534.0,
+    "low": 511.05,
+    "close": 512.65,
+    "volume": 189674.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 512.65,
+    "high": 512.65,
+    "low": 497.0,
+    "close": 500.2,
+    "volume": 313575.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 500.5,
+    "high": 511.5,
+    "low": 490.45,
+    "close": 509.55,
+    "volume": 491297.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 515.4,
+    "high": 515.4,
+    "low": 497.2,
+    "close": 499.4,
+    "volume": 227077.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 499.4,
+    "high": 503.6,
+    "low": 488.65,
+    "close": 490.6,
+    "volume": 181105.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 491.0,
+    "high": 494.9,
+    "low": 482.0,
+    "close": 483.75,
+    "volume": 212790.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 479.0,
+    "high": 486.9,
+    "low": 475.05,
+    "close": 479.8,
+    "volume": 334854.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 484.0,
+    "high": 484.0,
+    "low": 457.5,
+    "close": 459.75,
+    "volume": 525344.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 456.4,
+    "high": 462.9,
+    "low": 441.0,
+    "close": 443.15,
+    "volume": 423935.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 448.95,
+    "high": 458.2,
+    "low": 447.35,
+    "close": 453.55,
+    "volume": 140870.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 457.5,
+    "high": 457.5,
+    "low": 423.0,
+    "close": 432.45,
+    "volume": 348855.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 432.05,
+    "high": 432.45,
+    "low": 416.0,
+    "close": 419.85,
+    "volume": 519822.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 415.0,
+    "high": 430.95,
+    "low": 413.0,
+    "close": 416.15,
+    "volume": 473254.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 419.05,
+    "high": 437.2,
+    "low": 414.4,
+    "close": 419.15,
+    "volume": 415346.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 420.0,
+    "high": 424.0,
+    "low": 411.1,
+    "close": 417.75,
+    "volume": 394161.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 418.5,
+    "high": 423.9,
+    "low": 407.95,
+    "close": 410.05,
+    "volume": 133080.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 410.05,
+    "high": 411.05,
+    "low": 392.0,
+    "close": 406.95,
+    "volume": 285609.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 435.0,
+    "high": 439.8,
+    "low": 419.1,
+    "close": 421.3,
+    "volume": 500542.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 425.0,
+    "high": 425.0,
+    "low": 410.55,
+    "close": 412.9,
+    "volume": 306494.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 413.0,
+    "high": 415.6,
+    "low": 400.25,
+    "close": 406.7,
+    "volume": 188636.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 410.0,
+    "high": 415.0,
+    "low": 395.15,
+    "close": 411.45,
+    "volume": 234541.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 420.5,
+    "high": 446.95,
+    "low": 413.85,
+    "close": 440.25,
+    "volume": 792674.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 444.9,
+    "high": 453.0,
+    "low": 438.45,
+    "close": 442.5,
+    "volume": 371395.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 445.0,
+    "high": 446.0,
+    "low": 434.05,
+    "close": 442.15,
+    "volume": 177878.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 442.0,
+    "high": 449.0,
+    "low": 434.5,
+    "close": 441.4,
+    "volume": 282649.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 441.35,
+    "high": 443.35,
+    "low": 397.3,
+    "close": 397.3,
+    "volume": 1493591.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 366.95,
+    "high": 369.95,
+    "low": 357.6,
+    "close": 357.6,
+    "volume": 2443679.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 357.6,
+    "high": 384.5,
+    "low": 352.55,
+    "close": 361.9,
+    "volume": 1950623.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 368.8,
+    "high": 368.8,
+    "low": 355.0,
+    "close": 359.35,
+    "volume": 637299.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 359.95,
+    "high": 388.3,
+    "low": 357.6,
+    "close": 364.2,
+    "volume": 1523832.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 371.0,
+    "high": 371.0,
+    "low": 353.1,
+    "close": 355.85,
+    "volume": 825679.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 359.0,
+    "high": 391.4,
+    "low": 357.6,
+    "close": 391.4,
+    "volume": 3351292.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 390.45,
+    "high": 417.75,
+    "low": 387.0,
+    "close": 409.4,
+    "volume": 6410900.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 407.8,
+    "high": 414.7,
+    "low": 390.15,
+    "close": 399.75,
+    "volume": 1270697.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 395.05,
+    "high": 414.0,
+    "low": 395.0,
+    "close": 398.1,
+    "volume": 697557.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 400.05,
+    "high": 410.4,
+    "low": 392.7,
+    "close": 405.3,
+    "volume": 584028.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 393.05,
+    "high": 399.9,
+    "low": 380.0,
+    "close": 384.65,
+    "volume": 523712.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 384.65,
+    "high": 386.0,
+    "low": 372.5,
+    "close": 376.45,
+    "volume": 567630.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 380.0,
+    "high": 390.1,
+    "low": 368.25,
+    "close": 387.65,
+    "volume": 574376.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 390.0,
+    "high": 392.5,
+    "low": 381.0,
+    "close": 385.3,
+    "volume": 292306.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 370.1,
+    "high": 378.85,
+    "low": 360.1,
+    "close": 375.6,
+    "volume": 623708.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 376.9,
+    "high": 382.65,
+    "low": 373.85,
+    "close": 376.1,
+    "volume": 357342.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 379.9,
+    "high": 386.75,
+    "low": 370.0,
+    "close": 374.7,
+    "volume": 449445.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 370.1,
+    "high": 382.0,
+    "low": 365.2,
+    "close": 377.35,
+    "volume": 314699.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 380.0,
+    "high": 380.0,
+    "low": 357.0,
+    "close": 358.4,
+    "volume": 637060.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 359.0,
+    "high": 364.0,
+    "low": 344.05,
+    "close": 356.4,
+    "volume": 661579.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 356.4,
+    "high": 364.75,
+    "low": 349.0,
+    "close": 352.6,
+    "volume": 505972.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 353.95,
+    "high": 387.85,
+    "low": 353.0,
+    "close": 383.3,
+    "volume": 1172842.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 375.0,
+    "high": 379.55,
+    "low": 363.35,
+    "close": 365.5,
+    "volume": 566054.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 366.4,
+    "high": 375.35,
+    "low": 351.1,
+    "close": 357.95,
+    "volume": 656904.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 358.0,
+    "high": 374.9,
+    "low": 335.8,
+    "close": 341.3,
+    "volume": 1654959.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 350.0,
+    "high": 352.85,
+    "low": 337.55,
+    "close": 348.25,
+    "volume": 589527.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 353.85,
+    "high": 362.7,
+    "low": 349.5,
+    "close": 353.4,
+    "volume": 737570.0,
+    "symbol": "BLUEJET",
+    "source": "dhan_daily"
+  }
+]

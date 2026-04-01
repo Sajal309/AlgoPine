@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 2219.0,
+    "high": 2265.0,
+    "low": 2200.1,
+    "close": 2232.8,
+    "volume": 298234.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 2245.2,
+    "high": 2327.0,
+    "low": 2243.9,
+    "close": 2266.6,
+    "volume": 663793.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 2355.9,
+    "high": 2564.0,
+    "low": 2281.8,
+    "close": 2526.9,
+    "volume": 7513235.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 2539.0,
+    "high": 2725.0,
+    "low": 2513.6,
+    "close": 2652.1,
+    "volume": 6226596.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 2647.7,
+    "high": 3182.5,
+    "low": 2615.0,
+    "close": 3079.4,
+    "volume": 9811693.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 3135.5,
+    "high": 3314.0,
+    "low": 3000.1,
+    "close": 3106.6,
+    "volume": 9195385.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 3100.0,
+    "high": 3100.0,
+    "low": 2950.0,
+    "close": 3059.8,
+    "volume": 2968178.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 3062.0,
+    "high": 3220.0,
+    "low": 3050.0,
+    "close": 3130.2,
+    "volume": 2953569.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 3120.0,
+    "high": 3120.0,
+    "low": 2975.0,
+    "close": 3000.6,
+    "volume": 1054016.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 3018.6,
+    "high": 3028.7,
+    "low": 2891.0,
+    "close": 2903.8,
+    "volume": 1113083.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 2918.0,
+    "high": 3025.0,
+    "low": 2856.0,
+    "close": 2882.9,
+    "volume": 1985751.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 2904.5,
+    "high": 3007.9,
+    "low": 2828.2,
+    "close": 2842.3,
+    "volume": 1112284.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 2860.0,
+    "high": 2952.0,
+    "low": 2822.3,
+    "close": 2928.4,
+    "volume": 1120553.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 2965.0,
+    "high": 3055.0,
+    "low": 2918.3,
+    "close": 3037.7,
+    "volume": 1979960.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 3070.0,
+    "high": 3305.0,
+    "low": 3050.4,
+    "close": 3279.4,
+    "volume": 6515146.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 3340.0,
+    "high": 3559.0,
+    "low": 3339.8,
+    "close": 3535.4,
+    "volume": 6666531.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 3535.0,
+    "high": 3585.0,
+    "low": 3355.4,
+    "close": 3540.8,
+    "volume": 4161875.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 3490.0,
+    "high": 3610.0,
+    "low": 3397.0,
+    "close": 3416.4,
+    "volume": 2653915.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 3439.0,
+    "high": 3652.0,
+    "low": 3382.3,
+    "close": 3613.5,
+    "volume": 5076741.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 3634.7,
+    "high": 3745.0,
+    "low": 3540.0,
+    "close": 3695.4,
+    "volume": 5693035.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 3700.0,
+    "high": 3720.0,
+    "low": 3526.0,
+    "close": 3585.0,
+    "volume": 2135778.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 3618.0,
+    "high": 3750.0,
+    "low": 3566.9,
+    "close": 3648.5,
+    "volume": 2658809.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 3651.0,
+    "high": 4150.0,
+    "low": 3560.0,
+    "close": 4062.1,
+    "volume": 13970422.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 4029.0,
+    "high": 4387.2,
+    "low": 3955.5,
+    "close": 4311.9,
+    "volume": 7659924.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 4318.0,
+    "high": 4425.7,
+    "low": 4161.6,
+    "close": 4212.2,
+    "volume": 4091993.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 4200.0,
+    "high": 4398.0,
+    "low": 4163.1,
+    "close": 4348.2,
+    "volume": 3526938.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 4318.1,
+    "high": 4479.0,
+    "low": 4292.0,
+    "close": 4360.1,
+    "volume": 3152297.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 4380.0,
+    "high": 4380.0,
+    "low": 3880.0,
+    "close": 3963.6,
+    "volume": 4188305.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 3975.0,
+    "high": 4125.9,
+    "low": 3821.0,
+    "close": 4027.5,
+    "volume": 3727143.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 4008.0,
+    "high": 4077.0,
+    "low": 3874.9,
+    "close": 3889.5,
+    "volume": 2183625.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 3924.0,
+    "high": 3950.0,
+    "low": 3835.0,
+    "close": 3876.4,
+    "volume": 1257726.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 3885.0,
+    "high": 3983.7,
+    "low": 3825.0,
+    "close": 3932.4,
+    "volume": 1014031.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 3954.9,
+    "high": 3955.0,
+    "low": 3728.1,
+    "close": 3760.2,
+    "volume": 1476211.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 3765.0,
+    "high": 3925.9,
+    "low": 3738.1,
+    "close": 3833.1,
+    "volume": 1814371.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 3838.0,
+    "high": 4048.4,
+    "low": 3800.1,
+    "close": 3897.6,
+    "volume": 2202478.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 3926.9,
+    "high": 3995.0,
+    "low": 3814.2,
+    "close": 3895.0,
+    "volume": 378755.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 3910.0,
+    "high": 3923.9,
+    "low": 3708.6,
+    "close": 3743.7,
+    "volume": 832396.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 3743.7,
+    "high": 3798.0,
+    "low": 3701.0,
+    "close": 3717.1,
+    "volume": 887137.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 3750.1,
+    "high": 3917.2,
+    "low": 3724.2,
+    "close": 3897.0,
+    "volume": 1448692.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 3916.4,
+    "high": 4239.0,
+    "low": 3911.0,
+    "close": 4206.8,
+    "volume": 4618469.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 4225.0,
+    "high": 4280.0,
+    "low": 3906.0,
+    "close": 3924.2,
+    "volume": 2844072.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 3951.0,
+    "high": 4216.0,
+    "low": 3951.0,
+    "close": 4103.9,
+    "volume": 4433330.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 4118.0,
+    "high": 4124.0,
+    "low": 3971.6,
+    "close": 4037.8,
+    "volume": 1472490.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 3858.0,
+    "high": 3908.0,
+    "low": 3751.2,
+    "close": 3798.8,
+    "volume": 2351508.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 3845.0,
+    "high": 3895.0,
+    "low": 3600.0,
+    "close": 3630.3,
+    "volume": 2422207.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 3659.0,
+    "high": 3670.0,
+    "low": 3272.0,
+    "close": 3300.8,
+    "volume": 3315185.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 3300.8,
+    "high": 3579.0,
+    "low": 3272.4,
+    "close": 3431.9,
+    "volume": 5283582.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 3459.9,
+    "high": 3555.0,
+    "low": 3305.0,
+    "close": 3373.5,
+    "volume": 2429314.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 3420.0,
+    "high": 3533.0,
+    "low": 3392.5,
+    "close": 3493.7,
+    "volume": 2906091.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 3518.4,
+    "high": 3620.0,
+    "low": 3494.1,
+    "close": 3528.4,
+    "volume": 1681255.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 3545.0,
+    "high": 3569.9,
+    "low": 3440.0,
+    "close": 3475.9,
+    "volume": 1103226.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 3440.1,
+    "high": 3540.7,
+    "low": 3406.9,
+    "close": 3438.0,
+    "volume": 1024044.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 3444.0,
+    "high": 3466.7,
+    "low": 3361.0,
+    "close": 3378.1,
+    "volume": 858643.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 3382.0,
+    "high": 3384.5,
+    "low": 3240.0,
+    "close": 3259.6,
+    "volume": 775337.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 3265.0,
+    "high": 3359.8,
+    "low": 3203.1,
+    "close": 3288.0,
+    "volume": 1722535.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 3425.1,
+    "high": 3499.0,
+    "low": 3366.0,
+    "close": 3439.6,
+    "volume": 3814814.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 3369.9,
+    "high": 3390.0,
+    "low": 3290.0,
+    "close": 3306.4,
+    "volume": 851096.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 3322.5,
+    "high": 3395.0,
+    "low": 3221.3,
+    "close": 3285.5,
+    "volume": 1203056.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 3309.7,
+    "high": 3350.0,
+    "low": 3257.0,
+    "close": 3297.4,
+    "volume": 825228.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 3315.0,
+    "high": 3329.0,
+    "low": 3277.4,
+    "close": 3291.9,
+    "volume": 438508.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 3300.0,
+    "high": 3384.8,
+    "low": 3294.8,
+    "close": 3335.3,
+    "volume": 717288.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 3335.3,
+    "high": 3341.0,
+    "low": 3276.1,
+    "close": 3291.4,
+    "volume": 306017.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 3301.4,
+    "high": 3317.5,
+    "low": 3202.2,
+    "close": 3218.6,
+    "volume": 441267.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 3218.0,
+    "high": 3249.0,
+    "low": 3131.0,
+    "close": 3220.3,
+    "volume": 749139.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 3231.9,
+    "high": 3275.0,
+    "low": 3175.0,
+    "close": 3211.0,
+    "volume": 481911.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 3205.0,
+    "high": 3245.0,
+    "low": 3110.0,
+    "close": 3198.3,
+    "volume": 763920.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 3184.1,
+    "high": 3239.0,
+    "low": 2920.0,
+    "close": 3081.6,
+    "volume": 627748.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 3079.8,
+    "high": 3117.9,
+    "low": 2983.3,
+    "close": 3038.0,
+    "volume": 792242.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 3020.0,
+    "high": 3147.8,
+    "low": 2942.4,
+    "close": 3127.8,
+    "volume": 853670.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 3122.0,
+    "high": 3181.5,
+    "low": 3041.9,
+    "close": 3067.8,
+    "volume": 644505.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 3064.6,
+    "high": 3185.0,
+    "low": 3030.0,
+    "close": 3154.2,
+    "volume": 701368.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 3161.9,
+    "high": 3215.0,
+    "low": 3152.0,
+    "close": 3200.8,
+    "volume": 389668.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 3198.1,
+    "high": 3350.0,
+    "low": 3180.1,
+    "close": 3331.2,
+    "volume": 673205.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 3333.0,
+    "high": 3371.9,
+    "low": 3250.0,
+    "close": 3279.3,
+    "volume": 474027.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 3250.0,
+    "high": 3270.0,
+    "low": 3152.0,
+    "close": 3204.2,
+    "volume": 342310.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 3163.2,
+    "high": 3211.4,
+    "low": 3110.0,
+    "close": 3120.6,
+    "volume": 317313.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 3134.6,
+    "high": 3271.9,
+    "low": 3134.6,
+    "close": 3250.9,
+    "volume": 578563.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 3260.0,
+    "high": 3336.9,
+    "low": 3237.0,
+    "close": 3276.1,
+    "volume": 333230.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 3266.1,
+    "high": 3267.5,
+    "low": 3215.0,
+    "close": 3232.3,
+    "volume": 227733.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 3232.0,
+    "high": 3250.0,
+    "low": 3180.0,
+    "close": 3193.2,
+    "volume": 204739.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 3193.0,
+    "high": 3230.0,
+    "low": 3130.0,
+    "close": 3147.6,
+    "volume": 241643.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 3147.6,
+    "high": 3189.0,
+    "low": 3065.0,
+    "close": 3078.8,
+    "volume": 298436.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 3080.0,
+    "high": 3124.0,
+    "low": 3065.5,
+    "close": 3093.3,
+    "volume": 266979.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 3093.3,
+    "high": 3129.1,
+    "low": 3080.0,
+    "close": 3110.8,
+    "volume": 185456.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 3120.0,
+    "high": 3125.0,
+    "low": 3065.0,
+    "close": 3075.9,
+    "volume": 114489.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 3070.0,
+    "high": 3071.0,
+    "low": 3012.0,
+    "close": 3024.1,
+    "volume": 294265.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 3044.0,
+    "high": 3433.0,
+    "low": 3030.0,
+    "close": 3274.6,
+    "volume": 7163906.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 3289.0,
+    "high": 3424.4,
+    "low": 3234.1,
+    "close": 3348.1,
+    "volume": 3076832.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 3348.1,
+    "high": 3418.5,
+    "low": 3290.6,
+    "close": 3368.4,
+    "volume": 1572628.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 3360.0,
+    "high": 3454.5,
+    "low": 3330.5,
+    "close": 3397.4,
+    "volume": 1588112.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 3385.1,
+    "high": 3469.0,
+    "low": 3277.0,
+    "close": 3310.1,
+    "volume": 1438601.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 3300.0,
+    "high": 3417.9,
+    "low": 3271.0,
+    "close": 3346.4,
+    "volume": 1490148.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 3380.0,
+    "high": 3423.5,
+    "low": 3257.4,
+    "close": 3273.0,
+    "volume": 774505.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 3290.0,
+    "high": 3340.0,
+    "low": 3159.0,
+    "close": 3187.6,
+    "volume": 735503.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 3200.9,
+    "high": 3384.8,
+    "low": 3189.1,
+    "close": 3347.4,
+    "volume": 1577466.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 3710.0,
+    "high": 3753.0,
+    "low": 3371.1,
+    "close": 3403.1,
+    "volume": 6350921.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 3420.1,
+    "high": 3437.4,
+    "low": 3219.1,
+    "close": 3234.8,
+    "volume": 2082093.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 3234.8,
+    "high": 3251.9,
+    "low": 3082.7,
+    "close": 3113.5,
+    "volume": 1544633.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 3183.1,
+    "high": 3199.0,
+    "low": 3110.0,
+    "close": 3141.2,
+    "volume": 987463.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 3150.0,
+    "high": 3198.0,
+    "low": 3060.0,
+    "close": 3100.1,
+    "volume": 644309.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 3118.7,
+    "high": 3122.8,
+    "low": 3006.1,
+    "close": 3033.8,
+    "volume": 871772.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 3060.0,
+    "high": 3208.9,
+    "low": 3042.4,
+    "close": 3136.4,
+    "volume": 1099131.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 3143.0,
+    "high": 3151.0,
+    "low": 3052.5,
+    "close": 3068.0,
+    "volume": 488257.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 3050.0,
+    "high": 3305.0,
+    "low": 3018.1,
+    "close": 3144.7,
+    "volume": 1242369.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 3160.2,
+    "high": 3359.0,
+    "low": 3060.0,
+    "close": 3305.7,
+    "volume": 2282259.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 3332.5,
+    "high": 3480.0,
+    "low": 3130.9,
+    "close": 3193.9,
+    "volume": 3204707.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 3340.0,
+    "high": 3344.9,
+    "low": 3180.0,
+    "close": 3207.5,
+    "volume": 1055769.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 3184.7,
+    "high": 3246.4,
+    "low": 3144.0,
+    "close": 3222.7,
+    "volume": 858881.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 3223.0,
+    "high": 3224.0,
+    "low": 3091.0,
+    "close": 3108.9,
+    "volume": 600018.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 3104.7,
+    "high": 3136.0,
+    "low": 3051.0,
+    "close": 3119.2,
+    "volume": 487883.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 3140.0,
+    "high": 3273.7,
+    "low": 3125.2,
+    "close": 3172.5,
+    "volume": 1153113.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 3185.9,
+    "high": 3257.0,
+    "low": 3154.5,
+    "close": 3178.4,
+    "volume": 839008.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 3194.2,
+    "high": 3224.8,
+    "low": 3137.0,
+    "close": 3153.1,
+    "volume": 424039.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 3098.9,
+    "high": 3217.0,
+    "low": 3015.0,
+    "close": 3201.9,
+    "volume": 4691685.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 3159.7,
+    "high": 3159.7,
+    "low": 3075.1,
+    "close": 3097.3,
+    "volume": 564539.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 3094.0,
+    "high": 3114.0,
+    "low": 3043.0,
+    "close": 3067.5,
+    "volume": 455027.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 3088.1,
+    "high": 3119.9,
+    "low": 3060.8,
+    "close": 3098.8,
+    "volume": 566441.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 3210.9,
+    "high": 3535.0,
+    "low": 3133.0,
+    "close": 3374.4,
+    "volume": 8918521.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 3399.0,
+    "high": 3700.0,
+    "low": 3382.8,
+    "close": 3527.9,
+    "volume": 7729402.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 3527.0,
+    "high": 3751.0,
+    "low": 3380.9,
+    "close": 3636.5,
+    "volume": 7164730.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 3657.0,
+    "high": 3689.8,
+    "low": 3529.3,
+    "close": 3552.7,
+    "volume": 3361756.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 3535.0,
+    "high": 3599.0,
+    "low": 3450.0,
+    "close": 3563.2,
+    "volume": 2102813.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 3609.0,
+    "high": 3728.0,
+    "low": 3577.2,
+    "close": 3629.9,
+    "volume": 3564811.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 3650.0,
+    "high": 3739.0,
+    "low": 3624.0,
+    "close": 3697.6,
+    "volume": 2877478.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 3780.0,
+    "high": 3994.4,
+    "low": 3688.0,
+    "close": 3861.4,
+    "volume": 7315246.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 3716.0,
+    "high": 3945.0,
+    "low": 3644.5,
+    "close": 3705.0,
+    "volume": 4395880.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 3620.0,
+    "high": 3718.8,
+    "low": 3440.5,
+    "close": 3461.5,
+    "volume": 3657489.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 3518.4,
+    "high": 3576.0,
+    "low": 3128.0,
+    "close": 3250.8,
+    "volume": 5505527.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 3244.7,
+    "high": 3339.8,
+    "low": 3202.1,
+    "close": 3222.3,
+    "volume": 2487243.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 3100.0,
+    "high": 3228.5,
+    "low": 3030.1,
+    "close": 3199.5,
+    "volume": 2714515.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 3275.0,
+    "high": 3358.0,
+    "low": 3235.0,
+    "close": 3324.1,
+    "volume": 2225891.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 3348.0,
+    "high": 3409.9,
+    "low": 3230.1,
+    "close": 3278.6,
+    "volume": 1785272.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 3215.0,
+    "high": 3254.1,
+    "low": 3165.9,
+    "close": 3226.2,
+    "volume": 1393279.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 3210.0,
+    "high": 3248.0,
+    "low": 3136.1,
+    "close": 3176.0,
+    "volume": 1029097.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 3170.0,
+    "high": 3258.9,
+    "low": 3135.1,
+    "close": 3226.6,
+    "volume": 1424011.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 3254.0,
+    "high": 3322.0,
+    "low": 3208.0,
+    "close": 3304.4,
+    "volume": 1136476.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 3321.0,
+    "high": 3380.0,
+    "low": 3280.0,
+    "close": 3295.8,
+    "volume": 1034998.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 3220.0,
+    "high": 3328.8,
+    "low": 3205.1,
+    "close": 3250.3,
+    "volume": 872566.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 3270.9,
+    "high": 3346.4,
+    "low": 3270.0,
+    "close": 3284.4,
+    "volume": 715614.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 3245.0,
+    "high": 3246.0,
+    "low": 3061.9,
+    "close": 3087.6,
+    "volume": 960357.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 3193.9,
+    "high": 3232.3,
+    "low": 3115.0,
+    "close": 3198.9,
+    "volume": 1134311.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 3230.0,
+    "high": 3300.9,
+    "low": 3191.0,
+    "close": 3251.2,
+    "volume": 1140539.0,
+    "symbol": "NETWEB",
+    "source": "dhan_daily"
+  }
+]

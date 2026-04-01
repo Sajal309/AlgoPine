@@ -1,0 +1,3752 @@
+[
+  {
+    "timestamp": "2026-01-16T09:15:00",
+    "open": 128.68,
+    "high": 129.95,
+    "low": 128.65,
+    "close": 129.77,
+    "volume": 784829.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:16:00",
+    "open": 129.84,
+    "high": 130.1,
+    "low": 129.77,
+    "close": 130.0,
+    "volume": 1031904.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:17:00",
+    "open": 130.0,
+    "high": 130.63,
+    "low": 129.92,
+    "close": 130.63,
+    "volume": 433475.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:18:00",
+    "open": 130.6,
+    "high": 131.1,
+    "low": 130.56,
+    "close": 131.01,
+    "volume": 666661.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:19:00",
+    "open": 131.0,
+    "high": 131.03,
+    "low": 130.77,
+    "close": 130.82,
+    "volume": 356591.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:20:00",
+    "open": 130.8,
+    "high": 130.85,
+    "low": 130.61,
+    "close": 130.76,
+    "volume": 285562.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:21:00",
+    "open": 130.67,
+    "high": 130.71,
+    "low": 130.44,
+    "close": 130.45,
+    "volume": 178458.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:22:00",
+    "open": 130.49,
+    "high": 130.65,
+    "low": 130.38,
+    "close": 130.53,
+    "volume": 154442.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:23:00",
+    "open": 130.55,
+    "high": 130.89,
+    "low": 130.54,
+    "close": 130.89,
+    "volume": 178959.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:24:00",
+    "open": 130.86,
+    "high": 130.99,
+    "low": 130.72,
+    "close": 130.75,
+    "volume": 168743.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:25:00",
+    "open": 130.8,
+    "high": 130.93,
+    "low": 130.66,
+    "close": 130.81,
+    "volume": 184743.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:26:00",
+    "open": 130.81,
+    "high": 131.0,
+    "low": 130.81,
+    "close": 130.95,
+    "volume": 378305.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:27:00",
+    "open": 130.93,
+    "high": 131.05,
+    "low": 130.86,
+    "close": 130.96,
+    "volume": 120096.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:28:00",
+    "open": 131.0,
+    "high": 131.02,
+    "low": 130.62,
+    "close": 130.8,
+    "volume": 175329.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:29:00",
+    "open": 130.83,
+    "high": 130.9,
+    "low": 130.71,
+    "close": 130.82,
+    "volume": 139563.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:30:00",
+    "open": 130.82,
+    "high": 131.1,
+    "low": 130.79,
+    "close": 131.03,
+    "volume": 195839.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:31:00",
+    "open": 131.04,
+    "high": 131.04,
+    "low": 130.87,
+    "close": 130.93,
+    "volume": 142597.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:32:00",
+    "open": 130.98,
+    "high": 131.2,
+    "low": 130.9,
+    "close": 131.14,
+    "volume": 356754.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:33:00",
+    "open": 131.18,
+    "high": 131.27,
+    "low": 131.01,
+    "close": 131.27,
+    "volume": 251101.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:34:00",
+    "open": 131.26,
+    "high": 131.48,
+    "low": 131.25,
+    "close": 131.35,
+    "volume": 280710.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:35:00",
+    "open": 131.31,
+    "high": 131.44,
+    "low": 131.2,
+    "close": 131.44,
+    "volume": 208840.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:36:00",
+    "open": 131.42,
+    "high": 131.75,
+    "low": 131.42,
+    "close": 131.68,
+    "volume": 428368.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:37:00",
+    "open": 131.66,
+    "high": 131.85,
+    "low": 131.65,
+    "close": 131.85,
+    "volume": 246021.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:38:00",
+    "open": 131.85,
+    "high": 131.96,
+    "low": 131.81,
+    "close": 131.88,
+    "volume": 233439.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:39:00",
+    "open": 131.9,
+    "high": 131.95,
+    "low": 131.61,
+    "close": 131.62,
+    "volume": 255496.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:40:00",
+    "open": 131.66,
+    "high": 131.84,
+    "low": 131.55,
+    "close": 131.76,
+    "volume": 199693.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:41:00",
+    "open": 131.78,
+    "high": 132.24,
+    "low": 131.7,
+    "close": 132.09,
+    "volume": 807072.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:42:00",
+    "open": 132.1,
+    "high": 132.15,
+    "low": 131.85,
+    "close": 132.12,
+    "volume": 335402.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:43:00",
+    "open": 132.15,
+    "high": 132.2,
+    "low": 132.1,
+    "close": 132.19,
+    "volume": 147047.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:44:00",
+    "open": 132.19,
+    "high": 132.45,
+    "low": 132.19,
+    "close": 132.4,
+    "volume": 303262.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:45:00",
+    "open": 132.42,
+    "high": 132.59,
+    "low": 132.42,
+    "close": 132.56,
+    "volume": 532059.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:46:00",
+    "open": 132.54,
+    "high": 132.79,
+    "low": 132.52,
+    "close": 132.75,
+    "volume": 224055.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:47:00",
+    "open": 132.73,
+    "high": 132.73,
+    "low": 132.42,
+    "close": 132.57,
+    "volume": 436210.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:48:00",
+    "open": 132.53,
+    "high": 132.68,
+    "low": 132.53,
+    "close": 132.59,
+    "volume": 120850.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:49:00",
+    "open": 132.58,
+    "high": 132.64,
+    "low": 132.26,
+    "close": 132.26,
+    "volume": 255082.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:50:00",
+    "open": 132.25,
+    "high": 132.48,
+    "low": 132.2,
+    "close": 132.48,
+    "volume": 183368.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:51:00",
+    "open": 132.48,
+    "high": 132.6,
+    "low": 132.41,
+    "close": 132.45,
+    "volume": 124221.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:52:00",
+    "open": 132.45,
+    "high": 132.5,
+    "low": 132.27,
+    "close": 132.35,
+    "volume": 164585.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:53:00",
+    "open": 132.39,
+    "high": 132.46,
+    "low": 132.34,
+    "close": 132.4,
+    "volume": 102354.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:54:00",
+    "open": 132.37,
+    "high": 132.4,
+    "low": 132.15,
+    "close": 132.28,
+    "volume": 244964.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:55:00",
+    "open": 132.34,
+    "high": 132.34,
+    "low": 132.01,
+    "close": 132.01,
+    "volume": 128793.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:56:00",
+    "open": 132.05,
+    "high": 132.11,
+    "low": 132.01,
+    "close": 132.02,
+    "volume": 135465.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:57:00",
+    "open": 132.02,
+    "high": 132.05,
+    "low": 131.84,
+    "close": 131.97,
+    "volume": 182476.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:58:00",
+    "open": 131.97,
+    "high": 131.97,
+    "low": 131.9,
+    "close": 131.91,
+    "volume": 63804.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T09:59:00",
+    "open": 131.95,
+    "high": 131.95,
+    "low": 131.81,
+    "close": 131.81,
+    "volume": 75020.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:00:00",
+    "open": 131.82,
+    "high": 131.95,
+    "low": 131.81,
+    "close": 131.88,
+    "volume": 80338.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:01:00",
+    "open": 131.88,
+    "high": 132.09,
+    "low": 131.87,
+    "close": 132.09,
+    "volume": 94161.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:02:00",
+    "open": 132.09,
+    "high": 132.33,
+    "low": 132.09,
+    "close": 132.25,
+    "volume": 190451.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:03:00",
+    "open": 132.25,
+    "high": 132.34,
+    "low": 132.16,
+    "close": 132.19,
+    "volume": 64221.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:04:00",
+    "open": 132.13,
+    "high": 132.13,
+    "low": 131.91,
+    "close": 132.0,
+    "volume": 60458.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:05:00",
+    "open": 131.96,
+    "high": 132.0,
+    "low": 131.87,
+    "close": 131.99,
+    "volume": 86222.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:06:00",
+    "open": 131.96,
+    "high": 132.08,
+    "low": 131.94,
+    "close": 131.98,
+    "volume": 106287.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:07:00",
+    "open": 131.95,
+    "high": 132.03,
+    "low": 131.95,
+    "close": 132.03,
+    "volume": 91246.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:08:00",
+    "open": 132.0,
+    "high": 132.19,
+    "low": 131.97,
+    "close": 131.97,
+    "volume": 173620.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:09:00",
+    "open": 132.0,
+    "high": 132.15,
+    "low": 131.97,
+    "close": 132.08,
+    "volume": 59241.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:10:00",
+    "open": 132.08,
+    "high": 132.18,
+    "low": 132.04,
+    "close": 132.15,
+    "volume": 46401.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:11:00",
+    "open": 132.18,
+    "high": 132.27,
+    "low": 132.02,
+    "close": 132.05,
+    "volume": 109850.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:12:00",
+    "open": 132.02,
+    "high": 132.02,
+    "low": 131.91,
+    "close": 131.94,
+    "volume": 145966.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:13:00",
+    "open": 131.96,
+    "high": 132.14,
+    "low": 131.93,
+    "close": 132.0,
+    "volume": 51997.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:14:00",
+    "open": 132.0,
+    "high": 132.03,
+    "low": 131.91,
+    "close": 131.95,
+    "volume": 148351.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:15:00",
+    "open": 131.93,
+    "high": 131.96,
+    "low": 131.81,
+    "close": 131.88,
+    "volume": 150410.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:16:00",
+    "open": 131.88,
+    "high": 131.88,
+    "low": 131.76,
+    "close": 131.82,
+    "volume": 140268.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:17:00",
+    "open": 131.81,
+    "high": 131.82,
+    "low": 131.65,
+    "close": 131.71,
+    "volume": 154806.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:18:00",
+    "open": 131.69,
+    "high": 131.82,
+    "low": 131.69,
+    "close": 131.75,
+    "volume": 48483.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:19:00",
+    "open": 131.79,
+    "high": 132.0,
+    "low": 131.75,
+    "close": 131.94,
+    "volume": 59803.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:20:00",
+    "open": 131.98,
+    "high": 132.0,
+    "low": 131.78,
+    "close": 131.95,
+    "volume": 58713.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:21:00",
+    "open": 131.95,
+    "high": 131.98,
+    "low": 131.83,
+    "close": 131.91,
+    "volume": 28556.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:22:00",
+    "open": 131.93,
+    "high": 132.16,
+    "low": 131.9,
+    "close": 132.1,
+    "volume": 164632.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:23:00",
+    "open": 132.11,
+    "high": 132.2,
+    "low": 132.07,
+    "close": 132.1,
+    "volume": 90745.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:24:00",
+    "open": 132.1,
+    "high": 132.14,
+    "low": 132.07,
+    "close": 132.08,
+    "volume": 32545.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:25:00",
+    "open": 132.07,
+    "high": 132.1,
+    "low": 131.91,
+    "close": 131.91,
+    "volume": 55758.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:26:00",
+    "open": 131.91,
+    "high": 131.97,
+    "low": 131.9,
+    "close": 131.92,
+    "volume": 23121.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:27:00",
+    "open": 131.95,
+    "high": 132.03,
+    "low": 131.91,
+    "close": 132.0,
+    "volume": 59840.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:28:00",
+    "open": 132.0,
+    "high": 132.15,
+    "low": 132.0,
+    "close": 132.07,
+    "volume": 43075.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:29:00",
+    "open": 132.06,
+    "high": 132.14,
+    "low": 132.05,
+    "close": 132.1,
+    "volume": 24504.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:30:00",
+    "open": 132.1,
+    "high": 132.14,
+    "low": 132.01,
+    "close": 132.01,
+    "volume": 64089.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:31:00",
+    "open": 132.03,
+    "high": 132.06,
+    "low": 131.91,
+    "close": 131.94,
+    "volume": 42735.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:32:00",
+    "open": 131.94,
+    "high": 132.04,
+    "low": 131.94,
+    "close": 132.0,
+    "volume": 52683.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:33:00",
+    "open": 132.04,
+    "high": 132.22,
+    "low": 132.0,
+    "close": 132.22,
+    "volume": 106094.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:34:00",
+    "open": 132.22,
+    "high": 132.36,
+    "low": 132.22,
+    "close": 132.31,
+    "volume": 121022.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:35:00",
+    "open": 132.31,
+    "high": 132.5,
+    "low": 132.2,
+    "close": 132.5,
+    "volume": 274771.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:36:00",
+    "open": 132.49,
+    "high": 132.5,
+    "low": 132.26,
+    "close": 132.32,
+    "volume": 131314.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:37:00",
+    "open": 132.31,
+    "high": 132.36,
+    "low": 132.1,
+    "close": 132.12,
+    "volume": 99690.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:38:00",
+    "open": 132.13,
+    "high": 132.19,
+    "low": 132.02,
+    "close": 132.02,
+    "volume": 64162.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:39:00",
+    "open": 132.06,
+    "high": 132.14,
+    "low": 132.01,
+    "close": 132.09,
+    "volume": 37588.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:40:00",
+    "open": 132.02,
+    "high": 132.12,
+    "low": 132.02,
+    "close": 132.05,
+    "volume": 39369.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:41:00",
+    "open": 132.05,
+    "high": 132.08,
+    "low": 131.92,
+    "close": 131.92,
+    "volume": 72309.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:42:00",
+    "open": 131.93,
+    "high": 131.99,
+    "low": 131.8,
+    "close": 131.8,
+    "volume": 136731.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:43:00",
+    "open": 131.8,
+    "high": 131.87,
+    "low": 131.76,
+    "close": 131.77,
+    "volume": 52955.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:44:00",
+    "open": 131.77,
+    "high": 131.87,
+    "low": 131.76,
+    "close": 131.78,
+    "volume": 99359.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:45:00",
+    "open": 131.78,
+    "high": 131.8,
+    "low": 131.7,
+    "close": 131.78,
+    "volume": 57492.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:46:00",
+    "open": 131.77,
+    "high": 131.89,
+    "low": 131.72,
+    "close": 131.8,
+    "volume": 69180.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:47:00",
+    "open": 131.85,
+    "high": 131.9,
+    "low": 131.76,
+    "close": 131.84,
+    "volume": 32082.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:48:00",
+    "open": 131.84,
+    "high": 131.89,
+    "low": 131.81,
+    "close": 131.85,
+    "volume": 23320.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:49:00",
+    "open": 131.85,
+    "high": 131.96,
+    "low": 131.81,
+    "close": 131.95,
+    "volume": 29432.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:50:00",
+    "open": 131.95,
+    "high": 132.02,
+    "low": 131.92,
+    "close": 131.95,
+    "volume": 97262.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:51:00",
+    "open": 131.99,
+    "high": 132.03,
+    "low": 131.94,
+    "close": 132.02,
+    "volume": 29030.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:52:00",
+    "open": 131.99,
+    "high": 132.05,
+    "low": 131.94,
+    "close": 132.0,
+    "volume": 45358.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:53:00",
+    "open": 132.01,
+    "high": 132.09,
+    "low": 132.01,
+    "close": 132.02,
+    "volume": 17608.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:54:00",
+    "open": 132.02,
+    "high": 132.09,
+    "low": 131.96,
+    "close": 132.02,
+    "volume": 49843.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:55:00",
+    "open": 131.99,
+    "high": 132.2,
+    "low": 131.99,
+    "close": 132.14,
+    "volume": 64770.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:56:00",
+    "open": 132.14,
+    "high": 132.2,
+    "low": 132.01,
+    "close": 132.06,
+    "volume": 67923.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:57:00",
+    "open": 132.07,
+    "high": 132.17,
+    "low": 132.04,
+    "close": 132.14,
+    "volume": 30683.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:58:00",
+    "open": 132.11,
+    "high": 132.17,
+    "low": 132.01,
+    "close": 132.04,
+    "volume": 47476.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T10:59:00",
+    "open": 132.06,
+    "high": 132.09,
+    "low": 131.94,
+    "close": 132.0,
+    "volume": 55794.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:00:00",
+    "open": 131.99,
+    "high": 132.05,
+    "low": 131.94,
+    "close": 131.97,
+    "volume": 19310.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:01:00",
+    "open": 131.98,
+    "high": 132.0,
+    "low": 131.96,
+    "close": 131.98,
+    "volume": 36466.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:02:00",
+    "open": 131.98,
+    "high": 132.0,
+    "low": 131.96,
+    "close": 131.98,
+    "volume": 10789.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:03:00",
+    "open": 131.98,
+    "high": 131.99,
+    "low": 131.87,
+    "close": 131.94,
+    "volume": 51154.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:04:00",
+    "open": 131.95,
+    "high": 131.99,
+    "low": 131.91,
+    "close": 131.94,
+    "volume": 19124.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:05:00",
+    "open": 131.92,
+    "high": 132.04,
+    "low": 131.92,
+    "close": 132.01,
+    "volume": 95488.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:06:00",
+    "open": 132.01,
+    "high": 132.05,
+    "low": 131.99,
+    "close": 132.03,
+    "volume": 40047.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:07:00",
+    "open": 132.01,
+    "high": 132.09,
+    "low": 131.95,
+    "close": 131.97,
+    "volume": 24923.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:08:00",
+    "open": 131.97,
+    "high": 132.09,
+    "low": 131.96,
+    "close": 132.09,
+    "volume": 31291.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:09:00",
+    "open": 132.04,
+    "high": 132.24,
+    "low": 132.04,
+    "close": 132.05,
+    "volume": 79740.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:10:00",
+    "open": 132.04,
+    "high": 132.17,
+    "low": 132.03,
+    "close": 132.08,
+    "volume": 16273.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:11:00",
+    "open": 132.04,
+    "high": 132.09,
+    "low": 132.02,
+    "close": 132.02,
+    "volume": 15446.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:12:00",
+    "open": 132.02,
+    "high": 132.08,
+    "low": 132.0,
+    "close": 132.04,
+    "volume": 28981.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:13:00",
+    "open": 132.04,
+    "high": 132.05,
+    "low": 131.92,
+    "close": 131.92,
+    "volume": 30084.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:14:00",
+    "open": 131.94,
+    "high": 132.07,
+    "low": 131.92,
+    "close": 132.02,
+    "volume": 23654.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:15:00",
+    "open": 132.02,
+    "high": 132.07,
+    "low": 132.01,
+    "close": 132.02,
+    "volume": 31770.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:16:00",
+    "open": 132.02,
+    "high": 132.1,
+    "low": 131.97,
+    "close": 132.1,
+    "volume": 37172.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:17:00",
+    "open": 132.09,
+    "high": 132.13,
+    "low": 132.06,
+    "close": 132.08,
+    "volume": 22837.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:18:00",
+    "open": 132.07,
+    "high": 132.11,
+    "low": 132.07,
+    "close": 132.07,
+    "volume": 22330.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:19:00",
+    "open": 132.07,
+    "high": 132.14,
+    "low": 132.07,
+    "close": 132.12,
+    "volume": 17282.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:20:00",
+    "open": 132.11,
+    "high": 132.12,
+    "low": 132.01,
+    "close": 132.06,
+    "volume": 21651.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:21:00",
+    "open": 132.06,
+    "high": 132.14,
+    "low": 132.03,
+    "close": 132.04,
+    "volume": 29954.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:22:00",
+    "open": 132.05,
+    "high": 132.25,
+    "low": 132.04,
+    "close": 132.21,
+    "volume": 60082.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:23:00",
+    "open": 132.25,
+    "high": 132.4,
+    "low": 132.21,
+    "close": 132.33,
+    "volume": 312321.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:24:00",
+    "open": 132.33,
+    "high": 132.47,
+    "low": 132.25,
+    "close": 132.43,
+    "volume": 81347.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:25:00",
+    "open": 132.43,
+    "high": 132.58,
+    "low": 132.42,
+    "close": 132.58,
+    "volume": 249558.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:26:00",
+    "open": 132.55,
+    "high": 132.58,
+    "low": 132.49,
+    "close": 132.49,
+    "volume": 106872.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:27:00",
+    "open": 132.49,
+    "high": 132.6,
+    "low": 132.4,
+    "close": 132.57,
+    "volume": 219940.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:28:00",
+    "open": 132.54,
+    "high": 132.7,
+    "low": 132.54,
+    "close": 132.69,
+    "volume": 310628.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:29:00",
+    "open": 132.65,
+    "high": 132.7,
+    "low": 132.55,
+    "close": 132.55,
+    "volume": 77483.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:30:00",
+    "open": 132.57,
+    "high": 132.65,
+    "low": 132.55,
+    "close": 132.63,
+    "volume": 167653.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:31:00",
+    "open": 132.64,
+    "high": 132.79,
+    "low": 132.56,
+    "close": 132.58,
+    "volume": 293344.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:32:00",
+    "open": 132.58,
+    "high": 132.6,
+    "low": 132.4,
+    "close": 132.49,
+    "volume": 129552.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:33:00",
+    "open": 132.45,
+    "high": 132.48,
+    "low": 132.36,
+    "close": 132.42,
+    "volume": 50100.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:34:00",
+    "open": 132.4,
+    "high": 132.53,
+    "low": 132.39,
+    "close": 132.44,
+    "volume": 111420.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:35:00",
+    "open": 132.45,
+    "high": 132.46,
+    "low": 132.33,
+    "close": 132.41,
+    "volume": 36923.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:36:00",
+    "open": 132.38,
+    "high": 132.58,
+    "low": 132.38,
+    "close": 132.56,
+    "volume": 56662.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:37:00",
+    "open": 132.56,
+    "high": 132.65,
+    "low": 132.42,
+    "close": 132.48,
+    "volume": 75014.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:38:00",
+    "open": 132.42,
+    "high": 132.45,
+    "low": 132.35,
+    "close": 132.36,
+    "volume": 27903.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:39:00",
+    "open": 132.35,
+    "high": 132.4,
+    "low": 132.31,
+    "close": 132.33,
+    "volume": 29169.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:40:00",
+    "open": 132.33,
+    "high": 132.54,
+    "low": 132.32,
+    "close": 132.5,
+    "volume": 57310.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:41:00",
+    "open": 132.45,
+    "high": 132.5,
+    "low": 132.42,
+    "close": 132.44,
+    "volume": 11184.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:42:00",
+    "open": 132.43,
+    "high": 132.49,
+    "low": 132.43,
+    "close": 132.45,
+    "volume": 21311.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:43:00",
+    "open": 132.45,
+    "high": 132.47,
+    "low": 132.36,
+    "close": 132.36,
+    "volume": 17110.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:44:00",
+    "open": 132.36,
+    "high": 132.39,
+    "low": 132.32,
+    "close": 132.35,
+    "volume": 29516.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:45:00",
+    "open": 132.33,
+    "high": 132.4,
+    "low": 132.33,
+    "close": 132.39,
+    "volume": 25529.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:46:00",
+    "open": 132.39,
+    "high": 132.4,
+    "low": 132.32,
+    "close": 132.35,
+    "volume": 53492.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:47:00",
+    "open": 132.35,
+    "high": 132.37,
+    "low": 132.28,
+    "close": 132.31,
+    "volume": 37095.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:48:00",
+    "open": 132.27,
+    "high": 132.33,
+    "low": 132.18,
+    "close": 132.19,
+    "volume": 69984.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:49:00",
+    "open": 132.19,
+    "high": 132.21,
+    "low": 132.09,
+    "close": 132.14,
+    "volume": 65734.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:50:00",
+    "open": 132.09,
+    "high": 132.21,
+    "low": 132.08,
+    "close": 132.19,
+    "volume": 23969.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:51:00",
+    "open": 132.19,
+    "high": 132.22,
+    "low": 132.15,
+    "close": 132.2,
+    "volume": 23624.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:52:00",
+    "open": 132.16,
+    "high": 132.25,
+    "low": 132.16,
+    "close": 132.24,
+    "volume": 16858.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:53:00",
+    "open": 132.2,
+    "high": 132.25,
+    "low": 132.14,
+    "close": 132.15,
+    "volume": 52952.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:54:00",
+    "open": 132.15,
+    "high": 132.15,
+    "low": 132.01,
+    "close": 132.1,
+    "volume": 62314.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:55:00",
+    "open": 132.08,
+    "high": 132.11,
+    "low": 132.05,
+    "close": 132.06,
+    "volume": 32725.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:56:00",
+    "open": 132.08,
+    "high": 132.11,
+    "low": 132.02,
+    "close": 132.03,
+    "volume": 14550.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:57:00",
+    "open": 132.03,
+    "high": 132.07,
+    "low": 132.02,
+    "close": 132.05,
+    "volume": 37966.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:58:00",
+    "open": 132.05,
+    "high": 132.1,
+    "low": 131.96,
+    "close": 131.99,
+    "volume": 225261.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T11:59:00",
+    "open": 131.96,
+    "high": 131.99,
+    "low": 131.92,
+    "close": 131.93,
+    "volume": 44783.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:00:00",
+    "open": 131.93,
+    "high": 132.02,
+    "low": 131.93,
+    "close": 131.96,
+    "volume": 28717.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:01:00",
+    "open": 131.96,
+    "high": 132.0,
+    "low": 131.95,
+    "close": 131.96,
+    "volume": 13917.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:02:00",
+    "open": 131.96,
+    "high": 131.96,
+    "low": 131.86,
+    "close": 131.89,
+    "volume": 74704.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:03:00",
+    "open": 131.89,
+    "high": 132.0,
+    "low": 131.89,
+    "close": 131.94,
+    "volume": 14359.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:04:00",
+    "open": 131.94,
+    "high": 131.95,
+    "low": 131.92,
+    "close": 131.92,
+    "volume": 21097.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:05:00",
+    "open": 131.92,
+    "high": 131.93,
+    "low": 131.8,
+    "close": 131.8,
+    "volume": 90255.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:06:00",
+    "open": 131.8,
+    "high": 131.87,
+    "low": 131.8,
+    "close": 131.82,
+    "volume": 19956.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:07:00",
+    "open": 131.82,
+    "high": 131.86,
+    "low": 131.81,
+    "close": 131.86,
+    "volume": 74111.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:08:00",
+    "open": 131.85,
+    "high": 131.86,
+    "low": 131.81,
+    "close": 131.85,
+    "volume": 28275.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:09:00",
+    "open": 131.85,
+    "high": 131.9,
+    "low": 131.63,
+    "close": 131.65,
+    "volume": 177081.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:10:00",
+    "open": 131.72,
+    "high": 131.75,
+    "low": 131.65,
+    "close": 131.7,
+    "volume": 45671.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:11:00",
+    "open": 131.69,
+    "high": 131.82,
+    "low": 131.67,
+    "close": 131.78,
+    "volume": 61188.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:12:00",
+    "open": 131.82,
+    "high": 131.88,
+    "low": 131.77,
+    "close": 131.78,
+    "volume": 43623.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:13:00",
+    "open": 131.74,
+    "high": 131.8,
+    "low": 131.72,
+    "close": 131.8,
+    "volume": 22420.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:14:00",
+    "open": 131.76,
+    "high": 131.8,
+    "low": 131.75,
+    "close": 131.76,
+    "volume": 10111.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:15:00",
+    "open": 131.76,
+    "high": 131.84,
+    "low": 131.75,
+    "close": 131.76,
+    "volume": 60285.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:16:00",
+    "open": 131.75,
+    "high": 131.75,
+    "low": 131.7,
+    "close": 131.73,
+    "volume": 76661.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:17:00",
+    "open": 131.73,
+    "high": 131.77,
+    "low": 131.71,
+    "close": 131.72,
+    "volume": 32909.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:18:00",
+    "open": 131.76,
+    "high": 131.82,
+    "low": 131.72,
+    "close": 131.79,
+    "volume": 15090.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:19:00",
+    "open": 131.82,
+    "high": 131.87,
+    "low": 131.77,
+    "close": 131.78,
+    "volume": 28722.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:20:00",
+    "open": 131.78,
+    "high": 131.83,
+    "low": 131.75,
+    "close": 131.8,
+    "volume": 18470.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:21:00",
+    "open": 131.78,
+    "high": 131.9,
+    "low": 131.75,
+    "close": 131.9,
+    "volume": 41037.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:22:00",
+    "open": 131.9,
+    "high": 131.92,
+    "low": 131.85,
+    "close": 131.9,
+    "volume": 25477.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:23:00",
+    "open": 131.86,
+    "high": 131.9,
+    "low": 131.79,
+    "close": 131.8,
+    "volume": 48745.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:24:00",
+    "open": 131.8,
+    "high": 131.83,
+    "low": 131.5,
+    "close": 131.73,
+    "volume": 566222.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:25:00",
+    "open": 131.73,
+    "high": 131.87,
+    "low": 131.73,
+    "close": 131.81,
+    "volume": 33109.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:26:00",
+    "open": 131.81,
+    "high": 131.85,
+    "low": 131.74,
+    "close": 131.8,
+    "volume": 30381.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:27:00",
+    "open": 131.75,
+    "high": 131.9,
+    "low": 131.66,
+    "close": 131.69,
+    "volume": 44528.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:28:00",
+    "open": 131.66,
+    "high": 131.69,
+    "low": 131.46,
+    "close": 131.46,
+    "volume": 53888.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:29:00",
+    "open": 131.52,
+    "high": 131.57,
+    "low": 131.42,
+    "close": 131.49,
+    "volume": 98950.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:30:00",
+    "open": 131.46,
+    "high": 131.55,
+    "low": 131.45,
+    "close": 131.46,
+    "volume": 30551.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:31:00",
+    "open": 131.46,
+    "high": 131.57,
+    "low": 131.45,
+    "close": 131.5,
+    "volume": 46462.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:32:00",
+    "open": 131.5,
+    "high": 131.74,
+    "low": 131.5,
+    "close": 131.71,
+    "volume": 54010.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:33:00",
+    "open": 131.71,
+    "high": 131.71,
+    "low": 131.57,
+    "close": 131.57,
+    "volume": 22023.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:34:00",
+    "open": 131.56,
+    "high": 131.64,
+    "low": 131.5,
+    "close": 131.61,
+    "volume": 26937.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:35:00",
+    "open": 131.63,
+    "high": 131.67,
+    "low": 131.53,
+    "close": 131.62,
+    "volume": 26269.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:36:00",
+    "open": 131.62,
+    "high": 131.65,
+    "low": 131.57,
+    "close": 131.6,
+    "volume": 20648.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:37:00",
+    "open": 131.6,
+    "high": 131.63,
+    "low": 131.53,
+    "close": 131.53,
+    "volume": 80306.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:38:00",
+    "open": 131.53,
+    "high": 131.63,
+    "low": 131.52,
+    "close": 131.63,
+    "volume": 16260.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:39:00",
+    "open": 131.6,
+    "high": 131.72,
+    "low": 131.6,
+    "close": 131.72,
+    "volume": 35337.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:40:00",
+    "open": 131.71,
+    "high": 131.76,
+    "low": 131.7,
+    "close": 131.7,
+    "volume": 22300.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:41:00",
+    "open": 131.7,
+    "high": 131.76,
+    "low": 131.62,
+    "close": 131.73,
+    "volume": 29152.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:42:00",
+    "open": 131.72,
+    "high": 131.87,
+    "low": 131.71,
+    "close": 131.77,
+    "volume": 25234.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:43:00",
+    "open": 131.78,
+    "high": 131.99,
+    "low": 131.72,
+    "close": 131.99,
+    "volume": 62321.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:44:00",
+    "open": 131.95,
+    "high": 131.99,
+    "low": 131.84,
+    "close": 131.9,
+    "volume": 44310.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:45:00",
+    "open": 131.9,
+    "high": 131.92,
+    "low": 131.79,
+    "close": 131.85,
+    "volume": 20569.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:46:00",
+    "open": 131.86,
+    "high": 131.9,
+    "low": 131.8,
+    "close": 131.81,
+    "volume": 12187.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:47:00",
+    "open": 131.81,
+    "high": 131.84,
+    "low": 131.76,
+    "close": 131.76,
+    "volume": 14893.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:48:00",
+    "open": 131.76,
+    "high": 131.8,
+    "low": 131.7,
+    "close": 131.7,
+    "volume": 15876.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:49:00",
+    "open": 131.7,
+    "high": 131.74,
+    "low": 131.45,
+    "close": 131.47,
+    "volume": 123407.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:50:00",
+    "open": 131.47,
+    "high": 131.59,
+    "low": 131.45,
+    "close": 131.51,
+    "volume": 89950.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:51:00",
+    "open": 131.57,
+    "high": 131.6,
+    "low": 131.5,
+    "close": 131.5,
+    "volume": 40886.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:52:00",
+    "open": 131.5,
+    "high": 131.61,
+    "low": 131.48,
+    "close": 131.52,
+    "volume": 27808.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:53:00",
+    "open": 131.52,
+    "high": 131.67,
+    "low": 131.46,
+    "close": 131.61,
+    "volume": 80751.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:54:00",
+    "open": 131.63,
+    "high": 131.66,
+    "low": 131.6,
+    "close": 131.64,
+    "volume": 19442.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:55:00",
+    "open": 131.66,
+    "high": 131.66,
+    "low": 131.49,
+    "close": 131.55,
+    "volume": 23179.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:56:00",
+    "open": 131.51,
+    "high": 131.69,
+    "low": 131.48,
+    "close": 131.58,
+    "volume": 58467.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:57:00",
+    "open": 131.57,
+    "high": 131.57,
+    "low": 131.25,
+    "close": 131.31,
+    "volume": 162347.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:58:00",
+    "open": 131.27,
+    "high": 131.36,
+    "low": 131.27,
+    "close": 131.33,
+    "volume": 41881.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T12:59:00",
+    "open": 131.33,
+    "high": 131.35,
+    "low": 131.3,
+    "close": 131.34,
+    "volume": 19780.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:00:00",
+    "open": 131.33,
+    "high": 131.37,
+    "low": 131.33,
+    "close": 131.36,
+    "volume": 24444.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:01:00",
+    "open": 131.37,
+    "high": 131.41,
+    "low": 131.36,
+    "close": 131.37,
+    "volume": 23543.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:02:00",
+    "open": 131.37,
+    "high": 131.39,
+    "low": 131.25,
+    "close": 131.27,
+    "volume": 61387.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:03:00",
+    "open": 131.26,
+    "high": 131.38,
+    "low": 131.25,
+    "close": 131.3,
+    "volume": 62240.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:04:00",
+    "open": 131.3,
+    "high": 131.35,
+    "low": 131.26,
+    "close": 131.27,
+    "volume": 18880.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:05:00",
+    "open": 131.26,
+    "high": 131.34,
+    "low": 131.26,
+    "close": 131.3,
+    "volume": 26159.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:06:00",
+    "open": 131.3,
+    "high": 131.49,
+    "low": 131.3,
+    "close": 131.42,
+    "volume": 41017.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:07:00",
+    "open": 131.42,
+    "high": 131.46,
+    "low": 131.33,
+    "close": 131.42,
+    "volume": 31159.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:08:00",
+    "open": 131.43,
+    "high": 131.43,
+    "low": 131.37,
+    "close": 131.4,
+    "volume": 21708.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:09:00",
+    "open": 131.45,
+    "high": 131.45,
+    "low": 131.3,
+    "close": 131.3,
+    "volume": 37944.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:10:00",
+    "open": 131.3,
+    "high": 131.35,
+    "low": 131.29,
+    "close": 131.34,
+    "volume": 23271.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:11:00",
+    "open": 131.29,
+    "high": 131.37,
+    "low": 131.29,
+    "close": 131.32,
+    "volume": 20696.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:12:00",
+    "open": 131.3,
+    "high": 131.34,
+    "low": 131.26,
+    "close": 131.29,
+    "volume": 34997.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:13:00",
+    "open": 131.28,
+    "high": 131.34,
+    "low": 131.26,
+    "close": 131.27,
+    "volume": 20984.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:14:00",
+    "open": 131.27,
+    "high": 131.34,
+    "low": 131.13,
+    "close": 131.28,
+    "volume": 81081.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:15:00",
+    "open": 131.24,
+    "high": 131.37,
+    "low": 131.24,
+    "close": 131.33,
+    "volume": 43306.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:16:00",
+    "open": 131.33,
+    "high": 131.45,
+    "low": 131.33,
+    "close": 131.38,
+    "volume": 37011.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:17:00",
+    "open": 131.36,
+    "high": 131.47,
+    "low": 131.36,
+    "close": 131.47,
+    "volume": 26053.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:18:00",
+    "open": 131.41,
+    "high": 131.45,
+    "low": 131.32,
+    "close": 131.45,
+    "volume": 21333.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:19:00",
+    "open": 131.38,
+    "high": 131.4,
+    "low": 131.33,
+    "close": 131.33,
+    "volume": 21418.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:20:00",
+    "open": 131.34,
+    "high": 131.4,
+    "low": 131.3,
+    "close": 131.31,
+    "volume": 19590.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:21:00",
+    "open": 131.31,
+    "high": 131.32,
+    "low": 131.23,
+    "close": 131.23,
+    "volume": 23972.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:22:00",
+    "open": 131.23,
+    "high": 131.28,
+    "low": 131.23,
+    "close": 131.28,
+    "volume": 19367.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:23:00",
+    "open": 131.23,
+    "high": 131.3,
+    "low": 131.18,
+    "close": 131.24,
+    "volume": 30434.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:24:00",
+    "open": 131.25,
+    "high": 131.35,
+    "low": 131.2,
+    "close": 131.22,
+    "volume": 28240.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:25:00",
+    "open": 131.2,
+    "high": 131.25,
+    "low": 131.15,
+    "close": 131.24,
+    "volume": 53441.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:26:00",
+    "open": 131.19,
+    "high": 131.32,
+    "low": 131.13,
+    "close": 131.21,
+    "volume": 56209.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:27:00",
+    "open": 131.23,
+    "high": 131.38,
+    "low": 131.21,
+    "close": 131.36,
+    "volume": 20284.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:28:00",
+    "open": 131.33,
+    "high": 131.37,
+    "low": 131.25,
+    "close": 131.28,
+    "volume": 25039.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:29:00",
+    "open": 131.27,
+    "high": 131.34,
+    "low": 131.22,
+    "close": 131.34,
+    "volume": 76945.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:30:00",
+    "open": 131.34,
+    "high": 131.45,
+    "low": 131.34,
+    "close": 131.35,
+    "volume": 31898.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:31:00",
+    "open": 131.35,
+    "high": 131.41,
+    "low": 131.32,
+    "close": 131.36,
+    "volume": 20902.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:32:00",
+    "open": 131.41,
+    "high": 131.6,
+    "low": 131.41,
+    "close": 131.54,
+    "volume": 98724.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:33:00",
+    "open": 131.52,
+    "high": 131.66,
+    "low": 131.52,
+    "close": 131.66,
+    "volume": 60749.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:34:00",
+    "open": 131.61,
+    "high": 131.62,
+    "low": 131.51,
+    "close": 131.61,
+    "volume": 44219.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:35:00",
+    "open": 131.6,
+    "high": 131.6,
+    "low": 131.45,
+    "close": 131.46,
+    "volume": 66028.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:36:00",
+    "open": 131.45,
+    "high": 131.55,
+    "low": 131.4,
+    "close": 131.43,
+    "volume": 27797.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:37:00",
+    "open": 131.43,
+    "high": 131.5,
+    "low": 131.42,
+    "close": 131.45,
+    "volume": 16043.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:38:00",
+    "open": 131.45,
+    "high": 131.5,
+    "low": 131.4,
+    "close": 131.44,
+    "volume": 18312.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:39:00",
+    "open": 131.41,
+    "high": 131.43,
+    "low": 131.32,
+    "close": 131.35,
+    "volume": 62775.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:40:00",
+    "open": 131.35,
+    "high": 131.47,
+    "low": 131.34,
+    "close": 131.42,
+    "volume": 34978.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:41:00",
+    "open": 131.4,
+    "high": 131.44,
+    "low": 131.3,
+    "close": 131.36,
+    "volume": 48539.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:42:00",
+    "open": 131.36,
+    "high": 131.53,
+    "low": 131.34,
+    "close": 131.53,
+    "volume": 61002.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:43:00",
+    "open": 131.46,
+    "high": 131.53,
+    "low": 131.44,
+    "close": 131.48,
+    "volume": 16660.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:44:00",
+    "open": 131.44,
+    "high": 131.48,
+    "low": 131.41,
+    "close": 131.45,
+    "volume": 23534.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:45:00",
+    "open": 131.42,
+    "high": 131.45,
+    "low": 131.33,
+    "close": 131.4,
+    "volume": 21075.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:46:00",
+    "open": 131.35,
+    "high": 131.43,
+    "low": 131.24,
+    "close": 131.28,
+    "volume": 62563.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:47:00",
+    "open": 131.27,
+    "high": 131.38,
+    "low": 131.27,
+    "close": 131.3,
+    "volume": 78215.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:48:00",
+    "open": 131.29,
+    "high": 131.5,
+    "low": 131.29,
+    "close": 131.49,
+    "volume": 64685.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:49:00",
+    "open": 131.49,
+    "high": 131.5,
+    "low": 131.4,
+    "close": 131.4,
+    "volume": 37962.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:50:00",
+    "open": 131.42,
+    "high": 131.6,
+    "low": 131.42,
+    "close": 131.57,
+    "volume": 45067.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:51:00",
+    "open": 131.56,
+    "high": 131.6,
+    "low": 131.39,
+    "close": 131.39,
+    "volume": 32433.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:52:00",
+    "open": 131.43,
+    "high": 131.53,
+    "low": 131.41,
+    "close": 131.5,
+    "volume": 16895.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:53:00",
+    "open": 131.49,
+    "high": 131.52,
+    "low": 131.42,
+    "close": 131.45,
+    "volume": 7116.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:54:00",
+    "open": 131.45,
+    "high": 131.48,
+    "low": 131.37,
+    "close": 131.4,
+    "volume": 20170.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:55:00",
+    "open": 131.4,
+    "high": 131.51,
+    "low": 131.4,
+    "close": 131.51,
+    "volume": 19143.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:56:00",
+    "open": 131.51,
+    "high": 131.56,
+    "low": 131.4,
+    "close": 131.47,
+    "volume": 19868.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:57:00",
+    "open": 131.43,
+    "high": 131.47,
+    "low": 131.41,
+    "close": 131.45,
+    "volume": 7505.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:58:00",
+    "open": 131.45,
+    "high": 131.48,
+    "low": 131.35,
+    "close": 131.36,
+    "volume": 25296.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T13:59:00",
+    "open": 131.36,
+    "high": 131.4,
+    "low": 131.34,
+    "close": 131.35,
+    "volume": 9946.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:00:00",
+    "open": 131.35,
+    "high": 131.4,
+    "low": 131.35,
+    "close": 131.35,
+    "volume": 19489.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:01:00",
+    "open": 131.4,
+    "high": 131.4,
+    "low": 131.3,
+    "close": 131.32,
+    "volume": 35480.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:02:00",
+    "open": 131.32,
+    "high": 131.35,
+    "low": 131.24,
+    "close": 131.25,
+    "volume": 37172.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:03:00",
+    "open": 131.25,
+    "high": 131.31,
+    "low": 131.21,
+    "close": 131.25,
+    "volume": 21579.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:04:00",
+    "open": 131.21,
+    "high": 131.25,
+    "low": 131.11,
+    "close": 131.15,
+    "volume": 29791.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:05:00",
+    "open": 131.11,
+    "high": 131.14,
+    "low": 131.04,
+    "close": 131.11,
+    "volume": 58958.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:06:00",
+    "open": 131.11,
+    "high": 131.15,
+    "low": 131.08,
+    "close": 131.12,
+    "volume": 14413.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:07:00",
+    "open": 131.11,
+    "high": 131.18,
+    "low": 131.11,
+    "close": 131.15,
+    "volume": 7546.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:08:00",
+    "open": 131.14,
+    "high": 131.25,
+    "low": 131.14,
+    "close": 131.22,
+    "volume": 22311.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:09:00",
+    "open": 131.22,
+    "high": 131.25,
+    "low": 131.11,
+    "close": 131.11,
+    "volume": 27022.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:10:00",
+    "open": 131.11,
+    "high": 131.14,
+    "low": 131.08,
+    "close": 131.13,
+    "volume": 36204.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:11:00",
+    "open": 131.13,
+    "high": 131.21,
+    "low": 131.09,
+    "close": 131.21,
+    "volume": 19588.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:12:00",
+    "open": 131.21,
+    "high": 131.24,
+    "low": 131.18,
+    "close": 131.24,
+    "volume": 15701.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:13:00",
+    "open": 131.23,
+    "high": 131.24,
+    "low": 131.03,
+    "close": 131.03,
+    "volume": 64364.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:14:00",
+    "open": 131.1,
+    "high": 131.19,
+    "low": 131.1,
+    "close": 131.13,
+    "volume": 25443.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:15:00",
+    "open": 131.11,
+    "high": 131.13,
+    "low": 131.04,
+    "close": 131.06,
+    "volume": 34175.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:16:00",
+    "open": 131.06,
+    "high": 131.2,
+    "low": 131.06,
+    "close": 131.19,
+    "volume": 25904.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:17:00",
+    "open": 131.17,
+    "high": 131.2,
+    "low": 131.11,
+    "close": 131.13,
+    "volume": 23033.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:18:00",
+    "open": 131.1,
+    "high": 131.15,
+    "low": 131.04,
+    "close": 131.15,
+    "volume": 20643.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:19:00",
+    "open": 131.11,
+    "high": 131.25,
+    "low": 131.11,
+    "close": 131.2,
+    "volume": 21722.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:20:00",
+    "open": 131.2,
+    "high": 131.3,
+    "low": 131.19,
+    "close": 131.29,
+    "volume": 29866.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:21:00",
+    "open": 131.26,
+    "high": 131.27,
+    "low": 131.18,
+    "close": 131.2,
+    "volume": 26116.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:22:00",
+    "open": 131.2,
+    "high": 131.24,
+    "low": 131.19,
+    "close": 131.23,
+    "volume": 12228.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:23:00",
+    "open": 131.19,
+    "high": 131.23,
+    "low": 131.15,
+    "close": 131.18,
+    "volume": 30743.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:24:00",
+    "open": 131.16,
+    "high": 131.34,
+    "low": 131.16,
+    "close": 131.34,
+    "volume": 74345.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:25:00",
+    "open": 131.3,
+    "high": 131.49,
+    "low": 131.3,
+    "close": 131.46,
+    "volume": 116905.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:26:00",
+    "open": 131.41,
+    "high": 131.55,
+    "low": 131.41,
+    "close": 131.46,
+    "volume": 58486.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:27:00",
+    "open": 131.42,
+    "high": 131.55,
+    "low": 131.42,
+    "close": 131.51,
+    "volume": 70912.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:28:00",
+    "open": 131.51,
+    "high": 131.53,
+    "low": 131.3,
+    "close": 131.35,
+    "volume": 61982.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:29:00",
+    "open": 131.35,
+    "high": 131.37,
+    "low": 131.26,
+    "close": 131.36,
+    "volume": 21688.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:30:00",
+    "open": 131.3,
+    "high": 131.37,
+    "low": 131.2,
+    "close": 131.27,
+    "volume": 24940.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:31:00",
+    "open": 131.27,
+    "high": 131.6,
+    "low": 131.27,
+    "close": 131.57,
+    "volume": 70421.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:32:00",
+    "open": 131.54,
+    "high": 131.62,
+    "low": 131.39,
+    "close": 131.41,
+    "volume": 27341.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:33:00",
+    "open": 131.41,
+    "high": 131.52,
+    "low": 131.41,
+    "close": 131.49,
+    "volume": 72326.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:34:00",
+    "open": 131.47,
+    "high": 131.49,
+    "low": 131.35,
+    "close": 131.4,
+    "volume": 17465.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:35:00",
+    "open": 131.35,
+    "high": 131.56,
+    "low": 131.35,
+    "close": 131.53,
+    "volume": 38598.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:36:00",
+    "open": 131.53,
+    "high": 131.56,
+    "low": 131.49,
+    "close": 131.56,
+    "volume": 30252.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:37:00",
+    "open": 131.6,
+    "high": 131.6,
+    "low": 131.49,
+    "close": 131.54,
+    "volume": 23564.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:38:00",
+    "open": 131.5,
+    "high": 131.86,
+    "low": 131.5,
+    "close": 131.81,
+    "volume": 94073.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:39:00",
+    "open": 131.81,
+    "high": 132.0,
+    "low": 131.81,
+    "close": 131.95,
+    "volume": 85183.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:40:00",
+    "open": 131.94,
+    "high": 132.0,
+    "low": 131.94,
+    "close": 131.97,
+    "volume": 40260.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:41:00",
+    "open": 131.97,
+    "high": 131.98,
+    "low": 131.92,
+    "close": 131.93,
+    "volume": 23655.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:42:00",
+    "open": 131.93,
+    "high": 131.98,
+    "low": 131.9,
+    "close": 131.94,
+    "volume": 31996.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:43:00",
+    "open": 131.9,
+    "high": 131.94,
+    "low": 131.82,
+    "close": 131.91,
+    "volume": 64337.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:44:00",
+    "open": 131.91,
+    "high": 131.98,
+    "low": 131.81,
+    "close": 131.81,
+    "volume": 64062.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:45:00",
+    "open": 131.88,
+    "high": 131.94,
+    "low": 131.86,
+    "close": 131.89,
+    "volume": 198858.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:46:00",
+    "open": 131.91,
+    "high": 131.91,
+    "low": 131.78,
+    "close": 131.82,
+    "volume": 43631.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:47:00",
+    "open": 131.79,
+    "high": 131.9,
+    "low": 131.78,
+    "close": 131.88,
+    "volume": 31691.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:48:00",
+    "open": 131.86,
+    "high": 131.98,
+    "low": 131.85,
+    "close": 131.91,
+    "volume": 62310.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:49:00",
+    "open": 131.91,
+    "high": 132.0,
+    "low": 131.91,
+    "close": 132.0,
+    "volume": 311055.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:50:00",
+    "open": 131.99,
+    "high": 132.0,
+    "low": 131.9,
+    "close": 131.94,
+    "volume": 257318.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:51:00",
+    "open": 131.93,
+    "high": 132.2,
+    "low": 131.9,
+    "close": 132.19,
+    "volume": 293979.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:52:00",
+    "open": 132.2,
+    "high": 132.28,
+    "low": 132.19,
+    "close": 132.28,
+    "volume": 76700.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:53:00",
+    "open": 132.3,
+    "high": 132.3,
+    "low": 132.23,
+    "close": 132.27,
+    "volume": 60470.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:54:00",
+    "open": 132.27,
+    "high": 132.28,
+    "low": 132.17,
+    "close": 132.2,
+    "volume": 45434.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:55:00",
+    "open": 132.17,
+    "high": 132.35,
+    "low": 132.16,
+    "close": 132.29,
+    "volume": 53255.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:56:00",
+    "open": 132.29,
+    "high": 132.32,
+    "low": 132.25,
+    "close": 132.27,
+    "volume": 34381.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:57:00",
+    "open": 132.25,
+    "high": 132.31,
+    "low": 132.2,
+    "close": 132.29,
+    "volume": 102800.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:58:00",
+    "open": 132.28,
+    "high": 132.3,
+    "low": 132.2,
+    "close": 132.3,
+    "volume": 32476.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T14:59:00",
+    "open": 132.3,
+    "high": 132.34,
+    "low": 132.25,
+    "close": 132.29,
+    "volume": 42644.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:00:00",
+    "open": 132.18,
+    "high": 132.45,
+    "low": 132.13,
+    "close": 132.44,
+    "volume": 231489.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:01:00",
+    "open": 132.44,
+    "high": 132.49,
+    "low": 132.44,
+    "close": 132.48,
+    "volume": 58143.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:02:00",
+    "open": 132.48,
+    "high": 132.49,
+    "low": 132.46,
+    "close": 132.48,
+    "volume": 98569.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:03:00",
+    "open": 132.48,
+    "high": 132.57,
+    "low": 132.46,
+    "close": 132.55,
+    "volume": 286651.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:04:00",
+    "open": 132.51,
+    "high": 132.58,
+    "low": 132.51,
+    "close": 132.56,
+    "volume": 84595.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:05:00",
+    "open": 132.54,
+    "high": 132.57,
+    "low": 132.45,
+    "close": 132.45,
+    "volume": 68005.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:06:00",
+    "open": 132.48,
+    "high": 132.55,
+    "low": 132.45,
+    "close": 132.54,
+    "volume": 126671.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:07:00",
+    "open": 132.55,
+    "high": 132.55,
+    "low": 132.5,
+    "close": 132.52,
+    "volume": 73406.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:08:00",
+    "open": 132.52,
+    "high": 132.53,
+    "low": 132.38,
+    "close": 132.45,
+    "volume": 71631.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:09:00",
+    "open": 132.45,
+    "high": 132.45,
+    "low": 132.36,
+    "close": 132.42,
+    "volume": 72838.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:10:00",
+    "open": 132.42,
+    "high": 132.46,
+    "low": 132.4,
+    "close": 132.43,
+    "volume": 124587.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:11:00",
+    "open": 132.43,
+    "high": 132.45,
+    "low": 132.39,
+    "close": 132.43,
+    "volume": 89357.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:12:00",
+    "open": 132.43,
+    "high": 132.5,
+    "low": 132.42,
+    "close": 132.49,
+    "volume": 97829.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:13:00",
+    "open": 132.48,
+    "high": 132.49,
+    "low": 132.46,
+    "close": 132.48,
+    "volume": 80329.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:14:00",
+    "open": 132.44,
+    "high": 132.46,
+    "low": 132.35,
+    "close": 132.37,
+    "volume": 173443.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:15:00",
+    "open": 132.37,
+    "high": 132.41,
+    "low": 132.33,
+    "close": 132.38,
+    "volume": 183669.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:16:00",
+    "open": 132.35,
+    "high": 132.41,
+    "low": 132.28,
+    "close": 132.36,
+    "volume": 205300.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:17:00",
+    "open": 132.35,
+    "high": 132.4,
+    "low": 132.3,
+    "close": 132.31,
+    "volume": 127418.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:18:00",
+    "open": 132.28,
+    "high": 132.3,
+    "low": 132.09,
+    "close": 132.25,
+    "volume": 432257.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:19:00",
+    "open": 132.25,
+    "high": 132.3,
+    "low": 132.21,
+    "close": 132.22,
+    "volume": 110005.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:20:00",
+    "open": 132.21,
+    "high": 132.21,
+    "low": 132.14,
+    "close": 132.16,
+    "volume": 195202.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:21:00",
+    "open": 132.16,
+    "high": 132.27,
+    "low": 132.14,
+    "close": 132.25,
+    "volume": 168644.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:22:00",
+    "open": 132.25,
+    "high": 132.35,
+    "low": 132.25,
+    "close": 132.35,
+    "volume": 110018.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:23:00",
+    "open": 132.34,
+    "high": 132.39,
+    "low": 132.32,
+    "close": 132.35,
+    "volume": 92185.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:24:00",
+    "open": 132.35,
+    "high": 132.38,
+    "low": 132.32,
+    "close": 132.36,
+    "volume": 142567.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:25:00",
+    "open": 132.35,
+    "high": 132.4,
+    "low": 132.32,
+    "close": 132.35,
+    "volume": 210555.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:26:00",
+    "open": 132.39,
+    "high": 132.43,
+    "low": 132.36,
+    "close": 132.4,
+    "volume": 100222.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:27:00",
+    "open": 132.4,
+    "high": 132.4,
+    "low": 132.37,
+    "close": 132.38,
+    "volume": 94109.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:28:00",
+    "open": 132.37,
+    "high": 132.4,
+    "low": 132.3,
+    "close": 132.3,
+    "volume": 124729.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-16T15:29:00",
+    "open": 132.28,
+    "high": 132.33,
+    "low": 132.11,
+    "close": 132.22,
+    "volume": 99823.0,
+    "symbol": "PNB",
+    "source": "dhan_intraday_1m"
+  }
+]

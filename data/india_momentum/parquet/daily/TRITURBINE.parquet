@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 519.8,
+    "high": 522.9,
+    "low": 511.2,
+    "close": 520.5,
+    "volume": 676494.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 524.0,
+    "high": 533.35,
+    "low": 521.1,
+    "close": 530.25,
+    "volume": 783570.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 532.9,
+    "high": 533.1,
+    "low": 523.8,
+    "close": 527.4,
+    "volume": 537011.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 527.4,
+    "high": 529.9,
+    "low": 512.1,
+    "close": 514.85,
+    "volume": 1420057.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 515.85,
+    "high": 517.75,
+    "low": 507.0,
+    "close": 511.05,
+    "volume": 515752.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 515.0,
+    "high": 517.05,
+    "low": 507.0,
+    "close": 508.05,
+    "volume": 309075.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 511.9,
+    "high": 515.0,
+    "low": 506.0,
+    "close": 513.3,
+    "volume": 450985.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 517.95,
+    "high": 520.95,
+    "low": 513.5,
+    "close": 515.95,
+    "volume": 259318.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 517.0,
+    "high": 518.85,
+    "low": 509.0,
+    "close": 513.4,
+    "volume": 310945.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 516.0,
+    "high": 538.7,
+    "low": 513.65,
+    "close": 531.65,
+    "volume": 1194691.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 536.8,
+    "high": 554.0,
+    "low": 533.4,
+    "close": 542.35,
+    "volume": 1090531.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 544.8,
+    "high": 546.25,
+    "low": 535.15,
+    "close": 539.85,
+    "volume": 661463.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 543.05,
+    "high": 546.0,
+    "low": 536.55,
+    "close": 540.15,
+    "volume": 464158.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 541.5,
+    "high": 544.4,
+    "low": 531.3,
+    "close": 537.0,
+    "volume": 433248.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 534.85,
+    "high": 543.9,
+    "low": 532.35,
+    "close": 536.1,
+    "volume": 672003.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 538.0,
+    "high": 547.0,
+    "low": 534.3,
+    "close": 539.8,
+    "volume": 321951.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 541.0,
+    "high": 542.3,
+    "low": 528.05,
+    "close": 530.15,
+    "volume": 836676.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 530.15,
+    "high": 537.5,
+    "low": 520.0,
+    "close": 522.15,
+    "volume": 515428.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 522.0,
+    "high": 526.9,
+    "low": 509.55,
+    "close": 516.15,
+    "volume": 450576.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 516.0,
+    "high": 518.0,
+    "low": 508.55,
+    "close": 515.5,
+    "volume": 390016.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 515.65,
+    "high": 523.0,
+    "low": 511.95,
+    "close": 519.05,
+    "volume": 288508.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 517.0,
+    "high": 521.8,
+    "low": 515.3,
+    "close": 518.95,
+    "volume": 167961.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 518.95,
+    "high": 524.85,
+    "low": 517.25,
+    "close": 523.6,
+    "volume": 146018.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 526.0,
+    "high": 528.45,
+    "low": 520.1,
+    "close": 521.65,
+    "volume": 258289.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 521.15,
+    "high": 527.75,
+    "low": 519.0,
+    "close": 521.8,
+    "volume": 328072.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 524.0,
+    "high": 526.25,
+    "low": 518.1,
+    "close": 523.8,
+    "volume": 874443.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 523.0,
+    "high": 538.5,
+    "low": 521.95,
+    "close": 526.45,
+    "volume": 700792.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 527.0,
+    "high": 532.7,
+    "low": 523.0,
+    "close": 528.0,
+    "volume": 319810.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 530.0,
+    "high": 536.3,
+    "low": 524.0,
+    "close": 526.65,
+    "volume": 477945.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 520.05,
+    "high": 528.1,
+    "low": 520.05,
+    "close": 525.45,
+    "volume": 187016.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 525.6,
+    "high": 527.8,
+    "low": 520.8,
+    "close": 524.15,
+    "volume": 188466.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 523.0,
+    "high": 526.0,
+    "low": 516.8,
+    "close": 523.5,
+    "volume": 293694.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 525.5,
+    "high": 525.8,
+    "low": 518.6,
+    "close": 522.3,
+    "volume": 273811.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 522.0,
+    "high": 525.45,
+    "low": 518.0,
+    "close": 521.3,
+    "volume": 338871.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 522.05,
+    "high": 523.0,
+    "low": 515.55,
+    "close": 518.1,
+    "volume": 257102.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 522.0,
+    "high": 534.5,
+    "low": 520.0,
+    "close": 528.2,
+    "volume": 143579.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 530.0,
+    "high": 532.0,
+    "low": 523.0,
+    "close": 528.75,
+    "volume": 206985.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 529.0,
+    "high": 532.4,
+    "low": 522.3,
+    "close": 523.95,
+    "volume": 116713.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 524.0,
+    "high": 525.75,
+    "low": 517.7,
+    "close": 521.0,
+    "volume": 220159.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 521.0,
+    "high": 525.0,
+    "low": 518.7,
+    "close": 522.3,
+    "volume": 217261.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 522.3,
+    "high": 538.0,
+    "low": 520.5,
+    "close": 536.0,
+    "volume": 373325.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 543.0,
+    "high": 543.0,
+    "low": 525.05,
+    "close": 528.25,
+    "volume": 346132.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 530.45,
+    "high": 540.45,
+    "low": 528.45,
+    "close": 535.3,
+    "volume": 344093.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 535.3,
+    "high": 541.0,
+    "low": 530.0,
+    "close": 540.05,
+    "volume": 305065.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 544.0,
+    "high": 546.95,
+    "low": 532.95,
+    "close": 536.2,
+    "volume": 473209.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 533.35,
+    "high": 535.85,
+    "low": 523.2,
+    "close": 526.25,
+    "volume": 205320.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 526.0,
+    "high": 527.65,
+    "low": 513.15,
+    "close": 515.85,
+    "volume": 253913.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 517.3,
+    "high": 531.0,
+    "low": 517.05,
+    "close": 529.05,
+    "volume": 378648.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 526.5,
+    "high": 559.85,
+    "low": 522.4,
+    "close": 536.2,
+    "volume": 3354297.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 538.2,
+    "high": 546.95,
+    "low": 526.1,
+    "close": 543.2,
+    "volume": 516810.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 542.65,
+    "high": 550.9,
+    "low": 533.1,
+    "close": 535.25,
+    "volume": 269506.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 534.2,
+    "high": 544.5,
+    "low": 531.05,
+    "close": 540.55,
+    "volume": 220832.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 544.9,
+    "high": 549.85,
+    "low": 532.5,
+    "close": 537.15,
+    "volume": 435272.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 537.15,
+    "high": 554.3,
+    "low": 530.35,
+    "close": 540.15,
+    "volume": 3990380.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 540.2,
+    "high": 548.55,
+    "low": 534.0,
+    "close": 546.7,
+    "volume": 637579.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 549.9,
+    "high": 549.9,
+    "low": 538.3,
+    "close": 541.15,
+    "volume": 223873.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 542.0,
+    "high": 542.85,
+    "low": 537.0,
+    "close": 539.35,
+    "volume": 279100.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 535.0,
+    "high": 544.4,
+    "low": 534.05,
+    "close": 541.55,
+    "volume": 540319.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 542.6,
+    "high": 543.8,
+    "low": 535.5,
+    "close": 538.9,
+    "volume": 248502.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 544.95,
+    "high": 544.95,
+    "low": 537.65,
+    "close": 541.85,
+    "volume": 213640.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 546.95,
+    "high": 546.95,
+    "low": 538.0,
+    "close": 542.1,
+    "volume": 220484.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 530.05,
+    "high": 543.85,
+    "low": 530.05,
+    "close": 536.9,
+    "volume": 293184.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 538.25,
+    "high": 539.4,
+    "low": 518.4,
+    "close": 526.55,
+    "volume": 697870.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 526.0,
+    "high": 530.9,
+    "low": 520.5,
+    "close": 524.45,
+    "volume": 286549.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 523.0,
+    "high": 548.0,
+    "low": 522.55,
+    "close": 545.3,
+    "volume": 1423824.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 542.7,
+    "high": 542.95,
+    "low": 536.2,
+    "close": 538.25,
+    "volume": 236770.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 538.25,
+    "high": 547.0,
+    "low": 534.15,
+    "close": 545.4,
+    "volume": 218914.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 545.4,
+    "high": 546.85,
+    "low": 530.3,
+    "close": 537.15,
+    "volume": 331550.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 537.15,
+    "high": 554.0,
+    "low": 532.35,
+    "close": 549.55,
+    "volume": 563199.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 550.0,
+    "high": 550.45,
+    "low": 531.0,
+    "close": 533.4,
+    "volume": 272614.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 534.45,
+    "high": 534.45,
+    "low": 517.75,
+    "close": 524.4,
+    "volume": 510148.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 526.0,
+    "high": 536.4,
+    "low": 525.8,
+    "close": 532.9,
+    "volume": 176028.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 528.0,
+    "high": 539.1,
+    "low": 527.1,
+    "close": 535.55,
+    "volume": 432115.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 538.9,
+    "high": 538.9,
+    "low": 525.25,
+    "close": 527.3,
+    "volume": 245414.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 528.0,
+    "high": 529.65,
+    "low": 522.1,
+    "close": 526.0,
+    "volume": 174275.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 524.1,
+    "high": 524.9,
+    "low": 519.1,
+    "close": 522.85,
+    "volume": 128347.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 521.85,
+    "high": 531.0,
+    "low": 518.0,
+    "close": 528.4,
+    "volume": 256311.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 535.1,
+    "high": 538.25,
+    "low": 525.8,
+    "close": 536.4,
+    "volume": 590859.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 536.0,
+    "high": 544.65,
+    "low": 534.1,
+    "close": 537.8,
+    "volume": 134178.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 537.8,
+    "high": 548.0,
+    "low": 536.4,
+    "close": 545.05,
+    "volume": 224228.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 545.0,
+    "high": 546.7,
+    "low": 539.4,
+    "close": 544.8,
+    "volume": 190895.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 542.25,
+    "high": 545.5,
+    "low": 538.2,
+    "close": 543.6,
+    "volume": 227525.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 538.15,
+    "high": 544.7,
+    "low": 529.1,
+    "close": 532.55,
+    "volume": 515829.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 532.0,
+    "high": 541.5,
+    "low": 531.15,
+    "close": 538.25,
+    "volume": 1608226.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 538.3,
+    "high": 544.9,
+    "low": 531.0,
+    "close": 537.3,
+    "volume": 103750.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 537.3,
+    "high": 542.0,
+    "low": 532.0,
+    "close": 540.8,
+    "volume": 164120.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 537.7,
+    "high": 542.0,
+    "low": 534.55,
+    "close": 538.95,
+    "volume": 148824.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 540.0,
+    "high": 547.9,
+    "low": 536.4,
+    "close": 538.65,
+    "volume": 300456.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 535.3,
+    "high": 537.05,
+    "low": 526.0,
+    "close": 532.95,
+    "volume": 228328.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 530.55,
+    "high": 535.75,
+    "low": 524.3,
+    "close": 530.4,
+    "volume": 149928.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 524.0,
+    "high": 527.75,
+    "low": 513.0,
+    "close": 517.85,
+    "volume": 283769.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 513.5,
+    "high": 519.95,
+    "low": 499.0,
+    "close": 514.3,
+    "volume": 531920.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 514.25,
+    "high": 516.85,
+    "low": 510.1,
+    "close": 513.3,
+    "volume": 192944.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 510.0,
+    "high": 512.75,
+    "low": 505.05,
+    "close": 508.55,
+    "volume": 476805.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 506.0,
+    "high": 508.8,
+    "low": 501.1,
+    "close": 502.9,
+    "volume": 709019.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 497.7,
+    "high": 497.7,
+    "low": 477.0,
+    "close": 481.1,
+    "volume": 1013812.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 481.1,
+    "high": 481.75,
+    "low": 461.1,
+    "close": 470.9,
+    "volume": 1040318.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 465.0,
+    "high": 472.2,
+    "low": 454.1,
+    "close": 469.2,
+    "volume": 685292.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 470.5,
+    "high": 480.0,
+    "low": 467.5,
+    "close": 476.2,
+    "volume": 370558.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 478.2,
+    "high": 479.45,
+    "low": 460.1,
+    "close": 462.3,
+    "volume": 140568.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 462.0,
+    "high": 473.5,
+    "low": 454.1,
+    "close": 469.25,
+    "volume": 368883.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 468.0,
+    "high": 482.0,
+    "low": 464.05,
+    "close": 479.9,
+    "volume": 341763.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 481.9,
+    "high": 485.8,
+    "low": 471.05,
+    "close": 483.0,
+    "volume": 305406.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 483.0,
+    "high": 506.4,
+    "low": 474.3,
+    "close": 502.45,
+    "volume": 515923.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 502.45,
+    "high": 504.75,
+    "low": 488.8,
+    "close": 500.3,
+    "volume": 87298.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 495.0,
+    "high": 506.7,
+    "low": 485.0,
+    "close": 505.2,
+    "volume": 326617.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 550.0,
+    "high": 554.95,
+    "low": 526.6,
+    "close": 549.4,
+    "volume": 2506506.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 540.0,
+    "high": 541.75,
+    "low": 502.0,
+    "close": 509.05,
+    "volume": 1672895.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 509.05,
+    "high": 511.55,
+    "low": 492.5,
+    "close": 499.65,
+    "volume": 551222.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 497.25,
+    "high": 511.1,
+    "low": 490.95,
+    "close": 502.75,
+    "volume": 307622.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 508.45,
+    "high": 514.0,
+    "low": 499.2,
+    "close": 502.55,
+    "volume": 1197247.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 501.0,
+    "high": 514.5,
+    "low": 497.3,
+    "close": 499.35,
+    "volume": 1113644.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 499.0,
+    "high": 500.35,
+    "low": 483.2,
+    "close": 487.4,
+    "volume": 1091008.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 487.0,
+    "high": 491.8,
+    "low": 482.55,
+    "close": 488.9,
+    "volume": 198840.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 483.5,
+    "high": 496.8,
+    "low": 478.5,
+    "close": 490.7,
+    "volume": 1826116.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 488.4,
+    "high": 491.95,
+    "low": 485.6,
+    "close": 490.1,
+    "volume": 94950.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 488.0,
+    "high": 493.95,
+    "low": 487.95,
+    "close": 490.95,
+    "volume": 135106.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 493.05,
+    "high": 494.05,
+    "low": 483.15,
+    "close": 487.0,
+    "volume": 295053.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 487.65,
+    "high": 491.55,
+    "low": 484.4,
+    "close": 487.2,
+    "volume": 222635.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 485.95,
+    "high": 491.6,
+    "low": 483.25,
+    "close": 490.2,
+    "volume": 132966.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 490.25,
+    "high": 494.9,
+    "low": 484.8,
+    "close": 493.35,
+    "volume": 252964.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 488.75,
+    "high": 491.2,
+    "low": 479.4,
+    "close": 484.65,
+    "volume": 490825.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 485.5,
+    "high": 497.35,
+    "low": 485.5,
+    "close": 493.7,
+    "volume": 1048517.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 495.0,
+    "high": 497.0,
+    "low": 489.55,
+    "close": 495.9,
+    "volume": 204365.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 493.4,
+    "high": 495.1,
+    "low": 484.3,
+    "close": 489.2,
+    "volume": 280115.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 461.05,
+    "high": 482.0,
+    "low": 460.25,
+    "close": 467.0,
+    "volume": 252614.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 463.35,
+    "high": 465.7,
+    "low": 455.0,
+    "close": 460.2,
+    "volume": 290536.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 460.2,
+    "high": 489.55,
+    "low": 455.55,
+    "close": 472.85,
+    "volume": 361469.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 472.8,
+    "high": 477.0,
+    "low": 463.0,
+    "close": 471.9,
+    "volume": 288475.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 463.65,
+    "high": 471.9,
+    "low": 455.25,
+    "close": 468.4,
+    "volume": 222535.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 468.4,
+    "high": 471.8,
+    "low": 461.45,
+    "close": 468.25,
+    "volume": 201123.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 472.9,
+    "high": 476.0,
+    "low": 467.0,
+    "close": 474.6,
+    "volume": 275013.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 465.0,
+    "high": 471.0,
+    "low": 462.4,
+    "close": 470.3,
+    "volume": 237577.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 467.2,
+    "high": 467.2,
+    "low": 457.15,
+    "close": 459.45,
+    "volume": 207764.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 456.0,
+    "high": 466.0,
+    "low": 447.5,
+    "close": 462.05,
+    "volume": 230283.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 465.0,
+    "high": 467.9,
+    "low": 456.7,
+    "close": 465.65,
+    "volume": 172573.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 465.65,
+    "high": 478.0,
+    "low": 462.75,
+    "close": 475.5,
+    "volume": 317526.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 470.0,
+    "high": 474.8,
+    "low": 462.2,
+    "close": 465.2,
+    "volume": 175786.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 465.2,
+    "high": 472.0,
+    "low": 452.9,
+    "close": 456.15,
+    "volume": 259444.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 448.45,
+    "high": 452.0,
+    "low": 428.35,
+    "close": 435.25,
+    "volume": 711843.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 444.9,
+    "high": 451.7,
+    "low": 433.8,
+    "close": 444.05,
+    "volume": 211259.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 452.95,
+    "high": 456.85,
+    "low": 446.3,
+    "close": 451.65,
+    "volume": 272104.0,
+    "symbol": "TRITURBINE",
+    "source": "dhan_daily"
+  }
+]

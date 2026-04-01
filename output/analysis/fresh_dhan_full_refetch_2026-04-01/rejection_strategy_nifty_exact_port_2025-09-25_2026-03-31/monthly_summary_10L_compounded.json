@@ -1,0 +1,86 @@
+[
+  {
+    "period": "2025-09",
+    "start_capital_inr": 1000000.0,
+    "end_capital_inr": 1001145.5,
+    "net_pnl_inr": 1145.5,
+    "return_pct": 0.11,
+    "trades": 1,
+    "win_rate_pct": 100.0,
+    "profit_factor": null,
+    "avg_trade_inr": 1145.5,
+    "max_drawdown_inr": 0.0
+  },
+  {
+    "period": "2025-10",
+    "start_capital_inr": 1001145.5,
+    "end_capital_inr": 999286.71,
+    "net_pnl_inr": -1858.79,
+    "return_pct": -0.19,
+    "trades": 6,
+    "win_rate_pct": 33.33,
+    "profit_factor": 0.367,
+    "avg_trade_inr": -309.8,
+    "max_drawdown_inr": 1858.79
+  },
+  {
+    "period": "2025-11",
+    "start_capital_inr": 999286.71,
+    "end_capital_inr": 1001404.2,
+    "net_pnl_inr": 2117.49,
+    "return_pct": 0.21,
+    "trades": 3,
+    "win_rate_pct": 100.0,
+    "profit_factor": null,
+    "avg_trade_inr": 705.83,
+    "max_drawdown_inr": 0.0
+  },
+  {
+    "period": "2025-12",
+    "start_capital_inr": 1001404.2,
+    "end_capital_inr": 1000653.9,
+    "net_pnl_inr": -750.3,
+    "return_pct": -0.07,
+    "trades": 5,
+    "win_rate_pct": 20.0,
+    "profit_factor": 0.511,
+    "avg_trade_inr": -150.06,
+    "max_drawdown_inr": 1533.49
+  },
+  {
+    "period": "2026-01",
+    "start_capital_inr": 1000653.9,
+    "end_capital_inr": 1005279.92,
+    "net_pnl_inr": 4626.02,
+    "return_pct": 0.46,
+    "trades": 4,
+    "win_rate_pct": 75.0,
+    "profit_factor": 14.755,
+    "avg_trade_inr": 1156.51,
+    "max_drawdown_inr": 336.32
+  },
+  {
+    "period": "2026-02",
+    "start_capital_inr": 1005279.92,
+    "end_capital_inr": 1021467.1,
+    "net_pnl_inr": 16187.18,
+    "return_pct": 1.61,
+    "trades": 7,
+    "win_rate_pct": 28.57,
+    "profit_factor": 11.638,
+    "avg_trade_inr": 2312.45,
+    "max_drawdown_inr": 972.45
+  },
+  {
+    "period": "2026-03",
+    "start_capital_inr": 1021467.1,
+    "end_capital_inr": 1033113.92,
+    "net_pnl_inr": 11646.82,
+    "return_pct": 1.14,
+    "trades": 4,
+    "win_rate_pct": 75.0,
+    "profit_factor": 33.063,
+    "avg_trade_inr": 2911.71,
+    "max_drawdown_inr": 363.25
+  }
+]

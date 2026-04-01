@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 56.9,
+    "high": 57.98,
+    "low": 56.57,
+    "close": 57.86,
+    "volume": 62787374.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 58.45,
+    "high": 59.1,
+    "low": 57.9,
+    "close": 58.25,
+    "volume": 72989341.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 58.25,
+    "high": 58.72,
+    "low": 57.9,
+    "close": 57.99,
+    "volume": 44161578.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 58.74,
+    "high": 58.9,
+    "low": 57.27,
+    "close": 57.42,
+    "volume": 45523685.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 57.64,
+    "high": 58.15,
+    "low": 57.3,
+    "close": 57.87,
+    "volume": 36924536.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 58.1,
+    "high": 58.25,
+    "low": 57.35,
+    "close": 57.45,
+    "volume": 31288449.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 57.73,
+    "high": 57.75,
+    "low": 57.0,
+    "close": 57.06,
+    "volume": 28437335.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 57.3,
+    "high": 58.03,
+    "low": 57.21,
+    "close": 57.57,
+    "volume": 37061910.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 57.57,
+    "high": 58.04,
+    "low": 56.88,
+    "close": 56.94,
+    "volume": 35651527.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 57.26,
+    "high": 57.42,
+    "low": 56.73,
+    "close": 57.11,
+    "volume": 30872715.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 57.39,
+    "high": 58.45,
+    "low": 57.2,
+    "close": 58.07,
+    "volume": 47861584.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 58.3,
+    "high": 59.65,
+    "low": 58.29,
+    "close": 58.98,
+    "volume": 83962341.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 60.0,
+    "high": 60.08,
+    "low": 58.75,
+    "close": 59.29,
+    "volume": 63663995.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 59.41,
+    "high": 59.66,
+    "low": 58.75,
+    "close": 59.08,
+    "volume": 34615017.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 59.25,
+    "high": 60.61,
+    "low": 59.06,
+    "close": 60.4,
+    "volume": 84643232.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 60.4,
+    "high": 60.97,
+    "low": 59.67,
+    "close": 59.93,
+    "volume": 62077740.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 60.0,
+    "high": 60.13,
+    "low": 58.63,
+    "close": 58.75,
+    "volume": 43152416.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 58.78,
+    "high": 58.88,
+    "low": 57.36,
+    "close": 57.5,
+    "volume": 36883372.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 57.5,
+    "high": 58.2,
+    "low": 56.45,
+    "close": 56.64,
+    "volume": 38206699.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 56.96,
+    "high": 57.23,
+    "low": 55.15,
+    "close": 55.28,
+    "volume": 54393034.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 55.7,
+    "high": 56.36,
+    "low": 55.15,
+    "close": 55.28,
+    "volume": 49687799.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 55.38,
+    "high": 55.46,
+    "low": 54.41,
+    "close": 55.05,
+    "volume": 57639009.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 55.05,
+    "high": 55.36,
+    "low": 54.6,
+    "close": 55.18,
+    "volume": 46144026.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 55.44,
+    "high": 55.48,
+    "low": 53.85,
+    "close": 54.46,
+    "volume": 69042422.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 55.0,
+    "high": 55.17,
+    "low": 53.92,
+    "close": 54.11,
+    "volume": 45009790.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 54.35,
+    "high": 54.8,
+    "low": 53.95,
+    "close": 54.01,
+    "volume": 50646458.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 54.13,
+    "high": 54.14,
+    "low": 52.66,
+    "close": 52.77,
+    "volume": 60453406.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 52.8,
+    "high": 53.53,
+    "low": 52.55,
+    "close": 53.17,
+    "volume": 63749358.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 53.3,
+    "high": 54.75,
+    "low": 53.23,
+    "close": 54.31,
+    "volume": 58987213.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 54.29,
+    "high": 54.48,
+    "low": 53.72,
+    "close": 54.35,
+    "volume": 44487704.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 54.65,
+    "high": 54.7,
+    "low": 53.62,
+    "close": 53.95,
+    "volume": 40526897.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 54.21,
+    "high": 54.6,
+    "low": 53.58,
+    "close": 53.73,
+    "volume": 56703266.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 53.93,
+    "high": 54.2,
+    "low": 53.41,
+    "close": 53.61,
+    "volume": 48868416.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 53.61,
+    "high": 53.95,
+    "low": 52.0,
+    "close": 52.92,
+    "volume": 173663310.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 53.19,
+    "high": 53.69,
+    "low": 52.92,
+    "close": 53.09,
+    "volume": 34409429.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 53.6,
+    "high": 54.34,
+    "low": 53.4,
+    "close": 54.18,
+    "volume": 22821584.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 54.54,
+    "high": 55.25,
+    "low": 54.22,
+    "close": 54.53,
+    "volume": 76480331.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 54.68,
+    "high": 55.18,
+    "low": 53.65,
+    "close": 53.82,
+    "volume": 44370005.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 54.1,
+    "high": 54.16,
+    "low": 53.63,
+    "close": 53.71,
+    "volume": 24719719.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 53.71,
+    "high": 56.47,
+    "low": 53.6,
+    "close": 56.22,
+    "volume": 134473878.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 56.44,
+    "high": 58.78,
+    "low": 55.98,
+    "close": 58.19,
+    "volume": 154967971.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 58.5,
+    "high": 59.33,
+    "low": 57.92,
+    "close": 58.51,
+    "volume": 83463327.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 58.78,
+    "high": 60.18,
+    "low": 58.66,
+    "close": 59.3,
+    "volume": 108026021.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 59.47,
+    "high": 59.88,
+    "low": 58.53,
+    "close": 59.24,
+    "volume": 75149800.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 59.59,
+    "high": 61.37,
+    "low": 58.83,
+    "close": 59.99,
+    "volume": 317089760.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 61.5,
+    "high": 61.5,
+    "low": 59.46,
+    "close": 59.61,
+    "volume": 147235071.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 59.5,
+    "high": 59.5,
+    "low": 56.93,
+    "close": 57.38,
+    "volume": 122840652.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 57.9,
+    "high": 58.2,
+    "low": 57.01,
+    "close": 57.43,
+    "volume": 63054794.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 57.6,
+    "high": 58.05,
+    "low": 56.86,
+    "close": 57.82,
+    "volume": 50483890.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 58.2,
+    "high": 58.95,
+    "low": 57.67,
+    "close": 58.48,
+    "volume": 53042828.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 58.29,
+    "high": 58.34,
+    "low": 57.41,
+    "close": 57.58,
+    "volume": 40221624.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 57.5,
+    "high": 58.29,
+    "low": 57.03,
+    "close": 57.68,
+    "volume": 41214942.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 57.8,
+    "high": 58.16,
+    "low": 57.5,
+    "close": 57.7,
+    "volume": 36049802.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 57.88,
+    "high": 57.88,
+    "low": 56.7,
+    "close": 56.9,
+    "volume": 29797672.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 56.95,
+    "high": 57.08,
+    "low": 56.3,
+    "close": 56.53,
+    "volume": 35976206.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 56.6,
+    "high": 57.15,
+    "low": 56.52,
+    "close": 56.7,
+    "volume": 37658777.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 56.67,
+    "high": 56.72,
+    "low": 55.0,
+    "close": 55.1,
+    "volume": 42894379.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 55.1,
+    "high": 55.54,
+    "low": 54.4,
+    "close": 54.61,
+    "volume": 96347031.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 54.5,
+    "high": 54.95,
+    "low": 54.11,
+    "close": 54.19,
+    "volume": 36680917.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 54.2,
+    "high": 55.69,
+    "low": 54.14,
+    "close": 55.58,
+    "volume": 43866679.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 55.7,
+    "high": 55.9,
+    "low": 54.81,
+    "close": 54.93,
+    "volume": 28645872.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 55.0,
+    "high": 55.0,
+    "low": 53.75,
+    "close": 54.01,
+    "volume": 52551047.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 54.3,
+    "high": 54.74,
+    "low": 53.52,
+    "close": 53.72,
+    "volume": 33170385.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 53.75,
+    "high": 54.1,
+    "low": 53.21,
+    "close": 53.42,
+    "volume": 41115861.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 53.43,
+    "high": 53.65,
+    "low": 52.22,
+    "close": 52.59,
+    "volume": 42825048.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 52.65,
+    "high": 52.84,
+    "low": 50.6,
+    "close": 50.85,
+    "volume": 76794810.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 51.13,
+    "high": 52.15,
+    "low": 50.75,
+    "close": 51.74,
+    "volume": 61141969.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 52.01,
+    "high": 53.0,
+    "low": 51.57,
+    "close": 51.78,
+    "volume": 97482417.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 51.99,
+    "high": 52.77,
+    "low": 51.0,
+    "close": 52.55,
+    "volume": 64804664.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 52.8,
+    "high": 53.2,
+    "low": 51.35,
+    "close": 51.54,
+    "volume": 59123651.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 51.7,
+    "high": 52.44,
+    "low": 51.32,
+    "close": 52.04,
+    "volume": 52982896.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 52.5,
+    "high": 53.1,
+    "low": 52.5,
+    "close": 53.02,
+    "volume": 42524157.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 52.99,
+    "high": 53.35,
+    "low": 52.55,
+    "close": 53.14,
+    "volume": 30122901.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 53.14,
+    "high": 53.14,
+    "low": 52.25,
+    "close": 52.67,
+    "volume": 33821093.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 52.6,
+    "high": 52.65,
+    "low": 51.8,
+    "close": 51.94,
+    "volume": 30348315.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 51.91,
+    "high": 52.0,
+    "low": 51.32,
+    "close": 51.78,
+    "volume": 30872497.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 51.8,
+    "high": 52.75,
+    "low": 51.54,
+    "close": 52.59,
+    "volume": 37121138.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 52.9,
+    "high": 53.74,
+    "low": 52.8,
+    "close": 53.51,
+    "volume": 38903607.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 53.51,
+    "high": 53.84,
+    "low": 53.32,
+    "close": 53.62,
+    "volume": 30259539.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 53.59,
+    "high": 55.05,
+    "low": 53.16,
+    "close": 53.3,
+    "volume": 44076962.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 53.3,
+    "high": 54.13,
+    "low": 53.1,
+    "close": 53.2,
+    "volume": 41885960.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 53.44,
+    "high": 53.85,
+    "low": 52.61,
+    "close": 52.73,
+    "volume": 35515877.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 52.73,
+    "high": 52.8,
+    "low": 51.81,
+    "close": 52.0,
+    "volume": 101385408.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 52.0,
+    "high": 53.16,
+    "low": 51.91,
+    "close": 52.67,
+    "volume": 38744091.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 52.71,
+    "high": 52.98,
+    "low": 52.05,
+    "close": 52.47,
+    "volume": 26749342.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 52.59,
+    "high": 54.4,
+    "low": 52.44,
+    "close": 54.28,
+    "volume": 59517999.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 54.4,
+    "high": 54.54,
+    "low": 53.3,
+    "close": 53.67,
+    "volume": 40693570.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 53.7,
+    "high": 53.99,
+    "low": 52.87,
+    "close": 53.45,
+    "volume": 31119731.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 53.3,
+    "high": 53.69,
+    "low": 52.67,
+    "close": 52.9,
+    "volume": 48744390.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 52.9,
+    "high": 53.41,
+    "low": 50.65,
+    "close": 50.93,
+    "volume": 59316617.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 50.82,
+    "high": 51.09,
+    "low": 48.87,
+    "close": 49.2,
+    "volume": 89917429.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 49.3,
+    "high": 49.38,
+    "low": 47.9,
+    "close": 49.2,
+    "volume": 66498246.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 49.55,
+    "high": 49.7,
+    "low": 47.8,
+    "close": 48.69,
+    "volume": 75354673.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 48.49,
+    "high": 49.8,
+    "low": 48.16,
+    "close": 49.01,
+    "volume": 55863563.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 49.02,
+    "high": 49.36,
+    "low": 48.15,
+    "close": 48.45,
+    "volume": 105047207.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 48.69,
+    "high": 48.92,
+    "low": 47.45,
+    "close": 47.98,
+    "volume": 52924798.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 47.98,
+    "high": 48.33,
+    "low": 46.2,
+    "close": 46.34,
+    "volume": 60935304.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 46.3,
+    "high": 46.69,
+    "low": 45.37,
+    "close": 45.53,
+    "volume": 78076574.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 46.4,
+    "high": 47.2,
+    "low": 45.75,
+    "close": 46.99,
+    "volume": 56239464.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 47.4,
+    "high": 47.4,
+    "low": 45.55,
+    "close": 45.7,
+    "volume": 49252985.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 45.85,
+    "high": 46.25,
+    "low": 44.88,
+    "close": 45.79,
+    "volume": 62941841.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 46.01,
+    "high": 48.0,
+    "low": 46.01,
+    "close": 47.8,
+    "volume": 59993734.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 48.03,
+    "high": 48.09,
+    "low": 46.63,
+    "close": 47.44,
+    "volume": 55397230.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 47.43,
+    "high": 47.97,
+    "low": 46.79,
+    "close": 47.67,
+    "volume": 60762661.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 48.21,
+    "high": 48.95,
+    "low": 45.95,
+    "close": 46.17,
+    "volume": 67892850.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 46.5,
+    "high": 47.25,
+    "low": 45.41,
+    "close": 46.99,
+    "volume": 45471127.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 49.31,
+    "high": 49.69,
+    "low": 48.42,
+    "close": 49.16,
+    "volume": 78516505.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 49.26,
+    "high": 50.0,
+    "low": 48.8,
+    "close": 49.77,
+    "volume": 55580192.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 50.0,
+    "high": 50.02,
+    "low": 47.0,
+    "close": 47.85,
+    "volume": 121302173.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 47.85,
+    "high": 48.2,
+    "low": 47.25,
+    "close": 48.04,
+    "volume": 57960744.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 48.26,
+    "high": 48.57,
+    "low": 47.61,
+    "close": 48.19,
+    "volume": 51743958.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 48.2,
+    "high": 48.39,
+    "low": 47.55,
+    "close": 47.69,
+    "volume": 40362194.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 47.71,
+    "high": 47.74,
+    "low": 46.7,
+    "close": 47.38,
+    "volume": 57124692.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 47.3,
+    "high": 47.55,
+    "low": 46.72,
+    "close": 46.81,
+    "volume": 38946281.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 46.6,
+    "high": 46.74,
+    "low": 45.55,
+    "close": 45.67,
+    "volume": 52618195.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 45.67,
+    "high": 46.33,
+    "low": 45.34,
+    "close": 46.21,
+    "volume": 39325966.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 46.19,
+    "high": 46.57,
+    "low": 45.71,
+    "close": 45.94,
+    "volume": 39827932.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 45.95,
+    "high": 46.29,
+    "low": 45.81,
+    "close": 46.09,
+    "volume": 22066437.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 46.05,
+    "high": 46.39,
+    "low": 45.0,
+    "close": 45.25,
+    "volume": 36681650.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 45.2,
+    "high": 45.35,
+    "low": 44.26,
+    "close": 44.46,
+    "volume": 61647383.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 44.56,
+    "high": 44.96,
+    "low": 43.83,
+    "close": 44.25,
+    "volume": 49442100.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 44.25,
+    "high": 44.39,
+    "low": 43.36,
+    "close": 44.13,
+    "volume": 56568697.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 44.34,
+    "high": 44.74,
+    "low": 42.6,
+    "close": 43.18,
+    "volume": 75839738.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 43.18,
+    "high": 43.9,
+    "low": 42.87,
+    "close": 43.27,
+    "volume": 49800911.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 43.27,
+    "high": 43.3,
+    "low": 42.45,
+    "close": 42.67,
+    "volume": 85724851.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 39.13,
+    "high": 41.79,
+    "low": 39.13,
+    "close": 40.95,
+    "volume": 116013965.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 40.2,
+    "high": 40.55,
+    "low": 39.7,
+    "close": 39.93,
+    "volume": 71113339.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 40.25,
+    "high": 40.64,
+    "low": 39.22,
+    "close": 40.25,
+    "volume": 89173308.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 40.25,
+    "high": 40.99,
+    "low": 39.85,
+    "close": 39.99,
+    "volume": 63058597.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 39.49,
+    "high": 39.76,
+    "low": 38.19,
+    "close": 39.62,
+    "volume": 71721599.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 40.38,
+    "high": 41.64,
+    "low": 40.0,
+    "close": 41.45,
+    "volume": 70866917.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 41.72,
+    "high": 42.06,
+    "low": 41.4,
+    "close": 41.62,
+    "volume": 64189593.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 41.51,
+    "high": 43.54,
+    "low": 40.93,
+    "close": 42.43,
+    "volume": 108432510.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 42.42,
+    "high": 42.83,
+    "low": 40.98,
+    "close": 41.41,
+    "volume": 79497665.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 41.49,
+    "high": 42.23,
+    "low": 40.72,
+    "close": 41.01,
+    "volume": 81266796.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 41.5,
+    "high": 41.6,
+    "low": 40.51,
+    "close": 41.27,
+    "volume": 70423021.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 41.34,
+    "high": 42.3,
+    "low": 41.21,
+    "close": 42.06,
+    "volume": 58427254.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 41.2,
+    "high": 41.79,
+    "low": 40.82,
+    "close": 41.09,
+    "volume": 55593734.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 41.4,
+    "high": 42.73,
+    "low": 41.34,
+    "close": 41.95,
+    "volume": 71960845.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 41.76,
+    "high": 41.76,
+    "low": 39.7,
+    "close": 39.94,
+    "volume": 68192562.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 41.3,
+    "high": 41.3,
+    "low": 39.95,
+    "close": 41.04,
+    "volume": 65440981.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 41.5,
+    "high": 42.85,
+    "low": 41.43,
+    "close": 42.27,
+    "volume": 76079784.0,
+    "symbol": "SUZLON",
+    "source": "dhan_daily"
+  }
+]

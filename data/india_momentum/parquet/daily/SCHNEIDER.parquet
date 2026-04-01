@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 859.5,
+    "high": 865.0,
+    "low": 837.85,
+    "close": 844.4,
+    "volume": 52596.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 845.1,
+    "high": 882.9,
+    "low": 845.1,
+    "close": 876.2,
+    "volume": 58445.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 886.0,
+    "high": 886.0,
+    "low": 850.1,
+    "close": 860.3,
+    "volume": 56724.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 862.85,
+    "high": 873.9,
+    "low": 842.0,
+    "close": 849.05,
+    "volume": 34652.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 858.35,
+    "high": 891.5,
+    "low": 850.05,
+    "close": 890.1,
+    "volume": 95046.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 890.0,
+    "high": 923.8,
+    "low": 870.0,
+    "close": 874.85,
+    "volume": 71689.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 878.05,
+    "high": 880.0,
+    "low": 855.0,
+    "close": 876.0,
+    "volume": 56586.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 877.85,
+    "high": 889.0,
+    "low": 858.2,
+    "close": 881.45,
+    "volume": 110490.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 890.0,
+    "high": 899.0,
+    "low": 870.0,
+    "close": 874.45,
+    "volume": 101581.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 878.8,
+    "high": 880.0,
+    "low": 863.2,
+    "close": 870.95,
+    "volume": 63897.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 873.5,
+    "high": 900.0,
+    "low": 865.55,
+    "close": 889.6,
+    "volume": 149738.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 895.85,
+    "high": 912.55,
+    "low": 884.0,
+    "close": 907.2,
+    "volume": 104023.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 912.05,
+    "high": 921.2,
+    "low": 902.4,
+    "close": 912.9,
+    "volume": 122914.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 923.95,
+    "high": 923.95,
+    "low": 893.0,
+    "close": 899.65,
+    "volume": 93789.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 909.0,
+    "high": 909.0,
+    "low": 885.0,
+    "close": 891.35,
+    "volume": 80246.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 894.0,
+    "high": 904.8,
+    "low": 880.0,
+    "close": 883.3,
+    "volume": 89509.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 880.0,
+    "high": 895.2,
+    "low": 868.8,
+    "close": 872.05,
+    "volume": 89222.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 878.95,
+    "high": 881.45,
+    "low": 851.0,
+    "close": 855.05,
+    "volume": 96749.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 857.0,
+    "high": 873.4,
+    "low": 855.05,
+    "close": 859.65,
+    "volume": 66734.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 858.7,
+    "high": 861.35,
+    "low": 833.05,
+    "close": 835.5,
+    "volume": 63935.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 812.0,
+    "high": 860.45,
+    "low": 810.1,
+    "close": 845.25,
+    "volume": 257054.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 839.8,
+    "high": 841.5,
+    "low": 812.6,
+    "close": 820.6,
+    "volume": 101353.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 821.0,
+    "high": 836.0,
+    "low": 808.5,
+    "close": 827.95,
+    "volume": 67290.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 847.0,
+    "high": 869.0,
+    "low": 832.8,
+    "close": 855.7,
+    "volume": 219264.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 855.7,
+    "high": 862.0,
+    "low": 839.0,
+    "close": 841.75,
+    "volume": 49447.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 849.0,
+    "high": 860.4,
+    "low": 837.6,
+    "close": 842.65,
+    "volume": 47121.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 844.95,
+    "high": 846.2,
+    "low": 826.45,
+    "close": 833.8,
+    "volume": 57327.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 833.8,
+    "high": 841.7,
+    "low": 819.05,
+    "close": 826.9,
+    "volume": 69297.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 830.0,
+    "high": 847.25,
+    "low": 823.7,
+    "close": 829.25,
+    "volume": 56765.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 829.25,
+    "high": 840.6,
+    "low": 820.6,
+    "close": 836.85,
+    "volume": 57376.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 844.9,
+    "high": 844.9,
+    "low": 809.0,
+    "close": 816.5,
+    "volume": 135446.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 821.9,
+    "high": 842.4,
+    "low": 803.3,
+    "close": 829.75,
+    "volume": 181855.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 839.0,
+    "high": 839.0,
+    "low": 821.95,
+    "close": 827.4,
+    "volume": 47591.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 826.0,
+    "high": 840.0,
+    "low": 818.0,
+    "close": 822.85,
+    "volume": 87678.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 820.0,
+    "high": 830.0,
+    "low": 810.2,
+    "close": 814.4,
+    "volume": 72050.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 827.45,
+    "high": 829.9,
+    "low": 817.0,
+    "close": 820.4,
+    "volume": 20459.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 824.05,
+    "high": 835.0,
+    "low": 809.4,
+    "close": 811.4,
+    "volume": 64053.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 818.3,
+    "high": 845.0,
+    "low": 812.85,
+    "close": 840.45,
+    "volume": 207120.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 848.5,
+    "high": 873.0,
+    "low": 848.5,
+    "close": 862.4,
+    "volume": 374550.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 871.0,
+    "high": 873.2,
+    "low": 860.15,
+    "close": 865.3,
+    "volume": 112983.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 865.5,
+    "high": 870.85,
+    "low": 849.0,
+    "close": 853.15,
+    "volume": 80504.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 853.15,
+    "high": 875.0,
+    "low": 848.8,
+    "close": 853.75,
+    "volume": 115781.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 858.0,
+    "high": 859.5,
+    "low": 833.45,
+    "close": 836.5,
+    "volume": 59878.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 842.4,
+    "high": 866.4,
+    "low": 836.9,
+    "close": 862.65,
+    "volume": 115034.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 867.0,
+    "high": 909.5,
+    "low": 862.65,
+    "close": 889.95,
+    "volume": 585268.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 890.0,
+    "high": 890.45,
+    "low": 862.0,
+    "close": 876.0,
+    "volume": 158881.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 872.0,
+    "high": 875.95,
+    "low": 843.2,
+    "close": 861.95,
+    "volume": 128945.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 821.0,
+    "high": 828.0,
+    "low": 797.7,
+    "close": 808.0,
+    "volume": 432810.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 799.0,
+    "high": 826.0,
+    "low": 785.1,
+    "close": 821.3,
+    "volume": 184576.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 821.95,
+    "high": 825.0,
+    "low": 809.1,
+    "close": 821.35,
+    "volume": 111456.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 821.5,
+    "high": 825.85,
+    "low": 800.8,
+    "close": 803.15,
+    "volume": 170670.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 805.35,
+    "high": 808.2,
+    "low": 790.75,
+    "close": 797.2,
+    "volume": 120617.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 797.2,
+    "high": 801.35,
+    "low": 787.9,
+    "close": 790.65,
+    "volume": 87357.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 793.6,
+    "high": 795.0,
+    "low": 762.2,
+    "close": 764.3,
+    "volume": 192567.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 758.1,
+    "high": 786.0,
+    "low": 756.35,
+    "close": 782.2,
+    "volume": 100670.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 783.0,
+    "high": 787.65,
+    "low": 750.0,
+    "close": 755.0,
+    "volume": 194184.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 756.9,
+    "high": 762.95,
+    "low": 738.05,
+    "close": 741.35,
+    "volume": 149978.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 742.05,
+    "high": 742.45,
+    "low": 726.05,
+    "close": 734.3,
+    "volume": 128625.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 736.0,
+    "high": 737.25,
+    "low": 708.6,
+    "close": 714.05,
+    "volume": 229069.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 714.0,
+    "high": 739.05,
+    "low": 714.0,
+    "close": 733.2,
+    "volume": 173812.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 736.15,
+    "high": 739.95,
+    "low": 708.0,
+    "close": 719.4,
+    "volume": 240646.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 719.3,
+    "high": 727.0,
+    "low": 715.0,
+    "close": 716.35,
+    "volume": 59407.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 718.9,
+    "high": 726.0,
+    "low": 715.0,
+    "close": 716.65,
+    "volume": 81229.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 716.65,
+    "high": 756.8,
+    "low": 715.75,
+    "close": 751.7,
+    "volume": 451019.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 752.05,
+    "high": 782.8,
+    "low": 746.35,
+    "close": 773.8,
+    "volume": 1165732.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 770.5,
+    "high": 772.95,
+    "low": 751.15,
+    "close": 762.45,
+    "volume": 172032.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 760.3,
+    "high": 774.95,
+    "low": 742.0,
+    "close": 753.45,
+    "volume": 485616.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 755.95,
+    "high": 761.9,
+    "low": 738.45,
+    "close": 741.2,
+    "volume": 404743.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 736.05,
+    "high": 753.3,
+    "low": 719.1,
+    "close": 747.55,
+    "volume": 234505.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 744.75,
+    "high": 749.0,
+    "low": 715.55,
+    "close": 719.1,
+    "volume": 154088.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 719.55,
+    "high": 719.75,
+    "low": 706.85,
+    "close": 709.2,
+    "volume": 167059.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 709.5,
+    "high": 724.0,
+    "low": 709.5,
+    "close": 717.4,
+    "volume": 256370.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 722.9,
+    "high": 728.3,
+    "low": 712.05,
+    "close": 714.8,
+    "volume": 149780.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 712.1,
+    "high": 715.55,
+    "low": 706.15,
+    "close": 708.6,
+    "volume": 106639.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 708.6,
+    "high": 716.35,
+    "low": 687.0,
+    "close": 691.4,
+    "volume": 149045.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 697.0,
+    "high": 711.0,
+    "low": 688.05,
+    "close": 699.75,
+    "volume": 181003.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 701.9,
+    "high": 735.75,
+    "low": 701.55,
+    "close": 726.6,
+    "volume": 255872.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 730.3,
+    "high": 759.8,
+    "low": 730.3,
+    "close": 742.4,
+    "volume": 335435.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 745.7,
+    "high": 748.0,
+    "low": 730.55,
+    "close": 744.95,
+    "volume": 132626.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 743.05,
+    "high": 760.0,
+    "low": 736.1,
+    "close": 739.0,
+    "volume": 120767.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 738.9,
+    "high": 739.7,
+    "low": 724.6,
+    "close": 726.8,
+    "volume": 89201.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 734.15,
+    "high": 735.7,
+    "low": 711.2,
+    "close": 716.9,
+    "volume": 92677.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 719.75,
+    "high": 719.75,
+    "low": 698.0,
+    "close": 701.5,
+    "volume": 306386.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 708.5,
+    "high": 726.9,
+    "low": 705.5,
+    "close": 722.9,
+    "volume": 117174.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 723.0,
+    "high": 724.9,
+    "low": 711.55,
+    "close": 715.7,
+    "volume": 73688.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 725.0,
+    "high": 725.0,
+    "low": 709.65,
+    "close": 717.3,
+    "volume": 135193.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 714.5,
+    "high": 715.6,
+    "low": 700.0,
+    "close": 702.45,
+    "volume": 116744.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 705.0,
+    "high": 711.9,
+    "low": 694.05,
+    "close": 695.85,
+    "volume": 108154.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 699.0,
+    "high": 713.0,
+    "low": 692.05,
+    "close": 710.15,
+    "volume": 118546.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 710.95,
+    "high": 712.85,
+    "low": 617.9,
+    "close": 657.5,
+    "volume": 700929.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 664.7,
+    "high": 667.2,
+    "low": 639.0,
+    "close": 644.25,
+    "volume": 312892.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 645.1,
+    "high": 648.3,
+    "low": 626.0,
+    "close": 640.75,
+    "volume": 327730.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 640.0,
+    "high": 649.95,
+    "low": 620.65,
+    "close": 629.0,
+    "volume": 214487.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 626.9,
+    "high": 627.2,
+    "low": 619.15,
+    "close": 622.15,
+    "volume": 117202.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 632.55,
+    "high": 633.0,
+    "low": 615.15,
+    "close": 620.0,
+    "volume": 346486.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 615.0,
+    "high": 628.4,
+    "low": 612.0,
+    "close": 616.8,
+    "volume": 145785.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 619.95,
+    "high": 620.1,
+    "low": 578.25,
+    "close": 585.45,
+    "volume": 322810.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 585.45,
+    "high": 590.4,
+    "low": 571.85,
+    "close": 579.2,
+    "volume": 214960.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 590.0,
+    "high": 644.15,
+    "low": 586.5,
+    "close": 622.8,
+    "volume": 6512552.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 625.0,
+    "high": 634.65,
+    "low": 601.05,
+    "close": 606.7,
+    "volume": 360527.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 605.0,
+    "high": 640.0,
+    "low": 595.9,
+    "close": 633.1,
+    "volume": 467832.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 633.1,
+    "high": 706.95,
+    "low": 632.5,
+    "close": 697.7,
+    "volume": 1009962.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 699.9,
+    "high": 707.8,
+    "low": 674.0,
+    "close": 685.95,
+    "volume": 394705.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 679.0,
+    "high": 701.95,
+    "low": 674.85,
+    "close": 692.8,
+    "volume": 181452.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 688.0,
+    "high": 724.0,
+    "low": 680.0,
+    "close": 701.2,
+    "volume": 327464.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 701.2,
+    "high": 704.25,
+    "low": 677.2,
+    "close": 697.7,
+    "volume": 134778.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 738.65,
+    "high": 740.8,
+    "low": 705.4,
+    "close": 737.1,
+    "volume": 450967.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 736.0,
+    "high": 755.0,
+    "low": 728.5,
+    "close": 753.15,
+    "volume": 351159.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 754.6,
+    "high": 755.05,
+    "low": 724.6,
+    "close": 732.35,
+    "volume": 198092.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 732.35,
+    "high": 775.8,
+    "low": 722.05,
+    "close": 768.9,
+    "volume": 835378.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 771.95,
+    "high": 782.75,
+    "low": 761.15,
+    "close": 768.8,
+    "volume": 234393.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 768.8,
+    "high": 793.7,
+    "low": 768.8,
+    "close": 784.85,
+    "volume": 335533.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 788.5,
+    "high": 800.0,
+    "low": 776.95,
+    "close": 794.85,
+    "volume": 237062.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 796.95,
+    "high": 831.5,
+    "low": 783.45,
+    "close": 788.95,
+    "volume": 839376.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 798.0,
+    "high": 832.0,
+    "low": 782.0,
+    "close": 811.7,
+    "volume": 1741823.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 814.5,
+    "high": 833.0,
+    "low": 795.9,
+    "close": 824.45,
+    "volume": 675668.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 825.9,
+    "high": 854.8,
+    "low": 820.3,
+    "close": 849.5,
+    "volume": 674681.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 855.0,
+    "high": 942.45,
+    "low": 848.1,
+    "close": 920.4,
+    "volume": 4934596.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 914.0,
+    "high": 917.0,
+    "low": 894.3,
+    "close": 907.55,
+    "volume": 542727.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 896.0,
+    "high": 939.8,
+    "low": 890.0,
+    "close": 922.65,
+    "volume": 1206945.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 936.3,
+    "high": 948.8,
+    "low": 879.0,
+    "close": 914.45,
+    "volume": 940176.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 901.45,
+    "high": 914.0,
+    "low": 868.75,
+    "close": 896.8,
+    "volume": 230249.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 888.1,
+    "high": 890.0,
+    "low": 856.25,
+    "close": 871.1,
+    "volume": 108396.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 871.1,
+    "high": 904.0,
+    "low": 840.0,
+    "close": 898.15,
+    "volume": 136565.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 897.8,
+    "high": 914.7,
+    "low": 878.05,
+    "close": 906.45,
+    "volume": 127774.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 865.0,
+    "high": 897.35,
+    "low": 861.15,
+    "close": 873.2,
+    "volume": 135178.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 843.65,
+    "high": 862.0,
+    "low": 829.55,
+    "close": 832.75,
+    "volume": 172676.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 832.75,
+    "high": 874.35,
+    "low": 832.75,
+    "close": 874.35,
+    "volume": 73175.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 879.0,
+    "high": 915.0,
+    "low": 875.0,
+    "close": 905.85,
+    "volume": 156697.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 885.2,
+    "high": 912.8,
+    "low": 860.6,
+    "close": 900.1,
+    "volume": 158352.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 901.0,
+    "high": 925.0,
+    "low": 901.0,
+    "close": 923.6,
+    "volume": 261583.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 924.0,
+    "high": 934.0,
+    "low": 881.5,
+    "close": 908.5,
+    "volume": 80833.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 877.0,
+    "high": 912.4,
+    "low": 877.0,
+    "close": 907.45,
+    "volume": 55875.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 907.8,
+    "high": 907.8,
+    "low": 862.1,
+    "close": 885.7,
+    "volume": 148249.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 862.1,
+    "high": 897.9,
+    "low": 842.1,
+    "close": 871.85,
+    "volume": 91865.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 876.0,
+    "high": 897.9,
+    "low": 862.05,
+    "close": 889.1,
+    "volume": 54467.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 890.0,
+    "high": 908.0,
+    "low": 880.0,
+    "close": 898.6,
+    "volume": 73611.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 880.0,
+    "high": 907.0,
+    "low": 871.1,
+    "close": 895.2,
+    "volume": 85598.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 925.0,
+    "high": 925.0,
+    "low": 885.0,
+    "close": 890.0,
+    "volume": 52381.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 875.1,
+    "high": 891.0,
+    "low": 845.6,
+    "close": 866.7,
+    "volume": 138558.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 874.95,
+    "high": 900.0,
+    "low": 861.0,
+    "close": 895.35,
+    "volume": 77834.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 899.8,
+    "high": 912.0,
+    "low": 888.0,
+    "close": 893.5,
+    "volume": 58846.0,
+    "symbol": "SCHNEIDER",
+    "source": "dhan_daily"
+  }
+]

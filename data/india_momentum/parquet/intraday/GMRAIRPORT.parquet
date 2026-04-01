@@ -1,0 +1,7502 @@
+[
+  {
+    "timestamp": "2025-12-15T09:15:00",
+    "open": 103.95,
+    "high": 104.35,
+    "low": 103.24,
+    "close": 104.27,
+    "volume": 557538.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:16:00",
+    "open": 104.27,
+    "high": 104.4,
+    "low": 104.18,
+    "close": 104.32,
+    "volume": 280703.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:17:00",
+    "open": 104.35,
+    "high": 104.45,
+    "low": 104.1,
+    "close": 104.14,
+    "volume": 283849.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:18:00",
+    "open": 104.12,
+    "high": 104.29,
+    "low": 104.0,
+    "close": 104.29,
+    "volume": 95007.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:19:00",
+    "open": 104.3,
+    "high": 104.5,
+    "low": 104.25,
+    "close": 104.45,
+    "volume": 84727.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:20:00",
+    "open": 104.46,
+    "high": 104.61,
+    "low": 104.4,
+    "close": 104.57,
+    "volume": 171794.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:21:00",
+    "open": 104.57,
+    "high": 105.18,
+    "low": 104.48,
+    "close": 105.1,
+    "volume": 352746.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:22:00",
+    "open": 105.12,
+    "high": 105.2,
+    "low": 105.0,
+    "close": 105.1,
+    "volume": 326897.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:23:00",
+    "open": 105.1,
+    "high": 105.38,
+    "low": 105.02,
+    "close": 105.36,
+    "volume": 399550.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:24:00",
+    "open": 105.27,
+    "high": 105.56,
+    "low": 105.27,
+    "close": 105.55,
+    "volume": 354925.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:25:00",
+    "open": 105.54,
+    "high": 105.67,
+    "low": 105.45,
+    "close": 105.61,
+    "volume": 284746.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:26:00",
+    "open": 105.6,
+    "high": 105.67,
+    "low": 105.41,
+    "close": 105.56,
+    "volume": 581940.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:27:00",
+    "open": 105.54,
+    "high": 105.67,
+    "low": 105.46,
+    "close": 105.66,
+    "volume": 204347.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:28:00",
+    "open": 105.65,
+    "high": 105.74,
+    "low": 105.58,
+    "close": 105.71,
+    "volume": 227677.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:29:00",
+    "open": 105.63,
+    "high": 105.67,
+    "low": 105.15,
+    "close": 105.21,
+    "volume": 346278.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:30:00",
+    "open": 105.2,
+    "high": 105.23,
+    "low": 104.78,
+    "close": 105.23,
+    "volume": 415821.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:31:00",
+    "open": 105.2,
+    "high": 105.65,
+    "low": 105.2,
+    "close": 105.6,
+    "volume": 2257425.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:32:00",
+    "open": 105.55,
+    "high": 105.93,
+    "low": 105.55,
+    "close": 105.79,
+    "volume": 321456.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:33:00",
+    "open": 105.78,
+    "high": 105.79,
+    "low": 105.65,
+    "close": 105.68,
+    "volume": 138883.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:34:00",
+    "open": 105.66,
+    "high": 105.66,
+    "low": 105.36,
+    "close": 105.5,
+    "volume": 127710.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:35:00",
+    "open": 105.47,
+    "high": 105.65,
+    "low": 105.45,
+    "close": 105.65,
+    "volume": 143770.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:36:00",
+    "open": 105.6,
+    "high": 105.8,
+    "low": 105.51,
+    "close": 105.74,
+    "volume": 114005.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:37:00",
+    "open": 105.7,
+    "high": 105.75,
+    "low": 105.61,
+    "close": 105.65,
+    "volume": 48639.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:38:00",
+    "open": 105.65,
+    "high": 105.77,
+    "low": 105.63,
+    "close": 105.74,
+    "volume": 110800.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:39:00",
+    "open": 105.74,
+    "high": 105.85,
+    "low": 105.53,
+    "close": 105.8,
+    "volume": 106030.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:40:00",
+    "open": 105.84,
+    "high": 105.84,
+    "low": 105.75,
+    "close": 105.8,
+    "volume": 58273.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:41:00",
+    "open": 105.81,
+    "high": 105.95,
+    "low": 105.76,
+    "close": 105.93,
+    "volume": 83278.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:42:00",
+    "open": 105.93,
+    "high": 106.2,
+    "low": 105.91,
+    "close": 106.1,
+    "volume": 652730.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:43:00",
+    "open": 106.1,
+    "high": 106.15,
+    "low": 106.07,
+    "close": 106.08,
+    "volume": 80451.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:44:00",
+    "open": 106.08,
+    "high": 106.14,
+    "low": 106.04,
+    "close": 106.09,
+    "volume": 153565.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:45:00",
+    "open": 106.05,
+    "high": 106.09,
+    "low": 106.0,
+    "close": 106.02,
+    "volume": 58126.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:46:00",
+    "open": 106.04,
+    "high": 106.2,
+    "low": 105.94,
+    "close": 106.2,
+    "volume": 275870.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:47:00",
+    "open": 106.15,
+    "high": 106.34,
+    "low": 106.15,
+    "close": 106.3,
+    "volume": 225056.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:48:00",
+    "open": 106.29,
+    "high": 106.38,
+    "low": 106.14,
+    "close": 106.2,
+    "volume": 193320.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:49:00",
+    "open": 106.18,
+    "high": 106.25,
+    "low": 106.03,
+    "close": 106.2,
+    "volume": 118796.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:50:00",
+    "open": 106.16,
+    "high": 106.4,
+    "low": 106.15,
+    "close": 106.35,
+    "volume": 123264.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:51:00",
+    "open": 106.33,
+    "high": 106.59,
+    "low": 106.31,
+    "close": 106.55,
+    "volume": 378860.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:52:00",
+    "open": 106.55,
+    "high": 106.62,
+    "low": 106.5,
+    "close": 106.57,
+    "volume": 255560.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:53:00",
+    "open": 106.59,
+    "high": 106.6,
+    "low": 106.45,
+    "close": 106.56,
+    "volume": 164295.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:54:00",
+    "open": 106.6,
+    "high": 106.6,
+    "low": 106.5,
+    "close": 106.54,
+    "volume": 97160.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:55:00",
+    "open": 106.52,
+    "high": 106.55,
+    "low": 106.25,
+    "close": 106.5,
+    "volume": 928332.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:56:00",
+    "open": 106.54,
+    "high": 106.64,
+    "low": 106.54,
+    "close": 106.54,
+    "volume": 187886.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:57:00",
+    "open": 106.54,
+    "high": 106.57,
+    "low": 106.42,
+    "close": 106.5,
+    "volume": 132290.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:58:00",
+    "open": 106.52,
+    "high": 106.59,
+    "low": 106.42,
+    "close": 106.59,
+    "volume": 146049.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T09:59:00",
+    "open": 106.57,
+    "high": 106.6,
+    "low": 106.5,
+    "close": 106.5,
+    "volume": 65991.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:00:00",
+    "open": 106.46,
+    "high": 106.59,
+    "low": 106.37,
+    "close": 106.5,
+    "volume": 520202.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:01:00",
+    "open": 106.49,
+    "high": 106.65,
+    "low": 106.45,
+    "close": 106.56,
+    "volume": 386710.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:02:00",
+    "open": 106.5,
+    "high": 106.75,
+    "low": 106.5,
+    "close": 106.75,
+    "volume": 139785.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:03:00",
+    "open": 106.87,
+    "high": 106.9,
+    "low": 106.52,
+    "close": 106.58,
+    "volume": 853839.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:04:00",
+    "open": 106.59,
+    "high": 106.75,
+    "low": 106.55,
+    "close": 106.68,
+    "volume": 188969.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:05:00",
+    "open": 106.68,
+    "high": 106.71,
+    "low": 106.48,
+    "close": 106.58,
+    "volume": 120597.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:06:00",
+    "open": 106.57,
+    "high": 106.7,
+    "low": 106.48,
+    "close": 106.62,
+    "volume": 105298.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:07:00",
+    "open": 106.64,
+    "high": 106.74,
+    "low": 106.54,
+    "close": 106.68,
+    "volume": 89562.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:08:00",
+    "open": 106.73,
+    "high": 106.75,
+    "low": 106.64,
+    "close": 106.7,
+    "volume": 89413.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:09:00",
+    "open": 106.7,
+    "high": 106.7,
+    "low": 106.5,
+    "close": 106.61,
+    "volume": 49705.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:10:00",
+    "open": 106.59,
+    "high": 106.59,
+    "low": 106.5,
+    "close": 106.53,
+    "volume": 26175.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:11:00",
+    "open": 106.5,
+    "high": 106.57,
+    "low": 106.4,
+    "close": 106.4,
+    "volume": 124687.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:12:00",
+    "open": 106.4,
+    "high": 106.53,
+    "low": 106.31,
+    "close": 106.4,
+    "volume": 135651.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:13:00",
+    "open": 106.36,
+    "high": 106.45,
+    "low": 106.27,
+    "close": 106.28,
+    "volume": 122341.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:14:00",
+    "open": 106.27,
+    "high": 106.34,
+    "low": 106.21,
+    "close": 106.24,
+    "volume": 110238.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:15:00",
+    "open": 106.24,
+    "high": 106.49,
+    "low": 106.24,
+    "close": 106.25,
+    "volume": 120715.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:16:00",
+    "open": 106.25,
+    "high": 106.4,
+    "low": 106.25,
+    "close": 106.31,
+    "volume": 57434.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:17:00",
+    "open": 106.33,
+    "high": 106.39,
+    "low": 106.25,
+    "close": 106.35,
+    "volume": 19158.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:18:00",
+    "open": 106.37,
+    "high": 106.37,
+    "low": 106.3,
+    "close": 106.31,
+    "volume": 24913.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:19:00",
+    "open": 106.34,
+    "high": 106.34,
+    "low": 106.0,
+    "close": 106.15,
+    "volume": 268885.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:20:00",
+    "open": 106.15,
+    "high": 106.16,
+    "low": 106.02,
+    "close": 106.02,
+    "volume": 50740.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:21:00",
+    "open": 106.05,
+    "high": 106.05,
+    "low": 105.84,
+    "close": 105.84,
+    "volume": 116309.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:22:00",
+    "open": 105.83,
+    "high": 105.88,
+    "low": 105.8,
+    "close": 105.87,
+    "volume": 111813.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:23:00",
+    "open": 105.87,
+    "high": 105.87,
+    "low": 105.75,
+    "close": 105.8,
+    "volume": 87242.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:24:00",
+    "open": 105.8,
+    "high": 105.97,
+    "low": 105.8,
+    "close": 105.88,
+    "volume": 74521.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:25:00",
+    "open": 105.92,
+    "high": 105.92,
+    "low": 105.75,
+    "close": 105.79,
+    "volume": 44825.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:26:00",
+    "open": 105.78,
+    "high": 105.89,
+    "low": 105.78,
+    "close": 105.87,
+    "volume": 17866.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:27:00",
+    "open": 105.89,
+    "high": 105.9,
+    "low": 105.74,
+    "close": 105.75,
+    "volume": 62498.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:28:00",
+    "open": 105.75,
+    "high": 105.79,
+    "low": 105.63,
+    "close": 105.63,
+    "volume": 47928.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:29:00",
+    "open": 105.63,
+    "high": 105.66,
+    "low": 105.25,
+    "close": 105.4,
+    "volume": 489709.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:30:00",
+    "open": 105.43,
+    "high": 105.5,
+    "low": 105.31,
+    "close": 105.5,
+    "volume": 86891.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:31:00",
+    "open": 105.49,
+    "high": 105.55,
+    "low": 105.35,
+    "close": 105.4,
+    "volume": 99783.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:32:00",
+    "open": 105.4,
+    "high": 105.47,
+    "low": 105.36,
+    "close": 105.45,
+    "volume": 58380.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:33:00",
+    "open": 105.47,
+    "high": 105.5,
+    "low": 105.4,
+    "close": 105.49,
+    "volume": 31331.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:34:00",
+    "open": 105.5,
+    "high": 105.67,
+    "low": 105.45,
+    "close": 105.56,
+    "volume": 189752.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:35:00",
+    "open": 105.58,
+    "high": 105.59,
+    "low": 105.5,
+    "close": 105.5,
+    "volume": 18625.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:36:00",
+    "open": 105.51,
+    "high": 105.52,
+    "low": 105.38,
+    "close": 105.39,
+    "volume": 59889.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:37:00",
+    "open": 105.42,
+    "high": 105.55,
+    "low": 105.36,
+    "close": 105.55,
+    "volume": 6149370.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:38:00",
+    "open": 105.55,
+    "high": 105.73,
+    "low": 105.45,
+    "close": 105.46,
+    "volume": 329447.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:39:00",
+    "open": 105.47,
+    "high": 105.59,
+    "low": 105.45,
+    "close": 105.5,
+    "volume": 747326.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:40:00",
+    "open": 105.5,
+    "high": 105.52,
+    "low": 105.31,
+    "close": 105.51,
+    "volume": 1041531.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:41:00",
+    "open": 105.53,
+    "high": 105.64,
+    "low": 105.51,
+    "close": 105.58,
+    "volume": 65102.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:42:00",
+    "open": 105.58,
+    "high": 105.58,
+    "low": 105.51,
+    "close": 105.54,
+    "volume": 16693.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:43:00",
+    "open": 105.55,
+    "high": 105.75,
+    "low": 105.53,
+    "close": 105.66,
+    "volume": 107676.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:44:00",
+    "open": 105.67,
+    "high": 105.81,
+    "low": 105.64,
+    "close": 105.77,
+    "volume": 173017.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:45:00",
+    "open": 105.75,
+    "high": 105.81,
+    "low": 105.59,
+    "close": 105.59,
+    "volume": 206031.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:46:00",
+    "open": 105.62,
+    "high": 105.82,
+    "low": 105.58,
+    "close": 105.82,
+    "volume": 67090.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:47:00",
+    "open": 105.84,
+    "high": 105.88,
+    "low": 105.81,
+    "close": 105.84,
+    "volume": 119933.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:48:00",
+    "open": 105.84,
+    "high": 105.99,
+    "low": 105.81,
+    "close": 105.95,
+    "volume": 193135.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:49:00",
+    "open": 105.95,
+    "high": 106.0,
+    "low": 105.82,
+    "close": 106.0,
+    "volume": 236165.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:50:00",
+    "open": 106.0,
+    "high": 106.0,
+    "low": 105.74,
+    "close": 105.84,
+    "volume": 116412.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:51:00",
+    "open": 105.84,
+    "high": 105.86,
+    "low": 105.77,
+    "close": 105.78,
+    "volume": 64164.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:52:00",
+    "open": 105.8,
+    "high": 105.94,
+    "low": 105.78,
+    "close": 105.9,
+    "volume": 94005.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:53:00",
+    "open": 105.87,
+    "high": 105.95,
+    "low": 105.81,
+    "close": 105.88,
+    "volume": 74490.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:54:00",
+    "open": 105.88,
+    "high": 106.24,
+    "low": 105.85,
+    "close": 106.19,
+    "volume": 353285.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:55:00",
+    "open": 106.23,
+    "high": 106.23,
+    "low": 106.12,
+    "close": 106.14,
+    "volume": 81914.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:56:00",
+    "open": 106.17,
+    "high": 106.2,
+    "low": 106.06,
+    "close": 106.18,
+    "volume": 151081.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:57:00",
+    "open": 106.19,
+    "high": 106.34,
+    "low": 106.13,
+    "close": 106.3,
+    "volume": 186996.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:58:00",
+    "open": 106.3,
+    "high": 106.35,
+    "low": 106.29,
+    "close": 106.35,
+    "volume": 96042.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T10:59:00",
+    "open": 106.37,
+    "high": 106.37,
+    "low": 105.88,
+    "close": 105.91,
+    "volume": 165688.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:00:00",
+    "open": 105.91,
+    "high": 106.07,
+    "low": 105.68,
+    "close": 106.0,
+    "volume": 196320.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:01:00",
+    "open": 106.0,
+    "high": 106.09,
+    "low": 105.94,
+    "close": 106.08,
+    "volume": 76937.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:02:00",
+    "open": 106.09,
+    "high": 106.09,
+    "low": 106.01,
+    "close": 106.01,
+    "volume": 44044.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:03:00",
+    "open": 106.04,
+    "high": 106.06,
+    "low": 105.98,
+    "close": 106.0,
+    "volume": 55669.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:04:00",
+    "open": 106.0,
+    "high": 106.0,
+    "low": 105.95,
+    "close": 106.0,
+    "volume": 28952.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:05:00",
+    "open": 106.0,
+    "high": 106.0,
+    "low": 105.84,
+    "close": 105.95,
+    "volume": 40173.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:06:00",
+    "open": 105.94,
+    "high": 105.95,
+    "low": 105.84,
+    "close": 105.85,
+    "volume": 48744.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:07:00",
+    "open": 105.87,
+    "high": 105.87,
+    "low": 105.74,
+    "close": 105.84,
+    "volume": 65213.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:08:00",
+    "open": 105.84,
+    "high": 105.87,
+    "low": 105.71,
+    "close": 105.71,
+    "volume": 61512.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:09:00",
+    "open": 105.7,
+    "high": 105.88,
+    "low": 105.7,
+    "close": 105.88,
+    "volume": 67501.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:10:00",
+    "open": 105.88,
+    "high": 105.94,
+    "low": 105.84,
+    "close": 105.94,
+    "volume": 36899.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:11:00",
+    "open": 105.94,
+    "high": 105.95,
+    "low": 105.88,
+    "close": 105.92,
+    "volume": 40366.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:12:00",
+    "open": 105.93,
+    "high": 105.99,
+    "low": 105.93,
+    "close": 105.99,
+    "volume": 53453.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:13:00",
+    "open": 105.99,
+    "high": 106.0,
+    "low": 105.96,
+    "close": 105.99,
+    "volume": 35324.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:14:00",
+    "open": 105.99,
+    "high": 106.03,
+    "low": 105.97,
+    "close": 106.02,
+    "volume": 30571.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:15:00",
+    "open": 106.02,
+    "high": 106.09,
+    "low": 105.99,
+    "close": 106.06,
+    "volume": 57512.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:16:00",
+    "open": 106.05,
+    "high": 106.08,
+    "low": 105.92,
+    "close": 105.95,
+    "volume": 59606.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:17:00",
+    "open": 105.97,
+    "high": 106.0,
+    "low": 105.94,
+    "close": 105.97,
+    "volume": 51753.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:18:00",
+    "open": 105.97,
+    "high": 106.01,
+    "low": 105.96,
+    "close": 106.01,
+    "volume": 47352.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:19:00",
+    "open": 106.02,
+    "high": 106.02,
+    "low": 105.9,
+    "close": 106.0,
+    "volume": 71273.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:20:00",
+    "open": 106.0,
+    "high": 106.01,
+    "low": 105.97,
+    "close": 106.01,
+    "volume": 38304.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:21:00",
+    "open": 106.0,
+    "high": 106.01,
+    "low": 105.95,
+    "close": 105.95,
+    "volume": 40815.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:22:00",
+    "open": 105.93,
+    "high": 105.97,
+    "low": 105.91,
+    "close": 105.95,
+    "volume": 27870.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:23:00",
+    "open": 105.91,
+    "high": 105.91,
+    "low": 105.82,
+    "close": 105.89,
+    "volume": 47813.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:24:00",
+    "open": 105.89,
+    "high": 105.98,
+    "low": 105.88,
+    "close": 105.98,
+    "volume": 34241.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:25:00",
+    "open": 105.98,
+    "high": 105.99,
+    "low": 105.86,
+    "close": 105.86,
+    "volume": 41500.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:26:00",
+    "open": 105.86,
+    "high": 105.93,
+    "low": 105.84,
+    "close": 105.93,
+    "volume": 45942.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:27:00",
+    "open": 105.93,
+    "high": 106.0,
+    "low": 105.89,
+    "close": 106.0,
+    "volume": 39611.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:28:00",
+    "open": 106.0,
+    "high": 106.0,
+    "low": 105.87,
+    "close": 105.95,
+    "volume": 43120.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:29:00",
+    "open": 105.95,
+    "high": 106.0,
+    "low": 105.8,
+    "close": 105.86,
+    "volume": 87931.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:30:00",
+    "open": 105.85,
+    "high": 105.88,
+    "low": 105.74,
+    "close": 105.8,
+    "volume": 45862.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:31:00",
+    "open": 105.8,
+    "high": 105.84,
+    "low": 105.76,
+    "close": 105.79,
+    "volume": 63543.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:32:00",
+    "open": 105.85,
+    "high": 105.88,
+    "low": 105.71,
+    "close": 105.73,
+    "volume": 49682.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:33:00",
+    "open": 105.72,
+    "high": 105.73,
+    "low": 105.65,
+    "close": 105.7,
+    "volume": 43145.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:34:00",
+    "open": 105.7,
+    "high": 105.75,
+    "low": 105.68,
+    "close": 105.75,
+    "volume": 32094.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:35:00",
+    "open": 105.75,
+    "high": 105.78,
+    "low": 105.65,
+    "close": 105.66,
+    "volume": 63352.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:36:00",
+    "open": 105.66,
+    "high": 105.75,
+    "low": 105.66,
+    "close": 105.74,
+    "volume": 42709.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:37:00",
+    "open": 105.75,
+    "high": 105.75,
+    "low": 105.7,
+    "close": 105.75,
+    "volume": 34705.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:38:00",
+    "open": 105.75,
+    "high": 105.82,
+    "low": 105.72,
+    "close": 105.74,
+    "volume": 61477.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:39:00",
+    "open": 105.79,
+    "high": 105.84,
+    "low": 105.74,
+    "close": 105.81,
+    "volume": 32694.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:40:00",
+    "open": 105.81,
+    "high": 105.87,
+    "low": 105.79,
+    "close": 105.82,
+    "volume": 34879.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:41:00",
+    "open": 105.87,
+    "high": 105.87,
+    "low": 105.78,
+    "close": 105.86,
+    "volume": 34696.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:42:00",
+    "open": 105.88,
+    "high": 105.93,
+    "low": 105.64,
+    "close": 105.69,
+    "volume": 120031.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:43:00",
+    "open": 105.69,
+    "high": 105.77,
+    "low": 105.65,
+    "close": 105.7,
+    "volume": 49049.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:44:00",
+    "open": 105.76,
+    "high": 105.77,
+    "low": 105.7,
+    "close": 105.72,
+    "volume": 30079.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:45:00",
+    "open": 105.75,
+    "high": 105.8,
+    "low": 105.72,
+    "close": 105.79,
+    "volume": 31155.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:46:00",
+    "open": 105.79,
+    "high": 105.85,
+    "low": 105.66,
+    "close": 105.68,
+    "volume": 86963.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:47:00",
+    "open": 105.68,
+    "high": 105.76,
+    "low": 105.61,
+    "close": 105.75,
+    "volume": 29462.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:48:00",
+    "open": 105.75,
+    "high": 105.82,
+    "low": 105.75,
+    "close": 105.76,
+    "volume": 49052.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:49:00",
+    "open": 105.82,
+    "high": 105.84,
+    "low": 105.72,
+    "close": 105.72,
+    "volume": 43899.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:50:00",
+    "open": 105.77,
+    "high": 105.8,
+    "low": 105.72,
+    "close": 105.8,
+    "volume": 28407.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:51:00",
+    "open": 105.8,
+    "high": 105.84,
+    "low": 105.72,
+    "close": 105.82,
+    "volume": 57667.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:52:00",
+    "open": 105.8,
+    "high": 105.8,
+    "low": 105.7,
+    "close": 105.76,
+    "volume": 104036.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:53:00",
+    "open": 105.76,
+    "high": 105.78,
+    "low": 105.6,
+    "close": 105.62,
+    "volume": 51496.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:54:00",
+    "open": 105.64,
+    "high": 105.69,
+    "low": 105.5,
+    "close": 105.5,
+    "volume": 77120.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:55:00",
+    "open": 105.51,
+    "high": 105.56,
+    "low": 105.49,
+    "close": 105.54,
+    "volume": 53393.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:56:00",
+    "open": 105.56,
+    "high": 105.56,
+    "low": 105.24,
+    "close": 105.25,
+    "volume": 212746.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:57:00",
+    "open": 105.26,
+    "high": 105.31,
+    "low": 105.15,
+    "close": 105.29,
+    "volume": 177119.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:58:00",
+    "open": 105.29,
+    "high": 105.37,
+    "low": 105.26,
+    "close": 105.34,
+    "volume": 84345.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T11:59:00",
+    "open": 105.34,
+    "high": 105.4,
+    "low": 105.28,
+    "close": 105.34,
+    "volume": 100761.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:00:00",
+    "open": 105.34,
+    "high": 105.35,
+    "low": 105.25,
+    "close": 105.35,
+    "volume": 82987.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:01:00",
+    "open": 105.35,
+    "high": 105.35,
+    "low": 105.12,
+    "close": 105.2,
+    "volume": 96693.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:02:00",
+    "open": 105.23,
+    "high": 105.29,
+    "low": 105.19,
+    "close": 105.28,
+    "volume": 35579.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:03:00",
+    "open": 105.27,
+    "high": 105.32,
+    "low": 105.2,
+    "close": 105.26,
+    "volume": 71622.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:04:00",
+    "open": 105.26,
+    "high": 105.28,
+    "low": 105.11,
+    "close": 105.18,
+    "volume": 67500.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:05:00",
+    "open": 105.2,
+    "high": 105.2,
+    "low": 105.12,
+    "close": 105.17,
+    "volume": 45381.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:06:00",
+    "open": 105.16,
+    "high": 105.24,
+    "low": 105.15,
+    "close": 105.22,
+    "volume": 45257.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:07:00",
+    "open": 105.23,
+    "high": 105.24,
+    "low": 105.19,
+    "close": 105.24,
+    "volume": 46254.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:08:00",
+    "open": 105.25,
+    "high": 105.37,
+    "low": 105.25,
+    "close": 105.26,
+    "volume": 55080.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:09:00",
+    "open": 105.3,
+    "high": 105.31,
+    "low": 105.26,
+    "close": 105.3,
+    "volume": 32346.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:10:00",
+    "open": 105.29,
+    "high": 105.32,
+    "low": 105.22,
+    "close": 105.27,
+    "volume": 58491.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:11:00",
+    "open": 105.27,
+    "high": 105.34,
+    "low": 105.27,
+    "close": 105.33,
+    "volume": 43016.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:12:00",
+    "open": 105.33,
+    "high": 105.4,
+    "low": 105.28,
+    "close": 105.38,
+    "volume": 41512.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:13:00",
+    "open": 105.3,
+    "high": 105.39,
+    "low": 105.3,
+    "close": 105.38,
+    "volume": 57485.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:14:00",
+    "open": 105.37,
+    "high": 105.5,
+    "low": 105.37,
+    "close": 105.48,
+    "volume": 62386.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:15:00",
+    "open": 105.48,
+    "high": 105.54,
+    "low": 105.28,
+    "close": 105.3,
+    "volume": 211942.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:16:00",
+    "open": 105.32,
+    "high": 105.35,
+    "low": 105.2,
+    "close": 105.2,
+    "volume": 90420.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:17:00",
+    "open": 105.26,
+    "high": 105.27,
+    "low": 105.21,
+    "close": 105.23,
+    "volume": 30522.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:18:00",
+    "open": 105.26,
+    "high": 105.27,
+    "low": 105.2,
+    "close": 105.25,
+    "volume": 46881.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:19:00",
+    "open": 105.25,
+    "high": 105.26,
+    "low": 105.2,
+    "close": 105.26,
+    "volume": 39986.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:20:00",
+    "open": 105.26,
+    "high": 105.28,
+    "low": 105.22,
+    "close": 105.24,
+    "volume": 48543.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:21:00",
+    "open": 105.27,
+    "high": 105.28,
+    "low": 105.19,
+    "close": 105.25,
+    "volume": 94261.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:22:00",
+    "open": 105.22,
+    "high": 105.29,
+    "low": 105.21,
+    "close": 105.28,
+    "volume": 35767.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:23:00",
+    "open": 105.28,
+    "high": 105.29,
+    "low": 105.22,
+    "close": 105.23,
+    "volume": 33676.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:24:00",
+    "open": 105.19,
+    "high": 105.27,
+    "low": 105.19,
+    "close": 105.26,
+    "volume": 55463.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:25:00",
+    "open": 105.27,
+    "high": 105.29,
+    "low": 105.22,
+    "close": 105.28,
+    "volume": 43426.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:26:00",
+    "open": 105.28,
+    "high": 105.31,
+    "low": 105.2,
+    "close": 105.25,
+    "volume": 35194.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:27:00",
+    "open": 105.25,
+    "high": 105.25,
+    "low": 105.19,
+    "close": 105.23,
+    "volume": 50001.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:28:00",
+    "open": 105.23,
+    "high": 105.26,
+    "low": 105.2,
+    "close": 105.22,
+    "volume": 32344.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:29:00",
+    "open": 105.25,
+    "high": 105.26,
+    "low": 105.21,
+    "close": 105.23,
+    "volume": 30924.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:30:00",
+    "open": 105.23,
+    "high": 105.24,
+    "low": 105.1,
+    "close": 105.16,
+    "volume": 49151.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:31:00",
+    "open": 105.15,
+    "high": 105.2,
+    "low": 105.13,
+    "close": 105.18,
+    "volume": 39357.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:32:00",
+    "open": 105.17,
+    "high": 105.23,
+    "low": 105.15,
+    "close": 105.17,
+    "volume": 38153.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:33:00",
+    "open": 105.16,
+    "high": 105.18,
+    "low": 105.14,
+    "close": 105.14,
+    "volume": 32804.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:34:00",
+    "open": 105.19,
+    "high": 105.2,
+    "low": 105.14,
+    "close": 105.18,
+    "volume": 28401.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:35:00",
+    "open": 105.18,
+    "high": 105.33,
+    "low": 105.18,
+    "close": 105.29,
+    "volume": 134137.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:36:00",
+    "open": 105.29,
+    "high": 105.55,
+    "low": 105.27,
+    "close": 105.5,
+    "volume": 52993.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:37:00",
+    "open": 105.52,
+    "high": 105.54,
+    "low": 105.41,
+    "close": 105.49,
+    "volume": 69665.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:38:00",
+    "open": 105.5,
+    "high": 105.5,
+    "low": 105.45,
+    "close": 105.5,
+    "volume": 29506.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:39:00",
+    "open": 105.51,
+    "high": 105.55,
+    "low": 105.48,
+    "close": 105.54,
+    "volume": 49769.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:40:00",
+    "open": 105.5,
+    "high": 105.5,
+    "low": 105.42,
+    "close": 105.48,
+    "volume": 36501.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:41:00",
+    "open": 105.49,
+    "high": 105.5,
+    "low": 105.28,
+    "close": 105.36,
+    "volume": 82070.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:42:00",
+    "open": 105.38,
+    "high": 105.43,
+    "low": 105.33,
+    "close": 105.39,
+    "volume": 98405.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:43:00",
+    "open": 105.41,
+    "high": 105.46,
+    "low": 105.36,
+    "close": 105.4,
+    "volume": 38542.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:44:00",
+    "open": 105.4,
+    "high": 105.46,
+    "low": 105.38,
+    "close": 105.44,
+    "volume": 37361.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:45:00",
+    "open": 105.44,
+    "high": 105.45,
+    "low": 105.3,
+    "close": 105.36,
+    "volume": 48245.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:46:00",
+    "open": 105.36,
+    "high": 105.41,
+    "low": 105.32,
+    "close": 105.39,
+    "volume": 37228.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:47:00",
+    "open": 105.4,
+    "high": 105.45,
+    "low": 105.3,
+    "close": 105.3,
+    "volume": 65830.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:48:00",
+    "open": 105.39,
+    "high": 105.45,
+    "low": 105.33,
+    "close": 105.4,
+    "volume": 33929.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:49:00",
+    "open": 105.45,
+    "high": 105.46,
+    "low": 105.4,
+    "close": 105.44,
+    "volume": 49279.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:50:00",
+    "open": 105.44,
+    "high": 105.5,
+    "low": 105.41,
+    "close": 105.5,
+    "volume": 33057.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:51:00",
+    "open": 105.5,
+    "high": 105.5,
+    "low": 105.44,
+    "close": 105.49,
+    "volume": 31152.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:52:00",
+    "open": 105.49,
+    "high": 105.5,
+    "low": 105.35,
+    "close": 105.44,
+    "volume": 50124.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:53:00",
+    "open": 105.44,
+    "high": 105.5,
+    "low": 105.41,
+    "close": 105.5,
+    "volume": 31484.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:54:00",
+    "open": 105.48,
+    "high": 105.5,
+    "low": 105.45,
+    "close": 105.49,
+    "volume": 34114.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:55:00",
+    "open": 105.49,
+    "high": 105.5,
+    "low": 105.36,
+    "close": 105.38,
+    "volume": 57132.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:56:00",
+    "open": 105.38,
+    "high": 105.39,
+    "low": 105.22,
+    "close": 105.39,
+    "volume": 67712.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:57:00",
+    "open": 105.39,
+    "high": 105.39,
+    "low": 105.31,
+    "close": 105.37,
+    "volume": 29912.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:58:00",
+    "open": 105.37,
+    "high": 105.46,
+    "low": 105.37,
+    "close": 105.42,
+    "volume": 41289.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T12:59:00",
+    "open": 105.44,
+    "high": 105.44,
+    "low": 105.21,
+    "close": 105.25,
+    "volume": 76553.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:00:00",
+    "open": 105.3,
+    "high": 105.31,
+    "low": 105.24,
+    "close": 105.25,
+    "volume": 49500.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:01:00",
+    "open": 105.25,
+    "high": 105.27,
+    "low": 105.15,
+    "close": 105.21,
+    "volume": 60781.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:02:00",
+    "open": 105.21,
+    "high": 105.25,
+    "low": 105.16,
+    "close": 105.19,
+    "volume": 28983.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:03:00",
+    "open": 105.15,
+    "high": 105.25,
+    "low": 105.15,
+    "close": 105.24,
+    "volume": 40552.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:04:00",
+    "open": 105.24,
+    "high": 105.25,
+    "low": 105.2,
+    "close": 105.25,
+    "volume": 32313.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:05:00",
+    "open": 105.25,
+    "high": 105.25,
+    "low": 105.2,
+    "close": 105.25,
+    "volume": 36950.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:06:00",
+    "open": 105.24,
+    "high": 105.25,
+    "low": 105.19,
+    "close": 105.2,
+    "volume": 40609.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:07:00",
+    "open": 105.2,
+    "high": 105.25,
+    "low": 105.19,
+    "close": 105.25,
+    "volume": 31285.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:08:00",
+    "open": 105.25,
+    "high": 105.3,
+    "low": 105.23,
+    "close": 105.3,
+    "volume": 33981.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:09:00",
+    "open": 105.3,
+    "high": 105.3,
+    "low": 105.24,
+    "close": 105.24,
+    "volume": 39076.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:10:00",
+    "open": 105.3,
+    "high": 105.3,
+    "low": 105.24,
+    "close": 105.3,
+    "volume": 36993.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:11:00",
+    "open": 105.3,
+    "high": 105.33,
+    "low": 105.24,
+    "close": 105.33,
+    "volume": 42726.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:12:00",
+    "open": 105.33,
+    "high": 105.35,
+    "low": 105.27,
+    "close": 105.35,
+    "volume": 75738.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:13:00",
+    "open": 105.35,
+    "high": 105.4,
+    "low": 105.34,
+    "close": 105.4,
+    "volume": 27070.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:14:00",
+    "open": 105.4,
+    "high": 105.4,
+    "low": 105.37,
+    "close": 105.4,
+    "volume": 41073.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:15:00",
+    "open": 105.4,
+    "high": 105.45,
+    "low": 105.4,
+    "close": 105.45,
+    "volume": 51223.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:16:00",
+    "open": 105.42,
+    "high": 105.45,
+    "low": 105.4,
+    "close": 105.44,
+    "volume": 34069.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:17:00",
+    "open": 105.44,
+    "high": 105.44,
+    "low": 105.37,
+    "close": 105.38,
+    "volume": 33149.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:18:00",
+    "open": 105.38,
+    "high": 105.4,
+    "low": 105.3,
+    "close": 105.35,
+    "volume": 41295.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:19:00",
+    "open": 105.35,
+    "high": 105.35,
+    "low": 105.19,
+    "close": 105.24,
+    "volume": 82912.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:20:00",
+    "open": 105.24,
+    "high": 105.27,
+    "low": 105.2,
+    "close": 105.25,
+    "volume": 35285.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:21:00",
+    "open": 105.26,
+    "high": 105.3,
+    "low": 105.19,
+    "close": 105.26,
+    "volume": 63124.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:22:00",
+    "open": 105.26,
+    "high": 105.3,
+    "low": 105.22,
+    "close": 105.3,
+    "volume": 29301.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:23:00",
+    "open": 105.3,
+    "high": 105.3,
+    "low": 105.27,
+    "close": 105.3,
+    "volume": 35628.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:24:00",
+    "open": 105.3,
+    "high": 105.35,
+    "low": 105.28,
+    "close": 105.35,
+    "volume": 29120.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:25:00",
+    "open": 105.35,
+    "high": 105.35,
+    "low": 105.17,
+    "close": 105.23,
+    "volume": 51466.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:26:00",
+    "open": 105.25,
+    "high": 105.28,
+    "low": 105.19,
+    "close": 105.26,
+    "volume": 34171.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:27:00",
+    "open": 105.26,
+    "high": 105.32,
+    "low": 105.24,
+    "close": 105.27,
+    "volume": 30430.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:28:00",
+    "open": 105.27,
+    "high": 105.32,
+    "low": 105.25,
+    "close": 105.31,
+    "volume": 31755.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:29:00",
+    "open": 105.31,
+    "high": 105.31,
+    "low": 104.83,
+    "close": 104.83,
+    "volume": 200634.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:30:00",
+    "open": 104.86,
+    "high": 104.87,
+    "low": 104.75,
+    "close": 104.8,
+    "volume": 67254.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:31:00",
+    "open": 104.8,
+    "high": 104.8,
+    "low": 104.63,
+    "close": 104.64,
+    "volume": 82026.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:32:00",
+    "open": 104.63,
+    "high": 104.64,
+    "low": 104.57,
+    "close": 104.6,
+    "volume": 34100.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:33:00",
+    "open": 104.6,
+    "high": 104.63,
+    "low": 104.57,
+    "close": 104.57,
+    "volume": 39098.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:34:00",
+    "open": 104.59,
+    "high": 104.72,
+    "low": 104.56,
+    "close": 104.66,
+    "volume": 35358.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:35:00",
+    "open": 104.66,
+    "high": 104.66,
+    "low": 104.54,
+    "close": 104.58,
+    "volume": 35701.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:36:00",
+    "open": 104.6,
+    "high": 104.62,
+    "low": 104.55,
+    "close": 104.58,
+    "volume": 5312.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:37:00",
+    "open": 104.58,
+    "high": 104.6,
+    "low": 104.56,
+    "close": 104.56,
+    "volume": 15836.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:38:00",
+    "open": 104.6,
+    "high": 104.6,
+    "low": 104.52,
+    "close": 104.57,
+    "volume": 14458.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:39:00",
+    "open": 104.57,
+    "high": 104.57,
+    "low": 104.52,
+    "close": 104.57,
+    "volume": 12340.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:40:00",
+    "open": 104.53,
+    "high": 104.62,
+    "low": 104.53,
+    "close": 104.62,
+    "volume": 12745.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:41:00",
+    "open": 104.62,
+    "high": 104.63,
+    "low": 104.55,
+    "close": 104.58,
+    "volume": 16390.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:42:00",
+    "open": 104.58,
+    "high": 104.6,
+    "low": 104.53,
+    "close": 104.58,
+    "volume": 36519.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:43:00",
+    "open": 104.59,
+    "high": 104.59,
+    "low": 104.5,
+    "close": 104.5,
+    "volume": 76876.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:44:00",
+    "open": 104.5,
+    "high": 104.53,
+    "low": 104.44,
+    "close": 104.53,
+    "volume": 32181.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:45:00",
+    "open": 104.5,
+    "high": 104.53,
+    "low": 104.5,
+    "close": 104.53,
+    "volume": 27135.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:46:00",
+    "open": 104.53,
+    "high": 104.64,
+    "low": 104.51,
+    "close": 104.61,
+    "volume": 54744.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:47:00",
+    "open": 104.64,
+    "high": 104.69,
+    "low": 104.64,
+    "close": 104.65,
+    "volume": 16214.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:48:00",
+    "open": 104.69,
+    "high": 104.75,
+    "low": 104.65,
+    "close": 104.67,
+    "volume": 16897.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:49:00",
+    "open": 104.66,
+    "high": 104.75,
+    "low": 104.66,
+    "close": 104.69,
+    "volume": 14390.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:50:00",
+    "open": 104.75,
+    "high": 104.75,
+    "low": 104.69,
+    "close": 104.72,
+    "volume": 11865.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:51:00",
+    "open": 104.72,
+    "high": 104.8,
+    "low": 104.72,
+    "close": 104.78,
+    "volume": 11071.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:52:00",
+    "open": 104.74,
+    "high": 104.77,
+    "low": 104.69,
+    "close": 104.75,
+    "volume": 22011.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:53:00",
+    "open": 104.75,
+    "high": 104.75,
+    "low": 104.7,
+    "close": 104.75,
+    "volume": 4349.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:54:00",
+    "open": 104.7,
+    "high": 104.75,
+    "low": 104.7,
+    "close": 104.72,
+    "volume": 5683.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:55:00",
+    "open": 104.74,
+    "high": 104.94,
+    "low": 104.58,
+    "close": 104.87,
+    "volume": 316423.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:56:00",
+    "open": 104.86,
+    "high": 104.89,
+    "low": 104.8,
+    "close": 104.84,
+    "volume": 13167.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:57:00",
+    "open": 104.84,
+    "high": 104.85,
+    "low": 104.79,
+    "close": 104.83,
+    "volume": 6919.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:58:00",
+    "open": 104.83,
+    "high": 104.89,
+    "low": 104.78,
+    "close": 104.89,
+    "volume": 20817.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T13:59:00",
+    "open": 104.89,
+    "high": 104.94,
+    "low": 104.89,
+    "close": 104.93,
+    "volume": 4373.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:00:00",
+    "open": 104.93,
+    "high": 104.98,
+    "low": 104.9,
+    "close": 104.94,
+    "volume": 11918.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:01:00",
+    "open": 104.94,
+    "high": 104.94,
+    "low": 104.91,
+    "close": 104.94,
+    "volume": 4170.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:02:00",
+    "open": 104.94,
+    "high": 104.98,
+    "low": 104.87,
+    "close": 104.95,
+    "volume": 30336.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:03:00",
+    "open": 104.95,
+    "high": 104.95,
+    "low": 104.92,
+    "close": 104.95,
+    "volume": 5212.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:04:00",
+    "open": 104.95,
+    "high": 104.96,
+    "low": 104.94,
+    "close": 104.96,
+    "volume": 3081.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:05:00",
+    "open": 104.96,
+    "high": 104.97,
+    "low": 104.95,
+    "close": 104.95,
+    "volume": 9969.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:06:00",
+    "open": 104.95,
+    "high": 105.0,
+    "low": 104.94,
+    "close": 105.0,
+    "volume": 14575.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:07:00",
+    "open": 104.99,
+    "high": 105.0,
+    "low": 104.88,
+    "close": 104.9,
+    "volume": 24481.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:08:00",
+    "open": 104.9,
+    "high": 104.9,
+    "low": 104.82,
+    "close": 104.84,
+    "volume": 8794.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:09:00",
+    "open": 104.84,
+    "high": 104.87,
+    "low": 104.77,
+    "close": 104.79,
+    "volume": 24195.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:10:00",
+    "open": 104.79,
+    "high": 104.94,
+    "low": 104.77,
+    "close": 104.9,
+    "volume": 143481.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:11:00",
+    "open": 104.92,
+    "high": 104.92,
+    "low": 104.8,
+    "close": 104.82,
+    "volume": 13405.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:12:00",
+    "open": 104.82,
+    "high": 104.85,
+    "low": 104.8,
+    "close": 104.85,
+    "volume": 23445.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:13:00",
+    "open": 104.9,
+    "high": 104.9,
+    "low": 104.84,
+    "close": 104.86,
+    "volume": 1817.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:14:00",
+    "open": 104.86,
+    "high": 104.89,
+    "low": 104.86,
+    "close": 104.89,
+    "volume": 4379.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:15:00",
+    "open": 104.89,
+    "high": 104.9,
+    "low": 104.86,
+    "close": 104.9,
+    "volume": 10833.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:16:00",
+    "open": 104.9,
+    "high": 104.9,
+    "low": 104.87,
+    "close": 104.87,
+    "volume": 8545.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:17:00",
+    "open": 104.89,
+    "high": 104.89,
+    "low": 104.87,
+    "close": 104.89,
+    "volume": 1902.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:18:00",
+    "open": 104.89,
+    "high": 104.89,
+    "low": 104.83,
+    "close": 104.84,
+    "volume": 10671.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:19:00",
+    "open": 104.85,
+    "high": 104.89,
+    "low": 104.82,
+    "close": 104.86,
+    "volume": 4600.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:20:00",
+    "open": 104.86,
+    "high": 104.93,
+    "low": 104.84,
+    "close": 104.9,
+    "volume": 15548.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:21:00",
+    "open": 104.98,
+    "high": 105.0,
+    "low": 104.96,
+    "close": 105.0,
+    "volume": 11804.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:22:00",
+    "open": 105.0,
+    "high": 105.13,
+    "low": 104.99,
+    "close": 105.08,
+    "volume": 90724.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:23:00",
+    "open": 105.07,
+    "high": 105.1,
+    "low": 105.01,
+    "close": 105.1,
+    "volume": 87780.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:24:00",
+    "open": 105.09,
+    "high": 105.1,
+    "low": 105.04,
+    "close": 105.07,
+    "volume": 24541.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:25:00",
+    "open": 105.07,
+    "high": 105.09,
+    "low": 105.01,
+    "close": 105.06,
+    "volume": 9826.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:26:00",
+    "open": 105.06,
+    "high": 105.06,
+    "low": 104.99,
+    "close": 105.0,
+    "volume": 23033.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:27:00",
+    "open": 105.0,
+    "high": 105.0,
+    "low": 104.96,
+    "close": 104.99,
+    "volume": 2919.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:28:00",
+    "open": 104.99,
+    "high": 104.99,
+    "low": 104.92,
+    "close": 104.95,
+    "volume": 2664.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:29:00",
+    "open": 104.95,
+    "high": 104.97,
+    "low": 104.9,
+    "close": 104.97,
+    "volume": 5188.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:30:00",
+    "open": 104.97,
+    "high": 104.97,
+    "low": 104.86,
+    "close": 104.93,
+    "volume": 14660.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:31:00",
+    "open": 104.93,
+    "high": 105.02,
+    "low": 104.89,
+    "close": 105.0,
+    "volume": 279031.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:32:00",
+    "open": 105.0,
+    "high": 105.0,
+    "low": 104.91,
+    "close": 104.94,
+    "volume": 11956.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:33:00",
+    "open": 104.94,
+    "high": 104.94,
+    "low": 104.86,
+    "close": 104.89,
+    "volume": 4972.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:34:00",
+    "open": 104.89,
+    "high": 104.9,
+    "low": 104.81,
+    "close": 104.81,
+    "volume": 11851.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:35:00",
+    "open": 104.85,
+    "high": 104.85,
+    "low": 104.81,
+    "close": 104.85,
+    "volume": 3076.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:36:00",
+    "open": 104.85,
+    "high": 104.85,
+    "low": 104.82,
+    "close": 104.84,
+    "volume": 85892.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:37:00",
+    "open": 104.84,
+    "high": 104.85,
+    "low": 104.74,
+    "close": 104.77,
+    "volume": 38521.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:38:00",
+    "open": 104.75,
+    "high": 104.8,
+    "low": 104.67,
+    "close": 104.72,
+    "volume": 73052.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:39:00",
+    "open": 104.72,
+    "high": 104.73,
+    "low": 104.67,
+    "close": 104.73,
+    "volume": 16402.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:40:00",
+    "open": 104.75,
+    "high": 104.75,
+    "low": 104.69,
+    "close": 104.75,
+    "volume": 18476.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:41:00",
+    "open": 104.7,
+    "high": 104.75,
+    "low": 104.62,
+    "close": 104.71,
+    "volume": 26102.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:42:00",
+    "open": 104.71,
+    "high": 104.75,
+    "low": 104.7,
+    "close": 104.71,
+    "volume": 18653.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:43:00",
+    "open": 104.74,
+    "high": 104.74,
+    "low": 104.65,
+    "close": 104.67,
+    "volume": 15462.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:44:00",
+    "open": 104.67,
+    "high": 104.67,
+    "low": 104.64,
+    "close": 104.65,
+    "volume": 4679.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:45:00",
+    "open": 104.67,
+    "high": 104.68,
+    "low": 104.61,
+    "close": 104.68,
+    "volume": 40711.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:46:00",
+    "open": 104.66,
+    "high": 104.75,
+    "low": 104.64,
+    "close": 104.75,
+    "volume": 30563.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:47:00",
+    "open": 104.75,
+    "high": 104.75,
+    "low": 104.7,
+    "close": 104.73,
+    "volume": 9298.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:48:00",
+    "open": 104.73,
+    "high": 104.75,
+    "low": 104.68,
+    "close": 104.72,
+    "volume": 9902.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:49:00",
+    "open": 104.72,
+    "high": 104.72,
+    "low": 104.68,
+    "close": 104.7,
+    "volume": 11370.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:50:00",
+    "open": 104.7,
+    "high": 104.71,
+    "low": 104.66,
+    "close": 104.68,
+    "volume": 32060.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:51:00",
+    "open": 104.68,
+    "high": 104.68,
+    "low": 104.63,
+    "close": 104.65,
+    "volume": 22854.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:52:00",
+    "open": 104.64,
+    "high": 104.65,
+    "low": 104.6,
+    "close": 104.65,
+    "volume": 69473.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:53:00",
+    "open": 104.62,
+    "high": 104.7,
+    "low": 104.62,
+    "close": 104.64,
+    "volume": 152048.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:54:00",
+    "open": 104.65,
+    "high": 104.65,
+    "low": 104.64,
+    "close": 104.65,
+    "volume": 21999.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:55:00",
+    "open": 104.65,
+    "high": 104.65,
+    "low": 104.61,
+    "close": 104.63,
+    "volume": 4774.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:56:00",
+    "open": 104.63,
+    "high": 104.65,
+    "low": 104.62,
+    "close": 104.65,
+    "volume": 29572.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:57:00",
+    "open": 104.65,
+    "high": 104.65,
+    "low": 104.61,
+    "close": 104.63,
+    "volume": 1700.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:58:00",
+    "open": 104.65,
+    "high": 104.65,
+    "low": 104.62,
+    "close": 104.65,
+    "volume": 4016.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T14:59:00",
+    "open": 104.62,
+    "high": 104.68,
+    "low": 104.55,
+    "close": 104.63,
+    "volume": 302074.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:00:00",
+    "open": 104.63,
+    "high": 104.68,
+    "low": 104.63,
+    "close": 104.65,
+    "volume": 60650.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:01:00",
+    "open": 104.65,
+    "high": 104.7,
+    "low": 104.64,
+    "close": 104.69,
+    "volume": 169640.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:02:00",
+    "open": 104.67,
+    "high": 104.7,
+    "low": 104.67,
+    "close": 104.69,
+    "volume": 40748.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:03:00",
+    "open": 104.67,
+    "high": 104.68,
+    "low": 104.57,
+    "close": 104.6,
+    "volume": 104163.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:04:00",
+    "open": 104.58,
+    "high": 104.63,
+    "low": 104.57,
+    "close": 104.6,
+    "volume": 185587.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:05:00",
+    "open": 104.6,
+    "high": 104.61,
+    "low": 104.59,
+    "close": 104.6,
+    "volume": 28678.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:06:00",
+    "open": 104.59,
+    "high": 104.6,
+    "low": 104.56,
+    "close": 104.59,
+    "volume": 203025.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:07:00",
+    "open": 104.59,
+    "high": 104.62,
+    "low": 104.57,
+    "close": 104.6,
+    "volume": 49930.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:08:00",
+    "open": 104.59,
+    "high": 104.64,
+    "low": 104.59,
+    "close": 104.6,
+    "volume": 59485.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:09:00",
+    "open": 104.59,
+    "high": 104.88,
+    "low": 104.59,
+    "close": 104.86,
+    "volume": 101979.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:10:00",
+    "open": 104.86,
+    "high": 104.96,
+    "low": 104.86,
+    "close": 104.94,
+    "volume": 39348.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:11:00",
+    "open": 104.94,
+    "high": 104.98,
+    "low": 104.9,
+    "close": 104.9,
+    "volume": 58046.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:12:00",
+    "open": 104.91,
+    "high": 105.1,
+    "low": 104.91,
+    "close": 105.0,
+    "volume": 142600.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:13:00",
+    "open": 104.98,
+    "high": 105.04,
+    "low": 104.95,
+    "close": 105.04,
+    "volume": 62814.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:14:00",
+    "open": 105.03,
+    "high": 105.12,
+    "low": 105.03,
+    "close": 105.06,
+    "volume": 128767.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:15:00",
+    "open": 105.1,
+    "high": 105.1,
+    "low": 105.01,
+    "close": 105.03,
+    "volume": 105742.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:16:00",
+    "open": 105.04,
+    "high": 105.1,
+    "low": 105.01,
+    "close": 105.1,
+    "volume": 56155.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:17:00",
+    "open": 105.08,
+    "high": 105.19,
+    "low": 105.08,
+    "close": 105.11,
+    "volume": 197266.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:18:00",
+    "open": 105.13,
+    "high": 105.15,
+    "low": 105.05,
+    "close": 105.15,
+    "volume": 147146.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:19:00",
+    "open": 105.15,
+    "high": 105.15,
+    "low": 105.1,
+    "close": 105.13,
+    "volume": 58718.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:20:00",
+    "open": 105.1,
+    "high": 105.14,
+    "low": 104.99,
+    "close": 105.04,
+    "volume": 84218.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:21:00",
+    "open": 105.03,
+    "high": 105.05,
+    "low": 104.94,
+    "close": 104.99,
+    "volume": 126723.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:22:00",
+    "open": 104.99,
+    "high": 105.0,
+    "low": 104.95,
+    "close": 105.0,
+    "volume": 27475.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:23:00",
+    "open": 105.0,
+    "high": 105.0,
+    "low": 104.96,
+    "close": 105.0,
+    "volume": 33967.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:24:00",
+    "open": 105.0,
+    "high": 105.0,
+    "low": 104.93,
+    "close": 104.98,
+    "volume": 91885.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:25:00",
+    "open": 104.98,
+    "high": 104.99,
+    "low": 104.97,
+    "close": 104.99,
+    "volume": 67532.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:26:00",
+    "open": 104.99,
+    "high": 105.0,
+    "low": 104.93,
+    "close": 104.98,
+    "volume": 60217.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:27:00",
+    "open": 104.94,
+    "high": 104.99,
+    "low": 104.93,
+    "close": 104.97,
+    "volume": 90496.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:28:00",
+    "open": 104.97,
+    "high": 104.99,
+    "low": 104.93,
+    "close": 104.93,
+    "volume": 79745.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-15T15:29:00",
+    "open": 104.95,
+    "high": 105.0,
+    "low": 104.9,
+    "close": 104.9,
+    "volume": 100984.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:15:00",
+    "open": 104.9,
+    "high": 105.51,
+    "low": 104.89,
+    "close": 105.47,
+    "volume": 412289.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:16:00",
+    "open": 105.43,
+    "high": 105.62,
+    "low": 105.33,
+    "close": 105.55,
+    "volume": 130489.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:17:00",
+    "open": 105.6,
+    "high": 105.65,
+    "low": 105.35,
+    "close": 105.65,
+    "volume": 168086.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:18:00",
+    "open": 105.58,
+    "high": 105.75,
+    "low": 105.56,
+    "close": 105.74,
+    "volume": 94056.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:19:00",
+    "open": 105.71,
+    "high": 105.75,
+    "low": 105.66,
+    "close": 105.75,
+    "volume": 92006.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:20:00",
+    "open": 105.74,
+    "high": 105.74,
+    "low": 105.51,
+    "close": 105.64,
+    "volume": 104072.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:21:00",
+    "open": 105.65,
+    "high": 105.74,
+    "low": 105.56,
+    "close": 105.74,
+    "volume": 84368.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:22:00",
+    "open": 105.74,
+    "high": 105.85,
+    "low": 105.51,
+    "close": 105.84,
+    "volume": 191025.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:23:00",
+    "open": 105.85,
+    "high": 105.99,
+    "low": 105.71,
+    "close": 105.76,
+    "volume": 257746.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:24:00",
+    "open": 105.7,
+    "high": 105.72,
+    "low": 105.56,
+    "close": 105.6,
+    "volume": 183103.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:25:00",
+    "open": 105.6,
+    "high": 105.61,
+    "low": 105.4,
+    "close": 105.4,
+    "volume": 110523.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:26:00",
+    "open": 105.45,
+    "high": 105.5,
+    "low": 105.27,
+    "close": 105.27,
+    "volume": 59970.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:27:00",
+    "open": 105.3,
+    "high": 105.47,
+    "low": 105.15,
+    "close": 105.31,
+    "volume": 209655.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:28:00",
+    "open": 105.35,
+    "high": 105.39,
+    "low": 105.29,
+    "close": 105.35,
+    "volume": 22129.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:29:00",
+    "open": 105.35,
+    "high": 105.4,
+    "low": 105.27,
+    "close": 105.33,
+    "volume": 64509.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:30:00",
+    "open": 105.33,
+    "high": 105.36,
+    "low": 105.12,
+    "close": 105.16,
+    "volume": 32809.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:31:00",
+    "open": 105.18,
+    "high": 105.21,
+    "low": 105.08,
+    "close": 105.13,
+    "volume": 54442.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:32:00",
+    "open": 105.13,
+    "high": 105.18,
+    "low": 105.1,
+    "close": 105.17,
+    "volume": 17508.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:33:00",
+    "open": 105.15,
+    "high": 105.32,
+    "low": 105.14,
+    "close": 105.3,
+    "volume": 21845.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:34:00",
+    "open": 105.28,
+    "high": 105.49,
+    "low": 105.16,
+    "close": 105.43,
+    "volume": 61711.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:35:00",
+    "open": 105.4,
+    "high": 105.43,
+    "low": 105.35,
+    "close": 105.39,
+    "volume": 20488.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:36:00",
+    "open": 105.39,
+    "high": 105.4,
+    "low": 105.19,
+    "close": 105.22,
+    "volume": 59797.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:37:00",
+    "open": 105.19,
+    "high": 105.26,
+    "low": 105.1,
+    "close": 105.15,
+    "volume": 19695.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:38:00",
+    "open": 105.17,
+    "high": 105.17,
+    "low": 105.1,
+    "close": 105.12,
+    "volume": 10314.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:39:00",
+    "open": 105.15,
+    "high": 105.28,
+    "low": 105.1,
+    "close": 105.28,
+    "volume": 24703.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:40:00",
+    "open": 105.29,
+    "high": 105.35,
+    "low": 105.17,
+    "close": 105.17,
+    "volume": 13914.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:41:00",
+    "open": 105.17,
+    "high": 105.17,
+    "low": 105.05,
+    "close": 105.11,
+    "volume": 41833.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:42:00",
+    "open": 105.1,
+    "high": 105.21,
+    "low": 105.07,
+    "close": 105.2,
+    "volume": 19552.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:43:00",
+    "open": 105.14,
+    "high": 105.19,
+    "low": 105.07,
+    "close": 105.19,
+    "volume": 13170.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:44:00",
+    "open": 105.17,
+    "high": 105.25,
+    "low": 105.1,
+    "close": 105.22,
+    "volume": 18064.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:45:00",
+    "open": 105.22,
+    "high": 105.22,
+    "low": 105.05,
+    "close": 105.1,
+    "volume": 32489.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:46:00",
+    "open": 105.1,
+    "high": 105.12,
+    "low": 105.05,
+    "close": 105.12,
+    "volume": 9984.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:47:00",
+    "open": 105.08,
+    "high": 105.11,
+    "low": 105.05,
+    "close": 105.11,
+    "volume": 10528.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:48:00",
+    "open": 105.06,
+    "high": 105.1,
+    "low": 105.0,
+    "close": 105.05,
+    "volume": 51285.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:49:00",
+    "open": 105.05,
+    "high": 105.08,
+    "low": 104.96,
+    "close": 105.0,
+    "volume": 62493.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:50:00",
+    "open": 104.98,
+    "high": 105.03,
+    "low": 104.94,
+    "close": 104.99,
+    "volume": 33781.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:51:00",
+    "open": 105.03,
+    "high": 105.03,
+    "low": 104.92,
+    "close": 104.93,
+    "volume": 14581.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:52:00",
+    "open": 104.93,
+    "high": 104.98,
+    "low": 104.88,
+    "close": 104.95,
+    "volume": 44475.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:53:00",
+    "open": 104.95,
+    "high": 104.95,
+    "low": 104.77,
+    "close": 104.8,
+    "volume": 66199.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:54:00",
+    "open": 104.81,
+    "high": 104.82,
+    "low": 104.77,
+    "close": 104.82,
+    "volume": 29172.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:55:00",
+    "open": 104.85,
+    "high": 104.85,
+    "low": 104.75,
+    "close": 104.8,
+    "volume": 17746.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:56:00",
+    "open": 104.79,
+    "high": 104.79,
+    "low": 104.22,
+    "close": 104.22,
+    "volume": 170882.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:57:00",
+    "open": 104.28,
+    "high": 104.36,
+    "low": 104.2,
+    "close": 104.2,
+    "volume": 41705.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:58:00",
+    "open": 104.24,
+    "high": 104.27,
+    "low": 104.18,
+    "close": 104.2,
+    "volume": 28104.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T09:59:00",
+    "open": 104.19,
+    "high": 104.24,
+    "low": 104.15,
+    "close": 104.17,
+    "volume": 13469.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:00:00",
+    "open": 104.15,
+    "high": 104.2,
+    "low": 104.11,
+    "close": 104.17,
+    "volume": 45653.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:01:00",
+    "open": 104.17,
+    "high": 104.17,
+    "low": 103.86,
+    "close": 103.96,
+    "volume": 212082.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:02:00",
+    "open": 103.95,
+    "high": 103.95,
+    "low": 103.85,
+    "close": 103.9,
+    "volume": 43432.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:03:00",
+    "open": 103.9,
+    "high": 103.94,
+    "low": 103.81,
+    "close": 103.9,
+    "volume": 20530.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:04:00",
+    "open": 103.93,
+    "high": 104.07,
+    "low": 103.86,
+    "close": 104.02,
+    "volume": 53416.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:05:00",
+    "open": 104.02,
+    "high": 104.62,
+    "low": 104.02,
+    "close": 104.6,
+    "volume": 289732.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:06:00",
+    "open": 104.64,
+    "high": 104.64,
+    "low": 104.45,
+    "close": 104.5,
+    "volume": 22229.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:07:00",
+    "open": 104.5,
+    "high": 104.59,
+    "low": 104.5,
+    "close": 104.59,
+    "volume": 14905.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:08:00",
+    "open": 104.58,
+    "high": 104.75,
+    "low": 104.55,
+    "close": 104.69,
+    "volume": 23532.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:09:00",
+    "open": 104.75,
+    "high": 104.75,
+    "low": 104.61,
+    "close": 104.64,
+    "volume": 15542.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:10:00",
+    "open": 104.68,
+    "high": 104.68,
+    "low": 104.52,
+    "close": 104.54,
+    "volume": 29135.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:11:00",
+    "open": 104.53,
+    "high": 104.53,
+    "low": 104.46,
+    "close": 104.5,
+    "volume": 8692.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:12:00",
+    "open": 104.5,
+    "high": 104.5,
+    "low": 104.4,
+    "close": 104.44,
+    "volume": 12984.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:13:00",
+    "open": 104.44,
+    "high": 104.44,
+    "low": 104.35,
+    "close": 104.4,
+    "volume": 14814.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:14:00",
+    "open": 104.32,
+    "high": 104.45,
+    "low": 104.32,
+    "close": 104.45,
+    "volume": 34375.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:15:00",
+    "open": 104.43,
+    "high": 104.43,
+    "low": 104.3,
+    "close": 104.36,
+    "volume": 17246.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:16:00",
+    "open": 104.37,
+    "high": 104.48,
+    "low": 104.37,
+    "close": 104.47,
+    "volume": 12492.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:17:00",
+    "open": 104.4,
+    "high": 104.44,
+    "low": 104.4,
+    "close": 104.41,
+    "volume": 6476.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:18:00",
+    "open": 104.41,
+    "high": 104.42,
+    "low": 104.35,
+    "close": 104.41,
+    "volume": 13322.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:19:00",
+    "open": 104.41,
+    "high": 104.47,
+    "low": 104.39,
+    "close": 104.44,
+    "volume": 8547.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:20:00",
+    "open": 104.47,
+    "high": 104.47,
+    "low": 104.31,
+    "close": 104.32,
+    "volume": 33777.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:21:00",
+    "open": 104.32,
+    "high": 104.4,
+    "low": 104.31,
+    "close": 104.4,
+    "volume": 6828.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:22:00",
+    "open": 104.37,
+    "high": 104.51,
+    "low": 104.37,
+    "close": 104.49,
+    "volume": 21133.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:23:00",
+    "open": 104.45,
+    "high": 104.49,
+    "low": 104.41,
+    "close": 104.45,
+    "volume": 23804.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:24:00",
+    "open": 104.41,
+    "high": 104.48,
+    "low": 104.41,
+    "close": 104.45,
+    "volume": 19609.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:25:00",
+    "open": 104.42,
+    "high": 104.42,
+    "low": 104.25,
+    "close": 104.25,
+    "volume": 53371.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:26:00",
+    "open": 104.26,
+    "high": 104.35,
+    "low": 104.26,
+    "close": 104.28,
+    "volume": 5755.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:27:00",
+    "open": 104.31,
+    "high": 104.35,
+    "low": 104.31,
+    "close": 104.31,
+    "volume": 7321.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:28:00",
+    "open": 104.34,
+    "high": 104.34,
+    "low": 104.28,
+    "close": 104.3,
+    "volume": 6622.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:29:00",
+    "open": 104.3,
+    "high": 104.48,
+    "low": 104.3,
+    "close": 104.37,
+    "volume": 44717.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:30:00",
+    "open": 104.42,
+    "high": 104.46,
+    "low": 104.37,
+    "close": 104.43,
+    "volume": 11692.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:31:00",
+    "open": 104.5,
+    "high": 104.6,
+    "low": 104.5,
+    "close": 104.53,
+    "volume": 17578.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:32:00",
+    "open": 104.58,
+    "high": 104.58,
+    "low": 104.5,
+    "close": 104.52,
+    "volume": 7289.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:33:00",
+    "open": 104.5,
+    "high": 104.52,
+    "low": 104.5,
+    "close": 104.52,
+    "volume": 2402.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:34:00",
+    "open": 104.5,
+    "high": 104.52,
+    "low": 104.5,
+    "close": 104.51,
+    "volume": 2589.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:35:00",
+    "open": 104.52,
+    "high": 104.57,
+    "low": 104.5,
+    "close": 104.52,
+    "volume": 15695.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:36:00",
+    "open": 104.5,
+    "high": 104.52,
+    "low": 104.48,
+    "close": 104.5,
+    "volume": 11474.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:37:00",
+    "open": 104.5,
+    "high": 104.5,
+    "low": 104.48,
+    "close": 104.49,
+    "volume": 2237.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:38:00",
+    "open": 104.49,
+    "high": 104.59,
+    "low": 104.48,
+    "close": 104.59,
+    "volume": 13915.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:39:00",
+    "open": 104.52,
+    "high": 104.58,
+    "low": 104.52,
+    "close": 104.56,
+    "volume": 14649.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:40:00",
+    "open": 104.61,
+    "high": 104.7,
+    "low": 104.61,
+    "close": 104.69,
+    "volume": 17919.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:41:00",
+    "open": 104.69,
+    "high": 104.7,
+    "low": 104.58,
+    "close": 104.7,
+    "volume": 17518.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:42:00",
+    "open": 104.7,
+    "high": 104.7,
+    "low": 104.65,
+    "close": 104.66,
+    "volume": 10184.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:43:00",
+    "open": 104.66,
+    "high": 104.7,
+    "low": 104.66,
+    "close": 104.7,
+    "volume": 4035.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:44:00",
+    "open": 104.69,
+    "high": 104.69,
+    "low": 104.54,
+    "close": 104.59,
+    "volume": 29328.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:45:00",
+    "open": 104.56,
+    "high": 104.56,
+    "low": 104.51,
+    "close": 104.51,
+    "volume": 8914.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:46:00",
+    "open": 104.51,
+    "high": 104.63,
+    "low": 104.51,
+    "close": 104.57,
+    "volume": 6058.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:47:00",
+    "open": 104.6,
+    "high": 104.6,
+    "low": 104.57,
+    "close": 104.57,
+    "volume": 4572.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:48:00",
+    "open": 104.6,
+    "high": 104.6,
+    "low": 104.37,
+    "close": 104.37,
+    "volume": 207413.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:49:00",
+    "open": 104.33,
+    "high": 104.33,
+    "low": 104.14,
+    "close": 104.15,
+    "volume": 70339.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:50:00",
+    "open": 104.17,
+    "high": 104.17,
+    "low": 104.1,
+    "close": 104.1,
+    "volume": 129295.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:51:00",
+    "open": 104.1,
+    "high": 104.1,
+    "low": 104.05,
+    "close": 104.1,
+    "volume": 67438.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:52:00",
+    "open": 104.1,
+    "high": 104.2,
+    "low": 104.09,
+    "close": 104.1,
+    "volume": 45570.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:53:00",
+    "open": 104.1,
+    "high": 104.15,
+    "low": 104.09,
+    "close": 104.14,
+    "volume": 33746.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:54:00",
+    "open": 104.14,
+    "high": 104.15,
+    "low": 104.1,
+    "close": 104.15,
+    "volume": 63806.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:55:00",
+    "open": 104.15,
+    "high": 104.2,
+    "low": 104.1,
+    "close": 104.2,
+    "volume": 40099.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:56:00",
+    "open": 104.2,
+    "high": 104.2,
+    "low": 104.13,
+    "close": 104.17,
+    "volume": 9071.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:57:00",
+    "open": 104.17,
+    "high": 104.2,
+    "low": 104.12,
+    "close": 104.2,
+    "volume": 16850.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:58:00",
+    "open": 104.25,
+    "high": 104.29,
+    "low": 104.25,
+    "close": 104.29,
+    "volume": 4495.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T10:59:00",
+    "open": 104.29,
+    "high": 104.29,
+    "low": 104.17,
+    "close": 104.2,
+    "volume": 43216.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:00:00",
+    "open": 104.2,
+    "high": 104.2,
+    "low": 104.11,
+    "close": 104.15,
+    "volume": 12787.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:01:00",
+    "open": 104.13,
+    "high": 104.13,
+    "low": 104.1,
+    "close": 104.12,
+    "volume": 5667.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:02:00",
+    "open": 104.1,
+    "high": 104.18,
+    "low": 104.1,
+    "close": 104.11,
+    "volume": 5236.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:03:00",
+    "open": 104.13,
+    "high": 104.2,
+    "low": 104.1,
+    "close": 104.15,
+    "volume": 13184.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:04:00",
+    "open": 104.17,
+    "high": 104.18,
+    "low": 104.12,
+    "close": 104.14,
+    "volume": 6461.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:05:00",
+    "open": 104.16,
+    "high": 104.16,
+    "low": 104.14,
+    "close": 104.16,
+    "volume": 2856.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:06:00",
+    "open": 104.16,
+    "high": 104.2,
+    "low": 104.14,
+    "close": 104.2,
+    "volume": 4172.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:07:00",
+    "open": 104.17,
+    "high": 104.19,
+    "low": 104.17,
+    "close": 104.17,
+    "volume": 2637.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:08:00",
+    "open": 104.17,
+    "high": 104.19,
+    "low": 104.15,
+    "close": 104.15,
+    "volume": 11459.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:09:00",
+    "open": 104.17,
+    "high": 104.17,
+    "low": 104.14,
+    "close": 104.16,
+    "volume": 2049.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:10:00",
+    "open": 104.14,
+    "high": 104.17,
+    "low": 104.03,
+    "close": 104.03,
+    "volume": 168365.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:11:00",
+    "open": 104.01,
+    "high": 104.1,
+    "low": 103.99,
+    "close": 103.99,
+    "volume": 178375.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:12:00",
+    "open": 103.99,
+    "high": 103.99,
+    "low": 103.95,
+    "close": 103.99,
+    "volume": 52421.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:13:00",
+    "open": 103.99,
+    "high": 103.99,
+    "low": 103.94,
+    "close": 103.99,
+    "volume": 7752.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:14:00",
+    "open": 103.95,
+    "high": 103.97,
+    "low": 103.92,
+    "close": 103.94,
+    "volume": 9182.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:15:00",
+    "open": 103.95,
+    "high": 103.95,
+    "low": 103.8,
+    "close": 103.8,
+    "volume": 36561.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:16:00",
+    "open": 103.82,
+    "high": 103.82,
+    "low": 103.7,
+    "close": 103.75,
+    "volume": 23965.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:17:00",
+    "open": 103.79,
+    "high": 103.79,
+    "low": 103.7,
+    "close": 103.73,
+    "volume": 13509.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:18:00",
+    "open": 103.73,
+    "high": 103.73,
+    "low": 103.65,
+    "close": 103.69,
+    "volume": 11719.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:19:00",
+    "open": 103.69,
+    "high": 103.74,
+    "low": 103.64,
+    "close": 103.65,
+    "volume": 26673.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:20:00",
+    "open": 103.67,
+    "high": 103.78,
+    "low": 103.67,
+    "close": 103.72,
+    "volume": 34224.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:21:00",
+    "open": 103.69,
+    "high": 103.74,
+    "low": 103.68,
+    "close": 103.71,
+    "volume": 17269.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:22:00",
+    "open": 103.73,
+    "high": 103.75,
+    "low": 103.7,
+    "close": 103.75,
+    "volume": 6494.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:23:00",
+    "open": 103.75,
+    "high": 103.8,
+    "low": 103.74,
+    "close": 103.75,
+    "volume": 11098.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:24:00",
+    "open": 103.74,
+    "high": 103.78,
+    "low": 103.69,
+    "close": 103.74,
+    "volume": 9440.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:25:00",
+    "open": 103.72,
+    "high": 103.76,
+    "low": 103.72,
+    "close": 103.74,
+    "volume": 3219.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:26:00",
+    "open": 103.77,
+    "high": 103.83,
+    "low": 103.74,
+    "close": 103.78,
+    "volume": 16875.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:27:00",
+    "open": 103.8,
+    "high": 103.82,
+    "low": 103.8,
+    "close": 103.82,
+    "volume": 3881.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:28:00",
+    "open": 103.82,
+    "high": 103.83,
+    "low": 103.79,
+    "close": 103.79,
+    "volume": 21628.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:29:00",
+    "open": 103.79,
+    "high": 103.81,
+    "low": 103.77,
+    "close": 103.79,
+    "volume": 1860.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:30:00",
+    "open": 103.79,
+    "high": 103.79,
+    "low": 103.76,
+    "close": 103.76,
+    "volume": 3834.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:31:00",
+    "open": 103.76,
+    "high": 103.77,
+    "low": 103.76,
+    "close": 103.77,
+    "volume": 4557.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:32:00",
+    "open": 103.77,
+    "high": 103.82,
+    "low": 103.77,
+    "close": 103.82,
+    "volume": 3299.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:33:00",
+    "open": 103.76,
+    "high": 103.76,
+    "low": 103.72,
+    "close": 103.72,
+    "volume": 41258.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:34:00",
+    "open": 103.72,
+    "high": 103.74,
+    "low": 103.72,
+    "close": 103.73,
+    "volume": 3455.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:35:00",
+    "open": 103.73,
+    "high": 103.75,
+    "low": 103.66,
+    "close": 103.66,
+    "volume": 21886.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:36:00",
+    "open": 103.65,
+    "high": 103.69,
+    "low": 103.57,
+    "close": 103.61,
+    "volume": 10902.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:37:00",
+    "open": 103.67,
+    "high": 103.74,
+    "low": 103.67,
+    "close": 103.7,
+    "volume": 7943.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:38:00",
+    "open": 103.7,
+    "high": 103.7,
+    "low": 103.62,
+    "close": 103.66,
+    "volume": 10819.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:39:00",
+    "open": 103.65,
+    "high": 103.72,
+    "low": 103.65,
+    "close": 103.66,
+    "volume": 6731.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:40:00",
+    "open": 103.69,
+    "high": 103.71,
+    "low": 103.45,
+    "close": 103.49,
+    "volume": 320542.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:41:00",
+    "open": 103.45,
+    "high": 103.5,
+    "low": 103.45,
+    "close": 103.49,
+    "volume": 25443.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:42:00",
+    "open": 103.34,
+    "high": 103.45,
+    "low": 103.02,
+    "close": 103.29,
+    "volume": 278603.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:43:00",
+    "open": 103.3,
+    "high": 103.4,
+    "low": 103.3,
+    "close": 103.37,
+    "volume": 28266.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:44:00",
+    "open": 103.37,
+    "high": 103.37,
+    "low": 103.31,
+    "close": 103.31,
+    "volume": 11505.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:45:00",
+    "open": 103.35,
+    "high": 103.41,
+    "low": 103.35,
+    "close": 103.41,
+    "volume": 33443.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:46:00",
+    "open": 103.39,
+    "high": 103.39,
+    "low": 103.3,
+    "close": 103.34,
+    "volume": 11606.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:47:00",
+    "open": 103.34,
+    "high": 103.35,
+    "low": 103.34,
+    "close": 103.34,
+    "volume": 5636.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:48:00",
+    "open": 103.35,
+    "high": 103.38,
+    "low": 103.32,
+    "close": 103.37,
+    "volume": 6509.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:49:00",
+    "open": 103.35,
+    "high": 103.37,
+    "low": 103.31,
+    "close": 103.35,
+    "volume": 7231.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:50:00",
+    "open": 103.3,
+    "high": 103.43,
+    "low": 103.3,
+    "close": 103.4,
+    "volume": 21433.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:51:00",
+    "open": 103.4,
+    "high": 103.4,
+    "low": 103.37,
+    "close": 103.37,
+    "volume": 7030.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:52:00",
+    "open": 103.37,
+    "high": 103.37,
+    "low": 103.3,
+    "close": 103.33,
+    "volume": 9230.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:53:00",
+    "open": 103.32,
+    "high": 103.32,
+    "low": 103.25,
+    "close": 103.27,
+    "volume": 19275.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:54:00",
+    "open": 103.25,
+    "high": 103.32,
+    "low": 103.25,
+    "close": 103.3,
+    "volume": 3374.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:55:00",
+    "open": 103.32,
+    "high": 103.32,
+    "low": 103.3,
+    "close": 103.32,
+    "volume": 4333.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:56:00",
+    "open": 103.32,
+    "high": 103.36,
+    "low": 103.32,
+    "close": 103.33,
+    "volume": 4847.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:57:00",
+    "open": 103.33,
+    "high": 103.34,
+    "low": 103.32,
+    "close": 103.33,
+    "volume": 4604.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:58:00",
+    "open": 103.33,
+    "high": 103.35,
+    "low": 103.32,
+    "close": 103.33,
+    "volume": 6346.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T11:59:00",
+    "open": 103.32,
+    "high": 103.34,
+    "low": 103.31,
+    "close": 103.33,
+    "volume": 8411.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:00:00",
+    "open": 103.33,
+    "high": 103.33,
+    "low": 103.27,
+    "close": 103.27,
+    "volume": 16654.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:01:00",
+    "open": 103.27,
+    "high": 103.32,
+    "low": 103.25,
+    "close": 103.32,
+    "volume": 6211.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:02:00",
+    "open": 103.27,
+    "high": 103.32,
+    "low": 103.27,
+    "close": 103.32,
+    "volume": 5846.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:03:00",
+    "open": 103.29,
+    "high": 103.31,
+    "low": 103.27,
+    "close": 103.27,
+    "volume": 12401.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:04:00",
+    "open": 103.27,
+    "high": 103.29,
+    "low": 103.27,
+    "close": 103.29,
+    "volume": 3230.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:05:00",
+    "open": 103.29,
+    "high": 103.3,
+    "low": 103.29,
+    "close": 103.29,
+    "volume": 5868.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:06:00",
+    "open": 103.29,
+    "high": 103.35,
+    "low": 103.29,
+    "close": 103.34,
+    "volume": 5468.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:07:00",
+    "open": 103.35,
+    "high": 103.47,
+    "low": 103.31,
+    "close": 103.37,
+    "volume": 95506.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:08:00",
+    "open": 103.4,
+    "high": 103.4,
+    "low": 103.29,
+    "close": 103.35,
+    "volume": 7104.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:09:00",
+    "open": 103.33,
+    "high": 103.47,
+    "low": 103.33,
+    "close": 103.38,
+    "volume": 8570.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:10:00",
+    "open": 103.38,
+    "high": 103.38,
+    "low": 103.34,
+    "close": 103.36,
+    "volume": 2407.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:11:00",
+    "open": 103.36,
+    "high": 103.44,
+    "low": 103.36,
+    "close": 103.37,
+    "volume": 6168.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:12:00",
+    "open": 103.4,
+    "high": 103.42,
+    "low": 103.37,
+    "close": 103.41,
+    "volume": 7486.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:13:00",
+    "open": 103.38,
+    "high": 103.42,
+    "low": 103.37,
+    "close": 103.39,
+    "volume": 9428.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:14:00",
+    "open": 103.39,
+    "high": 103.39,
+    "low": 103.32,
+    "close": 103.36,
+    "volume": 7368.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:15:00",
+    "open": 103.39,
+    "high": 103.39,
+    "low": 103.36,
+    "close": 103.36,
+    "volume": 4183.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:16:00",
+    "open": 103.37,
+    "high": 103.38,
+    "low": 103.37,
+    "close": 103.38,
+    "volume": 2279.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:17:00",
+    "open": 103.38,
+    "high": 103.41,
+    "low": 103.37,
+    "close": 103.4,
+    "volume": 3095.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:18:00",
+    "open": 103.41,
+    "high": 103.41,
+    "low": 103.37,
+    "close": 103.4,
+    "volume": 40090.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:19:00",
+    "open": 103.41,
+    "high": 103.49,
+    "low": 103.4,
+    "close": 103.45,
+    "volume": 7366.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:20:00",
+    "open": 103.48,
+    "high": 103.49,
+    "low": 103.45,
+    "close": 103.46,
+    "volume": 3345.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:21:00",
+    "open": 103.5,
+    "high": 103.5,
+    "low": 103.44,
+    "close": 103.5,
+    "volume": 20745.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:22:00",
+    "open": 103.49,
+    "high": 103.65,
+    "low": 103.49,
+    "close": 103.65,
+    "volume": 322532.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:23:00",
+    "open": 103.6,
+    "high": 103.65,
+    "low": 103.57,
+    "close": 103.6,
+    "volume": 15872.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:24:00",
+    "open": 103.6,
+    "high": 103.64,
+    "low": 103.53,
+    "close": 103.6,
+    "volume": 6019.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:25:00",
+    "open": 103.65,
+    "high": 103.65,
+    "low": 103.61,
+    "close": 103.62,
+    "volume": 4645.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:26:00",
+    "open": 103.63,
+    "high": 103.7,
+    "low": 103.63,
+    "close": 103.7,
+    "volume": 155018.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:27:00",
+    "open": 103.7,
+    "high": 103.74,
+    "low": 103.68,
+    "close": 103.74,
+    "volume": 5544.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:28:00",
+    "open": 103.71,
+    "high": 103.73,
+    "low": 103.67,
+    "close": 103.69,
+    "volume": 16848.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:29:00",
+    "open": 103.7,
+    "high": 103.7,
+    "low": 103.66,
+    "close": 103.66,
+    "volume": 9285.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:30:00",
+    "open": 103.66,
+    "high": 103.69,
+    "low": 103.4,
+    "close": 103.47,
+    "volume": 41045.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:31:00",
+    "open": 103.51,
+    "high": 103.58,
+    "low": 103.5,
+    "close": 103.53,
+    "volume": 32549.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:32:00",
+    "open": 103.57,
+    "high": 103.57,
+    "low": 103.54,
+    "close": 103.54,
+    "volume": 1680.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:33:00",
+    "open": 103.54,
+    "high": 103.54,
+    "low": 103.46,
+    "close": 103.49,
+    "volume": 10874.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:34:00",
+    "open": 103.49,
+    "high": 103.49,
+    "low": 103.44,
+    "close": 103.46,
+    "volume": 2506.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:35:00",
+    "open": 103.46,
+    "high": 103.46,
+    "low": 103.45,
+    "close": 103.46,
+    "volume": 3001.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:36:00",
+    "open": 103.45,
+    "high": 103.46,
+    "low": 103.4,
+    "close": 103.42,
+    "volume": 14938.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:37:00",
+    "open": 103.4,
+    "high": 103.42,
+    "low": 103.35,
+    "close": 103.35,
+    "volume": 3755.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:38:00",
+    "open": 103.35,
+    "high": 103.39,
+    "low": 103.33,
+    "close": 103.38,
+    "volume": 9239.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:39:00",
+    "open": 103.34,
+    "high": 103.35,
+    "low": 103.32,
+    "close": 103.35,
+    "volume": 4446.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:40:00",
+    "open": 103.32,
+    "high": 103.36,
+    "low": 103.32,
+    "close": 103.36,
+    "volume": 6308.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:41:00",
+    "open": 103.36,
+    "high": 103.36,
+    "low": 103.35,
+    "close": 103.36,
+    "volume": 1714.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:42:00",
+    "open": 103.35,
+    "high": 103.35,
+    "low": 103.29,
+    "close": 103.29,
+    "volume": 23230.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:43:00",
+    "open": 103.3,
+    "high": 103.3,
+    "low": 103.26,
+    "close": 103.27,
+    "volume": 2817.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:44:00",
+    "open": 103.32,
+    "high": 103.33,
+    "low": 103.29,
+    "close": 103.33,
+    "volume": 14463.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:45:00",
+    "open": 103.33,
+    "high": 103.34,
+    "low": 103.33,
+    "close": 103.34,
+    "volume": 9437.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:46:00",
+    "open": 103.33,
+    "high": 103.37,
+    "low": 103.32,
+    "close": 103.34,
+    "volume": 18642.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:47:00",
+    "open": 103.3,
+    "high": 103.33,
+    "low": 103.21,
+    "close": 103.21,
+    "volume": 12981.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:48:00",
+    "open": 103.21,
+    "high": 103.25,
+    "low": 103.2,
+    "close": 103.21,
+    "volume": 12476.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:49:00",
+    "open": 103.21,
+    "high": 103.21,
+    "low": 103.1,
+    "close": 103.11,
+    "volume": 23004.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:50:00",
+    "open": 103.14,
+    "high": 103.17,
+    "low": 103.08,
+    "close": 103.16,
+    "volume": 64923.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:51:00",
+    "open": 103.11,
+    "high": 103.12,
+    "low": 103.09,
+    "close": 103.12,
+    "volume": 7348.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:52:00",
+    "open": 103.11,
+    "high": 103.16,
+    "low": 103.08,
+    "close": 103.16,
+    "volume": 16387.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:53:00",
+    "open": 103.16,
+    "high": 103.19,
+    "low": 103.13,
+    "close": 103.14,
+    "volume": 7801.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:54:00",
+    "open": 103.14,
+    "high": 103.17,
+    "low": 103.13,
+    "close": 103.15,
+    "volume": 4663.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:55:00",
+    "open": 103.15,
+    "high": 103.17,
+    "low": 103.1,
+    "close": 103.17,
+    "volume": 15313.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:56:00",
+    "open": 103.16,
+    "high": 103.16,
+    "low": 103.13,
+    "close": 103.16,
+    "volume": 4421.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:57:00",
+    "open": 103.15,
+    "high": 103.17,
+    "low": 103.09,
+    "close": 103.09,
+    "volume": 10234.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:58:00",
+    "open": 103.12,
+    "high": 103.13,
+    "low": 103.12,
+    "close": 103.13,
+    "volume": 4356.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T12:59:00",
+    "open": 103.15,
+    "high": 103.15,
+    "low": 103.13,
+    "close": 103.13,
+    "volume": 3103.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:00:00",
+    "open": 103.13,
+    "high": 103.15,
+    "low": 103.11,
+    "close": 103.11,
+    "volume": 6029.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:01:00",
+    "open": 103.13,
+    "high": 103.13,
+    "low": 103.11,
+    "close": 103.13,
+    "volume": 2032.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:02:00",
+    "open": 103.13,
+    "high": 103.13,
+    "low": 103.05,
+    "close": 103.05,
+    "volume": 10896.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:03:00",
+    "open": 103.05,
+    "high": 103.08,
+    "low": 103.05,
+    "close": 103.07,
+    "volume": 5787.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:04:00",
+    "open": 103.08,
+    "high": 103.11,
+    "low": 103.07,
+    "close": 103.1,
+    "volume": 3761.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:05:00",
+    "open": 103.14,
+    "high": 103.14,
+    "low": 103.11,
+    "close": 103.11,
+    "volume": 15357.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:06:00",
+    "open": 103.09,
+    "high": 103.12,
+    "low": 103.07,
+    "close": 103.12,
+    "volume": 6326.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:07:00",
+    "open": 103.1,
+    "high": 103.11,
+    "low": 103.03,
+    "close": 103.03,
+    "volume": 11770.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:08:00",
+    "open": 103.03,
+    "high": 103.03,
+    "low": 103.01,
+    "close": 103.01,
+    "volume": 4499.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:09:00",
+    "open": 103.02,
+    "high": 103.05,
+    "low": 102.85,
+    "close": 102.9,
+    "volume": 118529.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:10:00",
+    "open": 102.9,
+    "high": 103.01,
+    "low": 102.9,
+    "close": 102.95,
+    "volume": 44547.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:11:00",
+    "open": 102.95,
+    "high": 103.0,
+    "low": 102.95,
+    "close": 103.0,
+    "volume": 9315.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:12:00",
+    "open": 103.0,
+    "high": 103.01,
+    "low": 103.0,
+    "close": 103.01,
+    "volume": 7341.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:13:00",
+    "open": 103.0,
+    "high": 103.02,
+    "low": 103.0,
+    "close": 103.02,
+    "volume": 4810.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:14:00",
+    "open": 103.02,
+    "high": 103.06,
+    "low": 103.01,
+    "close": 103.01,
+    "volume": 2469.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:15:00",
+    "open": 102.95,
+    "high": 102.98,
+    "low": 102.9,
+    "close": 102.98,
+    "volume": 14726.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:16:00",
+    "open": 102.96,
+    "high": 102.98,
+    "low": 102.96,
+    "close": 102.96,
+    "volume": 4247.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:17:00",
+    "open": 102.97,
+    "high": 102.98,
+    "low": 102.96,
+    "close": 102.96,
+    "volume": 7059.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:18:00",
+    "open": 102.97,
+    "high": 102.97,
+    "low": 102.92,
+    "close": 102.93,
+    "volume": 13007.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:19:00",
+    "open": 102.92,
+    "high": 102.92,
+    "low": 102.88,
+    "close": 102.92,
+    "volume": 8463.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:20:00",
+    "open": 102.92,
+    "high": 102.98,
+    "low": 102.92,
+    "close": 102.98,
+    "volume": 6590.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:21:00",
+    "open": 102.95,
+    "high": 102.98,
+    "low": 102.95,
+    "close": 102.98,
+    "volume": 5272.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:22:00",
+    "open": 102.96,
+    "high": 102.98,
+    "low": 102.91,
+    "close": 102.93,
+    "volume": 13518.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:23:00",
+    "open": 102.91,
+    "high": 102.95,
+    "low": 102.91,
+    "close": 102.95,
+    "volume": 5952.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:24:00",
+    "open": 102.95,
+    "high": 103.02,
+    "low": 102.95,
+    "close": 103.02,
+    "volume": 9299.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:25:00",
+    "open": 102.99,
+    "high": 103.03,
+    "low": 102.99,
+    "close": 103.01,
+    "volume": 8750.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:26:00",
+    "open": 103.0,
+    "high": 103.31,
+    "low": 103.0,
+    "close": 103.27,
+    "volume": 32053.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:27:00",
+    "open": 103.27,
+    "high": 103.27,
+    "low": 103.13,
+    "close": 103.16,
+    "volume": 33238.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:28:00",
+    "open": 103.16,
+    "high": 103.18,
+    "low": 103.14,
+    "close": 103.14,
+    "volume": 4300.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:29:00",
+    "open": 103.15,
+    "high": 103.19,
+    "low": 103.13,
+    "close": 103.18,
+    "volume": 3654.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:30:00",
+    "open": 103.16,
+    "high": 103.18,
+    "low": 103.16,
+    "close": 103.16,
+    "volume": 8157.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:31:00",
+    "open": 103.18,
+    "high": 103.22,
+    "low": 103.16,
+    "close": 103.2,
+    "volume": 4100.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:32:00",
+    "open": 103.2,
+    "high": 103.23,
+    "low": 103.18,
+    "close": 103.18,
+    "volume": 7999.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:33:00",
+    "open": 103.2,
+    "high": 103.2,
+    "low": 103.18,
+    "close": 103.18,
+    "volume": 4504.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:34:00",
+    "open": 103.18,
+    "high": 103.2,
+    "low": 103.18,
+    "close": 103.19,
+    "volume": 2588.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:35:00",
+    "open": 103.19,
+    "high": 103.23,
+    "low": 103.19,
+    "close": 103.2,
+    "volume": 6372.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:36:00",
+    "open": 103.21,
+    "high": 103.24,
+    "low": 103.21,
+    "close": 103.23,
+    "volume": 1620.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:37:00",
+    "open": 103.24,
+    "high": 103.28,
+    "low": 103.23,
+    "close": 103.25,
+    "volume": 6469.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:38:00",
+    "open": 103.25,
+    "high": 103.27,
+    "low": 103.2,
+    "close": 103.24,
+    "volume": 20527.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:39:00",
+    "open": 103.2,
+    "high": 103.25,
+    "low": 103.2,
+    "close": 103.2,
+    "volume": 14726.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:40:00",
+    "open": 103.21,
+    "high": 103.23,
+    "low": 103.2,
+    "close": 103.2,
+    "volume": 3182.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:41:00",
+    "open": 103.2,
+    "high": 103.23,
+    "low": 103.2,
+    "close": 103.21,
+    "volume": 1808.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:42:00",
+    "open": 103.21,
+    "high": 103.22,
+    "low": 103.2,
+    "close": 103.2,
+    "volume": 7882.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:43:00",
+    "open": 103.19,
+    "high": 103.23,
+    "low": 103.18,
+    "close": 103.23,
+    "volume": 9967.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:44:00",
+    "open": 103.2,
+    "high": 103.23,
+    "low": 103.2,
+    "close": 103.23,
+    "volume": 3278.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:45:00",
+    "open": 103.2,
+    "high": 103.23,
+    "low": 103.2,
+    "close": 103.21,
+    "volume": 2160.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:46:00",
+    "open": 103.21,
+    "high": 103.35,
+    "low": 103.21,
+    "close": 103.34,
+    "volume": 104803.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:47:00",
+    "open": 103.29,
+    "high": 103.34,
+    "low": 103.21,
+    "close": 103.3,
+    "volume": 11699.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:48:00",
+    "open": 103.26,
+    "high": 103.3,
+    "low": 103.26,
+    "close": 103.26,
+    "volume": 2864.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:49:00",
+    "open": 103.26,
+    "high": 103.29,
+    "low": 103.26,
+    "close": 103.27,
+    "volume": 4685.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:50:00",
+    "open": 103.27,
+    "high": 103.32,
+    "low": 103.25,
+    "close": 103.25,
+    "volume": 25404.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:51:00",
+    "open": 103.26,
+    "high": 103.32,
+    "low": 103.26,
+    "close": 103.3,
+    "volume": 4898.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:52:00",
+    "open": 103.32,
+    "high": 103.32,
+    "low": 103.22,
+    "close": 103.23,
+    "volume": 11796.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:53:00",
+    "open": 103.25,
+    "high": 103.25,
+    "low": 103.23,
+    "close": 103.23,
+    "volume": 3988.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:54:00",
+    "open": 103.23,
+    "high": 103.25,
+    "low": 103.23,
+    "close": 103.23,
+    "volume": 2065.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:55:00",
+    "open": 103.25,
+    "high": 103.32,
+    "low": 103.2,
+    "close": 103.2,
+    "volume": 16519.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:56:00",
+    "open": 103.17,
+    "high": 103.2,
+    "low": 103.16,
+    "close": 103.16,
+    "volume": 14763.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:57:00",
+    "open": 103.16,
+    "high": 103.17,
+    "low": 103.1,
+    "close": 103.1,
+    "volume": 30124.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:58:00",
+    "open": 103.07,
+    "high": 103.12,
+    "low": 103.01,
+    "close": 103.01,
+    "volume": 7949.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T13:59:00",
+    "open": 103.02,
+    "high": 103.03,
+    "low": 102.97,
+    "close": 102.99,
+    "volume": 138159.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:00:00",
+    "open": 102.96,
+    "high": 102.98,
+    "low": 102.93,
+    "close": 102.94,
+    "volume": 14715.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:01:00",
+    "open": 102.92,
+    "high": 102.98,
+    "low": 102.92,
+    "close": 102.95,
+    "volume": 20411.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:02:00",
+    "open": 102.95,
+    "high": 102.95,
+    "low": 102.84,
+    "close": 102.86,
+    "volume": 32843.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:03:00",
+    "open": 102.85,
+    "high": 102.9,
+    "low": 102.85,
+    "close": 102.86,
+    "volume": 4634.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:04:00",
+    "open": 102.86,
+    "high": 102.89,
+    "low": 102.86,
+    "close": 102.89,
+    "volume": 1938.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:05:00",
+    "open": 102.9,
+    "high": 102.9,
+    "low": 102.87,
+    "close": 102.87,
+    "volume": 18818.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:06:00",
+    "open": 102.87,
+    "high": 102.98,
+    "low": 102.87,
+    "close": 102.89,
+    "volume": 108940.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:07:00",
+    "open": 102.9,
+    "high": 102.9,
+    "low": 102.86,
+    "close": 102.86,
+    "volume": 9777.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:08:00",
+    "open": 102.86,
+    "high": 102.88,
+    "low": 102.86,
+    "close": 102.88,
+    "volume": 22663.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:09:00",
+    "open": 102.88,
+    "high": 102.88,
+    "low": 102.86,
+    "close": 102.88,
+    "volume": 3240.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:10:00",
+    "open": 102.86,
+    "high": 102.86,
+    "low": 102.83,
+    "close": 102.84,
+    "volume": 11880.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:11:00",
+    "open": 102.84,
+    "high": 103.0,
+    "low": 102.79,
+    "close": 103.0,
+    "volume": 237862.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:12:00",
+    "open": 103.0,
+    "high": 103.0,
+    "low": 102.9,
+    "close": 102.9,
+    "volume": 35383.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:13:00",
+    "open": 102.9,
+    "high": 102.9,
+    "low": 102.85,
+    "close": 102.85,
+    "volume": 6120.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:14:00",
+    "open": 102.89,
+    "high": 102.89,
+    "low": 102.85,
+    "close": 102.89,
+    "volume": 4792.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:15:00",
+    "open": 102.89,
+    "high": 102.89,
+    "low": 102.81,
+    "close": 102.86,
+    "volume": 24644.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:16:00",
+    "open": 102.82,
+    "high": 102.89,
+    "low": 102.82,
+    "close": 102.89,
+    "volume": 18384.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:17:00",
+    "open": 102.86,
+    "high": 102.89,
+    "low": 102.85,
+    "close": 102.85,
+    "volume": 9228.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:18:00",
+    "open": 102.85,
+    "high": 102.91,
+    "low": 102.82,
+    "close": 102.84,
+    "volume": 20443.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:19:00",
+    "open": 102.85,
+    "high": 102.87,
+    "low": 102.75,
+    "close": 102.75,
+    "volume": 16868.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:20:00",
+    "open": 102.75,
+    "high": 102.78,
+    "low": 102.75,
+    "close": 102.78,
+    "volume": 7431.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:21:00",
+    "open": 102.78,
+    "high": 102.85,
+    "low": 102.77,
+    "close": 102.77,
+    "volume": 19472.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:22:00",
+    "open": 102.74,
+    "high": 102.75,
+    "low": 102.71,
+    "close": 102.74,
+    "volume": 12248.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:23:00",
+    "open": 102.74,
+    "high": 102.75,
+    "low": 102.72,
+    "close": 102.74,
+    "volume": 26982.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:24:00",
+    "open": 102.73,
+    "high": 102.79,
+    "low": 102.73,
+    "close": 102.76,
+    "volume": 54974.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:25:00",
+    "open": 102.74,
+    "high": 102.77,
+    "low": 102.74,
+    "close": 102.74,
+    "volume": 16884.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:26:00",
+    "open": 102.75,
+    "high": 102.75,
+    "low": 102.65,
+    "close": 102.71,
+    "volume": 28488.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:27:00",
+    "open": 102.74,
+    "high": 102.75,
+    "low": 102.74,
+    "close": 102.74,
+    "volume": 3369.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:28:00",
+    "open": 102.75,
+    "high": 102.75,
+    "low": 102.7,
+    "close": 102.72,
+    "volume": 18770.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:29:00",
+    "open": 102.75,
+    "high": 102.75,
+    "low": 102.72,
+    "close": 102.74,
+    "volume": 2929.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:30:00",
+    "open": 102.73,
+    "high": 102.75,
+    "low": 102.73,
+    "close": 102.75,
+    "volume": 3268.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:31:00",
+    "open": 102.73,
+    "high": 102.77,
+    "low": 102.65,
+    "close": 102.75,
+    "volume": 91155.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:32:00",
+    "open": 102.73,
+    "high": 102.75,
+    "low": 102.73,
+    "close": 102.74,
+    "volume": 11722.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:33:00",
+    "open": 102.74,
+    "high": 102.75,
+    "low": 102.74,
+    "close": 102.75,
+    "volume": 5011.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:34:00",
+    "open": 102.74,
+    "high": 102.74,
+    "low": 102.7,
+    "close": 102.71,
+    "volume": 32774.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:35:00",
+    "open": 102.73,
+    "high": 102.97,
+    "low": 102.71,
+    "close": 102.91,
+    "volume": 228860.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:36:00",
+    "open": 102.93,
+    "high": 103.0,
+    "low": 102.91,
+    "close": 103.0,
+    "volume": 40206.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:37:00",
+    "open": 103.0,
+    "high": 103.11,
+    "low": 102.99,
+    "close": 103.01,
+    "volume": 56681.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:38:00",
+    "open": 103.02,
+    "high": 103.08,
+    "low": 103.02,
+    "close": 103.05,
+    "volume": 17349.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:39:00",
+    "open": 103.05,
+    "high": 103.05,
+    "low": 102.98,
+    "close": 103.01,
+    "volume": 25106.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:40:00",
+    "open": 103.01,
+    "high": 103.01,
+    "low": 102.98,
+    "close": 102.99,
+    "volume": 6442.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:41:00",
+    "open": 102.99,
+    "high": 103.09,
+    "low": 102.98,
+    "close": 103.04,
+    "volume": 33440.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:42:00",
+    "open": 103.05,
+    "high": 103.07,
+    "low": 103.04,
+    "close": 103.07,
+    "volume": 5452.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:43:00",
+    "open": 103.04,
+    "high": 103.09,
+    "low": 103.04,
+    "close": 103.06,
+    "volume": 12523.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:44:00",
+    "open": 103.06,
+    "high": 103.09,
+    "low": 103.06,
+    "close": 103.07,
+    "volume": 7963.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:45:00",
+    "open": 103.07,
+    "high": 103.09,
+    "low": 102.99,
+    "close": 103.0,
+    "volume": 39717.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:46:00",
+    "open": 103.0,
+    "high": 103.09,
+    "low": 103.0,
+    "close": 103.04,
+    "volume": 13097.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:47:00",
+    "open": 103.04,
+    "high": 103.1,
+    "low": 103.04,
+    "close": 103.09,
+    "volume": 23079.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:48:00",
+    "open": 103.1,
+    "high": 103.11,
+    "low": 103.09,
+    "close": 103.09,
+    "volume": 26115.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:49:00",
+    "open": 103.08,
+    "high": 103.09,
+    "low": 103.0,
+    "close": 103.03,
+    "volume": 11404.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:50:00",
+    "open": 103.05,
+    "high": 103.13,
+    "low": 103.05,
+    "close": 103.1,
+    "volume": 8115.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:51:00",
+    "open": 103.13,
+    "high": 103.13,
+    "low": 103.1,
+    "close": 103.12,
+    "volume": 4041.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:52:00",
+    "open": 103.12,
+    "high": 103.16,
+    "low": 103.12,
+    "close": 103.16,
+    "volume": 7499.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:53:00",
+    "open": 103.17,
+    "high": 103.29,
+    "low": 103.16,
+    "close": 103.26,
+    "volume": 26538.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:54:00",
+    "open": 103.26,
+    "high": 103.29,
+    "low": 103.2,
+    "close": 103.26,
+    "volume": 61575.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:55:00",
+    "open": 103.26,
+    "high": 103.32,
+    "low": 103.25,
+    "close": 103.29,
+    "volume": 33717.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:56:00",
+    "open": 103.25,
+    "high": 103.47,
+    "low": 103.25,
+    "close": 103.46,
+    "volume": 74786.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:57:00",
+    "open": 103.43,
+    "high": 103.46,
+    "low": 103.41,
+    "close": 103.43,
+    "volume": 10639.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:58:00",
+    "open": 103.42,
+    "high": 103.46,
+    "low": 103.4,
+    "close": 103.43,
+    "volume": 23719.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T14:59:00",
+    "open": 103.45,
+    "high": 103.52,
+    "low": 103.42,
+    "close": 103.49,
+    "volume": 11219.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:00:00",
+    "open": 103.66,
+    "high": 103.68,
+    "low": 103.51,
+    "close": 103.66,
+    "volume": 79682.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:01:00",
+    "open": 103.66,
+    "high": 103.75,
+    "low": 103.58,
+    "close": 103.65,
+    "volume": 73822.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:02:00",
+    "open": 103.65,
+    "high": 103.71,
+    "low": 103.62,
+    "close": 103.69,
+    "volume": 39629.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:03:00",
+    "open": 103.69,
+    "high": 103.74,
+    "low": 103.65,
+    "close": 103.72,
+    "volume": 38984.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:04:00",
+    "open": 103.72,
+    "high": 103.72,
+    "low": 103.57,
+    "close": 103.65,
+    "volume": 40360.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:05:00",
+    "open": 103.65,
+    "high": 103.68,
+    "low": 103.62,
+    "close": 103.68,
+    "volume": 37751.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:06:00",
+    "open": 103.68,
+    "high": 103.68,
+    "low": 103.53,
+    "close": 103.6,
+    "volume": 72787.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:07:00",
+    "open": 103.56,
+    "high": 103.64,
+    "low": 103.55,
+    "close": 103.6,
+    "volume": 53877.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:08:00",
+    "open": 103.61,
+    "high": 103.67,
+    "low": 103.61,
+    "close": 103.64,
+    "volume": 52256.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:09:00",
+    "open": 103.59,
+    "high": 103.66,
+    "low": 103.57,
+    "close": 103.57,
+    "volume": 79475.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:10:00",
+    "open": 103.61,
+    "high": 103.63,
+    "low": 103.59,
+    "close": 103.6,
+    "volume": 43459.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:11:00",
+    "open": 103.59,
+    "high": 103.6,
+    "low": 103.56,
+    "close": 103.56,
+    "volume": 52171.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:12:00",
+    "open": 103.58,
+    "high": 103.58,
+    "low": 103.48,
+    "close": 103.53,
+    "volume": 71033.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:13:00",
+    "open": 103.53,
+    "high": 103.53,
+    "low": 103.49,
+    "close": 103.49,
+    "volume": 60319.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:14:00",
+    "open": 103.51,
+    "high": 103.59,
+    "low": 103.5,
+    "close": 103.59,
+    "volume": 50419.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:15:00",
+    "open": 103.58,
+    "high": 103.65,
+    "low": 103.52,
+    "close": 103.61,
+    "volume": 131881.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:16:00",
+    "open": 103.62,
+    "high": 103.78,
+    "low": 103.59,
+    "close": 103.71,
+    "volume": 329058.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:17:00",
+    "open": 103.75,
+    "high": 103.75,
+    "low": 103.64,
+    "close": 103.73,
+    "volume": 84073.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:18:00",
+    "open": 103.69,
+    "high": 103.73,
+    "low": 103.63,
+    "close": 103.63,
+    "volume": 89170.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:19:00",
+    "open": 103.63,
+    "high": 103.65,
+    "low": 103.58,
+    "close": 103.63,
+    "volume": 106965.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:20:00",
+    "open": 103.59,
+    "high": 103.65,
+    "low": 103.45,
+    "close": 103.51,
+    "volume": 138349.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:21:00",
+    "open": 103.49,
+    "high": 103.53,
+    "low": 103.21,
+    "close": 103.23,
+    "volume": 102863.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:22:00",
+    "open": 103.22,
+    "high": 103.39,
+    "low": 103.2,
+    "close": 103.39,
+    "volume": 64881.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:23:00",
+    "open": 103.36,
+    "high": 103.4,
+    "low": 103.27,
+    "close": 103.32,
+    "volume": 47585.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:24:00",
+    "open": 103.32,
+    "high": 103.44,
+    "low": 103.32,
+    "close": 103.4,
+    "volume": 54685.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:25:00",
+    "open": 103.39,
+    "high": 103.39,
+    "low": 103.27,
+    "close": 103.31,
+    "volume": 67285.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:26:00",
+    "open": 103.27,
+    "high": 103.38,
+    "low": 103.27,
+    "close": 103.29,
+    "volume": 83344.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:27:00",
+    "open": 103.29,
+    "high": 103.3,
+    "low": 103.22,
+    "close": 103.24,
+    "volume": 77663.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:28:00",
+    "open": 103.29,
+    "high": 103.3,
+    "low": 103.02,
+    "close": 103.23,
+    "volume": 82853.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-16T15:29:00",
+    "open": 103.23,
+    "high": 103.36,
+    "low": 103.1,
+    "close": 103.21,
+    "volume": 57769.0,
+    "symbol": "GMRAIRPORT",
+    "source": "dhan_intraday_1m"
+  }
+]

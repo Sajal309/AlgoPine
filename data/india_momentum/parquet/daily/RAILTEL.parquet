@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 329.0,
+    "high": 342.0,
+    "low": 327.35,
+    "close": 339.4,
+    "volume": 1154263.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 341.5,
+    "high": 362.7,
+    "low": 338.55,
+    "close": 352.25,
+    "volume": 2881421.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 353.9,
+    "high": 354.95,
+    "low": 346.95,
+    "close": 348.05,
+    "volume": 1242604.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 351.0,
+    "high": 352.3,
+    "low": 341.2,
+    "close": 343.7,
+    "volume": 848052.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 343.8,
+    "high": 348.45,
+    "low": 341.1,
+    "close": 344.5,
+    "volume": 600663.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 345.5,
+    "high": 349.6,
+    "low": 343.25,
+    "close": 345.95,
+    "volume": 591507.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 357.0,
+    "high": 367.8,
+    "low": 355.5,
+    "close": 364.45,
+    "volume": 14902370.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 367.7,
+    "high": 369.35,
+    "low": 362.0,
+    "close": 365.9,
+    "volume": 1787067.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 365.9,
+    "high": 367.35,
+    "low": 361.2,
+    "close": 363.4,
+    "volume": 833768.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 368.0,
+    "high": 379.15,
+    "low": 365.8,
+    "close": 374.6,
+    "volume": 5389424.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 382.0,
+    "high": 407.7,
+    "low": 382.0,
+    "close": 399.7,
+    "volume": 20177360.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 400.0,
+    "high": 401.5,
+    "low": 392.6,
+    "close": 396.95,
+    "volume": 3022526.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 403.9,
+    "high": 412.9,
+    "low": 394.95,
+    "close": 400.9,
+    "volume": 5939730.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 402.15,
+    "high": 402.5,
+    "low": 395.65,
+    "close": 397.6,
+    "volume": 1750027.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 395.0,
+    "high": 397.7,
+    "low": 392.8,
+    "close": 393.8,
+    "volume": 1074614.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 395.15,
+    "high": 396.8,
+    "low": 385.3,
+    "close": 387.45,
+    "volume": 1294946.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 387.35,
+    "high": 387.4,
+    "low": 380.2,
+    "close": 382.45,
+    "volume": 867746.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 380.45,
+    "high": 383.9,
+    "low": 373.3,
+    "close": 374.15,
+    "volume": 870394.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 372.8,
+    "high": 388.5,
+    "low": 372.15,
+    "close": 380.6,
+    "volume": 1193800.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 382.85,
+    "high": 389.5,
+    "low": 372.45,
+    "close": 377.95,
+    "volume": 2729607.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 382.15,
+    "high": 384.4,
+    "low": 370.0,
+    "close": 373.4,
+    "volume": 1266041.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 374.5,
+    "high": 375.0,
+    "low": 369.0,
+    "close": 372.2,
+    "volume": 986046.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 370.55,
+    "high": 386.5,
+    "low": 370.55,
+    "close": 383.75,
+    "volume": 1467505.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 385.0,
+    "high": 392.0,
+    "low": 381.85,
+    "close": 387.55,
+    "volume": 1485158.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 387.9,
+    "high": 388.55,
+    "low": 382.0,
+    "close": 384.8,
+    "volume": 621933.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 384.35,
+    "high": 399.5,
+    "low": 383.5,
+    "close": 397.65,
+    "volume": 2491420.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 400.0,
+    "high": 400.8,
+    "low": 387.8,
+    "close": 390.95,
+    "volume": 1355992.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 390.95,
+    "high": 391.0,
+    "low": 382.5,
+    "close": 383.6,
+    "volume": 852797.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 385.0,
+    "high": 391.25,
+    "low": 383.15,
+    "close": 383.95,
+    "volume": 1050119.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 379.6,
+    "high": 380.95,
+    "low": 375.25,
+    "close": 376.4,
+    "volume": 638279.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 377.05,
+    "high": 378.85,
+    "low": 363.1,
+    "close": 365.55,
+    "volume": 867354.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 365.5,
+    "high": 374.6,
+    "low": 365.1,
+    "close": 373.2,
+    "volume": 788497.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 372.95,
+    "high": 374.8,
+    "low": 368.85,
+    "close": 372.75,
+    "volume": 551091.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 371.0,
+    "high": 371.75,
+    "low": 365.0,
+    "close": 368.15,
+    "volume": 651768.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 368.95,
+    "high": 370.5,
+    "low": 365.7,
+    "close": 369.45,
+    "volume": 471501.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 371.1,
+    "high": 371.6,
+    "low": 368.95,
+    "close": 370.55,
+    "volume": 191431.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 371.7,
+    "high": 373.4,
+    "low": 368.5,
+    "close": 369.9,
+    "volume": 477737.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 370.15,
+    "high": 372.5,
+    "low": 368.05,
+    "close": 370.7,
+    "volume": 467244.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 370.0,
+    "high": 371.4,
+    "low": 365.35,
+    "close": 366.25,
+    "volume": 810613.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 367.95,
+    "high": 369.45,
+    "low": 362.0,
+    "close": 366.05,
+    "volume": 639677.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 366.65,
+    "high": 378.7,
+    "low": 364.2,
+    "close": 375.9,
+    "volume": 1216164.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 375.0,
+    "high": 377.7,
+    "low": 368.75,
+    "close": 371.5,
+    "volume": 1265058.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 372.4,
+    "high": 373.65,
+    "low": 365.65,
+    "close": 368.1,
+    "volume": 749839.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 369.85,
+    "high": 374.8,
+    "low": 368.1,
+    "close": 369.75,
+    "volume": 579034.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 369.0,
+    "high": 370.5,
+    "low": 362.8,
+    "close": 364.2,
+    "volume": 501538.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 363.6,
+    "high": 363.75,
+    "low": 352.45,
+    "close": 354.5,
+    "volume": 627815.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 353.45,
+    "high": 353.45,
+    "low": 347.05,
+    "close": 351.65,
+    "volume": 670977.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 352.05,
+    "high": 353.95,
+    "low": 348.1,
+    "close": 349.25,
+    "volume": 466528.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 350.0,
+    "high": 355.0,
+    "low": 345.95,
+    "close": 353.3,
+    "volume": 558041.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 355.0,
+    "high": 359.3,
+    "low": 352.25,
+    "close": 357.4,
+    "volume": 562335.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 356.0,
+    "high": 359.95,
+    "low": 351.3,
+    "close": 352.7,
+    "volume": 468253.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 351.9,
+    "high": 361.65,
+    "low": 350.35,
+    "close": 358.1,
+    "volume": 765850.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 358.25,
+    "high": 372.2,
+    "low": 357.55,
+    "close": 364.35,
+    "volume": 1829500.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 363.8,
+    "high": 364.0,
+    "low": 355.0,
+    "close": 356.0,
+    "volume": 537698.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 355.95,
+    "high": 355.95,
+    "low": 349.1,
+    "close": 350.55,
+    "volume": 511833.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 351.0,
+    "high": 355.5,
+    "low": 349.0,
+    "close": 349.6,
+    "volume": 467170.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 347.95,
+    "high": 349.75,
+    "low": 340.15,
+    "close": 342.25,
+    "volume": 471719.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 342.0,
+    "high": 343.5,
+    "low": 334.0,
+    "close": 335.75,
+    "volume": 555047.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 335.75,
+    "high": 341.3,
+    "low": 332.4,
+    "close": 338.15,
+    "volume": 574893.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 338.9,
+    "high": 345.15,
+    "low": 336.15,
+    "close": 343.2,
+    "volume": 555871.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 345.6,
+    "high": 351.2,
+    "low": 345.0,
+    "close": 345.95,
+    "volume": 557430.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 345.6,
+    "high": 345.7,
+    "low": 337.55,
+    "close": 338.9,
+    "volume": 472703.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 339.9,
+    "high": 343.35,
+    "low": 336.15,
+    "close": 338.85,
+    "volume": 466760.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 337.0,
+    "high": 339.8,
+    "low": 334.3,
+    "close": 336.15,
+    "volume": 347106.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 337.85,
+    "high": 338.55,
+    "low": 331.0,
+    "close": 332.05,
+    "volume": 417762.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 333.7,
+    "high": 337.95,
+    "low": 329.25,
+    "close": 330.5,
+    "volume": 552854.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 332.5,
+    "high": 340.6,
+    "low": 330.3,
+    "close": 334.35,
+    "volume": 1081531.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 336.0,
+    "high": 336.0,
+    "low": 311.15,
+    "close": 317.0,
+    "volume": 960133.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 317.0,
+    "high": 325.0,
+    "low": 311.05,
+    "close": 323.9,
+    "volume": 912948.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 324.8,
+    "high": 326.5,
+    "low": 316.9,
+    "close": 318.85,
+    "volume": 552254.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 318.8,
+    "high": 339.5,
+    "low": 315.3,
+    "close": 332.25,
+    "volume": 3809212.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 332.25,
+    "high": 334.0,
+    "low": 326.35,
+    "close": 329.2,
+    "volume": 771206.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 329.2,
+    "high": 337.25,
+    "low": 327.4,
+    "close": 335.9,
+    "volume": 876919.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 335.4,
+    "high": 336.7,
+    "low": 330.15,
+    "close": 331.65,
+    "volume": 641300.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 339.0,
+    "high": 339.0,
+    "low": 324.6,
+    "close": 328.9,
+    "volume": 1093324.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 329.85,
+    "high": 329.85,
+    "low": 322.55,
+    "close": 326.05,
+    "volume": 493152.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 325.7,
+    "high": 335.0,
+    "low": 324.8,
+    "close": 333.3,
+    "volume": 722993.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 334.4,
+    "high": 346.85,
+    "low": 334.1,
+    "close": 341.6,
+    "volume": 2096109.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 344.85,
+    "high": 373.0,
+    "low": 341.7,
+    "close": 358.7,
+    "volume": 10637411.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 360.8,
+    "high": 366.0,
+    "low": 354.45,
+    "close": 356.75,
+    "volume": 2061457.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 356.55,
+    "high": 391.0,
+    "low": 354.05,
+    "close": 378.25,
+    "volume": 18235601.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 382.9,
+    "high": 387.7,
+    "low": 370.3,
+    "close": 372.35,
+    "volume": 3207337.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 371.1,
+    "high": 375.95,
+    "low": 364.0,
+    "close": 366.95,
+    "volume": 1878559.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 367.1,
+    "high": 377.5,
+    "low": 365.3,
+    "close": 371.55,
+    "volume": 2151106.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 373.0,
+    "high": 374.25,
+    "low": 366.5,
+    "close": 370.95,
+    "volume": 1056729.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 376.0,
+    "high": 381.0,
+    "low": 372.8,
+    "close": 376.15,
+    "volume": 2205349.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 376.05,
+    "high": 377.65,
+    "low": 368.05,
+    "close": 370.15,
+    "volume": 964278.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 371.9,
+    "high": 376.05,
+    "low": 366.5,
+    "close": 371.0,
+    "volume": 1103160.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 370.7,
+    "high": 373.35,
+    "low": 367.75,
+    "close": 368.7,
+    "volume": 674238.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 368.3,
+    "high": 370.25,
+    "low": 352.0,
+    "close": 353.4,
+    "volume": 1449648.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 353.8,
+    "high": 357.8,
+    "low": 341.5,
+    "close": 343.55,
+    "volume": 1175456.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 343.55,
+    "high": 345.55,
+    "low": 334.15,
+    "close": 343.55,
+    "volume": 1188355.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 345.8,
+    "high": 348.0,
+    "low": 337.05,
+    "close": 340.15,
+    "volume": 824260.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 333.35,
+    "high": 356.25,
+    "low": 332.45,
+    "close": 352.95,
+    "volume": 3551010.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 352.5,
+    "high": 353.9,
+    "low": 346.3,
+    "close": 347.85,
+    "volume": 1103933.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 347.5,
+    "high": 350.1,
+    "low": 343.0,
+    "close": 344.35,
+    "volume": 812762.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 344.3,
+    "high": 345.1,
+    "low": 329.0,
+    "close": 331.55,
+    "volume": 1229590.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 331.5,
+    "high": 333.5,
+    "low": 324.0,
+    "close": 327.35,
+    "volume": 1561524.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 334.0,
+    "high": 338.0,
+    "low": 331.5,
+    "close": 336.1,
+    "volume": 1171540.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 337.7,
+    "high": 343.6,
+    "low": 327.2,
+    "close": 328.2,
+    "volume": 1338647.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 331.5,
+    "high": 335.9,
+    "low": 325.1,
+    "close": 330.8,
+    "volume": 1216332.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 334.7,
+    "high": 349.0,
+    "low": 333.05,
+    "close": 346.95,
+    "volume": 1551473.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 349.0,
+    "high": 350.75,
+    "low": 337.25,
+    "close": 342.55,
+    "volume": 1290552.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 340.2,
+    "high": 355.8,
+    "low": 335.6,
+    "close": 353.4,
+    "volume": 2101706.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 355.4,
+    "high": 369.7,
+    "low": 326.7,
+    "close": 332.05,
+    "volume": 4076221.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 333.0,
+    "high": 338.5,
+    "low": 323.6,
+    "close": 336.8,
+    "volume": 1326999.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 340.0,
+    "high": 347.85,
+    "low": 334.0,
+    "close": 334.9,
+    "volume": 1606621.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 334.8,
+    "high": 336.2,
+    "low": 330.4,
+    "close": 334.8,
+    "volume": 887126.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 335.0,
+    "high": 335.6,
+    "low": 330.15,
+    "close": 330.8,
+    "volume": 513128.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 329.75,
+    "high": 329.75,
+    "low": 322.5,
+    "close": 324.0,
+    "volume": 612646.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 326.25,
+    "high": 333.75,
+    "low": 325.15,
+    "close": 332.2,
+    "volume": 725032.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 346.0,
+    "high": 358.6,
+    "low": 343.2,
+    "close": 346.85,
+    "volume": 11135460.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 345.7,
+    "high": 345.7,
+    "low": 337.5,
+    "close": 339.4,
+    "volume": 768957.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 340.95,
+    "high": 340.95,
+    "low": 333.4,
+    "close": 336.25,
+    "volume": 658824.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 332.0,
+    "high": 332.9,
+    "low": 329.35,
+    "close": 331.35,
+    "volume": 446042.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 330.4,
+    "high": 335.0,
+    "low": 326.0,
+    "close": 331.2,
+    "volume": 507687.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 332.2,
+    "high": 334.95,
+    "low": 328.65,
+    "close": 329.5,
+    "volume": 392402.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 330.95,
+    "high": 334.75,
+    "low": 328.65,
+    "close": 333.55,
+    "volume": 588371.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 334.0,
+    "high": 338.5,
+    "low": 328.0,
+    "close": 328.65,
+    "volume": 958591.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 330.7,
+    "high": 332.0,
+    "low": 322.0,
+    "close": 324.35,
+    "volume": 1205733.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 334.0,
+    "high": 338.0,
+    "low": 327.0,
+    "close": 330.6,
+    "volume": 2436421.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 328.5,
+    "high": 328.75,
+    "low": 319.75,
+    "close": 323.45,
+    "volume": 1003914.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 325.1,
+    "high": 325.6,
+    "low": 316.0,
+    "close": 317.55,
+    "volume": 768330.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 319.15,
+    "high": 320.0,
+    "low": 310.6,
+    "close": 312.6,
+    "volume": 807189.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 314.0,
+    "high": 316.5,
+    "low": 310.65,
+    "close": 313.65,
+    "volume": 742745.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 295.95,
+    "high": 303.05,
+    "low": 291.5,
+    "close": 293.55,
+    "volume": 1878268.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 289.95,
+    "high": 289.95,
+    "low": 276.5,
+    "close": 278.55,
+    "volume": 1454053.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 281.4,
+    "high": 284.9,
+    "low": 276.15,
+    "close": 282.05,
+    "volume": 1008526.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 281.9,
+    "high": 299.8,
+    "low": 280.0,
+    "close": 290.9,
+    "volume": 3320734.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 289.9,
+    "high": 289.9,
+    "low": 275.45,
+    "close": 282.15,
+    "volume": 1210792.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 289.0,
+    "high": 289.45,
+    "low": 282.7,
+    "close": 288.4,
+    "volume": 704720.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 287.05,
+    "high": 293.4,
+    "low": 281.25,
+    "close": 283.5,
+    "volume": 1198642.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 281.0,
+    "high": 291.25,
+    "low": 275.1,
+    "close": 287.1,
+    "volume": 978673.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 285.0,
+    "high": 285.8,
+    "low": 276.75,
+    "close": 278.0,
+    "volume": 655595.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 278.0,
+    "high": 279.25,
+    "low": 265.45,
+    "close": 269.95,
+    "volume": 1131090.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 272.95,
+    "high": 274.5,
+    "low": 269.5,
+    "close": 272.25,
+    "volume": 1046995.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 272.85,
+    "high": 284.7,
+    "low": 272.0,
+    "close": 282.45,
+    "volume": 1387424.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 274.85,
+    "high": 277.4,
+    "low": 269.1,
+    "close": 270.45,
+    "volume": 870142.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 273.0,
+    "high": 279.5,
+    "low": 270.2,
+    "close": 271.5,
+    "volume": 996603.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 270.15,
+    "high": 271.0,
+    "low": 251.15,
+    "close": 253.3,
+    "volume": 1312012.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 260.7,
+    "high": 264.35,
+    "low": 253.35,
+    "close": 262.0,
+    "volume": 1286151.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 265.0,
+    "high": 272.85,
+    "low": 263.85,
+    "close": 268.8,
+    "volume": 1277110.0,
+    "symbol": "RAILTEL",
+    "source": "dhan_daily"
+  }
+]

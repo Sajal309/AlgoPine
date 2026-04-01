@@ -1,0 +1,107 @@
+{
+  "symbol": "RELIANCE",
+  "exchange": "NSE",
+  "data_source": "Dhan intraday_history 1-minute",
+  "data_span_requested": {
+    "from": "2018-01-01",
+    "to": "2026-03-27"
+  },
+  "data_span_available": {
+    "from": "2018-01-01",
+    "to": "2026-03-27"
+  },
+  "strategy_name": "fib gap edit",
+  "chart_timeframe": "5m",
+  "signal_timeframe": "15m (close and VWAP)",
+  "settings": {
+    "enable_long": true,
+    "enable_short": true,
+    "enable_fib_s1": true,
+    "enable_fib_s2": false,
+    "enable_fib_s3": false,
+    "enable_fib_center": true,
+    "enable_fib_r1": true,
+    "enable_fib_r2": false,
+    "enable_fib_r3": false,
+    "session_morning": "1015-1200",
+    "session_afternoon": "1300-1430",
+    "eod_exit_hour": 15,
+    "eod_exit_minute": 15,
+    "max_pivot_vwap_gap_pct": 0.08,
+    "atr_length": 10,
+    "initial_atr_mult": 1.0,
+    "trail_atr_mult": 1.0,
+    "max_trades_per_session": 1,
+    "enable_fib_gap_filter": true,
+    "min_fib_gap_points": 6.0,
+    "max_fib_gap_points": 50.0
+  },
+  "assumptions": {
+    "position_sizing": "1 share / point-based; TradingView Properties tab was not provided",
+    "execution_model": "Market entries filled next 5m bar open; stops use previous bar stop level intrabar; EOD exits on the 5m bar whose close reaches 15:15"
+  },
+  "results": {
+    "trade_count": 213,
+    "long_trades": 98,
+    "short_trades": 115,
+    "winning_trades": 88,
+    "losing_trades": 125,
+    "win_rate_pct": 41.31,
+    "gross_profit_points": 149.8493,
+    "gross_loss_points": 110.5807,
+    "net_points": 39.2686,
+    "average_trade_points": 0.1844,
+    "average_win_points": 1.7028,
+    "average_loss_points": -0.8846,
+    "profit_factor": 1.3551,
+    "max_closed_trade_drawdown_points": 22.7763,
+    "ending_equity_points_basis": 100039.2686
+  },
+  "yearly_results": {
+    "2018": {
+      "trades": 9,
+      "win_rate_pct": 33.33,
+      "net_points": -1.0723
+    },
+    "2019": {
+      "trades": 13,
+      "win_rate_pct": 38.46,
+      "net_points": 0.039
+    },
+    "2020": {
+      "trades": 23,
+      "win_rate_pct": 39.13,
+      "net_points": 0.9374
+    },
+    "2021": {
+      "trades": 27,
+      "win_rate_pct": 29.63,
+      "net_points": -4.8326
+    },
+    "2022": {
+      "trades": 26,
+      "win_rate_pct": 26.92,
+      "net_points": -9.6293
+    },
+    "2023": {
+      "trades": 37,
+      "win_rate_pct": 56.76,
+      "net_points": 18.2648
+    },
+    "2024": {
+      "trades": 35,
+      "win_rate_pct": 40.0,
+      "net_points": 15.3739
+    },
+    "2025": {
+      "trades": 34,
+      "win_rate_pct": 41.18,
+      "net_points": 2.0744
+    },
+    "2026": {
+      "trades": 9,
+      "win_rate_pct": 77.78,
+      "net_points": 18.1133
+    }
+  }
+}

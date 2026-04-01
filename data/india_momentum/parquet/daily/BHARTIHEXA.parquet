@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 1755.0,
+    "high": 1791.8,
+    "low": 1742.6,
+    "close": 1770.0,
+    "volume": 174317.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 1770.0,
+    "high": 1789.5,
+    "low": 1757.1,
+    "close": 1772.5,
+    "volume": 83658.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 1772.0,
+    "high": 1792.9,
+    "low": 1765.1,
+    "close": 1787.1,
+    "volume": 99634.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 1796.9,
+    "high": 1799.0,
+    "low": 1768.1,
+    "close": 1774.7,
+    "volume": 142683.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 1779.8,
+    "high": 1779.8,
+    "low": 1726.1,
+    "close": 1745.9,
+    "volume": 100619.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 1750.0,
+    "high": 1759.9,
+    "low": 1734.1,
+    "close": 1745.7,
+    "volume": 47910.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 1746.0,
+    "high": 1782.0,
+    "low": 1733.5,
+    "close": 1770.0,
+    "volume": 96917.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 1768.0,
+    "high": 1774.9,
+    "low": 1725.0,
+    "close": 1739.1,
+    "volume": 179864.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 1739.0,
+    "high": 1740.0,
+    "low": 1720.0,
+    "close": 1727.7,
+    "volume": 178156.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 1730.5,
+    "high": 1740.5,
+    "low": 1693.3,
+    "close": 1706.2,
+    "volume": 152900.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 1706.2,
+    "high": 1738.0,
+    "low": 1690.0,
+    "close": 1700.2,
+    "volume": 258145.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 1709.0,
+    "high": 1754.9,
+    "low": 1701.1,
+    "close": 1736.2,
+    "volume": 149616.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 1746.9,
+    "high": 1746.9,
+    "low": 1710.1,
+    "close": 1726.3,
+    "volume": 256094.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 1726.0,
+    "high": 1729.7,
+    "low": 1705.0,
+    "close": 1711.0,
+    "volume": 147227.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 1711.0,
+    "high": 1725.7,
+    "low": 1691.5,
+    "close": 1714.7,
+    "volume": 195700.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 1695.0,
+    "high": 1710.6,
+    "low": 1678.0,
+    "close": 1690.4,
+    "volume": 293933.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 1690.2,
+    "high": 1714.0,
+    "low": 1685.3,
+    "close": 1710.0,
+    "volume": 144812.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 1712.0,
+    "high": 1717.7,
+    "low": 1682.6,
+    "close": 1687.6,
+    "volume": 176538.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 1682.5,
+    "high": 1747.7,
+    "low": 1679.1,
+    "close": 1727.8,
+    "volume": 413388.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 1720.0,
+    "high": 1721.9,
+    "low": 1664.1,
+    "close": 1676.3,
+    "volume": 259991.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 1668.0,
+    "high": 1676.9,
+    "low": 1614.5,
+    "close": 1630.5,
+    "volume": 697041.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 1633.9,
+    "high": 1703.0,
+    "low": 1623.7,
+    "close": 1659.8,
+    "volume": 344471.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 1651.6,
+    "high": 1671.5,
+    "low": 1626.0,
+    "close": 1660.8,
+    "volume": 250911.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 1660.0,
+    "high": 1672.0,
+    "low": 1632.9,
+    "close": 1639.0,
+    "volume": 119927.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 1639.0,
+    "high": 1675.9,
+    "low": 1636.9,
+    "close": 1668.1,
+    "volume": 186041.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 1682.5,
+    "high": 1784.7,
+    "low": 1678.0,
+    "close": 1766.3,
+    "volume": 1163665.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 1766.3,
+    "high": 1772.2,
+    "low": 1728.6,
+    "close": 1740.4,
+    "volume": 180139.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 1735.7,
+    "high": 1757.4,
+    "low": 1727.1,
+    "close": 1747.3,
+    "volume": 58283.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 1737.1,
+    "high": 1758.4,
+    "low": 1736.0,
+    "close": 1751.9,
+    "volume": 56944.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 1750.0,
+    "high": 1799.6,
+    "low": 1737.5,
+    "close": 1789.9,
+    "volume": 232620.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 1789.9,
+    "high": 1791.2,
+    "low": 1735.1,
+    "close": 1756.0,
+    "volume": 176951.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 1747.0,
+    "high": 1751.5,
+    "low": 1720.3,
+    "close": 1734.9,
+    "volume": 140612.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 1738.0,
+    "high": 1812.2,
+    "low": 1735.4,
+    "close": 1750.4,
+    "volume": 407681.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 1750.4,
+    "high": 1826.2,
+    "low": 1748.9,
+    "close": 1816.2,
+    "volume": 315890.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 1847.7,
+    "high": 1847.7,
+    "low": 1791.1,
+    "close": 1803.0,
+    "volume": 155725.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 1802.0,
+    "high": 1832.0,
+    "low": 1801.2,
+    "close": 1812.7,
+    "volume": 21678.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 1821.2,
+    "high": 1824.7,
+    "low": 1777.1,
+    "close": 1781.9,
+    "volume": 92360.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 1781.9,
+    "high": 1793.2,
+    "low": 1763.6,
+    "close": 1787.6,
+    "volume": 199077.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 1800.0,
+    "high": 1880.5,
+    "low": 1798.3,
+    "close": 1870.1,
+    "volume": 598597.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 1870.6,
+    "high": 1893.0,
+    "low": 1841.4,
+    "close": 1846.5,
+    "volume": 179073.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 1854.0,
+    "high": 1955.6,
+    "low": 1825.0,
+    "close": 1914.3,
+    "volume": 262157.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 1885.0,
+    "high": 1899.0,
+    "low": 1850.1,
+    "close": 1866.7,
+    "volume": 207592.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 1865.0,
+    "high": 1875.0,
+    "low": 1852.5,
+    "close": 1860.8,
+    "volume": 69190.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 1857.0,
+    "high": 1874.4,
+    "low": 1827.6,
+    "close": 1867.3,
+    "volume": 67471.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 1889.8,
+    "high": 1925.0,
+    "low": 1826.0,
+    "close": 1873.0,
+    "volume": 969347.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 1866.8,
+    "high": 1868.0,
+    "low": 1808.3,
+    "close": 1813.9,
+    "volume": 242376.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 1800.0,
+    "high": 1800.1,
+    "low": 1748.0,
+    "close": 1761.8,
+    "volume": 239386.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 1755.0,
+    "high": 1780.0,
+    "low": 1728.0,
+    "close": 1771.1,
+    "volume": 167633.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 1770.2,
+    "high": 1810.0,
+    "low": 1770.2,
+    "close": 1796.4,
+    "volume": 115812.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 1796.4,
+    "high": 1805.0,
+    "low": 1784.6,
+    "close": 1800.9,
+    "volume": 51556.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 1812.0,
+    "high": 1835.0,
+    "low": 1784.1,
+    "close": 1806.1,
+    "volume": 172625.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 1794.9,
+    "high": 1798.8,
+    "low": 1765.0,
+    "close": 1776.9,
+    "volume": 76540.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 1777.0,
+    "high": 1800.0,
+    "low": 1773.0,
+    "close": 1785.0,
+    "volume": 59937.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 1776.1,
+    "high": 1834.7,
+    "low": 1776.0,
+    "close": 1829.3,
+    "volume": 156513.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 1828.0,
+    "high": 1851.9,
+    "low": 1812.7,
+    "close": 1828.1,
+    "volume": 96249.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 1825.0,
+    "high": 1860.0,
+    "low": 1815.0,
+    "close": 1836.1,
+    "volume": 96078.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 1835.0,
+    "high": 1844.9,
+    "low": 1752.8,
+    "close": 1759.3,
+    "volume": 306057.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 1764.9,
+    "high": 1764.9,
+    "low": 1720.0,
+    "close": 1745.1,
+    "volume": 115993.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 1740.0,
+    "high": 1801.0,
+    "low": 1706.1,
+    "close": 1777.4,
+    "volume": 251984.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 1763.6,
+    "high": 1796.0,
+    "low": 1742.6,
+    "close": 1778.8,
+    "volume": 213605.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 1770.0,
+    "high": 1789.2,
+    "low": 1751.0,
+    "close": 1754.8,
+    "volume": 62865.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 1759.3,
+    "high": 1777.8,
+    "low": 1745.0,
+    "close": 1768.3,
+    "volume": 604823.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 1761.0,
+    "high": 1764.3,
+    "low": 1731.2,
+    "close": 1748.7,
+    "volume": 104633.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 1735.0,
+    "high": 1756.2,
+    "low": 1725.6,
+    "close": 1730.4,
+    "volume": 121723.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 1738.4,
+    "high": 1762.9,
+    "low": 1722.5,
+    "close": 1755.2,
+    "volume": 77096.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 1751.9,
+    "high": 1784.4,
+    "low": 1740.4,
+    "close": 1764.9,
+    "volume": 119930.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 1747.3,
+    "high": 1768.1,
+    "low": 1744.7,
+    "close": 1758.7,
+    "volume": 30944.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 1755.0,
+    "high": 1755.0,
+    "low": 1715.0,
+    "close": 1727.9,
+    "volume": 60057.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 1727.9,
+    "high": 1736.4,
+    "low": 1682.1,
+    "close": 1695.8,
+    "volume": 151256.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 1695.8,
+    "high": 1705.8,
+    "low": 1661.5,
+    "close": 1670.0,
+    "volume": 113280.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 1670.9,
+    "high": 1721.5,
+    "low": 1660.0,
+    "close": 1697.8,
+    "volume": 84462.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 1697.8,
+    "high": 1697.8,
+    "low": 1675.0,
+    "close": 1683.4,
+    "volume": 87616.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 1684.9,
+    "high": 1707.9,
+    "low": 1683.3,
+    "close": 1700.3,
+    "volume": 379695.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 1705.0,
+    "high": 1759.0,
+    "low": 1701.0,
+    "close": 1743.6,
+    "volume": 233240.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 1748.9,
+    "high": 1765.0,
+    "low": 1718.4,
+    "close": 1761.9,
+    "volume": 145813.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 1748.7,
+    "high": 1785.0,
+    "low": 1727.1,
+    "close": 1764.6,
+    "volume": 139056.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 1760.0,
+    "high": 1809.7,
+    "low": 1752.8,
+    "close": 1793.4,
+    "volume": 195847.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 1802.8,
+    "high": 1803.0,
+    "low": 1783.0,
+    "close": 1788.7,
+    "volume": 65419.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 1799.0,
+    "high": 1824.9,
+    "low": 1784.1,
+    "close": 1806.9,
+    "volume": 113689.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 1807.0,
+    "high": 1832.9,
+    "low": 1794.0,
+    "close": 1816.5,
+    "volume": 79270.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 1792.3,
+    "high": 1832.0,
+    "low": 1791.2,
+    "close": 1828.0,
+    "volume": 60971.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 1840.0,
+    "high": 1850.5,
+    "low": 1821.1,
+    "close": 1841.6,
+    "volume": 99066.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 1842.9,
+    "high": 1848.5,
+    "low": 1766.7,
+    "close": 1780.8,
+    "volume": 699006.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 1790.0,
+    "high": 1844.2,
+    "low": 1773.3,
+    "close": 1821.7,
+    "volume": 122560.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 1800.0,
+    "high": 1823.9,
+    "low": 1781.0,
+    "close": 1810.4,
+    "volume": 122537.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 1822.0,
+    "high": 1822.0,
+    "low": 1768.0,
+    "close": 1802.1,
+    "volume": 158080.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 1785.0,
+    "high": 1832.0,
+    "low": 1785.0,
+    "close": 1807.7,
+    "volume": 170110.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 1821.2,
+    "high": 1821.2,
+    "low": 1767.9,
+    "close": 1788.6,
+    "volume": 194520.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 1775.0,
+    "high": 1795.9,
+    "low": 1755.0,
+    "close": 1780.7,
+    "volume": 100858.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 1771.0,
+    "high": 1777.0,
+    "low": 1745.0,
+    "close": 1753.6,
+    "volume": 121146.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 1736.2,
+    "high": 1775.9,
+    "low": 1736.0,
+    "close": 1761.6,
+    "volume": 227626.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 1751.0,
+    "high": 1751.0,
+    "low": 1691.2,
+    "close": 1705.9,
+    "volume": 112761.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 1700.0,
+    "high": 1703.0,
+    "low": 1666.8,
+    "close": 1680.1,
+    "volume": 314158.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 1666.6,
+    "high": 1672.8,
+    "low": 1625.2,
+    "close": 1639.8,
+    "volume": 310625.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 1599.9,
+    "high": 1625.9,
+    "low": 1586.2,
+    "close": 1614.5,
+    "volume": 407526.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 1595.4,
+    "high": 1621.3,
+    "low": 1587.3,
+    "close": 1594.4,
+    "volume": 91375.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 1614.0,
+    "high": 1627.6,
+    "low": 1589.0,
+    "close": 1594.8,
+    "volume": 192419.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 1600.2,
+    "high": 1651.7,
+    "low": 1582.3,
+    "close": 1645.6,
+    "volume": 182578.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 1631.5,
+    "high": 1639.0,
+    "low": 1594.4,
+    "close": 1624.6,
+    "volume": 146240.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 1619.8,
+    "high": 1624.5,
+    "low": 1591.0,
+    "close": 1615.2,
+    "volume": 81756.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 1592.5,
+    "high": 1614.4,
+    "low": 1564.4,
+    "close": 1582.1,
+    "volume": 204257.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 1599.0,
+    "high": 1599.0,
+    "low": 1523.2,
+    "close": 1535.2,
+    "volume": 351137.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 1545.0,
+    "high": 1569.7,
+    "low": 1525.1,
+    "close": 1559.7,
+    "volume": 376623.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 1536.1,
+    "high": 1618.1,
+    "low": 1535.0,
+    "close": 1544.8,
+    "volume": 332685.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 1560.0,
+    "high": 1659.0,
+    "low": 1535.0,
+    "close": 1597.8,
+    "volume": 115936.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 1582.6,
+    "high": 1590.0,
+    "low": 1551.1,
+    "close": 1585.0,
+    "volume": 119649.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 1644.7,
+    "high": 1657.8,
+    "low": 1585.0,
+    "close": 1636.6,
+    "volume": 202630.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 1637.0,
+    "high": 1637.0,
+    "low": 1594.1,
+    "close": 1611.3,
+    "volume": 269138.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 1620.0,
+    "high": 1660.0,
+    "low": 1581.6,
+    "close": 1627.4,
+    "volume": 262659.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 1627.4,
+    "high": 1729.0,
+    "low": 1627.0,
+    "close": 1699.7,
+    "volume": 695867.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 1711.0,
+    "high": 1743.3,
+    "low": 1678.0,
+    "close": 1734.9,
+    "volume": 148853.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 1734.1,
+    "high": 1735.0,
+    "low": 1674.0,
+    "close": 1684.0,
+    "volume": 228762.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 1683.9,
+    "high": 1697.6,
+    "low": 1665.8,
+    "close": 1689.3,
+    "volume": 57877.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 1685.3,
+    "high": 1692.0,
+    "low": 1664.0,
+    "close": 1681.9,
+    "volume": 65791.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 1680.2,
+    "high": 1683.0,
+    "low": 1661.1,
+    "close": 1668.7,
+    "volume": 46525.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 1663.6,
+    "high": 1688.9,
+    "low": 1633.0,
+    "close": 1679.7,
+    "volume": 178841.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 1662.0,
+    "high": 1706.0,
+    "low": 1655.0,
+    "close": 1694.5,
+    "volume": 92218.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 1692.0,
+    "high": 1713.2,
+    "low": 1690.7,
+    "close": 1703.1,
+    "volume": 157411.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 1700.0,
+    "high": 1712.3,
+    "low": 1672.1,
+    "close": 1680.4,
+    "volume": 36166.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 1668.0,
+    "high": 1692.9,
+    "low": 1652.6,
+    "close": 1688.1,
+    "volume": 57126.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 1695.4,
+    "high": 1705.0,
+    "low": 1690.5,
+    "close": 1697.8,
+    "volume": 59593.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 1704.8,
+    "high": 1704.8,
+    "low": 1650.0,
+    "close": 1653.7,
+    "volume": 53184.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 1664.7,
+    "high": 1664.7,
+    "low": 1645.1,
+    "close": 1656.2,
+    "volume": 86999.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 1650.0,
+    "high": 1668.9,
+    "low": 1650.0,
+    "close": 1658.5,
+    "volume": 75696.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 1666.7,
+    "high": 1666.7,
+    "low": 1586.3,
+    "close": 1606.9,
+    "volume": 283709.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 1527.8,
+    "high": 1622.5,
+    "low": 1526.9,
+    "close": 1595.3,
+    "volume": 75547.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 1561.9,
+    "high": 1594.4,
+    "low": 1547.5,
+    "close": 1577.0,
+    "volume": 118051.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 1582.3,
+    "high": 1616.0,
+    "low": 1571.2,
+    "close": 1608.9,
+    "volume": 64930.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 1585.6,
+    "high": 1623.9,
+    "low": 1585.4,
+    "close": 1604.9,
+    "volume": 22875.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 1604.9,
+    "high": 1604.9,
+    "low": 1560.2,
+    "close": 1582.2,
+    "volume": 36137.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 1590.0,
+    "high": 1607.6,
+    "low": 1570.0,
+    "close": 1573.8,
+    "volume": 55793.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 1574.8,
+    "high": 1585.0,
+    "low": 1526.9,
+    "close": 1536.2,
+    "volume": 53872.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 1513.2,
+    "high": 1536.9,
+    "low": 1501.6,
+    "close": 1521.9,
+    "volume": 46112.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 1505.0,
+    "high": 1517.8,
+    "low": 1464.5,
+    "close": 1472.5,
+    "volume": 218280.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 1472.5,
+    "high": 1498.6,
+    "low": 1450.0,
+    "close": 1486.4,
+    "volume": 140666.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 1486.4,
+    "high": 1540.0,
+    "low": 1480.0,
+    "close": 1531.0,
+    "volume": 130919.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 1540.1,
+    "high": 1599.0,
+    "low": 1520.6,
+    "close": 1593.6,
+    "volume": 129206.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 1584.3,
+    "high": 1618.6,
+    "low": 1555.4,
+    "close": 1591.4,
+    "volume": 467816.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 1599.8,
+    "high": 1611.1,
+    "low": 1566.0,
+    "close": 1584.1,
+    "volume": 378441.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 1553.0,
+    "high": 1593.0,
+    "low": 1530.9,
+    "close": 1575.7,
+    "volume": 113304.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 1575.7,
+    "high": 1599.8,
+    "low": 1524.1,
+    "close": 1581.2,
+    "volume": 245384.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 1586.0,
+    "high": 1605.5,
+    "low": 1576.0,
+    "close": 1583.2,
+    "volume": 151504.0,
+    "symbol": "BHARTIHEXA",
+    "source": "dhan_daily"
+  }
+]

@@ -1,0 +1,82 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - heading "AlgoPine V1" [level=1] [ref=e6]
+    - paragraph [ref=e7]: TradingView-like local backtesting workspace over your existing India-market data.
+  - generic [ref=e8]:
+    - complementary [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: Strategy
+        - combobox [ref=e12]:
+          - option "EMA Crossover Pine" [selected]
+          - option "EMA Crossover Python"
+        - generic [ref=e13]: pine v4
+      - generic [ref=e14]:
+        - generic [ref=e15]: Source Editor
+        - textbox [ref=e16]: //@version=5 strategy("EMA Crossover", overlay=true) fast = input.int(9, "Fast EMA") slow = input.int(21, "Slow EMA") fast_ma = ta.ema(close, fast) slow_ma = ta.ema(close, slow) longCondition = ta.crossover(fast_ma, slow_ma) shortCondition = ta.crossunder(fast_ma, slow_ma) if longCondition strategy.entry("Long", strategy.long) if shortCondition strategy.entry("Short", strategy.short)
+        - button "Save as New Version" [ref=e17] [cursor=pointer]
+      - generic [ref=e18]:
+        - generic [ref=e19]: Segment
+        - combobox [ref=e20]:
+          - option "Index" [selected]
+          - option "Equity"
+          - option "Options"
+        - generic [ref=e21]: Instrument
+        - combobox [ref=e22]:
+          - option "BANKNIFTY"
+          - option "NIFTY" [selected]
+        - generic [ref=e23]: Timeframe
+        - combobox [ref=e24]:
+          - option "1m"
+          - option "3m"
+          - option "5m" [selected]
+          - option "15m"
+          - option "30m"
+          - option "45m"
+          - option "1h"
+          - option "1d"
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - text: Start
+            - textbox [ref=e27]: 2025-09-08
+          - generic [ref=e28]:
+            - text: End
+            - textbox [ref=e29]: 2025-10-15
+      - generic [ref=e30]:
+        - generic [ref=e31]: Strategy Inputs
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]: Fast EMA
+            - spinbutton "Fast EMA" [ref=e35]: "9"
+          - generic [ref=e36]:
+            - generic [ref=e37]: Slow EMA
+            - spinbutton "Slow EMA" [ref=e38]: "21"
+      - button "Run Backtest" [ref=e39] [cursor=pointer]
+    - generic [ref=e40]:
+      - generic [ref=e42]:
+        - heading "NIFTY 5m" [level=2] [ref=e43]
+        - paragraph [ref=e44]: Run a strategy to populate the chart and tester dock.
+      - table [ref=e47]:
+        - row "Charting by TradingView" [ref=e48]:
+          - cell
+          - cell "Charting by TradingView" [ref=e49]:
+            - link "Charting by TradingView" [ref=e53] [cursor=pointer]:
+              - /url: https://www.tradingview.com/?utm_medium=lwc-link&utm_campaign=lwc-chart&utm_source=127.0.0.1/
+              - img [ref=e54]
+          - cell
+        - row [ref=e58]:
+          - cell
+          - cell [ref=e59]
+          - cell
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - button "Overview" [ref=e65] [cursor=pointer]
+          - button "Metrics" [ref=e66] [cursor=pointer]
+          - button "List of trades" [ref=e67] [cursor=pointer]
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - heading "Run Context" [level=3] [ref=e70]
+            - generic [ref=e71]: "{}"
+          - generic [ref=e72]:
+            - heading "Strategy Snapshot" [level=3] [ref=e73]
+            - generic [ref=e74]: "{}"
+          - heading "Performance" [level=3] [ref=e76]

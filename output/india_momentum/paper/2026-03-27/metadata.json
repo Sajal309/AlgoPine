@@ -1,0 +1,15 @@
+{
+  "run_id": "paper-20260328215647500862",
+  "trade_date": "2026-03-27",
+  "scan_date": "2026-03-25",
+  "regime": {
+    "label": "weak",
+    "risk_multiplier": 0.0,
+    "benchmark_close": 23306.45,
+    "dma20": 23964.145,
+    "dma50": 24902.522999999997
+  },
+  "candidate_count": 8,
+  "trades": 0,
+  "signals": 0
+}

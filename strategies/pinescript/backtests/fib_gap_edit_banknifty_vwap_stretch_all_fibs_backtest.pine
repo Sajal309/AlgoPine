@@ -1,0 +1,378 @@
+//@version=6
+// Bank Nifty backtest companion for the VWAP-distance reversal variant.
+// Notes:
+// 1. All Fibonacci pivot levels are always considered for confirmation. There are no per-level enable toggles.
+// 2. Backtest setup triggers use the completed 15m wick extreme versus the completed 15m VWAP.
+// 3. A later 15m close through a previously triggered pivot confirms the setup.
+// 4. Entries execute only on a later 5m retest of the armed pivot.
+
+strategy(
+     "fib gap edit - banknifty vwap stretch all fibs backtest",
+     overlay=true,
+     calc_on_every_tick=false,
+     calc_on_order_fills=true,
+     process_orders_on_close=false,
+     pyramiding=0,
+     initial_capital=100000
+)
+
+enableLong           = input.bool(true, "Enable Long")
+enableShort          = input.bool(true, "Enable Short")
+sessionMorning       = input.session("1100-1200", "Morning Session")
+sessionAfternoon     = input.session("1300-1430", "Afternoon Session")
+eodHour              = input.int(15, "EOD Exit Hour", minval=0, maxval=23)
+eodMinute            = input.int(15, "EOD Exit Minute", minval=0, maxval=59)
+priceVwapDistancePct = input.float(0.6, "Min Price-VWAP Distance %", minval=0.0, step=0.05)
+atrLength            = input.int(10, "ATR Length", minval=1)
+initialAtrMult       = input.float(1.0, "Initial ATR Multiplier", minval=0.1, step=0.1)
+trailAtrMult         = input.float(1.0, "Trailing ATR Multiplier", minval=0.1, step=0.1)
+maxTradesPerSession  = input.int(1, "Max Trades Per Session", minval=0)
+
+isFiveMinuteChart  = timeframe.isminutes and timeframe.multiplier == 5
+inMorningSession   = not na(time(timeframe.period, sessionMorning))
+inAfternoonSession = not na(time(timeframe.period, sessionAfternoon))
+inEntrySession     = inMorningSession or inAfternoonSession
+
+prevDayHigh  = request.security(syminfo.tickerid, "D", high[1], lookahead=barmerge.lookahead_on)
+prevDayLow   = request.security(syminfo.tickerid, "D", low[1], lookahead=barmerge.lookahead_on)
+prevDayClose = request.security(syminfo.tickerid, "D", close[1], lookahead=barmerge.lookahead_on)
+
+pp       = (prevDayHigh + prevDayLow + prevDayClose) / 3.0
+dayRange = prevDayHigh - prevDayLow
+
+fibPivot = pp
+fibR1    = pp + 0.382 * dayRange
+fibR2    = pp + 0.618 * dayRange
+fibR3    = pp + 1.000 * dayRange
+fibS1    = pp - 0.382 * dayRange
+fibS2    = pp - 0.618 * dayRange
+fibS3    = pp - 1.000 * dayRange
+
+signalWindowTime = time("15")
+newSignalBar     = ta.change(signalWindowTime) != 0
+high15           = request.security(syminfo.tickerid, "15", high[1], lookahead=barmerge.lookahead_on)
+low15            = request.security(syminfo.tickerid, "15", low[1], lookahead=barmerge.lookahead_on)
+close15          = request.security(syminfo.tickerid, "15", close[1], lookahead=barmerge.lookahead_on)
+vwap15           = request.security(syminfo.tickerid, "15", ta.vwap(hlc3)[1], lookahead=barmerge.lookahead_on)
+
+atrValue = ta.atr(atrLength)
+priceVwapDistanceRatio = priceVwapDistancePct / 100.0
+
+confirmLongPivot(float level, bool triggered, float currentBest) =>
+    bool valid = triggered and not na(close15) and close15 > level
+    valid and (na(currentBest) or level > currentBest) ? level : currentBest
+
+confirmShortPivot(float level, bool triggered, float currentBest) =>
+    bool valid = triggered and not na(close15) and close15 < level
+    valid and (na(currentBest) or level < currentBest) ? level : currentBest
+
+var bool longTrigS3        = false
+var bool longTrigS2        = false
+var bool longTrigS1        = false
+var bool longTrigPivot     = false
+var bool longTrigR1        = false
+var bool longTrigR2        = false
+var bool longTrigR3        = false
+var bool shortTrigS3       = false
+var bool shortTrigS2       = false
+var bool shortTrigS1       = false
+var bool shortTrigPivot    = false
+var bool shortTrigR1       = false
+var bool shortTrigR2       = false
+var bool shortTrigR3       = false
+var string armedDirection  = ""
+var float armedPivot       = na
+var int armedBarIndex      = na
+var float entryPriceState  = na
+var float extremeSinceEntry = na
+var float initialAtrStop   = na
+var int morningTradeCount  = 0
+var int afternoonTradeCount = 0
+
+newDay = ta.change(time("D")) != 0
+if newDay
+    longTrigS3 := false
+    longTrigS2 := false
+    longTrigS1 := false
+    longTrigPivot := false
+    longTrigR1 := false
+    longTrigR2 := false
+    longTrigR3 := false
+    shortTrigS3 := false
+    shortTrigS2 := false
+    shortTrigS1 := false
+    shortTrigPivot := false
+    shortTrigR1 := false
+    shortTrigR2 := false
+    shortTrigR3 := false
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+    morningTradeCount := 0
+    afternoonTradeCount := 0
+
+if not inEntrySession and strategy.position_size == 0
+    longTrigS3 := false
+    longTrigS2 := false
+    longTrigS1 := false
+    longTrigPivot := false
+    longTrigR1 := false
+    longTrigR2 := false
+    longTrigR3 := false
+    shortTrigS3 := false
+    shortTrigS2 := false
+    shortTrigS1 := false
+    shortTrigPivot := false
+    shortTrigR1 := false
+    shortTrigR2 := false
+    shortTrigR3 := false
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+
+canTradeCurrentSession = inMorningSession ? morningTradeCount < maxTradesPerSession : inAfternoonSession ? afternoonTradeCount < maxTradesPerSession : false
+
+if strategy.position_size == 0 and armedDirection == "" and newSignalBar and inEntrySession and canTradeCurrentSession and not na(vwap15) and vwap15 != 0
+    newLongTrigS3 = enableLong and low15 <= vwap15 * (1.0 - priceVwapDistanceRatio) and low15 <= fibS3
+    newLongTrigS2 = enableLong and low15 <= vwap15 * (1.0 - priceVwapDistanceRatio) and low15 <= fibS2
+    newLongTrigS1 = enableLong and low15 <= vwap15 * (1.0 - priceVwapDistanceRatio) and low15 <= fibS1
+    newLongTrigPivot = enableLong and low15 <= vwap15 * (1.0 - priceVwapDistanceRatio) and low15 <= fibPivot
+    newLongTrigR1 = enableLong and low15 <= vwap15 * (1.0 - priceVwapDistanceRatio) and low15 <= fibR1
+    newLongTrigR2 = enableLong and low15 <= vwap15 * (1.0 - priceVwapDistanceRatio) and low15 <= fibR2
+    newLongTrigR3 = enableLong and low15 <= vwap15 * (1.0 - priceVwapDistanceRatio) and low15 <= fibR3
+
+    newShortTrigS3 = enableShort and high15 >= vwap15 * (1.0 + priceVwapDistanceRatio) and high15 >= fibS3
+    newShortTrigS2 = enableShort and high15 >= vwap15 * (1.0 + priceVwapDistanceRatio) and high15 >= fibS2
+    newShortTrigS1 = enableShort and high15 >= vwap15 * (1.0 + priceVwapDistanceRatio) and high15 >= fibS1
+    newShortTrigPivot = enableShort and high15 >= vwap15 * (1.0 + priceVwapDistanceRatio) and high15 >= fibPivot
+    newShortTrigR1 = enableShort and high15 >= vwap15 * (1.0 + priceVwapDistanceRatio) and high15 >= fibR1
+    newShortTrigR2 = enableShort and high15 >= vwap15 * (1.0 + priceVwapDistanceRatio) and high15 >= fibR2
+    newShortTrigR3 = enableShort and high15 >= vwap15 * (1.0 + priceVwapDistanceRatio) and high15 >= fibR3
+
+    hasNewLongTrigger = newLongTrigS3 or newLongTrigS2 or newLongTrigS1 or newLongTrigPivot or newLongTrigR1 or newLongTrigR2 or newLongTrigR3
+    hasNewShortTrigger = newShortTrigS3 or newShortTrigS2 or newShortTrigS1 or newShortTrigPivot or newShortTrigR1 or newShortTrigR2 or newShortTrigR3
+
+    if hasNewLongTrigger and hasNewShortTrigger
+        longTrigS3 := false
+        longTrigS2 := false
+        longTrigS1 := false
+        longTrigPivot := false
+        longTrigR1 := false
+        longTrigR2 := false
+        longTrigR3 := false
+        shortTrigS3 := false
+        shortTrigS2 := false
+        shortTrigS1 := false
+        shortTrigPivot := false
+        shortTrigR1 := false
+        shortTrigR2 := false
+        shortTrigR3 := false
+    else
+        if hasNewLongTrigger
+            shortTrigS3 := false
+            shortTrigS2 := false
+            shortTrigS1 := false
+            shortTrigPivot := false
+            shortTrigR1 := false
+            shortTrigR2 := false
+            shortTrigR3 := false
+        if hasNewShortTrigger
+            longTrigS3 := false
+            longTrigS2 := false
+            longTrigS1 := false
+            longTrigPivot := false
+            longTrigR1 := false
+            longTrigR2 := false
+            longTrigR3 := false
+
+        longTrigS3 := longTrigS3 or newLongTrigS3
+        longTrigS2 := longTrigS2 or newLongTrigS2
+        longTrigS1 := longTrigS1 or newLongTrigS1
+        longTrigPivot := longTrigPivot or newLongTrigPivot
+        longTrigR1 := longTrigR1 or newLongTrigR1
+        longTrigR2 := longTrigR2 or newLongTrigR2
+        longTrigR3 := longTrigR3 or newLongTrigR3
+        shortTrigS3 := shortTrigS3 or newShortTrigS3
+        shortTrigS2 := shortTrigS2 or newShortTrigS2
+        shortTrigS1 := shortTrigS1 or newShortTrigS1
+        shortTrigPivot := shortTrigPivot or newShortTrigPivot
+        shortTrigR1 := shortTrigR1 or newShortTrigR1
+        shortTrigR2 := shortTrigR2 or newShortTrigR2
+        shortTrigR3 := shortTrigR3 or newShortTrigR3
+
+float candidateLongPivot = na
+candidateLongPivot := confirmLongPivot(fibS3, longTrigS3, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibS2, longTrigS2, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibS1, longTrigS1, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibPivot, longTrigPivot, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibR1, longTrigR1, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibR2, longTrigR2, candidateLongPivot)
+candidateLongPivot := confirmLongPivot(fibR3, longTrigR3, candidateLongPivot)
+
+float candidateShortPivot = na
+candidateShortPivot := confirmShortPivot(fibS3, shortTrigS3, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibS2, shortTrigS2, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibS1, shortTrigS1, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibPivot, shortTrigPivot, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibR1, shortTrigR1, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibR2, shortTrigR2, candidateShortPivot)
+candidateShortPivot := confirmShortPivot(fibR3, shortTrigR3, candidateShortPivot)
+
+longSignalReady  = enableLong and not na(candidateLongPivot)
+shortSignalReady = enableShort and not na(candidateShortPivot)
+
+if strategy.position_size == 0 and armedDirection == "" and newSignalBar
+    if inEntrySession and canTradeCurrentSession
+        if longSignalReady and not shortSignalReady
+            armedDirection := "long"
+            armedPivot := candidateLongPivot
+            armedBarIndex := bar_index
+            longTrigS3 := false
+            longTrigS2 := false
+            longTrigS1 := false
+            longTrigPivot := false
+            longTrigR1 := false
+            longTrigR2 := false
+            longTrigR3 := false
+            shortTrigS3 := false
+            shortTrigS2 := false
+            shortTrigS1 := false
+            shortTrigPivot := false
+            shortTrigR1 := false
+            shortTrigR2 := false
+            shortTrigR3 := false
+        else if shortSignalReady and not longSignalReady
+            armedDirection := "short"
+            armedPivot := candidateShortPivot
+            armedBarIndex := bar_index
+            longTrigS3 := false
+            longTrigS2 := false
+            longTrigS1 := false
+            longTrigPivot := false
+            longTrigR1 := false
+            longTrigR2 := false
+            longTrigR3 := false
+            shortTrigS3 := false
+            shortTrigS2 := false
+            shortTrigS1 := false
+            shortTrigPivot := false
+            shortTrigR1 := false
+            shortTrigR2 := false
+            shortTrigR3 := false
+        else if longSignalReady or shortSignalReady
+            longTrigS3 := false
+            longTrigS2 := false
+            longTrigS1 := false
+            longTrigPivot := false
+            longTrigR1 := false
+            longTrigR2 := false
+            longTrigR3 := false
+            shortTrigS3 := false
+            shortTrigS2 := false
+            shortTrigS1 := false
+            shortTrigPivot := false
+            shortTrigR1 := false
+            shortTrigR2 := false
+            shortTrigR3 := false
+
+retestTouch     = not na(armedPivot) and low <= armedPivot and high >= armedPivot
+retestBarReady  = not na(armedBarIndex) and bar_index > armedBarIndex
+allowLongEntry  = isFiveMinuteChart and strategy.position_size == 0 and armedDirection == "long" and inEntrySession and canTradeCurrentSession and retestBarReady and retestTouch
+allowShortEntry = isFiveMinuteChart and strategy.position_size == 0 and armedDirection == "short" and inEntrySession and canTradeCurrentSession and retestBarReady and retestTouch
+
+if allowLongEntry
+    float longEntryPivot = armedPivot
+    float plannedLongStop = armedPivot - atrValue * initialAtrMult
+    strategy.entry("Long", strategy.long, limit=armedPivot)
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+    entryPriceState := longEntryPivot
+    extremeSinceEntry := high
+    initialAtrStop := plannedLongStop
+    if inMorningSession
+        morningTradeCount += 1
+    if inAfternoonSession
+        afternoonTradeCount += 1
+
+if allowShortEntry
+    float shortEntryPivot = armedPivot
+    float plannedShortStop = armedPivot + atrValue * initialAtrMult
+    strategy.entry("Short", strategy.short, limit=armedPivot)
+    armedDirection := ""
+    armedPivot := na
+    armedBarIndex := na
+    entryPriceState := shortEntryPivot
+    extremeSinceEntry := low
+    initialAtrStop := plannedShortStop
+    if inMorningSession
+        morningTradeCount += 1
+    if inAfternoonSession
+        afternoonTradeCount += 1
+
+float activeStopPlot = na
+
+inLongTrade  = strategy.position_size > 0
+inShortTrade = strategy.position_size < 0
+
+if inLongTrade
+    extremeSinceEntry := na(extremeSinceEntry) ? high : math.max(extremeSinceEntry, high)
+
+    if na(entryPriceState)
+        entryPriceState := strategy.position_avg_price
+    if na(initialAtrStop)
+        initialAtrStop := strategy.position_avg_price - atrValue * initialAtrMult
+
+    atrTrailLong = extremeSinceEntry - atrValue * trailAtrMult
+    activeStopLong = math.max(initialAtrStop, atrTrailLong)
+    activeStopPlot := activeStopLong
+    strategy.exit("Long Exit", "Long", stop=activeStopLong)
+
+if inShortTrade
+    extremeSinceEntry := na(extremeSinceEntry) ? low : math.min(extremeSinceEntry, low)
+
+    if na(entryPriceState)
+        entryPriceState := strategy.position_avg_price
+    if na(initialAtrStop)
+        initialAtrStop := strategy.position_avg_price + atrValue * initialAtrMult
+
+    atrTrailShort = extremeSinceEntry + atrValue * trailAtrMult
+    activeStopShort = math.min(initialAtrStop, atrTrailShort)
+    activeStopPlot := activeStopShort
+    strategy.exit("Short Exit", "Short", stop=activeStopShort)
+
+eodReferenceTime = barstate.isrealtime ? timenow : time_close
+eodTimestamp = timestamp(
+     syminfo.timezone,
+     year(eodReferenceTime, syminfo.timezone),
+     month(eodReferenceTime, syminfo.timezone),
+     dayofmonth(eodReferenceTime, syminfo.timezone),
+     eodHour,
+     eodMinute
+)
+eodExitNow = eodReferenceTime >= eodTimestamp
+
+if inLongTrade and eodExitNow
+    strategy.close("Long", comment="EOD Exit", immediately=true)
+
+if inShortTrade and eodExitNow
+    strategy.close("Short", comment="EOD Exit", immediately=true)
+
+if strategy.position_size == 0
+    entryPriceState := na
+    extremeSinceEntry := na
+    initialAtrStop := na
+    activeStopPlot := na
+
+plot(fibPivot, "Fib Pivot", color=color.yellow, linewidth=2)
+plot(fibR1, "Fib R1", color=color.new(color.green, 0))
+plot(fibR2, "Fib R2", color=color.new(color.green, 20))
+plot(fibR3, "Fib R3", color=color.new(color.green, 40))
+plot(fibS1, "Fib S1", color=color.new(color.red, 0))
+plot(fibS2, "Fib S2", color=color.new(color.red, 20))
+plot(fibS3, "Fib S3", color=color.new(color.red, 40))
+
+plot(armedPivot, "Armed Fib Entry Pivot", color=color.orange, linewidth=2, style=plot.style_linebr)
+plot(activeStopPlot, "Active ATR Stop", color=color.fuchsia, linewidth=2, style=plot.style_linebr)
+
+bgcolor(not isFiveMinuteChart ? color.new(color.red, 85) : na, title="Use 5m Chart")

@@ -1,0 +1,40 @@
+[dhan]
+client_id = "1110998323"
+access_token_path = "/Users/sajal/Documents/AlgoPine/.secrets/dhan_token.json"
+access_token = ""
+underlying_security_id = "13"
+underlying_exchange_segment = "IDX_I"
+option_exchange_segment = "NSE_FNO"
+option_instrument = "OPTIDX"
+market_feed_request_code = 15
+
+[strategy]
+underlying_symbol = "NIFTY"
+session_morning = "0930-1215"
+session_afternoon = "1430-1515"
+eod_hour = 15
+eod_minute = 15
+atr_length = 10
+initial_atr_mult = 0.0
+trail_atr_mult = 1.5
+max_trades_per_session = 0
+max_pivot_vwap_gap_pct = 0.25
+enable_fib_gap_filter = false
+min_fib_gap_points = 100.0
+max_fib_gap_points = 275.0
+order_quantity = 1
+atm_strike_step = 50
+expiry_flag = "WEEK"
+expiry_code = 0
+timezone = "Asia/Kolkata"
+
+[runtime]
+mode = "paper"
+capture_live_ticks = false
+
+[paths]
+root = "/Users/sajal/Documents/AlgoPine"
+sqlite_path = "/Users/sajal/Documents/AlgoPine/data/sqlite/engine.db"
+parquet_root = "/Users/sajal/Documents/AlgoPine/data/parquet_fresh_nifty_2026-04-01"
+output_root = "/Users/sajal/Documents/AlgoPine/output/backtests"
+logs_root = "/Users/sajal/Documents/AlgoPine/logs"

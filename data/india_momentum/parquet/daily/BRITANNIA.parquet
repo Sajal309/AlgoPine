@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 5838.5,
+    "high": 5873.0,
+    "low": 5779.0,
+    "close": 5846.5,
+    "volume": 210421.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 5840.0,
+    "high": 5920.5,
+    "low": 5823.0,
+    "close": 5891.5,
+    "volume": 492611.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 5891.0,
+    "high": 5928.5,
+    "low": 5865.0,
+    "close": 5908.0,
+    "volume": 399664.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 6201.0,
+    "high": 6336.0,
+    "low": 6053.5,
+    "close": 6083.0,
+    "volume": 1385580.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 6066.0,
+    "high": 6104.5,
+    "low": 5998.5,
+    "close": 6076.0,
+    "volume": 352302.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 6117.5,
+    "high": 6178.0,
+    "low": 6065.0,
+    "close": 6115.5,
+    "volume": 250083.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 6116.0,
+    "high": 6165.0,
+    "low": 6088.0,
+    "close": 6142.5,
+    "volume": 216456.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 6144.5,
+    "high": 6238.5,
+    "low": 6117.0,
+    "close": 6199.0,
+    "volume": 346491.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 6180.0,
+    "high": 6319.5,
+    "low": 6150.0,
+    "close": 6300.5,
+    "volume": 406083.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 6276.0,
+    "high": 6285.5,
+    "low": 6207.0,
+    "close": 6247.0,
+    "volume": 212051.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 6250.0,
+    "high": 6270.0,
+    "low": 6202.5,
+    "close": 6212.0,
+    "volume": 166253.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 6219.5,
+    "high": 6225.0,
+    "low": 6180.0,
+    "close": 6202.5,
+    "volume": 261236.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 6202.5,
+    "high": 6205.0,
+    "low": 6035.0,
+    "close": 6097.5,
+    "volume": 713445.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 6105.0,
+    "high": 6129.0,
+    "low": 6062.0,
+    "close": 6100.5,
+    "volume": 267540.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 6105.5,
+    "high": 6110.0,
+    "low": 6048.0,
+    "close": 6069.5,
+    "volume": 345995.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 6075.0,
+    "high": 6108.0,
+    "low": 6025.0,
+    "close": 6056.5,
+    "volume": 394394.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 6066.5,
+    "high": 6069.5,
+    "low": 5927.0,
+    "close": 5934.0,
+    "volume": 333112.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 5935.0,
+    "high": 6050.0,
+    "low": 5905.5,
+    "close": 5970.5,
+    "volume": 360372.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 5970.5,
+    "high": 6036.0,
+    "low": 5939.5,
+    "close": 5953.5,
+    "volume": 374676.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 5955.0,
+    "high": 5980.5,
+    "low": 5900.0,
+    "close": 5920.5,
+    "volume": 189383.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 5900.0,
+    "high": 5990.0,
+    "low": 5841.0,
+    "close": 5929.0,
+    "volume": 259852.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 5953.0,
+    "high": 6031.0,
+    "low": 5917.5,
+    "close": 5991.0,
+    "volume": 298070.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 5960.5,
+    "high": 6018.0,
+    "low": 5904.0,
+    "close": 5966.5,
+    "volume": 324111.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 5965.0,
+    "high": 6014.0,
+    "low": 5931.5,
+    "close": 5992.5,
+    "volume": 268735.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 6015.5,
+    "high": 6034.0,
+    "low": 5957.5,
+    "close": 6011.0,
+    "volume": 197199.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 6012.0,
+    "high": 6036.0,
+    "low": 5867.0,
+    "close": 5887.0,
+    "volume": 240923.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 5855.0,
+    "high": 5902.0,
+    "low": 5801.5,
+    "close": 5836.0,
+    "volume": 239639.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 5836.0,
+    "high": 5893.0,
+    "low": 5795.5,
+    "close": 5876.0,
+    "volume": 231585.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 5874.5,
+    "high": 5920.0,
+    "low": 5858.5,
+    "close": 5871.5,
+    "volume": 228395.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 5871.5,
+    "high": 5953.0,
+    "low": 5848.0,
+    "close": 5862.0,
+    "volume": 238217.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 5869.0,
+    "high": 5885.0,
+    "low": 5794.0,
+    "close": 5800.5,
+    "volume": 176227.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 5815.0,
+    "high": 5880.5,
+    "low": 5782.0,
+    "close": 5857.5,
+    "volume": 221062.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 5876.0,
+    "high": 6040.5,
+    "low": 5858.0,
+    "close": 6025.5,
+    "volume": 364305.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 6037.0,
+    "high": 6149.0,
+    "low": 5994.0,
+    "close": 6083.0,
+    "volume": 392965.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 6124.0,
+    "high": 6148.0,
+    "low": 6062.5,
+    "close": 6070.0,
+    "volume": 181283.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 6108.0,
+    "high": 6108.0,
+    "low": 6050.0,
+    "close": 6075.0,
+    "volume": 9159.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 6075.0,
+    "high": 6145.0,
+    "low": 6049.0,
+    "close": 6068.0,
+    "volume": 255605.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 6068.0,
+    "high": 6069.5,
+    "low": 5987.0,
+    "close": 6053.0,
+    "volume": 82081.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 6053.0,
+    "high": 6053.0,
+    "low": 5811.5,
+    "close": 5912.0,
+    "volume": 433152.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 5939.0,
+    "high": 5939.0,
+    "low": 5806.5,
+    "close": 5861.0,
+    "volume": 392984.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 5894.0,
+    "high": 5906.0,
+    "low": 5840.0,
+    "close": 5852.5,
+    "volume": 119742.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 5850.0,
+    "high": 5869.5,
+    "low": 5792.0,
+    "close": 5859.5,
+    "volume": 258697.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 5878.0,
+    "high": 5905.0,
+    "low": 5825.0,
+    "close": 5836.5,
+    "volume": 264794.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 5834.0,
+    "high": 5899.5,
+    "low": 5775.0,
+    "close": 5820.5,
+    "volume": 279737.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 5820.5,
+    "high": 5920.0,
+    "low": 5805.0,
+    "close": 5892.5,
+    "volume": 363441.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 6186.0,
+    "high": 6191.5,
+    "low": 5993.5,
+    "close": 6013.5,
+    "volume": 1038063.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 5970.0,
+    "high": 6169.5,
+    "low": 5913.5,
+    "close": 6157.5,
+    "volume": 715809.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 6190.0,
+    "high": 6261.5,
+    "low": 6121.5,
+    "close": 6133.5,
+    "volume": 395489.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 5950.0,
+    "high": 5965.0,
+    "low": 5723.0,
+    "close": 5950.5,
+    "volume": 2154927.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 5950.5,
+    "high": 5970.0,
+    "low": 5841.0,
+    "close": 5880.0,
+    "volume": 609987.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 5902.0,
+    "high": 5918.0,
+    "low": 5835.5,
+    "close": 5851.5,
+    "volume": 361321.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 5851.0,
+    "high": 5851.0,
+    "low": 5750.0,
+    "close": 5803.5,
+    "volume": 415356.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 5803.5,
+    "high": 5850.0,
+    "low": 5782.0,
+    "close": 5830.5,
+    "volume": 332821.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 5818.0,
+    "high": 5862.0,
+    "low": 5805.5,
+    "close": 5840.0,
+    "volume": 262201.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 5850.0,
+    "high": 5882.5,
+    "low": 5804.5,
+    "close": 5874.5,
+    "volume": 280409.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 5882.0,
+    "high": 5900.0,
+    "low": 5763.5,
+    "close": 5819.0,
+    "volume": 641980.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 5816.0,
+    "high": 5855.0,
+    "low": 5764.5,
+    "close": 5813.0,
+    "volume": 320317.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 5815.0,
+    "high": 5849.0,
+    "low": 5785.0,
+    "close": 5815.5,
+    "volume": 696665.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 5815.5,
+    "high": 5878.0,
+    "low": 5790.0,
+    "close": 5867.0,
+    "volume": 309271.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 5865.0,
+    "high": 5904.5,
+    "low": 5843.0,
+    "close": 5880.5,
+    "volume": 157291.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 5890.5,
+    "high": 5900.0,
+    "low": 5815.5,
+    "close": 5826.5,
+    "volume": 156675.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 5826.5,
+    "high": 5852.0,
+    "low": 5795.0,
+    "close": 5846.0,
+    "volume": 220417.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 5825.0,
+    "high": 5856.0,
+    "low": 5800.0,
+    "close": 5813.5,
+    "volume": 199275.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 5792.0,
+    "high": 5894.0,
+    "low": 5792.0,
+    "close": 5875.5,
+    "volume": 290994.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 5908.0,
+    "high": 5908.0,
+    "low": 5812.0,
+    "close": 5824.5,
+    "volume": 308053.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 5840.0,
+    "high": 5882.5,
+    "low": 5824.5,
+    "close": 5876.5,
+    "volume": 239085.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 5855.0,
+    "high": 5974.0,
+    "low": 5838.5,
+    "close": 5961.0,
+    "volume": 244408.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 5961.0,
+    "high": 5985.0,
+    "low": 5825.0,
+    "close": 5847.5,
+    "volume": 185407.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 5850.0,
+    "high": 5893.0,
+    "low": 5780.0,
+    "close": 5884.0,
+    "volume": 174714.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 5904.0,
+    "high": 5966.0,
+    "low": 5812.0,
+    "close": 5828.5,
+    "volume": 329466.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 5840.0,
+    "high": 5895.0,
+    "low": 5813.0,
+    "close": 5847.0,
+    "volume": 115481.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 5848.0,
+    "high": 5925.5,
+    "low": 5830.0,
+    "close": 5915.5,
+    "volume": 202721.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 5915.5,
+    "high": 6055.0,
+    "low": 5857.0,
+    "close": 6038.0,
+    "volume": 244119.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 6059.5,
+    "high": 6145.0,
+    "low": 6032.0,
+    "close": 6066.0,
+    "volume": 284337.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 6060.0,
+    "high": 6116.0,
+    "low": 6051.0,
+    "close": 6096.0,
+    "volume": 298257.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 6132.0,
+    "high": 6134.5,
+    "low": 6012.5,
+    "close": 6040.5,
+    "volume": 199067.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 6020.0,
+    "high": 6116.0,
+    "low": 5992.5,
+    "close": 6103.0,
+    "volume": 179450.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 6102.5,
+    "high": 6102.5,
+    "low": 6066.0,
+    "close": 6083.0,
+    "volume": 206588.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 6083.0,
+    "high": 6119.0,
+    "low": 6030.0,
+    "close": 6061.0,
+    "volume": 216840.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 6065.0,
+    "high": 6078.0,
+    "low": 6004.0,
+    "close": 6030.0,
+    "volume": 97580.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 6006.5,
+    "high": 6069.5,
+    "low": 6002.0,
+    "close": 6032.5,
+    "volume": 65992.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 6039.0,
+    "high": 6065.5,
+    "low": 6005.0,
+    "close": 6041.5,
+    "volume": 103209.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 6045.0,
+    "high": 6045.5,
+    "low": 5980.0,
+    "close": 6013.0,
+    "volume": 205456.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 6013.0,
+    "high": 6070.0,
+    "low": 5995.0,
+    "close": 6031.0,
+    "volume": 179577.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 6031.0,
+    "high": 6063.0,
+    "low": 5992.0,
+    "close": 6009.5,
+    "volume": 138484.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 6009.5,
+    "high": 6033.0,
+    "low": 5941.5,
+    "close": 5984.5,
+    "volume": 265702.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 5970.0,
+    "high": 6092.0,
+    "low": 5930.5,
+    "close": 6026.5,
+    "volume": 468880.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 6040.0,
+    "high": 6142.5,
+    "low": 5948.5,
+    "close": 6129.5,
+    "volume": 300112.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 6200.0,
+    "high": 6271.0,
+    "low": 6157.5,
+    "close": 6185.0,
+    "volume": 437361.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 6155.0,
+    "high": 6158.5,
+    "low": 5945.5,
+    "close": 6033.5,
+    "volume": 641813.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 6033.5,
+    "high": 6106.5,
+    "low": 5930.0,
+    "close": 5977.5,
+    "volume": 139764.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 5977.5,
+    "high": 6000.5,
+    "low": 5905.0,
+    "close": 5943.5,
+    "volume": 228799.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 5930.0,
+    "high": 5970.0,
+    "low": 5896.0,
+    "close": 5918.0,
+    "volume": 327794.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 5893.5,
+    "high": 5945.5,
+    "low": 5868.0,
+    "close": 5906.5,
+    "volume": 307200.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 5875.0,
+    "high": 5944.0,
+    "low": 5862.0,
+    "close": 5898.5,
+    "volume": 453904.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 5898.5,
+    "high": 5970.0,
+    "low": 5879.0,
+    "close": 5943.5,
+    "volume": 145915.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 5943.5,
+    "high": 5994.5,
+    "low": 5862.0,
+    "close": 5884.0,
+    "volume": 350070.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 5870.0,
+    "high": 5899.0,
+    "low": 5787.0,
+    "close": 5802.5,
+    "volume": 662863.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 5850.0,
+    "high": 5975.0,
+    "low": 5819.0,
+    "close": 5932.0,
+    "volume": 435081.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 5950.0,
+    "high": 5964.0,
+    "low": 5813.5,
+    "close": 5835.0,
+    "volume": 142248.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 5839.0,
+    "high": 5925.0,
+    "low": 5805.0,
+    "close": 5886.0,
+    "volume": 1044402.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 5924.0,
+    "high": 5924.0,
+    "low": 5680.0,
+    "close": 5748.5,
+    "volume": 442618.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 5711.5,
+    "high": 5733.0,
+    "low": 5693.0,
+    "close": 5723.0,
+    "volume": 343244.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 5723.0,
+    "high": 5887.5,
+    "low": 5710.5,
+    "close": 5860.5,
+    "volume": 806045.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 5886.0,
+    "high": 5909.0,
+    "low": 5710.0,
+    "close": 5757.5,
+    "volume": 131755.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 5733.0,
+    "high": 5899.0,
+    "low": 5697.5,
+    "close": 5888.5,
+    "volume": 279213.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 5920.0,
+    "high": 5975.5,
+    "low": 5821.0,
+    "close": 5882.0,
+    "volume": 349825.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 5899.5,
+    "high": 5965.0,
+    "low": 5855.0,
+    "close": 5879.0,
+    "volume": 160343.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 5855.0,
+    "high": 5946.5,
+    "low": 5844.5,
+    "close": 5870.5,
+    "volume": 275290.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 5870.0,
+    "high": 5917.0,
+    "low": 5805.0,
+    "close": 5911.0,
+    "volume": 186858.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 5900.5,
+    "high": 5915.5,
+    "low": 5792.5,
+    "close": 5843.0,
+    "volume": 331118.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 5874.0,
+    "high": 5893.5,
+    "low": 5847.0,
+    "close": 5873.5,
+    "volume": 276901.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 6000.0,
+    "high": 6156.0,
+    "low": 5973.5,
+    "close": 6019.0,
+    "volume": 771051.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 6057.0,
+    "high": 6148.0,
+    "low": 6020.0,
+    "close": 6102.0,
+    "volume": 455997.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 6080.0,
+    "high": 6098.5,
+    "low": 5968.0,
+    "close": 5980.5,
+    "volume": 159821.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 5980.0,
+    "high": 6134.0,
+    "low": 5964.5,
+    "close": 6106.0,
+    "volume": 255274.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 6106.0,
+    "high": 6154.5,
+    "low": 6066.5,
+    "close": 6145.5,
+    "volume": 164220.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 6161.0,
+    "high": 6190.0,
+    "low": 6116.0,
+    "close": 6176.0,
+    "volume": 193569.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 6170.0,
+    "high": 6198.0,
+    "low": 6093.5,
+    "close": 6108.5,
+    "volume": 127940.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 6109.0,
+    "high": 6137.5,
+    "low": 6066.5,
+    "close": 6098.5,
+    "volume": 388361.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 6136.0,
+    "high": 6150.0,
+    "low": 6042.0,
+    "close": 6122.5,
+    "volume": 225252.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 6083.0,
+    "high": 6173.5,
+    "low": 6065.5,
+    "close": 6162.5,
+    "volume": 193510.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 6170.0,
+    "high": 6208.5,
+    "low": 6140.0,
+    "close": 6158.0,
+    "volume": 253773.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 6158.0,
+    "high": 6187.0,
+    "low": 6070.0,
+    "close": 6137.0,
+    "volume": 245317.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 6135.5,
+    "high": 6142.5,
+    "low": 5975.0,
+    "close": 6002.5,
+    "volume": 350612.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 5866.0,
+    "high": 6001.0,
+    "low": 5866.0,
+    "close": 5959.0,
+    "volume": 185417.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 5901.5,
+    "high": 5924.0,
+    "low": 5845.5,
+    "close": 5889.5,
+    "volume": 293377.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 5899.0,
+    "high": 5997.5,
+    "low": 5851.0,
+    "close": 5963.0,
+    "volume": 211179.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 5948.0,
+    "high": 6013.0,
+    "low": 5926.5,
+    "close": 5983.0,
+    "volume": 348722.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 5930.0,
+    "high": 5932.5,
+    "low": 5815.5,
+    "close": 5890.0,
+    "volume": 245594.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 5911.0,
+    "high": 5995.0,
+    "low": 5911.0,
+    "close": 5968.0,
+    "volume": 283327.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 5981.0,
+    "high": 5995.0,
+    "low": 5900.0,
+    "close": 5921.5,
+    "volume": 298621.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 5910.0,
+    "high": 5910.0,
+    "low": 5713.0,
+    "close": 5787.0,
+    "volume": 996754.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 5750.0,
+    "high": 5881.0,
+    "low": 5727.0,
+    "close": 5808.5,
+    "volume": 738522.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 5808.5,
+    "high": 5872.5,
+    "low": 5764.5,
+    "close": 5842.0,
+    "volume": 350827.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 5849.0,
+    "high": 5868.5,
+    "low": 5801.5,
+    "close": 5857.5,
+    "volume": 260165.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 5860.5,
+    "high": 5914.0,
+    "low": 5842.0,
+    "close": 5885.0,
+    "volume": 301564.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 5799.0,
+    "high": 5852.0,
+    "low": 5642.5,
+    "close": 5673.5,
+    "volume": 234382.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 5735.0,
+    "high": 5749.5,
+    "low": 5592.0,
+    "close": 5618.5,
+    "volume": 462806.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 5590.0,
+    "high": 5590.5,
+    "low": 5475.5,
+    "close": 5490.0,
+    "volume": 316325.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 5590.0,
+    "high": 5600.0,
+    "low": 5404.5,
+    "close": 5513.5,
+    "volume": 542905.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 5536.5,
+    "high": 5737.5,
+    "low": 5536.5,
+    "close": 5647.0,
+    "volume": 342559.0,
+    "symbol": "BRITANNIA",
+    "source": "dhan_daily"
+  }
+]

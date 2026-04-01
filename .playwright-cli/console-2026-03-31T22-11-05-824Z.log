@@ -1,0 +1,66 @@
+[     180ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:21608
+[     283ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/favicon.ico:0
+[  503972ms] Error: Value is undefined
+    at ensureDefined (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:567:11)
+    at ChartApi.removeSeries (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:12509:20)
+    at http://127.0.0.1:5173/src/components/ChartView.tsx:131:13
+    at safelyCallDestroy (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16796:13)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16923:19)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18282:17)
+    at commitPassiveUnmountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18263:15)
+    at commitPassiveUnmountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18254:15)
+    at commitPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18219:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:19542:11)
+[  504081ms] [ERROR] The above error occurred in the <ChartView> component:
+
+    at ChartView (http://127.0.0.1:5173/src/components/ChartView.tsx?t=1774995569039:27:29)
+    at section
+    at section
+    at main
+    at App (http://127.0.0.1:5173/src/App.tsx:34:39)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:14079
+[  504187ms] Error: Value is undefined
+    at ensureDefined (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:567:11)
+    at ChartApi.removeSeries (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:12509:20)
+    at http://127.0.0.1:5173/src/components/ChartView.tsx?t=1774995569039:131:13
+    at safelyCallDestroy (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16796:13)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16923:19)
+    at commitPassiveUnmountInsideDeletedTreeOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18333:17)
+    at commitPassiveUnmountEffectsInsideOfDeletedTree_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18295:13)
+    at commitPassiveUnmountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18231:19)
+    at commitPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18219:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:19542:11)
+[  504180ms] [ERROR] The above error occurred in the <ChartView> component:
+
+    at ChartView (http://127.0.0.1:5173/src/components/ChartView.tsx?t=1774995569039:27:29)
+    at section
+    at section
+    at main
+    at App (http://127.0.0.1:5173/src/App.tsx:34:39)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:14079
+[  504230ms] Error: Value is undefined
+    at ensureDefined (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:567:11)
+    at ChartApi.removeSeries (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:12509:20)
+    at http://127.0.0.1:5173/src/components/ChartView.tsx?t=1774995569039:131:13
+    at safelyCallDestroy (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16796:13)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16923:19)
+    at commitPassiveUnmountInsideDeletedTreeOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18333:17)
+    at commitPassiveUnmountEffectsInsideOfDeletedTree_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18295:13)
+    at commitPassiveUnmountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18231:19)
+    at commitPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18219:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:19542:11)
+[  504247ms] Error: Value is undefined
+    at ensureDefined (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:567:11)
+    at ChartApi.removeSeries (http://127.0.0.1:5173/node_modules/.vite/deps/lightweight-charts.js?v=ec62962c:12509:20)
+    at http://127.0.0.1:5173/src/components/ChartView.tsx:131:13
+    at safelyCallDestroy (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16796:13)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:16923:19)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18282:17)
+    at commitPassiveUnmountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18263:15)
+    at commitPassiveUnmountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18254:15)
+    at commitPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:18219:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-KVMAXHTM.js?v=a07a4a1d:19542:11)

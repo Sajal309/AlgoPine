@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 836.95,
+    "high": 855.75,
+    "low": 835.0,
+    "close": 848.45,
+    "volume": 244282.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 847.0,
+    "high": 857.95,
+    "low": 821.45,
+    "close": 824.3,
+    "volume": 869609.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 822.6,
+    "high": 855.45,
+    "low": 822.6,
+    "close": 852.4,
+    "volume": 503520.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 860.0,
+    "high": 866.7,
+    "low": 840.9,
+    "close": 847.0,
+    "volume": 267788.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 842.1,
+    "high": 851.2,
+    "low": 832.0,
+    "close": 849.15,
+    "volume": 229917.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 853.4,
+    "high": 862.4,
+    "low": 843.2,
+    "close": 858.9,
+    "volume": 205591.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 859.5,
+    "high": 887.9,
+    "low": 856.05,
+    "close": 885.15,
+    "volume": 484245.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 890.0,
+    "high": 897.0,
+    "low": 880.85,
+    "close": 883.35,
+    "volume": 221211.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 884.0,
+    "high": 885.1,
+    "low": 866.1,
+    "close": 870.05,
+    "volume": 266219.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 873.9,
+    "high": 884.9,
+    "low": 864.25,
+    "close": 879.75,
+    "volume": 288689.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 879.75,
+    "high": 925.0,
+    "low": 874.45,
+    "close": 923.8,
+    "volume": 1473811.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 925.0,
+    "high": 925.0,
+    "low": 903.1,
+    "close": 905.35,
+    "volume": 529741.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 908.0,
+    "high": 909.0,
+    "low": 888.0,
+    "close": 890.55,
+    "volume": 427644.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 897.45,
+    "high": 909.35,
+    "low": 888.05,
+    "close": 895.45,
+    "volume": 223543.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 898.0,
+    "high": 907.85,
+    "low": 886.45,
+    "close": 903.8,
+    "volume": 451255.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 905.85,
+    "high": 905.9,
+    "low": 883.0,
+    "close": 892.35,
+    "volume": 443873.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 889.3,
+    "high": 889.3,
+    "low": 881.2,
+    "close": 883.15,
+    "volume": 217436.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 880.0,
+    "high": 888.0,
+    "low": 875.0,
+    "close": 879.7,
+    "volume": 161656.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 879.7,
+    "high": 882.65,
+    "low": 869.9,
+    "close": 872.95,
+    "volume": 173369.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 865.15,
+    "high": 882.35,
+    "low": 855.7,
+    "close": 860.9,
+    "volume": 492988.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 860.9,
+    "high": 872.0,
+    "low": 840.5,
+    "close": 846.1,
+    "volume": 257306.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 847.0,
+    "high": 862.95,
+    "low": 837.9,
+    "close": 857.35,
+    "volume": 252590.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 851.4,
+    "high": 862.8,
+    "low": 847.0,
+    "close": 855.35,
+    "volume": 153853.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 852.7,
+    "high": 871.55,
+    "low": 852.7,
+    "close": 864.15,
+    "volume": 234729.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 863.6,
+    "high": 864.15,
+    "low": 845.75,
+    "close": 852.55,
+    "volume": 257515.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 852.0,
+    "high": 884.0,
+    "low": 851.7,
+    "close": 871.7,
+    "volume": 954277.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 870.0,
+    "high": 873.9,
+    "low": 851.15,
+    "close": 854.85,
+    "volume": 206598.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 861.25,
+    "high": 861.25,
+    "low": 846.0,
+    "close": 851.95,
+    "volume": 342655.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 858.45,
+    "high": 858.45,
+    "low": 846.35,
+    "close": 848.25,
+    "volume": 209704.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 836.0,
+    "high": 848.8,
+    "low": 827.4,
+    "close": 845.0,
+    "volume": 538591.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 853.1,
+    "high": 853.1,
+    "low": 816.55,
+    "close": 825.05,
+    "volume": 341447.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 825.05,
+    "high": 835.0,
+    "low": 817.0,
+    "close": 825.1,
+    "volume": 428766.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 830.0,
+    "high": 848.5,
+    "low": 825.15,
+    "close": 836.2,
+    "volume": 453550.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 839.95,
+    "high": 845.0,
+    "low": 824.2,
+    "close": 829.35,
+    "volume": 348716.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 835.0,
+    "high": 836.2,
+    "low": 822.15,
+    "close": 832.85,
+    "volume": 296008.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 840.0,
+    "high": 853.85,
+    "low": 837.5,
+    "close": 850.2,
+    "volume": 201984.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 860.0,
+    "high": 866.0,
+    "low": 840.0,
+    "close": 844.4,
+    "volume": 618391.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 845.0,
+    "high": 845.8,
+    "low": 828.0,
+    "close": 834.0,
+    "volume": 434528.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 841.2,
+    "high": 879.45,
+    "low": 838.5,
+    "close": 873.05,
+    "volume": 1820544.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 875.0,
+    "high": 909.9,
+    "low": 871.6,
+    "close": 886.4,
+    "volume": 2206907.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 891.0,
+    "high": 910.2,
+    "low": 884.3,
+    "close": 906.95,
+    "volume": 772404.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 915.0,
+    "high": 932.0,
+    "low": 899.5,
+    "close": 926.15,
+    "volume": 2905217.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 945.0,
+    "high": 985.0,
+    "low": 935.7,
+    "close": 965.75,
+    "volume": 8145685.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 970.0,
+    "high": 992.8,
+    "low": 946.55,
+    "close": 952.85,
+    "volume": 1449162.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 940.35,
+    "high": 948.05,
+    "low": 920.05,
+    "close": 924.85,
+    "volume": 1625795.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 910.0,
+    "high": 923.6,
+    "low": 890.4,
+    "close": 894.45,
+    "volume": 776361.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 898.15,
+    "high": 912.5,
+    "low": 888.1,
+    "close": 906.6,
+    "volume": 486907.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 912.0,
+    "high": 923.6,
+    "low": 893.0,
+    "close": 912.55,
+    "volume": 634924.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 912.0,
+    "high": 940.0,
+    "low": 903.15,
+    "close": 920.6,
+    "volume": 939050.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 920.0,
+    "high": 923.55,
+    "low": 908.45,
+    "close": 913.8,
+    "volume": 438278.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 925.05,
+    "high": 938.3,
+    "low": 920.0,
+    "close": 928.15,
+    "volume": 708770.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 925.05,
+    "high": 934.4,
+    "low": 913.25,
+    "close": 918.5,
+    "volume": 266864.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 927.65,
+    "high": 927.65,
+    "low": 904.7,
+    "close": 906.75,
+    "volume": 479428.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 911.9,
+    "high": 915.5,
+    "low": 896.5,
+    "close": 903.2,
+    "volume": 361784.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 908.5,
+    "high": 910.0,
+    "low": 891.65,
+    "close": 896.75,
+    "volume": 344055.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 890.5,
+    "high": 898.25,
+    "low": 876.0,
+    "close": 883.15,
+    "volume": 476362.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 880.0,
+    "high": 880.0,
+    "low": 865.6,
+    "close": 867.9,
+    "volume": 399764.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 868.65,
+    "high": 871.85,
+    "low": 844.1,
+    "close": 848.9,
+    "volume": 525412.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 849.0,
+    "high": 869.35,
+    "low": 844.2,
+    "close": 865.55,
+    "volume": 370459.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 866.0,
+    "high": 878.3,
+    "low": 855.7,
+    "close": 871.1,
+    "volume": 595671.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 879.7,
+    "high": 885.0,
+    "low": 857.5,
+    "close": 869.4,
+    "volume": 410960.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 875.0,
+    "high": 875.7,
+    "low": 854.2,
+    "close": 856.4,
+    "volume": 212831.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 857.0,
+    "high": 867.75,
+    "low": 853.0,
+    "close": 862.0,
+    "volume": 321352.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 862.0,
+    "high": 864.7,
+    "low": 841.4,
+    "close": 845.55,
+    "volume": 332470.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 845.55,
+    "high": 846.1,
+    "low": 829.0,
+    "close": 833.15,
+    "volume": 313939.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 833.15,
+    "high": 838.0,
+    "low": 826.45,
+    "close": 827.55,
+    "volume": 167044.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 829.95,
+    "high": 829.95,
+    "low": 805.75,
+    "close": 826.6,
+    "volume": 568491.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 828.95,
+    "high": 828.95,
+    "low": 792.0,
+    "close": 797.8,
+    "volume": 594395.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 805.0,
+    "high": 817.2,
+    "low": 786.2,
+    "close": 807.05,
+    "volume": 1036451.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 810.95,
+    "high": 814.75,
+    "low": 795.25,
+    "close": 800.15,
+    "volume": 432096.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 800.15,
+    "high": 802.0,
+    "low": 778.0,
+    "close": 795.85,
+    "volume": 817562.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 795.85,
+    "high": 805.5,
+    "low": 790.1,
+    "close": 793.3,
+    "volume": 564453.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 795.35,
+    "high": 803.0,
+    "low": 783.4,
+    "close": 795.9,
+    "volume": 626321.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 793.0,
+    "high": 808.45,
+    "low": 789.7,
+    "close": 804.2,
+    "volume": 449579.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 806.05,
+    "high": 806.7,
+    "low": 787.0,
+    "close": 789.45,
+    "volume": 299126.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 789.45,
+    "high": 799.0,
+    "low": 776.0,
+    "close": 783.9,
+    "volume": 402520.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 783.0,
+    "high": 787.2,
+    "low": 775.0,
+    "close": 777.5,
+    "volume": 296364.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 796.4,
+    "high": 812.95,
+    "low": 783.25,
+    "close": 802.9,
+    "volume": 843930.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 805.95,
+    "high": 821.0,
+    "low": 802.1,
+    "close": 813.05,
+    "volume": 324355.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 818.9,
+    "high": 818.9,
+    "low": 807.15,
+    "close": 810.85,
+    "volume": 288115.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 812.55,
+    "high": 815.8,
+    "low": 803.25,
+    "close": 806.9,
+    "volume": 167056.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 807.0,
+    "high": 829.9,
+    "low": 803.3,
+    "close": 826.9,
+    "volume": 821866.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 826.9,
+    "high": 826.9,
+    "low": 786.2,
+    "close": 790.05,
+    "volume": 1176009.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 791.95,
+    "high": 818.0,
+    "low": 791.55,
+    "close": 814.4,
+    "volume": 727721.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 812.0,
+    "high": 814.0,
+    "low": 797.0,
+    "close": 799.35,
+    "volume": 411819.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 800.0,
+    "high": 807.85,
+    "low": 800.0,
+    "close": 806.35,
+    "volume": 151818.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 817.8,
+    "high": 817.8,
+    "low": 796.0,
+    "close": 802.7,
+    "volume": 254782.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 805.0,
+    "high": 810.95,
+    "low": 785.7,
+    "close": 788.35,
+    "volume": 330611.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 796.0,
+    "high": 809.2,
+    "low": 783.05,
+    "close": 790.65,
+    "volume": 712823.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 794.5,
+    "high": 794.5,
+    "low": 761.0,
+    "close": 765.85,
+    "volume": 461588.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 765.85,
+    "high": 772.0,
+    "low": 750.1,
+    "close": 753.7,
+    "volume": 587600.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 757.1,
+    "high": 759.0,
+    "low": 730.5,
+    "close": 741.35,
+    "volume": 546713.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 742.2,
+    "high": 749.55,
+    "low": 733.75,
+    "close": 740.7,
+    "volume": 370820.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 740.7,
+    "high": 744.95,
+    "low": 735.0,
+    "close": 738.65,
+    "volume": 325192.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 738.65,
+    "high": 741.8,
+    "low": 730.1,
+    "close": 736.85,
+    "volume": 373406.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 736.85,
+    "high": 795.0,
+    "low": 732.8,
+    "close": 787.75,
+    "volume": 3402151.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 790.75,
+    "high": 796.5,
+    "low": 750.9,
+    "close": 758.6,
+    "volume": 1398453.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 755.15,
+    "high": 762.5,
+    "low": 733.1,
+    "close": 750.35,
+    "volume": 681484.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 756.1,
+    "high": 767.25,
+    "low": 743.6,
+    "close": 759.1,
+    "volume": 641441.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 759.8,
+    "high": 763.8,
+    "low": 728.6,
+    "close": 730.6,
+    "volume": 269356.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 740.15,
+    "high": 742.9,
+    "low": 714.8,
+    "close": 721.85,
+    "volume": 747103.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 728.8,
+    "high": 750.0,
+    "low": 720.2,
+    "close": 748.1,
+    "volume": 514524.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 753.95,
+    "high": 754.0,
+    "low": 735.0,
+    "close": 743.15,
+    "volume": 511860.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 738.0,
+    "high": 760.1,
+    "low": 719.05,
+    "close": 729.25,
+    "volume": 1204946.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 725.0,
+    "high": 744.0,
+    "low": 724.15,
+    "close": 736.6,
+    "volume": 253962.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 733.85,
+    "high": 760.0,
+    "low": 710.0,
+    "close": 755.0,
+    "volume": 508924.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 800.0,
+    "high": 818.95,
+    "low": 780.85,
+    "close": 809.25,
+    "volume": 1726348.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 808.0,
+    "high": 818.7,
+    "low": 795.25,
+    "close": 815.7,
+    "volume": 423522.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 815.7,
+    "high": 842.2,
+    "low": 808.0,
+    "close": 838.65,
+    "volume": 747637.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 838.65,
+    "high": 838.65,
+    "low": 818.55,
+    "close": 824.85,
+    "volume": 243571.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 837.45,
+    "high": 837.85,
+    "low": 823.0,
+    "close": 831.55,
+    "volume": 230781.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 832.4,
+    "high": 845.0,
+    "low": 828.0,
+    "close": 834.15,
+    "volume": 242838.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 834.15,
+    "high": 842.75,
+    "low": 819.9,
+    "close": 838.85,
+    "volume": 309571.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 834.15,
+    "high": 843.0,
+    "low": 825.0,
+    "close": 831.15,
+    "volume": 299356.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 830.0,
+    "high": 830.0,
+    "low": 801.0,
+    "close": 802.65,
+    "volume": 248115.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 802.6,
+    "high": 817.85,
+    "low": 790.0,
+    "close": 811.65,
+    "volume": 338930.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 808.0,
+    "high": 813.15,
+    "low": 801.35,
+    "close": 807.4,
+    "volume": 250488.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 807.25,
+    "high": 811.05,
+    "low": 797.55,
+    "close": 805.1,
+    "volume": 166383.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 809.2,
+    "high": 809.2,
+    "low": 777.3,
+    "close": 783.85,
+    "volume": 309275.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 785.2,
+    "high": 792.0,
+    "low": 777.3,
+    "close": 783.5,
+    "volume": 140918.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 794.95,
+    "high": 794.95,
+    "low": 777.9,
+    "close": 783.15,
+    "volume": 180197.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 783.5,
+    "high": 787.8,
+    "low": 770.0,
+    "close": 776.4,
+    "volume": 195498.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 776.4,
+    "high": 798.95,
+    "low": 774.45,
+    "close": 797.25,
+    "volume": 262064.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 801.6,
+    "high": 831.0,
+    "low": 801.6,
+    "close": 824.9,
+    "volume": 929743.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 828.0,
+    "high": 830.0,
+    "low": 818.8,
+    "close": 825.25,
+    "volume": 547138.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 780.0,
+    "high": 823.0,
+    "low": 767.0,
+    "close": 817.65,
+    "volume": 489483.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 800.0,
+    "high": 809.2,
+    "low": 785.4,
+    "close": 795.4,
+    "volume": 746663.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 807.4,
+    "high": 828.0,
+    "low": 798.6,
+    "close": 822.0,
+    "volume": 617169.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 816.0,
+    "high": 829.0,
+    "low": 805.8,
+    "close": 809.05,
+    "volume": 229820.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 800.0,
+    "high": 800.0,
+    "low": 767.05,
+    "close": 779.95,
+    "volume": 328732.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 790.95,
+    "high": 813.0,
+    "low": 790.95,
+    "close": 811.3,
+    "volume": 471743.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 820.5,
+    "high": 855.55,
+    "low": 815.0,
+    "close": 832.5,
+    "volume": 1403534.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 823.0,
+    "high": 869.8,
+    "low": 820.0,
+    "close": 844.25,
+    "volume": 857985.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 836.0,
+    "high": 842.4,
+    "low": 793.3,
+    "close": 800.2,
+    "volume": 491274.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 800.0,
+    "high": 813.3,
+    "low": 784.0,
+    "close": 795.8,
+    "volume": 393833.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 804.2,
+    "high": 816.4,
+    "low": 795.6,
+    "close": 814.4,
+    "volume": 236679.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 815.0,
+    "high": 825.7,
+    "low": 809.1,
+    "close": 821.55,
+    "volume": 357176.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 810.0,
+    "high": 815.8,
+    "low": 792.95,
+    "close": 795.0,
+    "volume": 302620.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 804.45,
+    "high": 813.0,
+    "low": 793.55,
+    "close": 803.85,
+    "volume": 262170.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 800.0,
+    "high": 800.0,
+    "low": 759.0,
+    "close": 770.95,
+    "volume": 441435.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 795.0,
+    "high": 806.0,
+    "low": 771.0,
+    "close": 802.2,
+    "volume": 405062.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 815.0,
+    "high": 840.0,
+    "low": 806.0,
+    "close": 835.55,
+    "volume": 516432.0,
+    "symbol": "WELCORP",
+    "source": "dhan_daily"
+  }
+]

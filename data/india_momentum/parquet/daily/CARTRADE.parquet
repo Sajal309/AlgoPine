@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 2421.9,
+    "high": 2517.8,
+    "low": 2394.1,
+    "close": 2500.1,
+    "volume": 480310.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 2498.0,
+    "high": 2499.3,
+    "low": 2425.0,
+    "close": 2465.0,
+    "volume": 407397.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 2474.9,
+    "high": 2595.0,
+    "low": 2460.0,
+    "close": 2583.1,
+    "volume": 427913.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 2583.1,
+    "high": 2689.7,
+    "low": 2535.0,
+    "close": 2556.4,
+    "volume": 562786.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 2550.0,
+    "high": 2644.5,
+    "low": 2526.0,
+    "close": 2610.4,
+    "volume": 273923.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 2610.0,
+    "high": 2660.0,
+    "low": 2572.0,
+    "close": 2651.9,
+    "volume": 174752.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 2650.1,
+    "high": 2755.0,
+    "low": 2624.3,
+    "close": 2737.4,
+    "volume": 268725.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 2705.1,
+    "high": 2705.1,
+    "low": 2222.2,
+    "close": 2453.7,
+    "volume": 2829194.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 2450.0,
+    "high": 2466.2,
+    "low": 2282.8,
+    "close": 2363.1,
+    "volume": 1504064.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 2350.0,
+    "high": 2420.0,
+    "low": 2321.8,
+    "close": 2338.2,
+    "volume": 405191.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 2338.2,
+    "high": 2360.0,
+    "low": 2285.6,
+    "close": 2316.9,
+    "volume": 247854.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 2316.0,
+    "high": 2389.0,
+    "low": 2313.1,
+    "close": 2373.7,
+    "volume": 232833.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 2380.5,
+    "high": 2428.0,
+    "low": 2366.0,
+    "close": 2424.2,
+    "volume": 237827.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 2435.1,
+    "high": 2436.0,
+    "low": 2382.4,
+    "close": 2395.6,
+    "volume": 162369.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 2397.0,
+    "high": 2583.5,
+    "low": 2355.3,
+    "close": 2540.6,
+    "volume": 1294984.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 2540.6,
+    "high": 2540.6,
+    "low": 2372.9,
+    "close": 2389.2,
+    "volume": 344999.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 2391.0,
+    "high": 2490.0,
+    "low": 2379.4,
+    "close": 2404.8,
+    "volume": 349112.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 2404.8,
+    "high": 2513.0,
+    "low": 2392.0,
+    "close": 2493.0,
+    "volume": 293563.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 2495.0,
+    "high": 2510.0,
+    "low": 2413.4,
+    "close": 2454.3,
+    "volume": 287673.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 2466.0,
+    "high": 2649.4,
+    "low": 2425.0,
+    "close": 2434.1,
+    "volume": 1551033.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 2463.9,
+    "high": 2524.8,
+    "low": 2417.6,
+    "close": 2500.4,
+    "volume": 373580.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 2500.0,
+    "high": 2500.0,
+    "low": 2402.3,
+    "close": 2450.1,
+    "volume": 282877.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 2450.0,
+    "high": 2485.0,
+    "low": 2410.4,
+    "close": 2443.8,
+    "volume": 123020.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 2450.0,
+    "high": 2509.0,
+    "low": 2432.1,
+    "close": 2497.8,
+    "volume": 212932.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 2497.8,
+    "high": 2519.9,
+    "low": 2470.0,
+    "close": 2493.9,
+    "volume": 136864.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 2500.0,
+    "high": 2506.0,
+    "low": 2434.6,
+    "close": 2462.8,
+    "volume": 163192.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 2472.0,
+    "high": 2503.9,
+    "low": 2450.7,
+    "close": 2492.0,
+    "volume": 124978.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 2492.0,
+    "high": 2492.0,
+    "low": 2455.0,
+    "close": 2475.0,
+    "volume": 113942.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 2451.0,
+    "high": 2463.9,
+    "low": 2416.5,
+    "close": 2444.8,
+    "volume": 455883.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 2436.8,
+    "high": 2505.0,
+    "low": 2430.0,
+    "close": 2498.5,
+    "volume": 147017.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 2485.1,
+    "high": 2570.0,
+    "low": 2445.0,
+    "close": 2466.8,
+    "volume": 261922.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 2462.8,
+    "high": 2505.0,
+    "low": 2422.4,
+    "close": 2487.8,
+    "volume": 303214.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 2515.0,
+    "high": 2559.0,
+    "low": 2438.1,
+    "close": 2489.2,
+    "volume": 660802.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 2499.0,
+    "high": 2500.0,
+    "low": 2443.0,
+    "close": 2457.6,
+    "volume": 86642.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 2489.5,
+    "high": 2535.0,
+    "low": 2445.0,
+    "close": 2453.6,
+    "volume": 257185.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 2457.0,
+    "high": 2529.0,
+    "low": 2457.0,
+    "close": 2514.1,
+    "volume": 49259.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 2513.7,
+    "high": 2599.7,
+    "low": 2472.5,
+    "close": 2518.4,
+    "volume": 277785.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 2520.0,
+    "high": 2560.0,
+    "low": 2520.0,
+    "close": 2545.4,
+    "volume": 94103.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 2565.0,
+    "high": 2686.0,
+    "low": 2546.0,
+    "close": 2665.4,
+    "volume": 491885.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 2733.0,
+    "high": 3180.0,
+    "low": 2678.4,
+    "close": 3135.2,
+    "volume": 5406531.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 3074.0,
+    "high": 3114.8,
+    "low": 2845.0,
+    "close": 2955.7,
+    "volume": 2144004.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 2964.0,
+    "high": 3034.0,
+    "low": 2914.5,
+    "close": 3020.0,
+    "volume": 484468.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 3031.0,
+    "high": 3078.3,
+    "low": 2996.9,
+    "close": 3019.5,
+    "volume": 299900.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 3029.9,
+    "high": 3094.0,
+    "low": 2985.1,
+    "close": 3018.5,
+    "volume": 263127.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 3005.0,
+    "high": 3029.9,
+    "low": 2905.6,
+    "close": 2920.0,
+    "volume": 253402.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 2920.0,
+    "high": 2933.0,
+    "low": 2842.8,
+    "close": 2869.6,
+    "volume": 212417.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 2852.0,
+    "high": 2920.0,
+    "low": 2805.6,
+    "close": 2895.1,
+    "volume": 394435.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 2899.0,
+    "high": 3058.0,
+    "low": 2895.0,
+    "close": 2981.7,
+    "volume": 549365.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 3044.0,
+    "high": 3146.0,
+    "low": 2861.6,
+    "close": 3000.6,
+    "volume": 1042199.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 3022.0,
+    "high": 3198.0,
+    "low": 2981.8,
+    "close": 3177.2,
+    "volume": 755024.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 3177.2,
+    "high": 3210.0,
+    "low": 3140.5,
+    "close": 3182.0,
+    "volume": 270349.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 3180.1,
+    "high": 3205.9,
+    "low": 3066.3,
+    "close": 3080.4,
+    "volume": 297241.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 3100.0,
+    "high": 3290.5,
+    "low": 3070.2,
+    "close": 3268.0,
+    "volume": 492573.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 3268.0,
+    "high": 3269.0,
+    "low": 3156.2,
+    "close": 3181.4,
+    "volume": 309317.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 3171.1,
+    "high": 3190.9,
+    "low": 3076.8,
+    "close": 3101.3,
+    "volume": 263029.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 3105.0,
+    "high": 3155.1,
+    "low": 3085.7,
+    "close": 3097.0,
+    "volume": 178281.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 3100.0,
+    "high": 3105.8,
+    "low": 2985.4,
+    "close": 3024.8,
+    "volume": 251972.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 3000.0,
+    "high": 3129.0,
+    "low": 2999.0,
+    "close": 3063.6,
+    "volume": 372601.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 3064.9,
+    "high": 3180.0,
+    "low": 3040.0,
+    "close": 3091.5,
+    "volume": 387326.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 3099.9,
+    "high": 3189.0,
+    "low": 3068.2,
+    "close": 3175.8,
+    "volume": 225727.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 3177.1,
+    "high": 3177.1,
+    "low": 3004.3,
+    "close": 3055.5,
+    "volume": 572569.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 3055.6,
+    "high": 3159.9,
+    "low": 3055.5,
+    "close": 3087.7,
+    "volume": 256663.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 3118.6,
+    "high": 3158.7,
+    "low": 3031.7,
+    "close": 3063.6,
+    "volume": 318012.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 3052.0,
+    "high": 3108.8,
+    "low": 2952.1,
+    "close": 2991.5,
+    "volume": 475276.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 2992.0,
+    "high": 3112.0,
+    "low": 2979.0,
+    "close": 3095.2,
+    "volume": 268353.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 3099.8,
+    "high": 3120.0,
+    "low": 2988.0,
+    "close": 3008.3,
+    "volume": 210706.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 3021.3,
+    "high": 3031.6,
+    "low": 2890.0,
+    "close": 2968.4,
+    "volume": 248406.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 2979.8,
+    "high": 2998.3,
+    "low": 2735.0,
+    "close": 2760.5,
+    "volume": 418060.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 2764.6,
+    "high": 2764.6,
+    "low": 2605.5,
+    "close": 2716.5,
+    "volume": 718410.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 2727.8,
+    "high": 2866.1,
+    "low": 2727.8,
+    "close": 2797.2,
+    "volume": 364823.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 2799.9,
+    "high": 2815.6,
+    "low": 2704.7,
+    "close": 2719.4,
+    "volume": 118626.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 2723.0,
+    "high": 2737.0,
+    "low": 2652.0,
+    "close": 2673.4,
+    "volume": 335365.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 2673.4,
+    "high": 2799.2,
+    "low": 2652.1,
+    "close": 2788.4,
+    "volume": 306369.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 2798.0,
+    "high": 2888.4,
+    "low": 2728.8,
+    "close": 2743.4,
+    "volume": 300939.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 2747.9,
+    "high": 2808.3,
+    "low": 2712.6,
+    "close": 2727.3,
+    "volume": 169879.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 2740.0,
+    "high": 2781.7,
+    "low": 2669.6,
+    "close": 2688.1,
+    "volume": 182567.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 2702.5,
+    "high": 2763.9,
+    "low": 2646.9,
+    "close": 2742.9,
+    "volume": 255247.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 2742.9,
+    "high": 2918.8,
+    "low": 2740.0,
+    "close": 2902.4,
+    "volume": 320984.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 2900.4,
+    "high": 2902.0,
+    "low": 2761.3,
+    "close": 2792.9,
+    "volume": 208737.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 2792.0,
+    "high": 2849.8,
+    "low": 2778.6,
+    "close": 2789.0,
+    "volume": 108394.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 2790.0,
+    "high": 2825.9,
+    "low": 2742.1,
+    "close": 2752.6,
+    "volume": 116832.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 2753.0,
+    "high": 2767.7,
+    "low": 2681.9,
+    "close": 2694.0,
+    "volume": 138789.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 2696.4,
+    "high": 2787.0,
+    "low": 2694.0,
+    "close": 2768.5,
+    "volume": 184238.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 2755.0,
+    "high": 2845.0,
+    "low": 2704.1,
+    "close": 2826.2,
+    "volume": 161832.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 2795.0,
+    "high": 2845.0,
+    "low": 2780.0,
+    "close": 2829.5,
+    "volume": 153651.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 2811.0,
+    "high": 2962.0,
+    "low": 2805.0,
+    "close": 2900.9,
+    "volume": 237541.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 2921.5,
+    "high": 2940.0,
+    "low": 2820.5,
+    "close": 2897.7,
+    "volume": 201003.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 2899.7,
+    "high": 2945.5,
+    "low": 2848.3,
+    "close": 2936.3,
+    "volume": 259757.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 2929.4,
+    "high": 2932.0,
+    "low": 2798.0,
+    "close": 2812.8,
+    "volume": 205784.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 2821.2,
+    "high": 2849.9,
+    "low": 2691.2,
+    "close": 2722.2,
+    "volume": 172068.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 2704.0,
+    "high": 2735.0,
+    "low": 2630.3,
+    "close": 2645.2,
+    "volume": 259902.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 2645.2,
+    "high": 2734.0,
+    "low": 2640.0,
+    "close": 2717.3,
+    "volume": 229652.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 2733.0,
+    "high": 2809.0,
+    "low": 2727.8,
+    "close": 2800.5,
+    "volume": 160293.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 2800.5,
+    "high": 2859.7,
+    "low": 2684.0,
+    "close": 2706.6,
+    "volume": 222198.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 2708.1,
+    "high": 2738.4,
+    "low": 2682.0,
+    "close": 2713.4,
+    "volume": 143685.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 2710.0,
+    "high": 2726.1,
+    "low": 2654.8,
+    "close": 2677.4,
+    "volume": 140741.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 2685.0,
+    "high": 2685.0,
+    "low": 2502.7,
+    "close": 2524.5,
+    "volume": 286055.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 2478.0,
+    "high": 2565.0,
+    "low": 2400.0,
+    "close": 2540.1,
+    "volume": 623073.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 2590.0,
+    "high": 2590.0,
+    "low": 2510.0,
+    "close": 2535.1,
+    "volume": 169963.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 2540.0,
+    "high": 2557.7,
+    "low": 2418.0,
+    "close": 2446.9,
+    "volume": 254007.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 2477.7,
+    "high": 2568.8,
+    "low": 2425.2,
+    "close": 2541.8,
+    "volume": 337185.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 2572.0,
+    "high": 2664.0,
+    "low": 2265.2,
+    "close": 2406.9,
+    "volume": 2544846.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 2448.4,
+    "high": 2536.3,
+    "low": 2392.9,
+    "close": 2477.7,
+    "volume": 1005611.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 2481.7,
+    "high": 2685.1,
+    "low": 2480.1,
+    "close": 2649.3,
+    "volume": 647828.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 2631.0,
+    "high": 2648.1,
+    "low": 2560.0,
+    "close": 2585.4,
+    "volume": 56257.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 2574.7,
+    "high": 2585.0,
+    "low": 2415.0,
+    "close": 2464.7,
+    "volume": 333243.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 2644.6,
+    "high": 2644.6,
+    "low": 2527.9,
+    "close": 2613.6,
+    "volume": 289120.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 2580.0,
+    "high": 2591.0,
+    "low": 2360.3,
+    "close": 2389.2,
+    "volume": 534094.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 2389.2,
+    "high": 2438.0,
+    "low": 2023.7,
+    "close": 2302.0,
+    "volume": 3671239.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 2319.7,
+    "high": 2420.0,
+    "low": 2226.5,
+    "close": 2263.6,
+    "volume": 723590.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 2290.8,
+    "high": 2290.8,
+    "low": 2175.0,
+    "close": 2186.0,
+    "volume": 881926.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 2186.5,
+    "high": 2245.0,
+    "low": 2119.9,
+    "close": 2130.4,
+    "volume": 665835.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 2130.4,
+    "high": 2157.5,
+    "low": 2071.2,
+    "close": 2130.6,
+    "volume": 531111.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 2140.0,
+    "high": 2160.0,
+    "low": 2093.0,
+    "close": 2128.6,
+    "volume": 515185.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 2120.0,
+    "high": 2120.9,
+    "low": 1920.1,
+    "close": 1937.4,
+    "volume": 1079293.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 1938.2,
+    "high": 2095.0,
+    "low": 1906.0,
+    "close": 2041.0,
+    "volume": 1172795.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 2041.0,
+    "high": 2051.3,
+    "low": 1999.9,
+    "close": 2038.4,
+    "volume": 307081.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 2038.4,
+    "high": 2046.6,
+    "low": 2010.0,
+    "close": 2026.1,
+    "volume": 272745.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 2029.6,
+    "high": 2049.7,
+    "low": 1949.2,
+    "close": 1983.9,
+    "volume": 297515.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 2000.0,
+    "high": 2014.9,
+    "low": 1932.0,
+    "close": 1978.1,
+    "volume": 359012.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 1979.9,
+    "high": 2031.8,
+    "low": 1971.6,
+    "close": 2000.8,
+    "volume": 217080.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 2000.8,
+    "high": 2000.8,
+    "low": 1748.5,
+    "close": 1778.4,
+    "volume": 1106227.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 1786.0,
+    "high": 1827.9,
+    "low": 1762.2,
+    "close": 1779.7,
+    "volume": 700669.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 1782.4,
+    "high": 1878.4,
+    "low": 1782.4,
+    "close": 1866.1,
+    "volume": 677314.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 1850.0,
+    "high": 1850.0,
+    "low": 1785.0,
+    "close": 1801.0,
+    "volume": 425254.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 1711.0,
+    "high": 1850.0,
+    "low": 1710.1,
+    "close": 1775.5,
+    "volume": 376672.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 1735.8,
+    "high": 1790.9,
+    "low": 1676.7,
+    "close": 1745.7,
+    "volume": 606914.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 1751.0,
+    "high": 1835.8,
+    "low": 1732.1,
+    "close": 1778.3,
+    "volume": 426232.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 1778.3,
+    "high": 1826.9,
+    "low": 1755.1,
+    "close": 1769.9,
+    "volume": 323366.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 1717.0,
+    "high": 1780.0,
+    "low": 1692.1,
+    "close": 1764.0,
+    "volume": 244435.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 1771.6,
+    "high": 1833.9,
+    "low": 1749.8,
+    "close": 1761.3,
+    "volume": 381263.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 1764.0,
+    "high": 1772.9,
+    "low": 1675.6,
+    "close": 1689.2,
+    "volume": 284999.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 1689.2,
+    "high": 1723.0,
+    "low": 1651.2,
+    "close": 1678.7,
+    "volume": 357775.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 1678.7,
+    "high": 1678.7,
+    "low": 1637.0,
+    "close": 1643.1,
+    "volume": 189284.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 1643.1,
+    "high": 1670.5,
+    "low": 1615.0,
+    "close": 1656.0,
+    "volume": 210304.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 1656.0,
+    "high": 1757.9,
+    "low": 1646.7,
+    "close": 1724.7,
+    "volume": 404693.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 1728.0,
+    "high": 1758.0,
+    "low": 1683.0,
+    "close": 1698.0,
+    "volume": 283165.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 1683.0,
+    "high": 1684.9,
+    "low": 1636.9,
+    "close": 1641.7,
+    "volume": 244229.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 1660.0,
+    "high": 1768.0,
+    "low": 1656.0,
+    "close": 1696.9,
+    "volume": 329928.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 1680.0,
+    "high": 1712.0,
+    "low": 1670.0,
+    "close": 1695.1,
+    "volume": 201549.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 1733.0,
+    "high": 1733.3,
+    "low": 1699.7,
+    "close": 1716.6,
+    "volume": 244245.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 1730.0,
+    "high": 1796.0,
+    "low": 1717.3,
+    "close": 1750.1,
+    "volume": 308121.0,
+    "symbol": "CARTRADE",
+    "source": "dhan_daily"
+  }
+]

@@ -1,0 +1,289 @@
+//@version=6
+// Assumptions:
+// 1. Entry can occur on any Fibonacci pivot level: S3, S2, S1, PP, R1, R2, R3.
+// 2. Long setup: 15m close > chosen Fib pivot > 15m VWAP, with pivot-VWAP gap within limit.
+// 3. Short setup: 15m close < chosen Fib pivot < 15m VWAP, with pivot-VWAP gap within limit.
+// 4. Initial long SL = entry price - ATR * multiplier.
+// 5. Initial short SL = entry price + ATR * multiplier.
+// 6. Trailing SL is ATR-based from the favorable extreme since entry.
+// 7. Max trades per session applies separately to the morning and afternoon sessions.
+
+strategy(
+     "LS_Initial_ATR_SL_Then_ATR_Trailing",
+     overlay=true,
+     calc_on_every_tick=true,
+     process_orders_on_close=false,
+     pyramiding=0,
+     initial_capital=100000
+)
+
+enableLong          = input.bool(true, "Enable Long")
+enableShort         = input.bool(true, "Enable Short")
+enableFibS1         = input.bool(true, "Enable Fib S1")
+enableFibS2         = input.bool(true, "Enable Fib S2")
+enableFibS3         = input.bool(true, "Enable Fib S3")
+enableFibCenter     = input.bool(true, "Enable Fib Center")
+enableFibR1         = input.bool(true, "Enable Fib R1")
+enableFibR2         = input.bool(true, "Enable Fib R2")
+enableFibR3         = input.bool(true, "Enable Fib R3")
+enableMorningSession = input.bool(true, "Enable Morning Session")
+enableAfternoonSession = input.bool(true, "Enable Afternoon Session")
+sessionMorning      = input.session("1000-1200", "Morning Session")
+sessionAfternoon    = input.session("1300-1430", "Afternoon Session")
+eodHour             = input.int(15, "EOD Exit Hour", minval=0, maxval=23)
+eodMinute           = input.int(20, "EOD Exit Minute", minval=0, maxval=59)
+maxPivotVwapGapPct  = input.float(0.08, "Max Pivot-VWAP Gap %", minval=0.0, step=0.01)
+atrLength           = input.int(14, "ATR Length", minval=1)
+initialAtrMult      = input.float(1.0, "Initial ATR Multiplier", minval=0.1, step=0.1)
+trailAtrMult        = input.float(1.0, "Trailing ATR Multiplier", minval=0.1, step=0.1)
+maxTradesPerSession = input.int(1, "Max Trades Per Session", minval=0)
+enableFibGapFilter  = input.bool(false, "Enable Fib Pivot Gap Filter")
+minFibGapPoints     = input.float(0.0, "Min Fib Pivot Gap", minval=0.0, step=0.05)
+maxFibGapPoints     = input.float(999999.0, "Max Fib Pivot Gap", minval=0.0, step=0.05)
+enableRsiDivFilter  = input.bool(false, "Enable RSI Divergence Filter")
+rsiLength           = input.int(14, "RSI Length", minval=1)
+rsiPivotLeft        = input.int(5, "RSI Div Pivot Left", minval=1)
+rsiPivotRight       = input.int(5, "RSI Div Pivot Right", minval=1)
+rsiDivMaxAgeBars    = input.int(100, "RSI Div Max Age Bars", minval=1)
+
+isFiveMinuteChart  = timeframe.isminutes and timeframe.multiplier == 5
+inMorningSession   = enableMorningSession and not na(time(timeframe.period, sessionMorning))
+inAfternoonSession = enableAfternoonSession and not na(time(timeframe.period, sessionAfternoon))
+inEntrySession     = inMorningSession or inAfternoonSession
+
+prevDayHigh  = request.security(syminfo.tickerid, "D", high[1], lookahead=barmerge.lookahead_on)
+prevDayLow   = request.security(syminfo.tickerid, "D", low[1], lookahead=barmerge.lookahead_on)
+prevDayClose = request.security(syminfo.tickerid, "D", close[1], lookahead=barmerge.lookahead_on)
+
+pp       = (prevDayHigh + prevDayLow + prevDayClose) / 3.0
+dayRange = prevDayHigh - prevDayLow
+
+fibPivot = pp
+fibR1    = pp + 0.382 * dayRange
+fibR2    = pp + 0.618 * dayRange
+fibR3    = pp + 1.000 * dayRange
+fibS1    = pp - 0.382 * dayRange
+fibS2    = pp - 0.618 * dayRange
+fibS3    = pp - 1.000 * dayRange
+
+vwap15  = request.security(syminfo.tickerid, "15", ta.vwap(hlc3), lookahead=barmerge.lookahead_off)
+close15 = request.security(syminfo.tickerid, "15", close, lookahead=barmerge.lookahead_off)
+
+atrValue = ta.atr(atrLength)
+maxGapRatio = maxPivotVwapGapPct / 100.0
+rsiValue = ta.rsi(close, rsiLength)
+
+pricePivotLow = ta.pivotlow(low, rsiPivotLeft, rsiPivotRight)
+pricePivotHigh = ta.pivothigh(high, rsiPivotLeft, rsiPivotRight)
+prevPricePivotLow = ta.valuewhen(not na(pricePivotLow), pricePivotLow, 1)
+prevPricePivotHigh = ta.valuewhen(not na(pricePivotHigh), pricePivotHigh, 1)
+currRsiAtPivotLow = not na(pricePivotLow) ? rsiValue[rsiPivotRight] : na
+prevRsiAtPivotLow = ta.valuewhen(not na(pricePivotLow), rsiValue[rsiPivotRight], 1)
+currRsiAtPivotHigh = not na(pricePivotHigh) ? rsiValue[rsiPivotRight] : na
+prevRsiAtPivotHigh = ta.valuewhen(not na(pricePivotHigh), rsiValue[rsiPivotRight], 1)
+
+bullishRsiDivergence = not na(pricePivotLow) and not na(prevPricePivotLow) and not na(currRsiAtPivotLow) and not na(prevRsiAtPivotLow) and pricePivotLow < prevPricePivotLow and currRsiAtPivotLow > prevRsiAtPivotLow
+bearishRsiDivergence = not na(pricePivotHigh) and not na(prevPricePivotHigh) and not na(currRsiAtPivotHigh) and not na(prevRsiAtPivotHigh) and pricePivotHigh > prevPricePivotHigh and currRsiAtPivotHigh < prevRsiAtPivotHigh
+
+nextFibAbove(float price) =>
+    float nextLevel = na
+    if fibR1 > price
+        nextLevel := fibR1
+    else if fibR2 > price
+        nextLevel := fibR2
+    else if fibR3 > price
+        nextLevel := fibR3
+    nextLevel
+
+nextFibBelow(float price) =>
+    float nextLevel = na
+    if fibS1 < price
+        nextLevel := fibS1
+    else if fibS2 < price
+        nextLevel := fibS2
+    else if fibS3 < price
+        nextLevel := fibS3
+    nextLevel
+
+isLongFibGapValid(float level) =>
+    float nextLevel = nextFibAbove(level)
+    float gap = na(nextLevel) ? na : nextLevel - level
+    not enableFibGapFilter or (not na(gap) and gap >= minFibGapPoints and gap <= maxFibGapPoints)
+
+isShortFibGapValid(float level) =>
+    float nextLevel = nextFibBelow(level)
+    float gap = na(nextLevel) ? na : level - nextLevel
+    not enableFibGapFilter or (not na(gap) and gap >= minFibGapPoints and gap <= maxFibGapPoints)
+
+longPivotCandidate(level, currentBest) =>
+    bool valid = not na(level) and not na(vwap15) and not na(close15) and vwap15 != 0 and close15 > vwap15 and close15 > level and level > vwap15 and ((level - vwap15) / vwap15) <= maxGapRatio and isLongFibGapValid(level)
+    valid and (na(currentBest) or level > currentBest) ? level : currentBest
+
+shortPivotCandidate(level, currentBest) =>
+    bool valid = not na(level) and not na(vwap15) and not na(close15) and vwap15 != 0 and close15 < vwap15 and close15 < level and level < vwap15 and ((vwap15 - level) / vwap15) <= maxGapRatio and isShortFibGapValid(level)
+    valid and (na(currentBest) or level < currentBest) ? level : currentBest
+
+float candidateLongPivot = na
+candidateLongPivot := enableFibS3 ? longPivotCandidate(fibS3, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibS2 ? longPivotCandidate(fibS2, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibS1 ? longPivotCandidate(fibS1, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibCenter ? longPivotCandidate(fibPivot, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibR1 ? longPivotCandidate(fibR1, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibR2 ? longPivotCandidate(fibR2, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibR3 ? longPivotCandidate(fibR3, candidateLongPivot) : candidateLongPivot
+
+float candidateShortPivot = na
+candidateShortPivot := enableFibS3 ? shortPivotCandidate(fibS3, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibS2 ? shortPivotCandidate(fibS2, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibS1 ? shortPivotCandidate(fibS1, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibCenter ? shortPivotCandidate(fibPivot, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibR1 ? shortPivotCandidate(fibR1, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibR2 ? shortPivotCandidate(fibR2, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibR3 ? shortPivotCandidate(fibR3, candidateShortPivot) : candidateShortPivot
+
+var string armedDirection   = ""
+var float armedPivot        = na
+var float entryPriceState   = na
+var float extremeSinceEntry = na
+var float initialAtrStop    = na
+var int morningTradeCount   = 0
+var int afternoonTradeCount = 0
+var int lastRsiDivDirection = 0
+var int lastRsiDivBar       = na
+
+newDay = ta.change(time("D")) != 0
+if newDay
+    armedDirection := ""
+    armedPivot := na
+    morningTradeCount := 0
+    afternoonTradeCount := 0
+    lastRsiDivDirection := 0
+    lastRsiDivBar := na
+
+if bullishRsiDivergence
+    lastRsiDivDirection := 1
+    lastRsiDivBar := bar_index - rsiPivotRight
+else if bearishRsiDivergence
+    lastRsiDivDirection := -1
+    lastRsiDivBar := bar_index - rsiPivotRight
+
+if not inEntrySession and strategy.position_size == 0
+    armedDirection := ""
+    armedPivot := na
+
+canTradeCurrentSession = inMorningSession ? morningTradeCount < maxTradesPerSession : inAfternoonSession ? afternoonTradeCount < maxTradesPerSession : false
+rsiBullAllowed = not enableRsiDivFilter or (lastRsiDivDirection == 1 and not na(lastRsiDivBar) and bar_index - lastRsiDivBar <= rsiDivMaxAgeBars)
+rsiBearAllowed = not enableRsiDivFilter or (lastRsiDivDirection == -1 and not na(lastRsiDivBar) and bar_index - lastRsiDivBar <= rsiDivMaxAgeBars)
+
+if strategy.position_size == 0 and inEntrySession and canTradeCurrentSession
+    if enableLong and not na(candidateLongPivot) and rsiBullAllowed
+        armedDirection := "long"
+        armedPivot := candidateLongPivot
+    else if enableShort and not na(candidateShortPivot) and rsiBearAllowed
+        armedDirection := "short"
+        armedPivot := candidateShortPivot
+    else
+        armedDirection := ""
+        armedPivot := na
+else if strategy.position_size == 0 and not canTradeCurrentSession
+    armedDirection := ""
+    armedPivot := na
+
+retestTouch     = not na(armedPivot) and low <= armedPivot and high >= armedPivot
+allowLongEntry  = isFiveMinuteChart and strategy.position_size == 0 and armedDirection == "long" and inEntrySession and canTradeCurrentSession and rsiBullAllowed and retestTouch
+allowShortEntry = isFiveMinuteChart and strategy.position_size == 0 and armedDirection == "short" and inEntrySession and canTradeCurrentSession and rsiBearAllowed and retestTouch
+
+if allowLongEntry
+    strategy.entry("Long", strategy.long)
+    armedDirection := ""
+    entryPriceState := armedPivot
+    extremeSinceEntry := high
+    initialAtrStop := armedPivot - atrValue * initialAtrMult
+    if inMorningSession
+        morningTradeCount += 1
+    if inAfternoonSession
+        afternoonTradeCount += 1
+    armedPivot := na
+
+if allowShortEntry
+    strategy.entry("Short", strategy.short)
+    armedDirection := ""
+    entryPriceState := armedPivot
+    extremeSinceEntry := low
+    initialAtrStop := armedPivot + atrValue * initialAtrMult
+    if inMorningSession
+        morningTradeCount += 1
+    if inAfternoonSession
+        afternoonTradeCount += 1
+    armedPivot := na
+
+float activeStopPlot = na
+
+inLongTrade  = strategy.position_size > 0
+inShortTrade = strategy.position_size < 0
+
+if inLongTrade
+    extremeSinceEntry := na(extremeSinceEntry) ? high : math.max(extremeSinceEntry, high)
+
+    if na(entryPriceState)
+        entryPriceState := strategy.position_avg_price
+    if na(initialAtrStop)
+        initialAtrStop := strategy.position_avg_price - atrValue * initialAtrMult
+
+    atrTrailLong = extremeSinceEntry - atrValue * trailAtrMult
+    activeStopLong = math.max(initialAtrStop, atrTrailLong)
+
+    activeStopPlot := activeStopLong
+    strategy.exit("Long Exit", "Long", stop=activeStopLong)
+
+if inShortTrade
+    extremeSinceEntry := na(extremeSinceEntry) ? low : math.min(extremeSinceEntry, low)
+
+    if na(entryPriceState)
+        entryPriceState := strategy.position_avg_price
+    if na(initialAtrStop)
+        initialAtrStop := strategy.position_avg_price + atrValue * initialAtrMult
+
+    atrTrailShort = extremeSinceEntry + atrValue * trailAtrMult
+    activeStopShort = math.min(initialAtrStop, atrTrailShort)
+
+    activeStopPlot := activeStopShort
+    strategy.exit("Short Exit", "Short", stop=activeStopShort)
+
+eodReferenceTime = barstate.isrealtime ? timenow : time_close
+eodTimestamp = timestamp(
+     syminfo.timezone,
+     year(eodReferenceTime, syminfo.timezone),
+     month(eodReferenceTime, syminfo.timezone),
+     dayofmonth(eodReferenceTime, syminfo.timezone),
+     eodHour,
+     eodMinute
+)
+eodExitNow = eodReferenceTime >= eodTimestamp
+
+if inLongTrade and eodExitNow
+    strategy.close("Long", comment="EOD Exit", immediately=true)
+
+if inShortTrade and eodExitNow
+    strategy.close("Short", comment="EOD Exit", immediately=true)
+
+if strategy.position_size == 0
+    entryPriceState := na
+    extremeSinceEntry := na
+    initialAtrStop := na
+    activeStopPlot := na
+
+plot(fibPivot, "Fib Pivot", color=color.yellow, linewidth=2)
+plot(fibR1, "Fib R1", color=color.new(color.green, 0))
+plot(fibR2, "Fib R2", color=color.new(color.green, 20))
+plot(fibR3, "Fib R3", color=color.new(color.green, 40))
+plot(fibS1, "Fib S1", color=color.new(color.red, 0))
+plot(fibS2, "Fib S2", color=color.new(color.red, 20))
+plot(fibS3, "Fib S3", color=color.new(color.red, 40))
+
+plot(armedPivot, "Armed Fib Entry Pivot", color=color.orange, linewidth=2, style=plot.style_linebr)
+plot(activeStopPlot, "Active ATR Stop", color=color.fuchsia, linewidth=2, style=plot.style_linebr)
+plotshape(bullishRsiDivergence, "Bull RSI Divergence", shape.triangleup, location.belowbar, color.new(color.lime, 0), size=size.tiny)
+plotshape(bearishRsiDivergence, "Bear RSI Divergence", shape.triangledown, location.abovebar, color.new(color.red, 0), size=size.tiny)
+
+bgcolor(not isFiveMinuteChart ? color.new(color.red, 85) : na, title="Use 5m Chart")

@@ -1,0 +1,64 @@
+{
+  "tradingview_all_trades": {
+    "trade_count": 25,
+    "wins": 15,
+    "losses": 10,
+    "win_rate_pct": 60.0,
+    "gross_profit_inr": 30105.95,
+    "gross_loss_inr": 2078.5,
+    "profit_factor": 14.4845,
+    "net_pnl_inr": 28027.45,
+    "start": "2025-09-18 13:50",
+    "end": "2026-03-24 14:30"
+  },
+  "tradingview_regular_trades_only": {
+    "trade_count": 18,
+    "wins": 15,
+    "losses": 3,
+    "win_rate_pct": 83.33,
+    "gross_profit_inr": 30105.95,
+    "gross_loss_inr": 2067.4,
+    "profit_factor": 14.5622,
+    "net_pnl_inr": 28038.55,
+    "start": "2025-09-18 14:00",
+    "end": "2026-03-24 14:30"
+  },
+  "tradingview_margin_calls_only": {
+    "trade_count": 7,
+    "wins": 0,
+    "losses": 7,
+    "win_rate_pct": 0.0,
+    "gross_profit_inr": 0,
+    "gross_loss_inr": 11.1,
+    "profit_factor": 0.0,
+    "net_pnl_inr": -11.1,
+    "start": "2025-09-18 13:50",
+    "end": "2026-03-24 14:20"
+  },
+  "local_replay_same_window_10L": {
+    "trade_count": 19,
+    "wins": 12,
+    "losses": 7,
+    "win_rate_pct": 63.16,
+    "gross_profit_inr": 17995.27,
+    "gross_loss_inr": 3759.64,
+    "profit_factor": 4.7864,
+    "net_pnl_inr": 14235.64,
+    "ending_capital_inr": 1014235.64,
+    "return_pct": 1.42
+  },
+  "local_replay_full_span_10L": {
+    "trade_count": 213,
+    "wins": 88,
+    "losses": 125,
+    "win_rate_pct": 41.31,
+    "gross_profit_inr": 132309.16,
+    "gross_loss_inr": 102484.11,
+    "profit_factor": 1.291,
+    "net_pnl_inr": 29825.06,
+    "ending_capital_inr": 1029825.06,
+    "return_pct": 2.98
+  },
+  "delta_vs_tv_all_trades_inr": -13791.81,
+  "delta_vs_tv_regular_trades_inr": -13802.91
+}

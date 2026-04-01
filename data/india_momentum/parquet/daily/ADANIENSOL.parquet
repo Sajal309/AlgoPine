@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 770.15,
+    "high": 777.6,
+    "low": 763.3,
+    "close": 766.65,
+    "volume": 891853.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 772.9,
+    "high": 772.95,
+    "low": 761.2,
+    "close": 763.05,
+    "volume": 567133.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 768.9,
+    "high": 768.9,
+    "low": 760.1,
+    "close": 763.7,
+    "volume": 565805.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 771.0,
+    "high": 775.25,
+    "low": 757.0,
+    "close": 758.35,
+    "volume": 514778.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 759.0,
+    "high": 761.45,
+    "low": 744.9,
+    "close": 755.95,
+    "volume": 880798.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 760.0,
+    "high": 777.95,
+    "low": 757.65,
+    "close": 776.25,
+    "volume": 769043.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 780.1,
+    "high": 795.8,
+    "low": 773.55,
+    "close": 794.15,
+    "volume": 1363001.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 794.15,
+    "high": 816.55,
+    "low": 792.05,
+    "close": 811.75,
+    "volume": 1040743.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 814.0,
+    "high": 838.5,
+    "low": 811.6,
+    "close": 813.7,
+    "volume": 1366037.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 817.35,
+    "high": 831.3,
+    "low": 812.6,
+    "close": 829.9,
+    "volume": 1214068.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 834.0,
+    "high": 843.4,
+    "low": 830.05,
+    "close": 837.15,
+    "volume": 1406308.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 840.85,
+    "high": 846.0,
+    "low": 831.6,
+    "close": 836.55,
+    "volume": 718132.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 840.0,
+    "high": 840.05,
+    "low": 825.25,
+    "close": 826.45,
+    "volume": 489102.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 827.05,
+    "high": 845.8,
+    "low": 824.3,
+    "close": 837.6,
+    "volume": 971044.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 865.0,
+    "high": 899.0,
+    "low": 855.2,
+    "close": 877.15,
+    "volume": 8119554.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 881.45,
+    "high": 957.9,
+    "low": 873.45,
+    "close": 937.4,
+    "volume": 17999962.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 941.5,
+    "high": 949.2,
+    "low": 915.05,
+    "close": 925.1,
+    "volume": 4308383.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 920.9,
+    "high": 924.8,
+    "low": 887.05,
+    "close": 889.0,
+    "volume": 2938215.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 889.0,
+    "high": 907.0,
+    "low": 881.1,
+    "close": 894.2,
+    "volume": 2438224.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 898.0,
+    "high": 899.65,
+    "low": 875.0,
+    "close": 879.2,
+    "volume": 1824641.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 880.05,
+    "high": 887.3,
+    "low": 869.5,
+    "close": 871.75,
+    "volume": 1053287.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 872.95,
+    "high": 876.5,
+    "low": 860.4,
+    "close": 872.25,
+    "volume": 795182.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 876.4,
+    "high": 900.0,
+    "low": 870.1,
+    "close": 896.35,
+    "volume": 1049954.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 898.5,
+    "high": 920.0,
+    "low": 892.3,
+    "close": 916.35,
+    "volume": 1376240.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 918.0,
+    "high": 928.7,
+    "low": 913.2,
+    "close": 926.65,
+    "volume": 1046097.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 927.0,
+    "high": 945.05,
+    "low": 917.0,
+    "close": 919.0,
+    "volume": 1341521.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 923.45,
+    "high": 926.9,
+    "low": 908.15,
+    "close": 914.0,
+    "volume": 662712.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 918.0,
+    "high": 938.8,
+    "low": 913.7,
+    "close": 931.95,
+    "volume": 2119876.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 931.85,
+    "high": 932.95,
+    "low": 915.0,
+    "close": 925.85,
+    "volume": 974648.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 925.85,
+    "high": 942.8,
+    "low": 920.85,
+    "close": 937.65,
+    "volume": 1291551.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 937.65,
+    "high": 942.0,
+    "low": 919.3,
+    "close": 933.75,
+    "volume": 1252636.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 930.75,
+    "high": 949.0,
+    "low": 920.5,
+    "close": 944.2,
+    "volume": 1555720.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 947.45,
+    "high": 959.0,
+    "low": 945.0,
+    "close": 947.95,
+    "volume": 1243155.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 940.05,
+    "high": 950.0,
+    "low": 926.1,
+    "close": 929.7,
+    "volume": 5349446.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 929.75,
+    "high": 940.0,
+    "low": 927.0,
+    "close": 937.05,
+    "volume": 660903.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 944.95,
+    "high": 945.0,
+    "low": 930.3,
+    "close": 936.45,
+    "volume": 149680.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 938.0,
+    "high": 956.0,
+    "low": 934.85,
+    "close": 952.4,
+    "volume": 2360876.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 956.0,
+    "high": 956.0,
+    "low": 937.55,
+    "close": 944.25,
+    "volume": 1131330.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 945.2,
+    "high": 951.8,
+    "low": 942.0,
+    "close": 946.35,
+    "volume": 562332.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 941.0,
+    "high": 943.6,
+    "low": 918.3,
+    "close": 921.2,
+    "volume": 1635066.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 928.05,
+    "high": 983.5,
+    "low": 917.95,
+    "close": 967.55,
+    "volume": 6202463.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 971.9,
+    "high": 972.6,
+    "low": 950.1,
+    "close": 965.65,
+    "volume": 970141.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 970.8,
+    "high": 1004.0,
+    "low": 960.1,
+    "close": 986.2,
+    "volume": 2484075.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 987.0,
+    "high": 1005.9,
+    "low": 975.5,
+    "close": 994.55,
+    "volume": 1679026.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 999.05,
+    "high": 1011.0,
+    "low": 976.65,
+    "close": 985.9,
+    "volume": 1710963.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 985.9,
+    "high": 994.6,
+    "low": 962.8,
+    "close": 968.15,
+    "volume": 1064046.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 966.85,
+    "high": 973.7,
+    "low": 945.2,
+    "close": 960.6,
+    "volume": 1384632.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 965.55,
+    "high": 972.5,
+    "low": 955.1,
+    "close": 959.15,
+    "volume": 674839.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 960.15,
+    "high": 994.45,
+    "low": 947.3,
+    "close": 989.3,
+    "volume": 1703879.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 989.35,
+    "high": 1021.6,
+    "low": 986.0,
+    "close": 1001.9,
+    "volume": 1704880.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 1003.2,
+    "high": 1035.75,
+    "low": 998.35,
+    "close": 1021.4,
+    "volume": 2163072.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 1027.0,
+    "high": 1050.0,
+    "low": 1017.0,
+    "close": 1023.85,
+    "volume": 2190871.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 1025.5,
+    "high": 1029.0,
+    "low": 1011.85,
+    "close": 1021.55,
+    "volume": 837345.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 1023.8,
+    "high": 1036.0,
+    "low": 1017.75,
+    "close": 1026.65,
+    "volume": 1175321.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 1032.0,
+    "high": 1044.0,
+    "low": 1002.2,
+    "close": 1006.25,
+    "volume": 1574241.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 1014.0,
+    "high": 1014.0,
+    "low": 989.0,
+    "close": 993.6,
+    "volume": 852319.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 993.35,
+    "high": 996.85,
+    "low": 972.75,
+    "close": 974.8,
+    "volume": 815816.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 979.0,
+    "high": 983.9,
+    "low": 967.6,
+    "close": 970.15,
+    "volume": 774740.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 970.0,
+    "high": 977.5,
+    "low": 965.75,
+    "close": 971.5,
+    "volume": 504028.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 975.95,
+    "high": 998.0,
+    "low": 974.7,
+    "close": 991.2,
+    "volume": 646270.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 992.6,
+    "high": 994.15,
+    "low": 974.0,
+    "close": 984.35,
+    "volume": 868201.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 988.7,
+    "high": 1001.0,
+    "low": 977.9,
+    "close": 994.55,
+    "volume": 827939.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 999.0,
+    "high": 1007.4,
+    "low": 991.6,
+    "close": 999.1,
+    "volume": 1516456.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 1002.9,
+    "high": 1007.9,
+    "low": 974.05,
+    "close": 976.95,
+    "volume": 1497092.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 976.95,
+    "high": 981.8,
+    "low": 960.0,
+    "close": 969.5,
+    "volume": 772602.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 970.0,
+    "high": 979.25,
+    "low": 965.6,
+    "close": 971.7,
+    "volume": 612340.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 971.65,
+    "high": 980.95,
+    "low": 961.1,
+    "close": 978.85,
+    "volume": 545222.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 978.85,
+    "high": 982.0,
+    "low": 949.3,
+    "close": 960.5,
+    "volume": 1414070.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 954.5,
+    "high": 976.95,
+    "low": 946.35,
+    "close": 974.6,
+    "volume": 891748.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 979.4,
+    "high": 1004.0,
+    "low": 975.6,
+    "close": 982.55,
+    "volume": 1831768.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 986.0,
+    "high": 1005.0,
+    "low": 979.0,
+    "close": 999.6,
+    "volume": 1271880.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 1000.05,
+    "high": 1016.35,
+    "low": 998.8,
+    "close": 1011.3,
+    "volume": 2110784.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 1014.4,
+    "high": 1020.0,
+    "low": 1007.05,
+    "close": 1016.45,
+    "volume": 887627.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 1009.65,
+    "high": 1014.7,
+    "low": 988.2,
+    "close": 994.3,
+    "volume": 742084.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 990.0,
+    "high": 995.0,
+    "low": 971.1,
+    "close": 977.55,
+    "volume": 742531.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 977.5,
+    "high": 988.85,
+    "low": 969.0,
+    "close": 976.3,
+    "volume": 753721.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 977.4,
+    "high": 990.95,
+    "low": 971.65,
+    "close": 988.25,
+    "volume": 2708958.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 988.25,
+    "high": 1010.0,
+    "low": 984.8,
+    "close": 1007.9,
+    "volume": 487354.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 1009.75,
+    "high": 1013.85,
+    "low": 988.3,
+    "close": 994.6,
+    "volume": 597753.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 996.25,
+    "high": 1007.0,
+    "low": 990.1,
+    "close": 996.55,
+    "volume": 317485.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 996.1,
+    "high": 1020.4,
+    "low": 991.1,
+    "close": 1015.3,
+    "volume": 894166.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 1020.3,
+    "high": 1023.05,
+    "low": 996.1,
+    "close": 999.35,
+    "volume": 453491.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 1000.4,
+    "high": 1028.2,
+    "low": 996.3,
+    "close": 1024.15,
+    "volume": 879685.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 1024.15,
+    "high": 1033.0,
+    "low": 1014.6,
+    "close": 1027.35,
+    "volume": 663080.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 1029.0,
+    "high": 1061.7,
+    "low": 1026.3,
+    "close": 1046.4,
+    "volume": 2771177.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 1056.9,
+    "high": 1067.7,
+    "low": 1050.2,
+    "close": 1057.9,
+    "volume": 1370725.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 1054.7,
+    "high": 1057.7,
+    "low": 1040.0,
+    "close": 1044.9,
+    "volume": 783498.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 1048.9,
+    "high": 1057.0,
+    "low": 1036.4,
+    "close": 1044.1,
+    "volume": 957872.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 1043.3,
+    "high": 1047.9,
+    "low": 1028.4,
+    "close": 1033.5,
+    "volume": 489225.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 1032.0,
+    "high": 1032.0,
+    "low": 988.0,
+    "close": 994.3,
+    "volume": 1182605.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 996.0,
+    "high": 999.1,
+    "low": 952.0,
+    "close": 960.6,
+    "volume": 967758.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 960.6,
+    "high": 960.6,
+    "low": 928.0,
+    "close": 950.9,
+    "volume": 1341852.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 963.1,
+    "high": 963.1,
+    "low": 923.1,
+    "close": 932.5,
+    "volume": 1847216.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 937.0,
+    "high": 937.0,
+    "low": 918.6,
+    "close": 922.6,
+    "volume": 1589464.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 922.5,
+    "high": 929.6,
+    "low": 902.7,
+    "close": 908.7,
+    "volume": 1741275.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 908.7,
+    "high": 921.0,
+    "low": 902.3,
+    "close": 908.4,
+    "volume": 923693.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 915.1,
+    "high": 928.8,
+    "low": 881.0,
+    "close": 885.5,
+    "volume": 1936179.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 885.0,
+    "high": 907.9,
+    "low": 876.3,
+    "close": 899.3,
+    "volume": 1645912.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 904.2,
+    "high": 932.9,
+    "low": 904.2,
+    "close": 924.8,
+    "volume": 979746.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 925.0,
+    "high": 925.0,
+    "low": 803.1,
+    "close": 812.7,
+    "volume": 7623697.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 830.0,
+    "high": 857.5,
+    "low": 811.3,
+    "close": 849.1,
+    "volume": 3675055.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 857.0,
+    "high": 886.0,
+    "low": 838.0,
+    "close": 882.0,
+    "volume": 1896173.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 881.9,
+    "high": 920.5,
+    "low": 867.0,
+    "close": 914.1,
+    "volume": 2161176.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 900.0,
+    "high": 916.0,
+    "low": 883.2,
+    "close": 894.8,
+    "volume": 1140000.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 885.6,
+    "high": 906.5,
+    "low": 842.0,
+    "close": 845.75,
+    "volume": 908084.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 849.9,
+    "high": 890.0,
+    "low": 842.8,
+    "close": 884.6,
+    "volume": 1530800.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 951.0,
+    "high": 982.7,
+    "low": 937.2,
+    "close": 974.4,
+    "volume": 5085074.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 961.55,
+    "high": 1002.15,
+    "low": 957.7,
+    "close": 988.15,
+    "volume": 1645647.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 980.0,
+    "high": 1016.5,
+    "low": 980.0,
+    "close": 1011.45,
+    "volume": 1770119.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 1010.4,
+    "high": 1025.95,
+    "low": 1001.5,
+    "close": 1017.7,
+    "volume": 1811726.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 1023.8,
+    "high": 1040.0,
+    "low": 1023.3,
+    "close": 1032.5,
+    "volume": 1002729.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 1033.9,
+    "high": 1033.9,
+    "low": 1002.5,
+    "close": 1016.75,
+    "volume": 1014007.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 1014.0,
+    "high": 1037.0,
+    "low": 1009.85,
+    "close": 1033.8,
+    "volume": 929372.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 1030.0,
+    "high": 1037.0,
+    "low": 1020.0,
+    "close": 1022.8,
+    "volume": 772484.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 1017.0,
+    "high": 1017.0,
+    "low": 979.0,
+    "close": 988.0,
+    "volume": 1657616.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 977.0,
+    "high": 1007.5,
+    "low": 972.3,
+    "close": 1003.45,
+    "volume": 976113.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 1002.0,
+    "high": 1035.0,
+    "low": 996.0,
+    "close": 1030.2,
+    "volume": 1460922.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 1033.55,
+    "high": 1038.8,
+    "low": 1018.3,
+    "close": 1035.7,
+    "volume": 565965.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 1035.0,
+    "high": 1036.1,
+    "low": 1003.3,
+    "close": 1007.2,
+    "volume": 917451.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 995.05,
+    "high": 1010.3,
+    "low": 984.35,
+    "close": 998.1,
+    "volume": 2534563.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 1003.1,
+    "high": 1010.0,
+    "low": 993.15,
+    "close": 1003.8,
+    "volume": 1266712.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 999.75,
+    "high": 1045.0,
+    "low": 993.7,
+    "close": 1037.1,
+    "volume": 1356273.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 1041.0,
+    "high": 1051.8,
+    "low": 1007.55,
+    "close": 1013.0,
+    "volume": 1394329.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 1023.2,
+    "high": 1036.2,
+    "low": 1009.0,
+    "close": 1023.95,
+    "volume": 1114743.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 1022.0,
+    "high": 1034.4,
+    "low": 1008.0,
+    "close": 1011.55,
+    "volume": 702337.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 961.0,
+    "high": 988.0,
+    "low": 951.0,
+    "close": 972.3,
+    "volume": 1362542.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 956.4,
+    "high": 968.5,
+    "low": 948.8,
+    "close": 960.5,
+    "volume": 1778566.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 965.4,
+    "high": 994.0,
+    "low": 965.4,
+    "close": 987.9,
+    "volume": 1006629.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 980.0,
+    "high": 1007.7,
+    "low": 979.8,
+    "close": 992.5,
+    "volume": 1529030.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 970.5,
+    "high": 986.9,
+    "low": 958.1,
+    "close": 981.4,
+    "volume": 1176014.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 993.1,
+    "high": 1022.5,
+    "low": 980.7,
+    "close": 1013.6,
+    "volume": 2120819.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 1010.0,
+    "high": 1031.6,
+    "low": 987.4,
+    "close": 992.0,
+    "volume": 858594.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 987.0,
+    "high": 1019.0,
+    "low": 976.0,
+    "close": 1004.4,
+    "volume": 1132800.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 1008.1,
+    "high": 1027.3,
+    "low": 980.0,
+    "close": 992.3,
+    "volume": 2240508.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 987.5,
+    "high": 1014.3,
+    "low": 969.9,
+    "close": 996.5,
+    "volume": 1628015.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 1008.6,
+    "high": 1008.6,
+    "low": 972.0,
+    "close": 1000.6,
+    "volume": 1607115.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 1000.0,
+    "high": 1043.8,
+    "low": 1000.0,
+    "close": 1036.7,
+    "volume": 1643508.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 1014.5,
+    "high": 1025.9,
+    "low": 999.1,
+    "close": 1005.3,
+    "volume": 719181.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 1022.9,
+    "high": 1043.0,
+    "low": 1005.6,
+    "close": 1009.9,
+    "volume": 1871563.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 1000.0,
+    "high": 1000.9,
+    "low": 935.7,
+    "close": 946.9,
+    "volume": 8950325.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 970.1,
+    "high": 976.3,
+    "low": 935.4,
+    "close": 967.3,
+    "volume": 2325440.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 971.9,
+    "high": 999.0,
+    "low": 970.3,
+    "close": 990.4,
+    "volume": 1256696.0,
+    "symbol": "ADANIENSOL",
+    "source": "dhan_daily"
+  }
+]

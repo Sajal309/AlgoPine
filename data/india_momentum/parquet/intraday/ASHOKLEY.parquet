@@ -1,0 +1,7502 @@
+[
+  {
+    "timestamp": "2026-02-06T09:15:00",
+    "open": 201.5,
+    "high": 201.83,
+    "low": 200.21,
+    "close": 200.49,
+    "volume": 291891.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:16:00",
+    "open": 200.28,
+    "high": 200.49,
+    "low": 199.78,
+    "close": 200.13,
+    "volume": 132592.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:17:00",
+    "open": 200.23,
+    "high": 200.49,
+    "low": 200.0,
+    "close": 200.47,
+    "volume": 59257.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:18:00",
+    "open": 200.42,
+    "high": 200.47,
+    "low": 200.06,
+    "close": 200.46,
+    "volume": 55091.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:19:00",
+    "open": 200.47,
+    "high": 200.59,
+    "low": 200.21,
+    "close": 200.41,
+    "volume": 60306.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:20:00",
+    "open": 200.32,
+    "high": 200.8,
+    "low": 200.32,
+    "close": 200.68,
+    "volume": 119627.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:21:00",
+    "open": 200.75,
+    "high": 200.75,
+    "low": 200.59,
+    "close": 200.61,
+    "volume": 20554.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:22:00",
+    "open": 200.62,
+    "high": 200.66,
+    "low": 200.48,
+    "close": 200.48,
+    "volume": 52362.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:23:00",
+    "open": 200.44,
+    "high": 200.48,
+    "low": 200.21,
+    "close": 200.34,
+    "volume": 32080.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:24:00",
+    "open": 200.34,
+    "high": 200.34,
+    "low": 200.15,
+    "close": 200.18,
+    "volume": 18756.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:25:00",
+    "open": 200.19,
+    "high": 200.55,
+    "low": 200.15,
+    "close": 200.55,
+    "volume": 38312.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:26:00",
+    "open": 200.55,
+    "high": 200.55,
+    "low": 200.15,
+    "close": 200.2,
+    "volume": 24871.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:27:00",
+    "open": 200.15,
+    "high": 200.5,
+    "low": 200.15,
+    "close": 200.38,
+    "volume": 35959.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:28:00",
+    "open": 200.38,
+    "high": 200.45,
+    "low": 200.3,
+    "close": 200.35,
+    "volume": 24326.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:29:00",
+    "open": 200.34,
+    "high": 200.54,
+    "low": 200.2,
+    "close": 200.38,
+    "volume": 39374.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:30:00",
+    "open": 200.42,
+    "high": 200.49,
+    "low": 200.38,
+    "close": 200.43,
+    "volume": 18091.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:31:00",
+    "open": 200.43,
+    "high": 200.55,
+    "low": 200.42,
+    "close": 200.48,
+    "volume": 34172.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:32:00",
+    "open": 200.53,
+    "high": 200.53,
+    "low": 200.31,
+    "close": 200.38,
+    "volume": 22463.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:33:00",
+    "open": 200.57,
+    "high": 200.57,
+    "low": 200.35,
+    "close": 200.36,
+    "volume": 16424.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:34:00",
+    "open": 200.4,
+    "high": 200.4,
+    "low": 200.28,
+    "close": 200.3,
+    "volume": 15645.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:35:00",
+    "open": 200.3,
+    "high": 200.3,
+    "low": 200.01,
+    "close": 200.01,
+    "volume": 27877.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:36:00",
+    "open": 200.1,
+    "high": 200.27,
+    "low": 200.01,
+    "close": 200.17,
+    "volume": 53340.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:37:00",
+    "open": 200.17,
+    "high": 200.17,
+    "low": 199.6,
+    "close": 199.64,
+    "volume": 75716.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:38:00",
+    "open": 199.72,
+    "high": 199.75,
+    "low": 199.52,
+    "close": 199.7,
+    "volume": 52545.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:39:00",
+    "open": 199.7,
+    "high": 199.97,
+    "low": 199.65,
+    "close": 199.79,
+    "volume": 21634.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:40:00",
+    "open": 199.79,
+    "high": 199.89,
+    "low": 199.7,
+    "close": 199.81,
+    "volume": 14911.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:41:00",
+    "open": 199.81,
+    "high": 199.94,
+    "low": 199.8,
+    "close": 199.85,
+    "volume": 23638.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:42:00",
+    "open": 199.82,
+    "high": 199.84,
+    "low": 199.61,
+    "close": 199.62,
+    "volume": 38763.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:43:00",
+    "open": 199.7,
+    "high": 199.7,
+    "low": 199.5,
+    "close": 199.6,
+    "volume": 25379.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:44:00",
+    "open": 199.6,
+    "high": 199.6,
+    "low": 199.41,
+    "close": 199.57,
+    "volume": 24090.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:45:00",
+    "open": 199.58,
+    "high": 200.39,
+    "low": 199.55,
+    "close": 200.32,
+    "volume": 53293.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:46:00",
+    "open": 200.34,
+    "high": 200.53,
+    "low": 200.28,
+    "close": 200.47,
+    "volume": 47758.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:47:00",
+    "open": 200.47,
+    "high": 200.55,
+    "low": 200.22,
+    "close": 200.25,
+    "volume": 38763.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:48:00",
+    "open": 200.3,
+    "high": 200.42,
+    "low": 200.21,
+    "close": 200.41,
+    "volume": 19588.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:49:00",
+    "open": 200.41,
+    "high": 200.41,
+    "low": 200.2,
+    "close": 200.35,
+    "volume": 21839.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:50:00",
+    "open": 200.49,
+    "high": 200.49,
+    "low": 200.2,
+    "close": 200.29,
+    "volume": 21991.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:51:00",
+    "open": 200.29,
+    "high": 200.29,
+    "low": 200.23,
+    "close": 200.25,
+    "volume": 8104.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:52:00",
+    "open": 200.25,
+    "high": 200.27,
+    "low": 200.02,
+    "close": 200.02,
+    "volume": 27647.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:53:00",
+    "open": 200.1,
+    "high": 200.1,
+    "low": 199.95,
+    "close": 200.0,
+    "volume": 8189.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:54:00",
+    "open": 200.01,
+    "high": 200.01,
+    "low": 199.8,
+    "close": 199.99,
+    "volume": 55146.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:55:00",
+    "open": 200.05,
+    "high": 200.05,
+    "low": 199.83,
+    "close": 199.83,
+    "volume": 17576.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:56:00",
+    "open": 199.9,
+    "high": 199.9,
+    "low": 199.66,
+    "close": 199.77,
+    "volume": 14404.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:57:00",
+    "open": 199.76,
+    "high": 199.76,
+    "low": 199.65,
+    "close": 199.74,
+    "volume": 23740.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:58:00",
+    "open": 199.74,
+    "high": 199.95,
+    "low": 199.71,
+    "close": 199.89,
+    "volume": 12774.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T09:59:00",
+    "open": 199.89,
+    "high": 200.01,
+    "low": 199.82,
+    "close": 200.01,
+    "volume": 15100.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:00:00",
+    "open": 200.05,
+    "high": 200.11,
+    "low": 199.88,
+    "close": 199.88,
+    "volume": 19112.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:01:00",
+    "open": 199.88,
+    "high": 199.88,
+    "low": 199.8,
+    "close": 199.88,
+    "volume": 6311.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:02:00",
+    "open": 199.88,
+    "high": 199.96,
+    "low": 199.74,
+    "close": 199.74,
+    "volume": 21613.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:03:00",
+    "open": 199.8,
+    "high": 199.91,
+    "low": 199.79,
+    "close": 199.85,
+    "volume": 18130.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:04:00",
+    "open": 199.9,
+    "high": 200.19,
+    "low": 199.86,
+    "close": 200.03,
+    "volume": 25256.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:05:00",
+    "open": 200.03,
+    "high": 200.18,
+    "low": 199.95,
+    "close": 200.07,
+    "volume": 15685.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:06:00",
+    "open": 200.11,
+    "high": 200.11,
+    "low": 199.93,
+    "close": 199.93,
+    "volume": 23165.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:07:00",
+    "open": 200.03,
+    "high": 200.03,
+    "low": 199.88,
+    "close": 199.88,
+    "volume": 10021.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:08:00",
+    "open": 199.88,
+    "high": 199.98,
+    "low": 199.84,
+    "close": 199.94,
+    "volume": 15006.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:09:00",
+    "open": 199.94,
+    "high": 200.0,
+    "low": 199.94,
+    "close": 199.98,
+    "volume": 5611.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:10:00",
+    "open": 199.99,
+    "high": 199.99,
+    "low": 199.84,
+    "close": 199.88,
+    "volume": 15215.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:11:00",
+    "open": 199.91,
+    "high": 199.91,
+    "low": 199.61,
+    "close": 199.61,
+    "volume": 14916.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:12:00",
+    "open": 199.72,
+    "high": 199.91,
+    "low": 199.71,
+    "close": 199.91,
+    "volume": 20885.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:13:00",
+    "open": 200.0,
+    "high": 200.03,
+    "low": 199.82,
+    "close": 200.0,
+    "volume": 27345.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:14:00",
+    "open": 200.0,
+    "high": 200.0,
+    "low": 199.78,
+    "close": 199.9,
+    "volume": 13195.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:15:00",
+    "open": 199.9,
+    "high": 199.9,
+    "low": 199.77,
+    "close": 199.77,
+    "volume": 9413.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:16:00",
+    "open": 199.86,
+    "high": 199.86,
+    "low": 199.79,
+    "close": 199.86,
+    "volume": 7455.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:17:00",
+    "open": 199.86,
+    "high": 200.19,
+    "low": 199.85,
+    "close": 200.17,
+    "volume": 20612.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:18:00",
+    "open": 200.17,
+    "high": 200.69,
+    "low": 200.17,
+    "close": 200.65,
+    "volume": 46026.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:19:00",
+    "open": 200.65,
+    "high": 200.76,
+    "low": 200.55,
+    "close": 200.62,
+    "volume": 23987.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:20:00",
+    "open": 200.61,
+    "high": 200.7,
+    "low": 200.56,
+    "close": 200.7,
+    "volume": 14109.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:21:00",
+    "open": 200.7,
+    "high": 200.73,
+    "low": 200.55,
+    "close": 200.65,
+    "volume": 21121.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:22:00",
+    "open": 200.67,
+    "high": 200.75,
+    "low": 200.59,
+    "close": 200.65,
+    "volume": 27778.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:23:00",
+    "open": 200.65,
+    "high": 200.65,
+    "low": 200.51,
+    "close": 200.51,
+    "volume": 10277.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:24:00",
+    "open": 200.58,
+    "high": 200.58,
+    "low": 200.51,
+    "close": 200.57,
+    "volume": 6543.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:25:00",
+    "open": 200.57,
+    "high": 200.57,
+    "low": 200.07,
+    "close": 200.13,
+    "volume": 38053.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:26:00",
+    "open": 200.13,
+    "high": 200.4,
+    "low": 200.09,
+    "close": 200.31,
+    "volume": 29115.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:27:00",
+    "open": 200.4,
+    "high": 200.42,
+    "low": 200.23,
+    "close": 200.27,
+    "volume": 12459.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:28:00",
+    "open": 200.27,
+    "high": 200.27,
+    "low": 200.22,
+    "close": 200.22,
+    "volume": 5996.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:29:00",
+    "open": 200.25,
+    "high": 200.25,
+    "low": 200.11,
+    "close": 200.15,
+    "volume": 17897.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:30:00",
+    "open": 200.15,
+    "high": 200.25,
+    "low": 200.04,
+    "close": 200.1,
+    "volume": 33108.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:31:00",
+    "open": 200.19,
+    "high": 200.2,
+    "low": 200.05,
+    "close": 200.05,
+    "volume": 19258.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:32:00",
+    "open": 200.11,
+    "high": 200.37,
+    "low": 200.11,
+    "close": 200.24,
+    "volume": 24251.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:33:00",
+    "open": 200.24,
+    "high": 200.24,
+    "low": 200.12,
+    "close": 200.21,
+    "volume": 8568.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:34:00",
+    "open": 200.15,
+    "high": 200.21,
+    "low": 200.15,
+    "close": 200.19,
+    "volume": 8210.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:35:00",
+    "open": 200.19,
+    "high": 200.19,
+    "low": 200.0,
+    "close": 200.08,
+    "volume": 26343.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:36:00",
+    "open": 200.08,
+    "high": 200.16,
+    "low": 200.0,
+    "close": 200.0,
+    "volume": 47416.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:37:00",
+    "open": 200.02,
+    "high": 200.02,
+    "low": 199.61,
+    "close": 199.63,
+    "volume": 16639.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:38:00",
+    "open": 199.67,
+    "high": 199.81,
+    "low": 199.67,
+    "close": 199.79,
+    "volume": 24418.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:39:00",
+    "open": 199.79,
+    "high": 199.89,
+    "low": 199.73,
+    "close": 199.82,
+    "volume": 17438.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:40:00",
+    "open": 199.86,
+    "high": 199.86,
+    "low": 199.73,
+    "close": 199.73,
+    "volume": 16882.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:41:00",
+    "open": 199.68,
+    "high": 199.71,
+    "low": 199.44,
+    "close": 199.46,
+    "volume": 48506.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:42:00",
+    "open": 199.46,
+    "high": 199.55,
+    "low": 199.4,
+    "close": 199.51,
+    "volume": 21609.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:43:00",
+    "open": 199.55,
+    "high": 199.63,
+    "low": 199.49,
+    "close": 199.5,
+    "volume": 11202.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:44:00",
+    "open": 199.5,
+    "high": 199.5,
+    "low": 199.49,
+    "close": 199.5,
+    "volume": 11582.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:45:00",
+    "open": 199.49,
+    "high": 199.53,
+    "low": 199.26,
+    "close": 199.52,
+    "volume": 82260.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:46:00",
+    "open": 199.52,
+    "high": 199.6,
+    "low": 199.45,
+    "close": 199.6,
+    "volume": 11836.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:47:00",
+    "open": 199.6,
+    "high": 199.6,
+    "low": 199.45,
+    "close": 199.5,
+    "volume": 18037.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:48:00",
+    "open": 199.5,
+    "high": 199.5,
+    "low": 199.41,
+    "close": 199.44,
+    "volume": 17888.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:49:00",
+    "open": 199.5,
+    "high": 199.61,
+    "low": 199.43,
+    "close": 199.59,
+    "volume": 15603.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:50:00",
+    "open": 199.6,
+    "high": 199.69,
+    "low": 199.59,
+    "close": 199.66,
+    "volume": 10811.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:51:00",
+    "open": 199.64,
+    "high": 199.65,
+    "low": 199.48,
+    "close": 199.56,
+    "volume": 17721.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:52:00",
+    "open": 199.6,
+    "high": 199.6,
+    "low": 199.41,
+    "close": 199.44,
+    "volume": 9065.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:53:00",
+    "open": 199.49,
+    "high": 199.69,
+    "low": 199.45,
+    "close": 199.59,
+    "volume": 17431.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:54:00",
+    "open": 199.59,
+    "high": 199.6,
+    "low": 199.52,
+    "close": 199.57,
+    "volume": 6851.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:55:00",
+    "open": 199.57,
+    "high": 199.64,
+    "low": 199.45,
+    "close": 199.64,
+    "volume": 24781.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:56:00",
+    "open": 199.64,
+    "high": 199.64,
+    "low": 199.5,
+    "close": 199.59,
+    "volume": 11820.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:57:00",
+    "open": 199.59,
+    "high": 199.59,
+    "low": 199.48,
+    "close": 199.58,
+    "volume": 13573.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:58:00",
+    "open": 199.58,
+    "high": 199.73,
+    "low": 199.57,
+    "close": 199.68,
+    "volume": 29714.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T10:59:00",
+    "open": 199.68,
+    "high": 199.69,
+    "low": 199.6,
+    "close": 199.68,
+    "volume": 14804.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:00:00",
+    "open": 199.69,
+    "high": 199.75,
+    "low": 199.66,
+    "close": 199.75,
+    "volume": 17258.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:01:00",
+    "open": 199.75,
+    "high": 199.85,
+    "low": 199.54,
+    "close": 199.73,
+    "volume": 19822.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:02:00",
+    "open": 199.75,
+    "high": 199.92,
+    "low": 199.75,
+    "close": 199.87,
+    "volume": 19357.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:03:00",
+    "open": 199.88,
+    "high": 199.93,
+    "low": 199.85,
+    "close": 199.85,
+    "volume": 11699.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:04:00",
+    "open": 199.85,
+    "high": 200.22,
+    "low": 199.81,
+    "close": 200.21,
+    "volume": 29039.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:05:00",
+    "open": 200.21,
+    "high": 200.31,
+    "low": 200.18,
+    "close": 200.3,
+    "volume": 18654.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:06:00",
+    "open": 200.29,
+    "high": 200.3,
+    "low": 200.14,
+    "close": 200.17,
+    "volume": 11099.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:07:00",
+    "open": 200.17,
+    "high": 200.32,
+    "low": 200.1,
+    "close": 200.19,
+    "volume": 31053.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:08:00",
+    "open": 200.19,
+    "high": 200.24,
+    "low": 200.16,
+    "close": 200.23,
+    "volume": 8080.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:09:00",
+    "open": 200.23,
+    "high": 200.37,
+    "low": 200.18,
+    "close": 200.37,
+    "volume": 19885.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:10:00",
+    "open": 200.35,
+    "high": 200.35,
+    "low": 200.19,
+    "close": 200.31,
+    "volume": 6010.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:11:00",
+    "open": 200.28,
+    "high": 200.31,
+    "low": 200.22,
+    "close": 200.3,
+    "volume": 12078.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:12:00",
+    "open": 200.29,
+    "high": 200.4,
+    "low": 200.28,
+    "close": 200.35,
+    "volume": 24767.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:13:00",
+    "open": 200.36,
+    "high": 200.43,
+    "low": 200.32,
+    "close": 200.39,
+    "volume": 7690.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:14:00",
+    "open": 200.39,
+    "high": 200.5,
+    "low": 200.36,
+    "close": 200.46,
+    "volume": 24056.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:15:00",
+    "open": 200.49,
+    "high": 200.51,
+    "low": 200.38,
+    "close": 200.38,
+    "volume": 11750.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:16:00",
+    "open": 200.4,
+    "high": 200.4,
+    "low": 200.2,
+    "close": 200.37,
+    "volume": 20741.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:17:00",
+    "open": 200.37,
+    "high": 200.4,
+    "low": 200.25,
+    "close": 200.39,
+    "volume": 16419.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:18:00",
+    "open": 200.39,
+    "high": 200.54,
+    "low": 200.26,
+    "close": 200.52,
+    "volume": 28103.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:19:00",
+    "open": 200.64,
+    "high": 200.71,
+    "low": 200.2,
+    "close": 200.26,
+    "volume": 74006.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:20:00",
+    "open": 200.2,
+    "high": 200.37,
+    "low": 200.13,
+    "close": 200.37,
+    "volume": 14356.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:21:00",
+    "open": 200.35,
+    "high": 200.4,
+    "low": 200.28,
+    "close": 200.29,
+    "volume": 13050.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:22:00",
+    "open": 200.3,
+    "high": 200.44,
+    "low": 200.17,
+    "close": 200.3,
+    "volume": 19007.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:23:00",
+    "open": 200.33,
+    "high": 200.41,
+    "low": 200.27,
+    "close": 200.27,
+    "volume": 6546.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:24:00",
+    "open": 200.33,
+    "high": 200.42,
+    "low": 200.33,
+    "close": 200.39,
+    "volume": 11320.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:25:00",
+    "open": 200.39,
+    "high": 200.51,
+    "low": 200.37,
+    "close": 200.48,
+    "volume": 14686.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:26:00",
+    "open": 200.48,
+    "high": 200.48,
+    "low": 200.3,
+    "close": 200.3,
+    "volume": 6813.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:27:00",
+    "open": 200.39,
+    "high": 200.39,
+    "low": 200.25,
+    "close": 200.35,
+    "volume": 11076.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:28:00",
+    "open": 200.35,
+    "high": 200.44,
+    "low": 200.33,
+    "close": 200.38,
+    "volume": 9491.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:29:00",
+    "open": 200.38,
+    "high": 200.38,
+    "low": 200.35,
+    "close": 200.35,
+    "volume": 6745.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:30:00",
+    "open": 200.35,
+    "high": 200.35,
+    "low": 200.33,
+    "close": 200.33,
+    "volume": 5493.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:31:00",
+    "open": 200.35,
+    "high": 200.36,
+    "low": 200.33,
+    "close": 200.36,
+    "volume": 9498.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:32:00",
+    "open": 200.36,
+    "high": 200.4,
+    "low": 200.35,
+    "close": 200.4,
+    "volume": 10852.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:33:00",
+    "open": 200.44,
+    "high": 200.45,
+    "low": 200.4,
+    "close": 200.45,
+    "volume": 10955.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:34:00",
+    "open": 200.45,
+    "high": 200.55,
+    "low": 200.44,
+    "close": 200.53,
+    "volume": 14936.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:35:00",
+    "open": 200.55,
+    "high": 200.55,
+    "low": 200.45,
+    "close": 200.45,
+    "volume": 13329.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:36:00",
+    "open": 200.49,
+    "high": 200.62,
+    "low": 200.45,
+    "close": 200.59,
+    "volume": 14873.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:37:00",
+    "open": 200.62,
+    "high": 200.72,
+    "low": 200.6,
+    "close": 200.71,
+    "volume": 12247.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:38:00",
+    "open": 200.71,
+    "high": 200.99,
+    "low": 200.7,
+    "close": 200.99,
+    "volume": 115155.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:39:00",
+    "open": 200.99,
+    "high": 201.1,
+    "low": 200.92,
+    "close": 201.08,
+    "volume": 13652.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:40:00",
+    "open": 201.08,
+    "high": 201.18,
+    "low": 201.08,
+    "close": 201.17,
+    "volume": 16639.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:41:00",
+    "open": 201.17,
+    "high": 201.39,
+    "low": 201.16,
+    "close": 201.28,
+    "volume": 46849.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:42:00",
+    "open": 201.28,
+    "high": 201.4,
+    "low": 201.27,
+    "close": 201.37,
+    "volume": 34532.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:43:00",
+    "open": 201.36,
+    "high": 201.37,
+    "low": 201.16,
+    "close": 201.28,
+    "volume": 16728.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:44:00",
+    "open": 201.28,
+    "high": 201.28,
+    "low": 200.98,
+    "close": 200.99,
+    "volume": 31833.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:45:00",
+    "open": 201.08,
+    "high": 201.18,
+    "low": 200.96,
+    "close": 201.15,
+    "volume": 12646.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:46:00",
+    "open": 201.15,
+    "high": 201.2,
+    "low": 201.14,
+    "close": 201.2,
+    "volume": 8245.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:47:00",
+    "open": 201.2,
+    "high": 201.32,
+    "low": 201.18,
+    "close": 201.32,
+    "volume": 15699.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:48:00",
+    "open": 201.32,
+    "high": 201.39,
+    "low": 201.31,
+    "close": 201.38,
+    "volume": 9766.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:49:00",
+    "open": 201.35,
+    "high": 201.5,
+    "low": 201.35,
+    "close": 201.49,
+    "volume": 28209.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:50:00",
+    "open": 201.49,
+    "high": 201.49,
+    "low": 201.44,
+    "close": 201.48,
+    "volume": 8027.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:51:00",
+    "open": 201.49,
+    "high": 201.49,
+    "low": 201.26,
+    "close": 201.3,
+    "volume": 19062.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:52:00",
+    "open": 201.3,
+    "high": 201.3,
+    "low": 201.24,
+    "close": 201.24,
+    "volume": 11066.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:53:00",
+    "open": 201.24,
+    "high": 201.24,
+    "low": 201.1,
+    "close": 201.13,
+    "volume": 6806.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:54:00",
+    "open": 201.13,
+    "high": 201.26,
+    "low": 201.13,
+    "close": 201.2,
+    "volume": 13074.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:55:00",
+    "open": 201.24,
+    "high": 201.3,
+    "low": 201.21,
+    "close": 201.29,
+    "volume": 9067.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:56:00",
+    "open": 201.29,
+    "high": 201.4,
+    "low": 201.16,
+    "close": 201.27,
+    "volume": 22425.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:57:00",
+    "open": 201.26,
+    "high": 201.26,
+    "low": 201.12,
+    "close": 201.24,
+    "volume": 6012.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:58:00",
+    "open": 201.24,
+    "high": 201.38,
+    "low": 201.19,
+    "close": 201.3,
+    "volume": 24522.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T11:59:00",
+    "open": 201.3,
+    "high": 201.37,
+    "low": 201.3,
+    "close": 201.35,
+    "volume": 6585.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:00:00",
+    "open": 201.35,
+    "high": 201.49,
+    "low": 201.35,
+    "close": 201.49,
+    "volume": 14256.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:01:00",
+    "open": 201.49,
+    "high": 201.5,
+    "low": 201.48,
+    "close": 201.49,
+    "volume": 9025.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:02:00",
+    "open": 201.5,
+    "high": 201.5,
+    "low": 201.48,
+    "close": 201.49,
+    "volume": 17528.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:03:00",
+    "open": 201.49,
+    "high": 201.49,
+    "low": 201.3,
+    "close": 201.33,
+    "volume": 19037.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:04:00",
+    "open": 201.42,
+    "high": 201.42,
+    "low": 201.25,
+    "close": 201.26,
+    "volume": 10870.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:05:00",
+    "open": 201.27,
+    "high": 201.27,
+    "low": 201.12,
+    "close": 201.12,
+    "volume": 10246.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:06:00",
+    "open": 201.18,
+    "high": 201.2,
+    "low": 201.11,
+    "close": 201.17,
+    "volume": 6502.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:07:00",
+    "open": 201.18,
+    "high": 201.18,
+    "low": 201.13,
+    "close": 201.16,
+    "volume": 18858.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:08:00",
+    "open": 201.16,
+    "high": 201.2,
+    "low": 201.0,
+    "close": 201.08,
+    "volume": 12723.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:09:00",
+    "open": 201.08,
+    "high": 201.08,
+    "low": 200.9,
+    "close": 200.96,
+    "volume": 9166.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:10:00",
+    "open": 200.96,
+    "high": 200.96,
+    "low": 200.9,
+    "close": 200.93,
+    "volume": 9575.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:11:00",
+    "open": 200.95,
+    "high": 200.95,
+    "low": 200.93,
+    "close": 200.95,
+    "volume": 6414.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:12:00",
+    "open": 200.95,
+    "high": 201.23,
+    "low": 200.93,
+    "close": 201.21,
+    "volume": 66414.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:13:00",
+    "open": 201.21,
+    "high": 201.34,
+    "low": 201.18,
+    "close": 201.33,
+    "volume": 15616.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:14:00",
+    "open": 201.32,
+    "high": 201.33,
+    "low": 201.27,
+    "close": 201.33,
+    "volume": 6687.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:15:00",
+    "open": 201.33,
+    "high": 201.34,
+    "low": 201.19,
+    "close": 201.28,
+    "volume": 15718.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:16:00",
+    "open": 201.27,
+    "high": 201.33,
+    "low": 201.21,
+    "close": 201.21,
+    "volume": 8264.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:17:00",
+    "open": 201.23,
+    "high": 201.23,
+    "low": 201.22,
+    "close": 201.23,
+    "volume": 6821.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:18:00",
+    "open": 201.23,
+    "high": 201.24,
+    "low": 201.23,
+    "close": 201.24,
+    "volume": 5483.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:19:00",
+    "open": 201.24,
+    "high": 201.47,
+    "low": 201.23,
+    "close": 201.42,
+    "volume": 29824.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:20:00",
+    "open": 201.43,
+    "high": 201.49,
+    "low": 201.24,
+    "close": 201.29,
+    "volume": 18059.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:21:00",
+    "open": 201.29,
+    "high": 201.29,
+    "low": 201.22,
+    "close": 201.24,
+    "volume": 32051.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:22:00",
+    "open": 201.24,
+    "high": 201.24,
+    "low": 201.02,
+    "close": 201.07,
+    "volume": 5835.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:23:00",
+    "open": 201.1,
+    "high": 201.15,
+    "low": 200.78,
+    "close": 200.79,
+    "volume": 24528.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:24:00",
+    "open": 200.88,
+    "high": 200.88,
+    "low": 200.7,
+    "close": 200.7,
+    "volume": 8368.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:25:00",
+    "open": 200.7,
+    "high": 200.7,
+    "low": 200.54,
+    "close": 200.6,
+    "volume": 19771.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:26:00",
+    "open": 200.65,
+    "high": 200.65,
+    "low": 200.41,
+    "close": 200.5,
+    "volume": 25238.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:27:00",
+    "open": 200.5,
+    "high": 200.6,
+    "low": 200.46,
+    "close": 200.59,
+    "volume": 27039.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:28:00",
+    "open": 200.59,
+    "high": 200.63,
+    "low": 200.28,
+    "close": 200.28,
+    "volume": 36169.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:29:00",
+    "open": 200.2,
+    "high": 200.53,
+    "low": 200.2,
+    "close": 200.45,
+    "volume": 51981.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:30:00",
+    "open": 200.44,
+    "high": 200.44,
+    "low": 200.18,
+    "close": 200.2,
+    "volume": 21564.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:31:00",
+    "open": 200.2,
+    "high": 200.25,
+    "low": 200.02,
+    "close": 200.09,
+    "volume": 53112.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:32:00",
+    "open": 200.1,
+    "high": 200.3,
+    "low": 200.0,
+    "close": 200.3,
+    "volume": 107572.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:33:00",
+    "open": 200.28,
+    "high": 200.31,
+    "low": 200.22,
+    "close": 200.25,
+    "volume": 12723.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:34:00",
+    "open": 200.25,
+    "high": 200.31,
+    "low": 200.25,
+    "close": 200.3,
+    "volume": 5695.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:35:00",
+    "open": 200.31,
+    "high": 200.71,
+    "low": 200.31,
+    "close": 200.66,
+    "volume": 28276.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:36:00",
+    "open": 200.69,
+    "high": 200.83,
+    "low": 200.66,
+    "close": 200.8,
+    "volume": 16914.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:37:00",
+    "open": 200.8,
+    "high": 200.86,
+    "low": 200.7,
+    "close": 200.79,
+    "volume": 19679.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:38:00",
+    "open": 200.79,
+    "high": 200.79,
+    "low": 200.78,
+    "close": 200.78,
+    "volume": 8293.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:39:00",
+    "open": 200.79,
+    "high": 200.87,
+    "low": 200.74,
+    "close": 200.79,
+    "volume": 36518.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:40:00",
+    "open": 200.79,
+    "high": 200.79,
+    "low": 200.73,
+    "close": 200.73,
+    "volume": 6208.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:41:00",
+    "open": 200.75,
+    "high": 200.75,
+    "low": 200.61,
+    "close": 200.64,
+    "volume": 8805.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:42:00",
+    "open": 200.66,
+    "high": 200.66,
+    "low": 200.5,
+    "close": 200.5,
+    "volume": 5985.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:43:00",
+    "open": 200.55,
+    "high": 200.55,
+    "low": 200.52,
+    "close": 200.52,
+    "volume": 9148.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:44:00",
+    "open": 200.51,
+    "high": 200.56,
+    "low": 200.5,
+    "close": 200.56,
+    "volume": 22322.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:45:00",
+    "open": 200.56,
+    "high": 200.64,
+    "low": 200.5,
+    "close": 200.61,
+    "volume": 14803.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:46:00",
+    "open": 200.64,
+    "high": 200.64,
+    "low": 200.63,
+    "close": 200.64,
+    "volume": 7136.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:47:00",
+    "open": 200.64,
+    "high": 200.75,
+    "low": 200.63,
+    "close": 200.75,
+    "volume": 13885.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:48:00",
+    "open": 200.73,
+    "high": 200.74,
+    "low": 200.67,
+    "close": 200.67,
+    "volume": 12525.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:49:00",
+    "open": 200.67,
+    "high": 200.67,
+    "low": 200.51,
+    "close": 200.51,
+    "volume": 8087.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:50:00",
+    "open": 200.57,
+    "high": 200.57,
+    "low": 200.37,
+    "close": 200.37,
+    "volume": 8239.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:51:00",
+    "open": 200.37,
+    "high": 200.37,
+    "low": 200.02,
+    "close": 200.03,
+    "volume": 8132.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:52:00",
+    "open": 200.07,
+    "high": 200.3,
+    "low": 199.99,
+    "close": 200.26,
+    "volume": 40701.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:53:00",
+    "open": 200.3,
+    "high": 200.36,
+    "low": 200.26,
+    "close": 200.36,
+    "volume": 6433.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:54:00",
+    "open": 200.36,
+    "high": 200.36,
+    "low": 200.2,
+    "close": 200.21,
+    "volume": 12135.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:55:00",
+    "open": 200.21,
+    "high": 200.25,
+    "low": 200.15,
+    "close": 200.24,
+    "volume": 10220.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:56:00",
+    "open": 200.25,
+    "high": 200.25,
+    "low": 200.08,
+    "close": 200.12,
+    "volume": 18152.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:57:00",
+    "open": 200.12,
+    "high": 200.12,
+    "low": 200.02,
+    "close": 200.1,
+    "volume": 9488.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:58:00",
+    "open": 200.11,
+    "high": 200.21,
+    "low": 200.1,
+    "close": 200.21,
+    "volume": 6286.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T12:59:00",
+    "open": 200.21,
+    "high": 200.26,
+    "low": 200.19,
+    "close": 200.23,
+    "volume": 12267.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:00:00",
+    "open": 200.23,
+    "high": 200.23,
+    "low": 200.01,
+    "close": 200.04,
+    "volume": 25069.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:01:00",
+    "open": 200.04,
+    "high": 200.12,
+    "low": 199.86,
+    "close": 199.91,
+    "volume": 25717.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:02:00",
+    "open": 200.0,
+    "high": 200.0,
+    "low": 199.93,
+    "close": 199.96,
+    "volume": 6819.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:03:00",
+    "open": 199.96,
+    "high": 199.96,
+    "low": 199.94,
+    "close": 199.94,
+    "volume": 9297.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:04:00",
+    "open": 199.94,
+    "high": 200.0,
+    "low": 199.9,
+    "close": 199.99,
+    "volume": 29607.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:05:00",
+    "open": 199.98,
+    "high": 200.05,
+    "low": 199.9,
+    "close": 200.01,
+    "volume": 24268.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:06:00",
+    "open": 200.05,
+    "high": 200.07,
+    "low": 200.02,
+    "close": 200.06,
+    "volume": 20634.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:07:00",
+    "open": 200.06,
+    "high": 200.06,
+    "low": 199.95,
+    "close": 199.97,
+    "volume": 10555.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:08:00",
+    "open": 199.96,
+    "high": 200.15,
+    "low": 199.95,
+    "close": 200.1,
+    "volume": 23850.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:09:00",
+    "open": 200.1,
+    "high": 200.1,
+    "low": 199.95,
+    "close": 200.06,
+    "volume": 17075.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:10:00",
+    "open": 200.05,
+    "high": 200.17,
+    "low": 200.05,
+    "close": 200.11,
+    "volume": 8666.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:11:00",
+    "open": 200.12,
+    "high": 200.12,
+    "low": 200.08,
+    "close": 200.09,
+    "volume": 6744.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:12:00",
+    "open": 200.09,
+    "high": 200.12,
+    "low": 200.0,
+    "close": 200.11,
+    "volume": 19338.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:13:00",
+    "open": 200.11,
+    "high": 200.19,
+    "low": 200.01,
+    "close": 200.02,
+    "volume": 13598.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:14:00",
+    "open": 200.05,
+    "high": 200.2,
+    "low": 200.05,
+    "close": 200.1,
+    "volume": 16455.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:15:00",
+    "open": 200.12,
+    "high": 200.43,
+    "low": 200.12,
+    "close": 200.38,
+    "volume": 12365.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:16:00",
+    "open": 200.41,
+    "high": 200.41,
+    "low": 200.25,
+    "close": 200.27,
+    "volume": 16702.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:17:00",
+    "open": 200.27,
+    "high": 200.27,
+    "low": 200.2,
+    "close": 200.2,
+    "volume": 4819.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:18:00",
+    "open": 200.22,
+    "high": 200.33,
+    "low": 200.15,
+    "close": 200.3,
+    "volume": 11051.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:19:00",
+    "open": 200.3,
+    "high": 200.3,
+    "low": 200.3,
+    "close": 200.3,
+    "volume": 7079.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:20:00",
+    "open": 200.3,
+    "high": 200.3,
+    "low": 200.29,
+    "close": 200.3,
+    "volume": 9256.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:21:00",
+    "open": 200.3,
+    "high": 200.37,
+    "low": 200.29,
+    "close": 200.35,
+    "volume": 7347.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:22:00",
+    "open": 200.35,
+    "high": 200.38,
+    "low": 200.21,
+    "close": 200.22,
+    "volume": 14140.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:23:00",
+    "open": 200.22,
+    "high": 200.4,
+    "low": 200.22,
+    "close": 200.38,
+    "volume": 9366.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:24:00",
+    "open": 200.39,
+    "high": 200.39,
+    "low": 200.36,
+    "close": 200.36,
+    "volume": 8860.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:25:00",
+    "open": 200.36,
+    "high": 200.4,
+    "low": 200.33,
+    "close": 200.39,
+    "volume": 7930.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:26:00",
+    "open": 200.39,
+    "high": 200.39,
+    "low": 200.25,
+    "close": 200.31,
+    "volume": 19707.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:27:00",
+    "open": 200.31,
+    "high": 200.38,
+    "low": 200.31,
+    "close": 200.32,
+    "volume": 15843.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:28:00",
+    "open": 200.32,
+    "high": 200.77,
+    "low": 200.28,
+    "close": 200.68,
+    "volume": 48447.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:29:00",
+    "open": 200.66,
+    "high": 200.95,
+    "low": 200.55,
+    "close": 200.82,
+    "volume": 115802.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:30:00",
+    "open": 200.88,
+    "high": 200.88,
+    "low": 200.69,
+    "close": 200.7,
+    "volume": 10028.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:31:00",
+    "open": 200.62,
+    "high": 200.74,
+    "low": 200.4,
+    "close": 200.4,
+    "volume": 26392.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:32:00",
+    "open": 200.47,
+    "high": 200.47,
+    "low": 200.4,
+    "close": 200.43,
+    "volume": 8458.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:33:00",
+    "open": 200.42,
+    "high": 200.44,
+    "low": 200.37,
+    "close": 200.4,
+    "volume": 14626.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:34:00",
+    "open": 200.4,
+    "high": 200.49,
+    "low": 200.4,
+    "close": 200.49,
+    "volume": 8672.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:35:00",
+    "open": 200.49,
+    "high": 200.6,
+    "low": 200.41,
+    "close": 200.56,
+    "volume": 12367.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:36:00",
+    "open": 200.58,
+    "high": 200.65,
+    "low": 200.52,
+    "close": 200.65,
+    "volume": 6927.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:37:00",
+    "open": 200.63,
+    "high": 200.63,
+    "low": 200.47,
+    "close": 200.54,
+    "volume": 9759.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:38:00",
+    "open": 200.58,
+    "high": 200.69,
+    "low": 200.55,
+    "close": 200.6,
+    "volume": 11911.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:39:00",
+    "open": 200.6,
+    "high": 200.6,
+    "low": 200.55,
+    "close": 200.56,
+    "volume": 7509.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:40:00",
+    "open": 200.56,
+    "high": 200.56,
+    "low": 200.48,
+    "close": 200.55,
+    "volume": 18202.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:41:00",
+    "open": 200.54,
+    "high": 200.54,
+    "low": 200.5,
+    "close": 200.53,
+    "volume": 25678.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:42:00",
+    "open": 200.54,
+    "high": 200.6,
+    "low": 200.53,
+    "close": 200.55,
+    "volume": 15417.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:43:00",
+    "open": 200.59,
+    "high": 200.59,
+    "low": 200.48,
+    "close": 200.48,
+    "volume": 8520.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:44:00",
+    "open": 200.48,
+    "high": 200.48,
+    "low": 200.4,
+    "close": 200.41,
+    "volume": 9760.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:45:00",
+    "open": 200.46,
+    "high": 200.46,
+    "low": 200.44,
+    "close": 200.46,
+    "volume": 5795.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:46:00",
+    "open": 200.46,
+    "high": 200.52,
+    "low": 200.45,
+    "close": 200.45,
+    "volume": 11231.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:47:00",
+    "open": 200.45,
+    "high": 200.45,
+    "low": 200.44,
+    "close": 200.44,
+    "volume": 9556.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:48:00",
+    "open": 200.45,
+    "high": 200.45,
+    "low": 200.4,
+    "close": 200.42,
+    "volume": 10767.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:49:00",
+    "open": 200.45,
+    "high": 200.62,
+    "low": 200.42,
+    "close": 200.5,
+    "volume": 111345.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:50:00",
+    "open": 200.49,
+    "high": 200.58,
+    "low": 200.48,
+    "close": 200.55,
+    "volume": 4073.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:51:00",
+    "open": 200.55,
+    "high": 200.59,
+    "low": 200.51,
+    "close": 200.59,
+    "volume": 7886.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:52:00",
+    "open": 200.59,
+    "high": 200.68,
+    "low": 200.58,
+    "close": 200.59,
+    "volume": 5966.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:53:00",
+    "open": 200.66,
+    "high": 200.68,
+    "low": 200.59,
+    "close": 200.66,
+    "volume": 10118.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:54:00",
+    "open": 200.66,
+    "high": 200.78,
+    "low": 200.65,
+    "close": 200.76,
+    "volume": 12376.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:55:00",
+    "open": 200.78,
+    "high": 200.8,
+    "low": 200.76,
+    "close": 200.79,
+    "volume": 11368.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:56:00",
+    "open": 200.8,
+    "high": 200.86,
+    "low": 200.8,
+    "close": 200.85,
+    "volume": 8319.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:57:00",
+    "open": 200.85,
+    "high": 200.86,
+    "low": 200.66,
+    "close": 200.69,
+    "volume": 11508.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:58:00",
+    "open": 200.68,
+    "high": 200.85,
+    "low": 200.64,
+    "close": 200.71,
+    "volume": 65555.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T13:59:00",
+    "open": 200.73,
+    "high": 201.01,
+    "low": 200.73,
+    "close": 200.93,
+    "volume": 34167.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:00:00",
+    "open": 201.02,
+    "high": 201.12,
+    "low": 200.91,
+    "close": 201.05,
+    "volume": 68160.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:01:00",
+    "open": 201.05,
+    "high": 201.06,
+    "low": 201.0,
+    "close": 201.06,
+    "volume": 28734.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:02:00",
+    "open": 201.01,
+    "high": 201.06,
+    "low": 201.0,
+    "close": 201.0,
+    "volume": 45764.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:03:00",
+    "open": 201.05,
+    "high": 201.05,
+    "low": 200.91,
+    "close": 200.91,
+    "volume": 14205.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:04:00",
+    "open": 200.92,
+    "high": 200.92,
+    "low": 200.85,
+    "close": 200.9,
+    "volume": 21671.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:05:00",
+    "open": 200.9,
+    "high": 200.91,
+    "low": 200.85,
+    "close": 200.85,
+    "volume": 8631.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:06:00",
+    "open": 200.88,
+    "high": 200.88,
+    "low": 200.77,
+    "close": 200.8,
+    "volume": 11177.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:07:00",
+    "open": 200.85,
+    "high": 200.85,
+    "low": 200.82,
+    "close": 200.84,
+    "volume": 9151.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:08:00",
+    "open": 200.84,
+    "high": 200.89,
+    "low": 200.84,
+    "close": 200.89,
+    "volume": 9230.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:09:00",
+    "open": 200.89,
+    "high": 200.89,
+    "low": 200.74,
+    "close": 200.81,
+    "volume": 10650.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:10:00",
+    "open": 200.81,
+    "high": 200.81,
+    "low": 200.68,
+    "close": 200.68,
+    "volume": 9442.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:11:00",
+    "open": 200.68,
+    "high": 200.68,
+    "low": 200.59,
+    "close": 200.59,
+    "volume": 11848.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:12:00",
+    "open": 200.59,
+    "high": 200.6,
+    "low": 200.55,
+    "close": 200.57,
+    "volume": 11133.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:13:00",
+    "open": 200.57,
+    "high": 200.7,
+    "low": 200.57,
+    "close": 200.62,
+    "volume": 9015.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:14:00",
+    "open": 200.65,
+    "high": 200.65,
+    "low": 200.62,
+    "close": 200.63,
+    "volume": 9656.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:15:00",
+    "open": 200.64,
+    "high": 200.64,
+    "low": 200.63,
+    "close": 200.64,
+    "volume": 4350.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:16:00",
+    "open": 200.61,
+    "high": 200.64,
+    "low": 200.55,
+    "close": 200.59,
+    "volume": 10330.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:17:00",
+    "open": 200.58,
+    "high": 200.58,
+    "low": 200.5,
+    "close": 200.5,
+    "volume": 6548.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:18:00",
+    "open": 200.52,
+    "high": 200.52,
+    "low": 200.5,
+    "close": 200.52,
+    "volume": 15350.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:19:00",
+    "open": 200.61,
+    "high": 200.72,
+    "low": 200.59,
+    "close": 200.72,
+    "volume": 13082.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:20:00",
+    "open": 200.72,
+    "high": 200.74,
+    "low": 200.7,
+    "close": 200.7,
+    "volume": 12877.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:21:00",
+    "open": 200.73,
+    "high": 200.73,
+    "low": 200.7,
+    "close": 200.71,
+    "volume": 5924.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:22:00",
+    "open": 200.71,
+    "high": 200.71,
+    "low": 200.55,
+    "close": 200.6,
+    "volume": 6746.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:23:00",
+    "open": 200.6,
+    "high": 200.6,
+    "low": 200.52,
+    "close": 200.52,
+    "volume": 8256.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:24:00",
+    "open": 200.53,
+    "high": 200.53,
+    "low": 200.41,
+    "close": 200.45,
+    "volume": 10402.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:25:00",
+    "open": 200.45,
+    "high": 200.55,
+    "low": 200.42,
+    "close": 200.55,
+    "volume": 21075.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:26:00",
+    "open": 200.54,
+    "high": 200.54,
+    "low": 200.4,
+    "close": 200.4,
+    "volume": 10347.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:27:00",
+    "open": 200.4,
+    "high": 200.48,
+    "low": 200.4,
+    "close": 200.47,
+    "volume": 4610.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:28:00",
+    "open": 200.44,
+    "high": 200.51,
+    "low": 200.44,
+    "close": 200.51,
+    "volume": 9909.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:29:00",
+    "open": 200.54,
+    "high": 200.63,
+    "low": 200.54,
+    "close": 200.6,
+    "volume": 41489.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:30:00",
+    "open": 200.6,
+    "high": 200.6,
+    "low": 200.5,
+    "close": 200.5,
+    "volume": 6351.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:31:00",
+    "open": 200.5,
+    "high": 200.68,
+    "low": 200.48,
+    "close": 200.68,
+    "volume": 21192.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:32:00",
+    "open": 200.68,
+    "high": 200.68,
+    "low": 200.6,
+    "close": 200.64,
+    "volume": 16332.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:33:00",
+    "open": 200.61,
+    "high": 200.61,
+    "low": 200.52,
+    "close": 200.6,
+    "volume": 5639.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:34:00",
+    "open": 200.6,
+    "high": 200.86,
+    "low": 200.58,
+    "close": 200.83,
+    "volume": 39445.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:35:00",
+    "open": 200.83,
+    "high": 200.87,
+    "low": 200.8,
+    "close": 200.86,
+    "volume": 7845.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:36:00",
+    "open": 200.85,
+    "high": 200.95,
+    "low": 200.85,
+    "close": 200.92,
+    "volume": 16510.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:37:00",
+    "open": 200.95,
+    "high": 200.99,
+    "low": 200.9,
+    "close": 200.98,
+    "volume": 18852.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:38:00",
+    "open": 200.99,
+    "high": 200.99,
+    "low": 200.83,
+    "close": 200.83,
+    "volume": 17874.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:39:00",
+    "open": 200.83,
+    "high": 200.95,
+    "low": 200.83,
+    "close": 200.94,
+    "volume": 18679.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:40:00",
+    "open": 200.94,
+    "high": 201.05,
+    "low": 200.91,
+    "close": 201.05,
+    "volume": 25822.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:41:00",
+    "open": 201.05,
+    "high": 201.05,
+    "low": 200.93,
+    "close": 201.0,
+    "volume": 15099.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:42:00",
+    "open": 201.0,
+    "high": 201.01,
+    "low": 200.93,
+    "close": 201.0,
+    "volume": 7544.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:43:00",
+    "open": 201.0,
+    "high": 201.15,
+    "low": 201.0,
+    "close": 201.12,
+    "volume": 25082.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:44:00",
+    "open": 201.13,
+    "high": 201.14,
+    "low": 201.02,
+    "close": 201.09,
+    "volume": 21627.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:45:00",
+    "open": 201.09,
+    "high": 201.17,
+    "low": 201.09,
+    "close": 201.17,
+    "volume": 15162.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:46:00",
+    "open": 201.18,
+    "high": 201.19,
+    "low": 201.09,
+    "close": 201.13,
+    "volume": 13120.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:47:00",
+    "open": 201.13,
+    "high": 201.13,
+    "low": 201.0,
+    "close": 201.02,
+    "volume": 7759.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:48:00",
+    "open": 201.03,
+    "high": 201.13,
+    "low": 201.01,
+    "close": 201.09,
+    "volume": 28171.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:49:00",
+    "open": 201.13,
+    "high": 201.13,
+    "low": 201.04,
+    "close": 201.08,
+    "volume": 12067.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:50:00",
+    "open": 201.09,
+    "high": 201.12,
+    "low": 201.09,
+    "close": 201.1,
+    "volume": 11720.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:51:00",
+    "open": 201.12,
+    "high": 201.23,
+    "low": 201.1,
+    "close": 201.13,
+    "volume": 14640.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:52:00",
+    "open": 201.13,
+    "high": 201.14,
+    "low": 201.11,
+    "close": 201.13,
+    "volume": 13599.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:53:00",
+    "open": 201.14,
+    "high": 201.35,
+    "low": 201.14,
+    "close": 201.35,
+    "volume": 21548.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:54:00",
+    "open": 201.35,
+    "high": 201.45,
+    "low": 201.32,
+    "close": 201.44,
+    "volume": 26865.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:55:00",
+    "open": 201.48,
+    "high": 201.96,
+    "low": 201.48,
+    "close": 201.96,
+    "volume": 64137.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:56:00",
+    "open": 202.04,
+    "high": 202.17,
+    "low": 202.04,
+    "close": 202.13,
+    "volume": 50640.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:57:00",
+    "open": 202.17,
+    "high": 202.29,
+    "low": 202.13,
+    "close": 202.24,
+    "volume": 28105.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:58:00",
+    "open": 202.29,
+    "high": 202.9,
+    "low": 202.14,
+    "close": 202.75,
+    "volume": 108130.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T14:59:00",
+    "open": 202.78,
+    "high": 202.8,
+    "low": 202.54,
+    "close": 202.74,
+    "volume": 80882.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:00:00",
+    "open": 202.75,
+    "high": 203.0,
+    "low": 202.7,
+    "close": 202.85,
+    "volume": 91471.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:01:00",
+    "open": 202.8,
+    "high": 202.81,
+    "low": 202.56,
+    "close": 202.57,
+    "volume": 108998.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:02:00",
+    "open": 202.59,
+    "high": 202.59,
+    "low": 202.24,
+    "close": 202.3,
+    "volume": 56922.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:03:00",
+    "open": 202.21,
+    "high": 202.29,
+    "low": 202.1,
+    "close": 202.27,
+    "volume": 76285.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:04:00",
+    "open": 202.28,
+    "high": 202.28,
+    "low": 202.22,
+    "close": 202.22,
+    "volume": 32328.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:05:00",
+    "open": 202.24,
+    "high": 202.34,
+    "low": 202.24,
+    "close": 202.34,
+    "volume": 75720.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:06:00",
+    "open": 202.33,
+    "high": 202.35,
+    "low": 202.3,
+    "close": 202.33,
+    "volume": 70997.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:07:00",
+    "open": 202.33,
+    "high": 202.45,
+    "low": 202.3,
+    "close": 202.45,
+    "volume": 42046.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:08:00",
+    "open": 202.44,
+    "high": 202.45,
+    "low": 202.42,
+    "close": 202.44,
+    "volume": 20051.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:09:00",
+    "open": 202.44,
+    "high": 202.44,
+    "low": 202.07,
+    "close": 202.07,
+    "volume": 115441.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:10:00",
+    "open": 202.07,
+    "high": 202.34,
+    "low": 202.0,
+    "close": 202.32,
+    "volume": 90034.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:11:00",
+    "open": 202.31,
+    "high": 202.34,
+    "low": 202.26,
+    "close": 202.29,
+    "volume": 28530.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:12:00",
+    "open": 202.29,
+    "high": 202.3,
+    "low": 202.03,
+    "close": 202.03,
+    "volume": 62887.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:13:00",
+    "open": 202.02,
+    "high": 202.02,
+    "low": 201.9,
+    "close": 201.9,
+    "volume": 98742.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:14:00",
+    "open": 201.9,
+    "high": 201.92,
+    "low": 201.82,
+    "close": 201.84,
+    "volume": 40907.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:15:00",
+    "open": 201.82,
+    "high": 201.84,
+    "low": 201.75,
+    "close": 201.77,
+    "volume": 33446.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:16:00",
+    "open": 201.76,
+    "high": 201.77,
+    "low": 201.7,
+    "close": 201.7,
+    "volume": 43157.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:17:00",
+    "open": 201.7,
+    "high": 201.7,
+    "low": 201.33,
+    "close": 201.48,
+    "volume": 30383.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:18:00",
+    "open": 201.46,
+    "high": 201.48,
+    "low": 201.22,
+    "close": 201.35,
+    "volume": 118697.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:19:00",
+    "open": 201.33,
+    "high": 201.34,
+    "low": 201.17,
+    "close": 201.26,
+    "volume": 31463.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:20:00",
+    "open": 201.26,
+    "high": 201.27,
+    "low": 201.18,
+    "close": 201.2,
+    "volume": 78731.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:21:00",
+    "open": 201.18,
+    "high": 201.26,
+    "low": 201.13,
+    "close": 201.25,
+    "volume": 65513.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:22:00",
+    "open": 201.25,
+    "high": 201.29,
+    "low": 201.18,
+    "close": 201.27,
+    "volume": 43188.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:23:00",
+    "open": 201.26,
+    "high": 201.41,
+    "low": 201.25,
+    "close": 201.36,
+    "volume": 41558.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:24:00",
+    "open": 201.35,
+    "high": 201.37,
+    "low": 201.33,
+    "close": 201.34,
+    "volume": 85246.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:25:00",
+    "open": 201.33,
+    "high": 201.34,
+    "low": 201.31,
+    "close": 201.32,
+    "volume": 106800.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:26:00",
+    "open": 201.32,
+    "high": 201.32,
+    "low": 201.29,
+    "close": 201.3,
+    "volume": 48423.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:27:00",
+    "open": 201.3,
+    "high": 201.3,
+    "low": 201.0,
+    "close": 201.08,
+    "volume": 44995.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:28:00",
+    "open": 201.04,
+    "high": 201.5,
+    "low": 200.91,
+    "close": 201.5,
+    "volume": 96187.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-06T15:29:00",
+    "open": 201.5,
+    "high": 202.0,
+    "low": 201.01,
+    "close": 201.33,
+    "volume": 52320.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:15:00",
+    "open": 210.12,
+    "high": 210.2,
+    "low": 209.16,
+    "close": 209.56,
+    "volume": 149987.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:16:00",
+    "open": 209.36,
+    "high": 209.52,
+    "low": 208.76,
+    "close": 209.38,
+    "volume": 98580.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:17:00",
+    "open": 209.38,
+    "high": 209.99,
+    "low": 209.15,
+    "close": 209.9,
+    "volume": 59375.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:18:00",
+    "open": 209.9,
+    "high": 210.25,
+    "low": 209.84,
+    "close": 210.16,
+    "volume": 91963.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:19:00",
+    "open": 210.18,
+    "high": 210.55,
+    "low": 210.15,
+    "close": 210.42,
+    "volume": 65310.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:20:00",
+    "open": 210.57,
+    "high": 211.75,
+    "low": 210.52,
+    "close": 211.7,
+    "volume": 170287.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:21:00",
+    "open": 211.72,
+    "high": 211.98,
+    "low": 211.47,
+    "close": 211.53,
+    "volume": 137024.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:22:00",
+    "open": 211.54,
+    "high": 211.64,
+    "low": 211.24,
+    "close": 211.38,
+    "volume": 108175.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:23:00",
+    "open": 211.4,
+    "high": 211.78,
+    "low": 211.31,
+    "close": 211.78,
+    "volume": 165990.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:24:00",
+    "open": 211.78,
+    "high": 212.58,
+    "low": 211.78,
+    "close": 212.41,
+    "volume": 231776.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:25:00",
+    "open": 212.41,
+    "high": 212.79,
+    "low": 212.33,
+    "close": 212.49,
+    "volume": 187407.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:26:00",
+    "open": 212.49,
+    "high": 212.6,
+    "low": 212.32,
+    "close": 212.4,
+    "volume": 144395.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:27:00",
+    "open": 212.33,
+    "high": 212.74,
+    "low": 212.33,
+    "close": 212.73,
+    "volume": 77371.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:28:00",
+    "open": 212.73,
+    "high": 212.87,
+    "low": 212.6,
+    "close": 212.86,
+    "volume": 153843.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:29:00",
+    "open": 212.86,
+    "high": 212.87,
+    "low": 212.5,
+    "close": 212.6,
+    "volume": 176064.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:30:00",
+    "open": 212.58,
+    "high": 212.68,
+    "low": 211.57,
+    "close": 211.6,
+    "volume": 281880.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:31:00",
+    "open": 211.7,
+    "high": 211.95,
+    "low": 211.61,
+    "close": 211.9,
+    "volume": 63289.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:32:00",
+    "open": 211.88,
+    "high": 212.36,
+    "low": 211.8,
+    "close": 212.36,
+    "volume": 87442.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:33:00",
+    "open": 212.3,
+    "high": 212.42,
+    "low": 211.97,
+    "close": 211.97,
+    "volume": 76367.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:34:00",
+    "open": 212.0,
+    "high": 212.0,
+    "low": 211.6,
+    "close": 211.79,
+    "volume": 66478.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:35:00",
+    "open": 211.79,
+    "high": 211.79,
+    "low": 210.38,
+    "close": 210.5,
+    "volume": 414174.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:36:00",
+    "open": 210.47,
+    "high": 210.47,
+    "low": 210.24,
+    "close": 210.39,
+    "volume": 114961.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:37:00",
+    "open": 210.3,
+    "high": 210.47,
+    "low": 210.3,
+    "close": 210.35,
+    "volume": 44781.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:38:00",
+    "open": 210.43,
+    "high": 210.45,
+    "low": 210.3,
+    "close": 210.33,
+    "volume": 46538.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:39:00",
+    "open": 210.35,
+    "high": 210.6,
+    "low": 210.35,
+    "close": 210.36,
+    "volume": 52403.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:40:00",
+    "open": 210.38,
+    "high": 210.46,
+    "low": 210.1,
+    "close": 210.15,
+    "volume": 94244.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:41:00",
+    "open": 210.09,
+    "high": 210.34,
+    "low": 210.06,
+    "close": 210.19,
+    "volume": 73637.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:42:00",
+    "open": 210.11,
+    "high": 210.32,
+    "low": 210.02,
+    "close": 210.11,
+    "volume": 49294.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:43:00",
+    "open": 210.17,
+    "high": 210.6,
+    "low": 210.08,
+    "close": 210.3,
+    "volume": 67407.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:44:00",
+    "open": 210.34,
+    "high": 210.42,
+    "low": 210.05,
+    "close": 210.28,
+    "volume": 99945.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:45:00",
+    "open": 210.28,
+    "high": 210.38,
+    "low": 210.15,
+    "close": 210.3,
+    "volume": 32790.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:46:00",
+    "open": 210.3,
+    "high": 210.31,
+    "low": 209.25,
+    "close": 209.32,
+    "volume": 285064.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:47:00",
+    "open": 209.36,
+    "high": 209.38,
+    "low": 209.2,
+    "close": 209.25,
+    "volume": 89271.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:48:00",
+    "open": 209.18,
+    "high": 209.28,
+    "low": 209.1,
+    "close": 209.17,
+    "volume": 71943.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:49:00",
+    "open": 209.15,
+    "high": 209.37,
+    "low": 209.15,
+    "close": 209.33,
+    "volume": 55009.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:50:00",
+    "open": 209.26,
+    "high": 209.43,
+    "low": 209.25,
+    "close": 209.4,
+    "volume": 28667.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:51:00",
+    "open": 209.36,
+    "high": 209.46,
+    "low": 209.3,
+    "close": 209.34,
+    "volume": 63371.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:52:00",
+    "open": 209.36,
+    "high": 209.5,
+    "low": 209.1,
+    "close": 209.1,
+    "volume": 126340.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:53:00",
+    "open": 209.05,
+    "high": 209.25,
+    "low": 209.03,
+    "close": 209.06,
+    "volume": 66184.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:54:00",
+    "open": 209.09,
+    "high": 209.2,
+    "low": 209.06,
+    "close": 209.06,
+    "volume": 58088.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:55:00",
+    "open": 209.1,
+    "high": 209.58,
+    "low": 209.03,
+    "close": 209.15,
+    "volume": 182354.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:56:00",
+    "open": 209.2,
+    "high": 209.2,
+    "low": 208.61,
+    "close": 208.68,
+    "volume": 139693.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:57:00",
+    "open": 208.68,
+    "high": 209.2,
+    "low": 208.65,
+    "close": 209.0,
+    "volume": 192116.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:58:00",
+    "open": 208.98,
+    "high": 209.0,
+    "low": 208.71,
+    "close": 209.0,
+    "volume": 47377.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T09:59:00",
+    "open": 208.92,
+    "high": 209.2,
+    "low": 208.87,
+    "close": 209.0,
+    "volume": 42721.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:00:00",
+    "open": 209.0,
+    "high": 209.16,
+    "low": 208.5,
+    "close": 208.53,
+    "volume": 111141.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:01:00",
+    "open": 208.5,
+    "high": 208.89,
+    "low": 208.5,
+    "close": 208.78,
+    "volume": 82671.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:02:00",
+    "open": 208.75,
+    "high": 208.82,
+    "low": 208.55,
+    "close": 208.55,
+    "volume": 36659.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:03:00",
+    "open": 208.55,
+    "high": 208.55,
+    "low": 208.11,
+    "close": 208.3,
+    "volume": 131100.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:04:00",
+    "open": 208.3,
+    "high": 208.35,
+    "low": 207.56,
+    "close": 207.76,
+    "volume": 535249.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:05:00",
+    "open": 207.84,
+    "high": 207.84,
+    "low": 207.67,
+    "close": 207.8,
+    "volume": 130533.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:06:00",
+    "open": 207.8,
+    "high": 207.8,
+    "low": 207.33,
+    "close": 207.33,
+    "volume": 240312.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:07:00",
+    "open": 207.33,
+    "high": 207.33,
+    "low": 206.9,
+    "close": 207.07,
+    "volume": 517509.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:08:00",
+    "open": 206.99,
+    "high": 207.22,
+    "low": 206.43,
+    "close": 206.5,
+    "volume": 257466.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:09:00",
+    "open": 206.41,
+    "high": 207.13,
+    "low": 206.07,
+    "close": 206.9,
+    "volume": 311259.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:10:00",
+    "open": 206.86,
+    "high": 207.14,
+    "low": 206.69,
+    "close": 206.97,
+    "volume": 143342.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:11:00",
+    "open": 207.0,
+    "high": 207.02,
+    "low": 206.7,
+    "close": 206.7,
+    "volume": 78197.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:12:00",
+    "open": 206.61,
+    "high": 207.0,
+    "low": 206.57,
+    "close": 206.85,
+    "volume": 92362.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:13:00",
+    "open": 206.85,
+    "high": 206.92,
+    "low": 206.7,
+    "close": 206.77,
+    "volume": 187742.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:14:00",
+    "open": 206.78,
+    "high": 207.11,
+    "low": 206.66,
+    "close": 207.01,
+    "volume": 76590.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:15:00",
+    "open": 207.1,
+    "high": 207.35,
+    "low": 206.92,
+    "close": 207.27,
+    "volume": 51401.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:16:00",
+    "open": 207.26,
+    "high": 207.3,
+    "low": 206.51,
+    "close": 206.65,
+    "volume": 81716.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:17:00",
+    "open": 206.65,
+    "high": 206.7,
+    "low": 206.5,
+    "close": 206.69,
+    "volume": 82312.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:18:00",
+    "open": 206.69,
+    "high": 207.07,
+    "low": 206.62,
+    "close": 206.8,
+    "volume": 83517.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:19:00",
+    "open": 206.88,
+    "high": 206.98,
+    "low": 206.8,
+    "close": 206.86,
+    "volume": 11687.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:20:00",
+    "open": 206.9,
+    "high": 207.2,
+    "low": 206.85,
+    "close": 207.2,
+    "volume": 63371.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:21:00",
+    "open": 207.25,
+    "high": 207.49,
+    "low": 207.2,
+    "close": 207.4,
+    "volume": 113348.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:22:00",
+    "open": 207.45,
+    "high": 207.45,
+    "low": 207.06,
+    "close": 207.1,
+    "volume": 100798.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:23:00",
+    "open": 207.16,
+    "high": 207.35,
+    "low": 207.1,
+    "close": 207.17,
+    "volume": 35068.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:24:00",
+    "open": 207.17,
+    "high": 207.24,
+    "low": 207.0,
+    "close": 207.11,
+    "volume": 27416.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:25:00",
+    "open": 207.12,
+    "high": 207.75,
+    "low": 207.12,
+    "close": 207.46,
+    "volume": 83651.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:26:00",
+    "open": 207.4,
+    "high": 207.72,
+    "low": 207.4,
+    "close": 207.57,
+    "volume": 34510.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:27:00",
+    "open": 207.59,
+    "high": 207.67,
+    "low": 207.4,
+    "close": 207.4,
+    "volume": 70181.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:28:00",
+    "open": 207.4,
+    "high": 207.49,
+    "low": 207.3,
+    "close": 207.35,
+    "volume": 44495.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:29:00",
+    "open": 207.3,
+    "high": 207.3,
+    "low": 206.71,
+    "close": 206.72,
+    "volume": 90177.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:30:00",
+    "open": 206.75,
+    "high": 206.9,
+    "low": 206.51,
+    "close": 206.9,
+    "volume": 74634.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:31:00",
+    "open": 206.9,
+    "high": 207.1,
+    "low": 206.8,
+    "close": 206.84,
+    "volume": 23230.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:32:00",
+    "open": 206.88,
+    "high": 206.9,
+    "low": 206.84,
+    "close": 206.9,
+    "volume": 11943.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:33:00",
+    "open": 206.89,
+    "high": 207.08,
+    "low": 206.85,
+    "close": 207.0,
+    "volume": 35093.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:34:00",
+    "open": 206.94,
+    "high": 207.03,
+    "low": 206.69,
+    "close": 206.9,
+    "volume": 62934.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:35:00",
+    "open": 206.92,
+    "high": 206.95,
+    "low": 206.76,
+    "close": 206.83,
+    "volume": 59218.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:36:00",
+    "open": 206.88,
+    "high": 206.95,
+    "low": 206.81,
+    "close": 206.9,
+    "volume": 22100.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:37:00",
+    "open": 206.84,
+    "high": 206.92,
+    "low": 206.72,
+    "close": 206.79,
+    "volume": 28508.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:38:00",
+    "open": 206.79,
+    "high": 206.88,
+    "low": 206.79,
+    "close": 206.83,
+    "volume": 5282.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:39:00",
+    "open": 206.83,
+    "high": 206.92,
+    "low": 206.35,
+    "close": 206.41,
+    "volume": 89767.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:40:00",
+    "open": 206.49,
+    "high": 206.6,
+    "low": 206.42,
+    "close": 206.6,
+    "volume": 36886.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:41:00",
+    "open": 206.6,
+    "high": 206.67,
+    "low": 206.52,
+    "close": 206.61,
+    "volume": 45592.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:42:00",
+    "open": 206.6,
+    "high": 207.0,
+    "low": 206.42,
+    "close": 207.0,
+    "volume": 82103.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:43:00",
+    "open": 206.92,
+    "high": 207.0,
+    "low": 206.58,
+    "close": 206.63,
+    "volume": 31873.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:44:00",
+    "open": 206.63,
+    "high": 206.73,
+    "low": 206.51,
+    "close": 206.58,
+    "volume": 29784.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:45:00",
+    "open": 206.55,
+    "high": 206.71,
+    "low": 206.45,
+    "close": 206.63,
+    "volume": 26157.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:46:00",
+    "open": 206.63,
+    "high": 206.7,
+    "low": 206.5,
+    "close": 206.58,
+    "volume": 20740.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:47:00",
+    "open": 206.59,
+    "high": 206.66,
+    "low": 206.43,
+    "close": 206.45,
+    "volume": 38930.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:48:00",
+    "open": 206.46,
+    "high": 206.97,
+    "low": 206.45,
+    "close": 206.86,
+    "volume": 64804.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:49:00",
+    "open": 206.89,
+    "high": 206.95,
+    "low": 206.86,
+    "close": 206.92,
+    "volume": 17566.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:50:00",
+    "open": 206.87,
+    "high": 206.92,
+    "low": 206.68,
+    "close": 206.76,
+    "volume": 41857.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:51:00",
+    "open": 206.8,
+    "high": 206.83,
+    "low": 206.72,
+    "close": 206.83,
+    "volume": 7871.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:52:00",
+    "open": 206.88,
+    "high": 206.94,
+    "low": 206.77,
+    "close": 206.83,
+    "volume": 11087.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:53:00",
+    "open": 206.85,
+    "high": 206.95,
+    "low": 206.75,
+    "close": 206.9,
+    "volume": 9982.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:54:00",
+    "open": 206.94,
+    "high": 206.95,
+    "low": 206.8,
+    "close": 206.89,
+    "volume": 7459.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:55:00",
+    "open": 206.9,
+    "high": 206.94,
+    "low": 206.8,
+    "close": 206.9,
+    "volume": 12279.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:56:00",
+    "open": 206.9,
+    "high": 206.94,
+    "low": 206.74,
+    "close": 206.74,
+    "volume": 17900.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:57:00",
+    "open": 206.74,
+    "high": 206.8,
+    "low": 206.58,
+    "close": 206.7,
+    "volume": 23475.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:58:00",
+    "open": 206.63,
+    "high": 206.76,
+    "low": 206.63,
+    "close": 206.67,
+    "volume": 14832.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T10:59:00",
+    "open": 206.7,
+    "high": 206.74,
+    "low": 206.54,
+    "close": 206.62,
+    "volume": 19170.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:00:00",
+    "open": 206.69,
+    "high": 206.7,
+    "low": 206.51,
+    "close": 206.7,
+    "volume": 14515.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:01:00",
+    "open": 206.7,
+    "high": 206.7,
+    "low": 206.4,
+    "close": 206.47,
+    "volume": 73975.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:02:00",
+    "open": 206.4,
+    "high": 206.4,
+    "low": 205.81,
+    "close": 206.32,
+    "volume": 188488.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:03:00",
+    "open": 206.26,
+    "high": 206.47,
+    "low": 206.26,
+    "close": 206.37,
+    "volume": 14308.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:04:00",
+    "open": 206.37,
+    "high": 206.46,
+    "low": 206.27,
+    "close": 206.4,
+    "volume": 15213.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:05:00",
+    "open": 206.4,
+    "high": 206.5,
+    "low": 206.36,
+    "close": 206.42,
+    "volume": 7033.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:06:00",
+    "open": 206.42,
+    "high": 206.63,
+    "low": 206.41,
+    "close": 206.58,
+    "volume": 10889.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:07:00",
+    "open": 206.63,
+    "high": 206.67,
+    "low": 206.51,
+    "close": 206.55,
+    "volume": 11613.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:08:00",
+    "open": 206.55,
+    "high": 206.65,
+    "low": 206.51,
+    "close": 206.58,
+    "volume": 8877.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:09:00",
+    "open": 206.58,
+    "high": 206.67,
+    "low": 206.55,
+    "close": 206.67,
+    "volume": 11201.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:10:00",
+    "open": 206.73,
+    "high": 206.77,
+    "low": 206.63,
+    "close": 206.72,
+    "volume": 9489.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:11:00",
+    "open": 206.72,
+    "high": 206.77,
+    "low": 206.6,
+    "close": 206.6,
+    "volume": 14565.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:12:00",
+    "open": 206.6,
+    "high": 206.77,
+    "low": 206.6,
+    "close": 206.68,
+    "volume": 9099.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:13:00",
+    "open": 206.68,
+    "high": 206.85,
+    "low": 206.68,
+    "close": 206.85,
+    "volume": 5111.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:14:00",
+    "open": 206.8,
+    "high": 207.2,
+    "low": 206.74,
+    "close": 207.2,
+    "volume": 62698.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:15:00",
+    "open": 207.03,
+    "high": 207.11,
+    "low": 206.96,
+    "close": 206.98,
+    "volume": 42931.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:16:00",
+    "open": 207.05,
+    "high": 207.05,
+    "low": 206.82,
+    "close": 206.9,
+    "volume": 9233.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:17:00",
+    "open": 206.94,
+    "high": 206.94,
+    "low": 206.61,
+    "close": 206.62,
+    "volume": 17187.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:18:00",
+    "open": 206.62,
+    "high": 206.7,
+    "low": 206.55,
+    "close": 206.55,
+    "volume": 15052.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:19:00",
+    "open": 206.59,
+    "high": 206.59,
+    "low": 206.51,
+    "close": 206.55,
+    "volume": 25615.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:20:00",
+    "open": 206.52,
+    "high": 206.56,
+    "low": 206.45,
+    "close": 206.54,
+    "volume": 21481.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:21:00",
+    "open": 206.54,
+    "high": 206.68,
+    "low": 206.54,
+    "close": 206.65,
+    "volume": 5007.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:22:00",
+    "open": 206.65,
+    "high": 206.65,
+    "low": 206.5,
+    "close": 206.52,
+    "volume": 11712.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:23:00",
+    "open": 206.52,
+    "high": 206.63,
+    "low": 206.52,
+    "close": 206.56,
+    "volume": 5351.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:24:00",
+    "open": 206.56,
+    "high": 206.62,
+    "low": 206.4,
+    "close": 206.46,
+    "volume": 22236.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:25:00",
+    "open": 206.4,
+    "high": 206.57,
+    "low": 206.4,
+    "close": 206.5,
+    "volume": 10969.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:26:00",
+    "open": 206.5,
+    "high": 206.65,
+    "low": 206.49,
+    "close": 206.65,
+    "volume": 5513.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:27:00",
+    "open": 206.57,
+    "high": 206.72,
+    "low": 206.57,
+    "close": 206.7,
+    "volume": 3558.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:28:00",
+    "open": 206.7,
+    "high": 206.75,
+    "low": 206.53,
+    "close": 206.53,
+    "volume": 13014.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:29:00",
+    "open": 206.53,
+    "high": 206.68,
+    "low": 206.53,
+    "close": 206.58,
+    "volume": 22204.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:30:00",
+    "open": 206.58,
+    "high": 206.69,
+    "low": 206.5,
+    "close": 206.5,
+    "volume": 17928.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:31:00",
+    "open": 206.5,
+    "high": 206.63,
+    "low": 206.5,
+    "close": 206.53,
+    "volume": 4933.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:32:00",
+    "open": 206.52,
+    "high": 206.64,
+    "low": 206.52,
+    "close": 206.55,
+    "volume": 6337.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:33:00",
+    "open": 206.55,
+    "high": 206.62,
+    "low": 206.5,
+    "close": 206.5,
+    "volume": 8627.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:34:00",
+    "open": 206.5,
+    "high": 206.57,
+    "low": 206.42,
+    "close": 206.49,
+    "volume": 15201.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:35:00",
+    "open": 206.42,
+    "high": 206.49,
+    "low": 206.4,
+    "close": 206.4,
+    "volume": 7586.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:36:00",
+    "open": 206.41,
+    "high": 206.45,
+    "low": 206.2,
+    "close": 206.21,
+    "volume": 25632.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:37:00",
+    "open": 206.21,
+    "high": 206.4,
+    "low": 206.21,
+    "close": 206.37,
+    "volume": 15463.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:38:00",
+    "open": 206.37,
+    "high": 206.38,
+    "low": 205.88,
+    "close": 205.95,
+    "volume": 143127.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:39:00",
+    "open": 205.91,
+    "high": 206.22,
+    "low": 205.87,
+    "close": 206.12,
+    "volume": 161497.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:40:00",
+    "open": 206.14,
+    "high": 206.27,
+    "low": 206.01,
+    "close": 206.2,
+    "volume": 55958.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:41:00",
+    "open": 206.17,
+    "high": 206.21,
+    "low": 206.0,
+    "close": 206.0,
+    "volume": 52407.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:42:00",
+    "open": 206.01,
+    "high": 206.1,
+    "low": 206.0,
+    "close": 206.0,
+    "volume": 51148.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:43:00",
+    "open": 206.01,
+    "high": 206.12,
+    "low": 206.0,
+    "close": 206.03,
+    "volume": 15775.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:44:00",
+    "open": 206.04,
+    "high": 206.25,
+    "low": 206.01,
+    "close": 206.22,
+    "volume": 23122.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:45:00",
+    "open": 206.22,
+    "high": 206.26,
+    "low": 206.15,
+    "close": 206.22,
+    "volume": 38583.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:46:00",
+    "open": 206.22,
+    "high": 206.28,
+    "low": 206.14,
+    "close": 206.16,
+    "volume": 30098.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:47:00",
+    "open": 206.16,
+    "high": 206.24,
+    "low": 206.1,
+    "close": 206.17,
+    "volume": 16258.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:48:00",
+    "open": 206.16,
+    "high": 206.33,
+    "low": 206.1,
+    "close": 206.21,
+    "volume": 64844.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:49:00",
+    "open": 206.21,
+    "high": 206.24,
+    "low": 206.18,
+    "close": 206.18,
+    "volume": 10898.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:50:00",
+    "open": 206.19,
+    "high": 206.25,
+    "low": 206.1,
+    "close": 206.2,
+    "volume": 26970.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:51:00",
+    "open": 206.16,
+    "high": 206.69,
+    "low": 206.13,
+    "close": 206.56,
+    "volume": 143625.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:52:00",
+    "open": 206.57,
+    "high": 206.58,
+    "low": 206.21,
+    "close": 206.25,
+    "volume": 175586.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:53:00",
+    "open": 206.28,
+    "high": 206.3,
+    "low": 206.14,
+    "close": 206.15,
+    "volume": 27678.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:54:00",
+    "open": 206.15,
+    "high": 206.3,
+    "low": 205.94,
+    "close": 206.01,
+    "volume": 220117.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:55:00",
+    "open": 206.01,
+    "high": 206.17,
+    "low": 205.95,
+    "close": 206.1,
+    "volume": 66332.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:56:00",
+    "open": 206.1,
+    "high": 206.1,
+    "low": 205.83,
+    "close": 205.83,
+    "volume": 113249.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:57:00",
+    "open": 205.87,
+    "high": 206.05,
+    "low": 205.64,
+    "close": 205.91,
+    "volume": 295701.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:58:00",
+    "open": 205.89,
+    "high": 206.2,
+    "low": 205.86,
+    "close": 206.1,
+    "volume": 205943.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T11:59:00",
+    "open": 205.93,
+    "high": 205.98,
+    "low": 205.57,
+    "close": 205.64,
+    "volume": 121382.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:00:00",
+    "open": 205.68,
+    "high": 205.89,
+    "low": 205.68,
+    "close": 205.81,
+    "volume": 96449.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:01:00",
+    "open": 205.82,
+    "high": 205.88,
+    "low": 205.6,
+    "close": 205.66,
+    "volume": 136721.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:02:00",
+    "open": 205.66,
+    "high": 205.85,
+    "low": 205.64,
+    "close": 205.69,
+    "volume": 128782.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:03:00",
+    "open": 205.86,
+    "high": 205.86,
+    "low": 205.6,
+    "close": 205.61,
+    "volume": 102763.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:04:00",
+    "open": 205.61,
+    "high": 205.84,
+    "low": 205.56,
+    "close": 205.74,
+    "volume": 228020.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:05:00",
+    "open": 205.74,
+    "high": 206.0,
+    "low": 205.68,
+    "close": 205.89,
+    "volume": 97407.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:06:00",
+    "open": 205.89,
+    "high": 206.1,
+    "low": 205.81,
+    "close": 205.86,
+    "volume": 83151.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:07:00",
+    "open": 205.8,
+    "high": 205.93,
+    "low": 205.78,
+    "close": 205.79,
+    "volume": 74637.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:08:00",
+    "open": 205.8,
+    "high": 205.84,
+    "low": 205.59,
+    "close": 205.62,
+    "volume": 166738.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:09:00",
+    "open": 205.59,
+    "high": 205.65,
+    "low": 205.36,
+    "close": 205.4,
+    "volume": 238481.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:10:00",
+    "open": 205.45,
+    "high": 205.64,
+    "low": 205.4,
+    "close": 205.48,
+    "volume": 46362.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:11:00",
+    "open": 205.48,
+    "high": 205.61,
+    "low": 205.12,
+    "close": 205.2,
+    "volume": 82584.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:12:00",
+    "open": 205.2,
+    "high": 205.43,
+    "low": 205.18,
+    "close": 205.21,
+    "volume": 80621.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:13:00",
+    "open": 205.21,
+    "high": 205.26,
+    "low": 205.18,
+    "close": 205.26,
+    "volume": 44949.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:14:00",
+    "open": 205.25,
+    "high": 205.36,
+    "low": 205.24,
+    "close": 205.27,
+    "volume": 49985.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:15:00",
+    "open": 205.26,
+    "high": 205.39,
+    "low": 205.1,
+    "close": 205.11,
+    "volume": 134780.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:16:00",
+    "open": 205.09,
+    "high": 205.33,
+    "low": 204.86,
+    "close": 204.95,
+    "volume": 280767.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:17:00",
+    "open": 204.95,
+    "high": 205.02,
+    "low": 204.76,
+    "close": 204.83,
+    "volume": 78840.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:18:00",
+    "open": 204.7,
+    "high": 204.88,
+    "low": 204.65,
+    "close": 204.7,
+    "volume": 160660.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:19:00",
+    "open": 204.7,
+    "high": 204.8,
+    "low": 204.42,
+    "close": 204.6,
+    "volume": 151297.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:20:00",
+    "open": 204.6,
+    "high": 204.65,
+    "low": 204.5,
+    "close": 204.51,
+    "volume": 54817.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:21:00",
+    "open": 204.51,
+    "high": 204.61,
+    "low": 204.5,
+    "close": 204.52,
+    "volume": 40476.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:22:00",
+    "open": 204.52,
+    "high": 204.86,
+    "low": 204.52,
+    "close": 204.8,
+    "volume": 63219.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:23:00",
+    "open": 204.77,
+    "high": 204.95,
+    "low": 204.77,
+    "close": 204.91,
+    "volume": 35116.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:24:00",
+    "open": 204.95,
+    "high": 205.6,
+    "low": 204.93,
+    "close": 205.49,
+    "volume": 165574.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:25:00",
+    "open": 205.5,
+    "high": 205.5,
+    "low": 205.43,
+    "close": 205.46,
+    "volume": 35149.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:26:00",
+    "open": 205.48,
+    "high": 205.6,
+    "low": 205.45,
+    "close": 205.47,
+    "volume": 40015.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:27:00",
+    "open": 205.48,
+    "high": 205.83,
+    "low": 205.46,
+    "close": 205.83,
+    "volume": 70150.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:28:00",
+    "open": 205.8,
+    "high": 205.8,
+    "low": 205.51,
+    "close": 205.53,
+    "volume": 39084.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:29:00",
+    "open": 205.54,
+    "high": 205.57,
+    "low": 205.34,
+    "close": 205.54,
+    "volume": 74383.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:30:00",
+    "open": 205.48,
+    "high": 205.65,
+    "low": 205.31,
+    "close": 205.34,
+    "volume": 65341.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:31:00",
+    "open": 205.34,
+    "high": 205.47,
+    "low": 205.25,
+    "close": 205.47,
+    "volume": 50941.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:32:00",
+    "open": 205.38,
+    "high": 205.48,
+    "low": 205.11,
+    "close": 205.11,
+    "volume": 239356.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:33:00",
+    "open": 205.2,
+    "high": 205.29,
+    "low": 205.01,
+    "close": 205.22,
+    "volume": 227098.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:34:00",
+    "open": 205.2,
+    "high": 205.34,
+    "low": 205.2,
+    "close": 205.24,
+    "volume": 68615.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:35:00",
+    "open": 205.24,
+    "high": 205.31,
+    "low": 205.11,
+    "close": 205.17,
+    "volume": 90758.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:36:00",
+    "open": 205.17,
+    "high": 205.23,
+    "low": 205.17,
+    "close": 205.2,
+    "volume": 32352.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:37:00",
+    "open": 205.18,
+    "high": 205.88,
+    "low": 205.18,
+    "close": 205.76,
+    "volume": 93495.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:38:00",
+    "open": 205.73,
+    "high": 205.79,
+    "low": 205.64,
+    "close": 205.73,
+    "volume": 90126.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:39:00",
+    "open": 205.75,
+    "high": 205.91,
+    "low": 205.67,
+    "close": 205.91,
+    "volume": 77633.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:40:00",
+    "open": 205.91,
+    "high": 206.25,
+    "low": 205.87,
+    "close": 206.25,
+    "volume": 79334.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:41:00",
+    "open": 206.25,
+    "high": 206.38,
+    "low": 206.2,
+    "close": 206.26,
+    "volume": 42667.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:42:00",
+    "open": 206.26,
+    "high": 206.27,
+    "low": 206.2,
+    "close": 206.2,
+    "volume": 32887.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:43:00",
+    "open": 206.2,
+    "high": 206.21,
+    "low": 206.0,
+    "close": 206.01,
+    "volume": 43013.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:44:00",
+    "open": 206.01,
+    "high": 206.5,
+    "low": 206.0,
+    "close": 206.33,
+    "volume": 156104.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:45:00",
+    "open": 206.35,
+    "high": 206.74,
+    "low": 206.22,
+    "close": 206.6,
+    "volume": 151946.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:46:00",
+    "open": 206.62,
+    "high": 206.65,
+    "low": 206.32,
+    "close": 206.34,
+    "volume": 94950.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:47:00",
+    "open": 206.22,
+    "high": 206.34,
+    "low": 206.12,
+    "close": 206.13,
+    "volume": 43000.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:48:00",
+    "open": 206.13,
+    "high": 206.23,
+    "low": 206.02,
+    "close": 206.02,
+    "volume": 29297.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:49:00",
+    "open": 206.02,
+    "high": 206.08,
+    "low": 205.93,
+    "close": 206.02,
+    "volume": 89287.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:50:00",
+    "open": 206.02,
+    "high": 206.02,
+    "low": 205.82,
+    "close": 205.95,
+    "volume": 38210.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:51:00",
+    "open": 205.92,
+    "high": 206.09,
+    "low": 205.9,
+    "close": 206.03,
+    "volume": 46903.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:52:00",
+    "open": 206.03,
+    "high": 206.1,
+    "low": 205.86,
+    "close": 205.88,
+    "volume": 75017.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:53:00",
+    "open": 205.88,
+    "high": 205.9,
+    "low": 205.79,
+    "close": 205.81,
+    "volume": 23531.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:54:00",
+    "open": 205.8,
+    "high": 205.81,
+    "low": 205.71,
+    "close": 205.72,
+    "volume": 21602.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:55:00",
+    "open": 205.72,
+    "high": 205.81,
+    "low": 205.71,
+    "close": 205.73,
+    "volume": 24165.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:56:00",
+    "open": 205.73,
+    "high": 205.73,
+    "low": 205.55,
+    "close": 205.59,
+    "volume": 57057.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:57:00",
+    "open": 205.59,
+    "high": 205.69,
+    "low": 205.55,
+    "close": 205.65,
+    "volume": 20468.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:58:00",
+    "open": 205.65,
+    "high": 205.66,
+    "low": 205.54,
+    "close": 205.55,
+    "volume": 21169.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T12:59:00",
+    "open": 205.53,
+    "high": 205.55,
+    "low": 205.2,
+    "close": 205.22,
+    "volume": 55461.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:00:00",
+    "open": 205.22,
+    "high": 205.49,
+    "low": 205.16,
+    "close": 205.2,
+    "volume": 82300.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:01:00",
+    "open": 205.16,
+    "high": 205.18,
+    "low": 205.12,
+    "close": 205.12,
+    "volume": 14638.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:02:00",
+    "open": 205.12,
+    "high": 205.15,
+    "low": 205.05,
+    "close": 205.12,
+    "volume": 48502.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:03:00",
+    "open": 205.11,
+    "high": 205.15,
+    "low": 205.03,
+    "close": 205.04,
+    "volume": 22060.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:04:00",
+    "open": 205.02,
+    "high": 205.1,
+    "low": 205.01,
+    "close": 205.04,
+    "volume": 22062.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:05:00",
+    "open": 205.06,
+    "high": 205.07,
+    "low": 205.04,
+    "close": 205.06,
+    "volume": 14667.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:06:00",
+    "open": 205.05,
+    "high": 205.1,
+    "low": 205.05,
+    "close": 205.07,
+    "volume": 18157.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:07:00",
+    "open": 205.07,
+    "high": 205.17,
+    "low": 205.06,
+    "close": 205.15,
+    "volume": 23555.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:08:00",
+    "open": 205.17,
+    "high": 205.3,
+    "low": 205.17,
+    "close": 205.26,
+    "volume": 33007.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:09:00",
+    "open": 205.26,
+    "high": 205.36,
+    "low": 205.25,
+    "close": 205.32,
+    "volume": 21372.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:10:00",
+    "open": 205.32,
+    "high": 205.35,
+    "low": 205.2,
+    "close": 205.21,
+    "volume": 30665.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:11:00",
+    "open": 205.2,
+    "high": 205.41,
+    "low": 205.2,
+    "close": 205.4,
+    "volume": 20521.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:12:00",
+    "open": 205.41,
+    "high": 205.41,
+    "low": 205.35,
+    "close": 205.36,
+    "volume": 12993.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:13:00",
+    "open": 205.36,
+    "high": 205.4,
+    "low": 205.33,
+    "close": 205.37,
+    "volume": 14452.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:14:00",
+    "open": 205.26,
+    "high": 205.36,
+    "low": 205.2,
+    "close": 205.2,
+    "volume": 38766.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:15:00",
+    "open": 205.2,
+    "high": 205.5,
+    "low": 205.2,
+    "close": 205.49,
+    "volume": 52268.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:16:00",
+    "open": 205.47,
+    "high": 205.5,
+    "low": 205.3,
+    "close": 205.3,
+    "volume": 27851.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:17:00",
+    "open": 205.3,
+    "high": 205.31,
+    "low": 205.25,
+    "close": 205.26,
+    "volume": 16737.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:18:00",
+    "open": 205.26,
+    "high": 205.35,
+    "low": 205.24,
+    "close": 205.3,
+    "volume": 24316.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:19:00",
+    "open": 205.3,
+    "high": 205.34,
+    "low": 205.28,
+    "close": 205.28,
+    "volume": 45899.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:20:00",
+    "open": 205.28,
+    "high": 205.28,
+    "low": 205.09,
+    "close": 205.13,
+    "volume": 69956.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:21:00",
+    "open": 205.12,
+    "high": 205.19,
+    "low": 205.03,
+    "close": 205.07,
+    "volume": 45212.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:22:00",
+    "open": 205.06,
+    "high": 205.21,
+    "low": 205.06,
+    "close": 205.1,
+    "volume": 39594.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:23:00",
+    "open": 205.12,
+    "high": 205.19,
+    "low": 205.06,
+    "close": 205.09,
+    "volume": 41852.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:24:00",
+    "open": 205.08,
+    "high": 205.08,
+    "low": 204.87,
+    "close": 204.96,
+    "volume": 119292.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:25:00",
+    "open": 204.94,
+    "high": 204.95,
+    "low": 204.8,
+    "close": 204.85,
+    "volume": 50184.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:26:00",
+    "open": 204.84,
+    "high": 204.85,
+    "low": 204.81,
+    "close": 204.83,
+    "volume": 23194.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:27:00",
+    "open": 204.84,
+    "high": 204.96,
+    "low": 204.81,
+    "close": 204.96,
+    "volume": 44827.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:28:00",
+    "open": 204.96,
+    "high": 205.05,
+    "low": 204.9,
+    "close": 204.94,
+    "volume": 48086.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:29:00",
+    "open": 204.94,
+    "high": 205.03,
+    "low": 204.94,
+    "close": 204.98,
+    "volume": 21161.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:30:00",
+    "open": 204.99,
+    "high": 205.0,
+    "low": 204.95,
+    "close": 204.99,
+    "volume": 16371.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:31:00",
+    "open": 204.99,
+    "high": 205.01,
+    "low": 204.89,
+    "close": 204.89,
+    "volume": 41859.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:32:00",
+    "open": 204.82,
+    "high": 204.86,
+    "low": 204.75,
+    "close": 204.75,
+    "volume": 34858.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:33:00",
+    "open": 204.75,
+    "high": 204.99,
+    "low": 204.75,
+    "close": 204.96,
+    "volume": 41722.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:34:00",
+    "open": 204.96,
+    "high": 205.08,
+    "low": 204.92,
+    "close": 204.95,
+    "volume": 67389.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:35:00",
+    "open": 204.93,
+    "high": 205.07,
+    "low": 204.93,
+    "close": 204.96,
+    "volume": 39719.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:36:00",
+    "open": 204.97,
+    "high": 204.99,
+    "low": 204.95,
+    "close": 204.95,
+    "volume": 29481.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:37:00",
+    "open": 204.97,
+    "high": 205.06,
+    "low": 204.96,
+    "close": 205.0,
+    "volume": 51943.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:38:00",
+    "open": 205.04,
+    "high": 205.05,
+    "low": 204.95,
+    "close": 204.99,
+    "volume": 87965.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:39:00",
+    "open": 204.99,
+    "high": 205.91,
+    "low": 204.96,
+    "close": 205.72,
+    "volume": 158600.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:40:00",
+    "open": 205.75,
+    "high": 205.75,
+    "low": 205.21,
+    "close": 205.27,
+    "volume": 87689.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:41:00",
+    "open": 205.27,
+    "high": 205.35,
+    "low": 205.21,
+    "close": 205.28,
+    "volume": 44178.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:42:00",
+    "open": 205.28,
+    "high": 205.41,
+    "low": 205.13,
+    "close": 205.17,
+    "volume": 84784.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:43:00",
+    "open": 205.19,
+    "high": 205.34,
+    "low": 205.15,
+    "close": 205.16,
+    "volume": 89536.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:44:00",
+    "open": 205.16,
+    "high": 205.25,
+    "low": 204.93,
+    "close": 204.93,
+    "volume": 95623.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:45:00",
+    "open": 204.93,
+    "high": 205.01,
+    "low": 204.91,
+    "close": 204.95,
+    "volume": 20583.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:46:00",
+    "open": 204.97,
+    "high": 205.03,
+    "low": 204.85,
+    "close": 204.86,
+    "volume": 44191.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:47:00",
+    "open": 204.86,
+    "high": 204.86,
+    "low": 204.7,
+    "close": 204.71,
+    "volume": 35304.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:48:00",
+    "open": 204.7,
+    "high": 204.72,
+    "low": 204.65,
+    "close": 204.65,
+    "volume": 27803.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:49:00",
+    "open": 204.66,
+    "high": 204.79,
+    "low": 204.31,
+    "close": 204.72,
+    "volume": 148159.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:50:00",
+    "open": 204.72,
+    "high": 205.02,
+    "low": 204.67,
+    "close": 204.71,
+    "volume": 34001.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:51:00",
+    "open": 204.74,
+    "high": 204.87,
+    "low": 204.65,
+    "close": 204.71,
+    "volume": 32054.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:52:00",
+    "open": 204.71,
+    "high": 204.78,
+    "low": 204.66,
+    "close": 204.69,
+    "volume": 19433.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:53:00",
+    "open": 204.66,
+    "high": 204.89,
+    "low": 204.63,
+    "close": 204.82,
+    "volume": 28553.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:54:00",
+    "open": 204.82,
+    "high": 204.91,
+    "low": 204.82,
+    "close": 204.86,
+    "volume": 18067.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:55:00",
+    "open": 204.86,
+    "high": 204.95,
+    "low": 204.86,
+    "close": 204.87,
+    "volume": 17935.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:56:00",
+    "open": 204.87,
+    "high": 204.95,
+    "low": 204.82,
+    "close": 204.85,
+    "volume": 14327.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:57:00",
+    "open": 204.89,
+    "high": 204.95,
+    "low": 204.84,
+    "close": 204.86,
+    "volume": 28436.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:58:00",
+    "open": 204.87,
+    "high": 204.98,
+    "low": 204.84,
+    "close": 204.93,
+    "volume": 27992.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T13:59:00",
+    "open": 204.96,
+    "high": 205.05,
+    "low": 204.91,
+    "close": 204.95,
+    "volume": 19418.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:00:00",
+    "open": 205.0,
+    "high": 205.28,
+    "low": 204.95,
+    "close": 205.1,
+    "volume": 112944.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:01:00",
+    "open": 205.3,
+    "high": 205.3,
+    "low": 205.0,
+    "close": 205.01,
+    "volume": 28430.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:02:00",
+    "open": 205.05,
+    "high": 205.18,
+    "low": 205.0,
+    "close": 205.18,
+    "volume": 25081.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:03:00",
+    "open": 205.16,
+    "high": 205.45,
+    "low": 205.16,
+    "close": 205.39,
+    "volume": 34913.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:04:00",
+    "open": 205.35,
+    "high": 205.43,
+    "low": 205.26,
+    "close": 205.34,
+    "volume": 25469.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:05:00",
+    "open": 205.47,
+    "high": 205.55,
+    "low": 205.32,
+    "close": 205.5,
+    "volume": 32310.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:06:00",
+    "open": 205.5,
+    "high": 205.79,
+    "low": 205.49,
+    "close": 205.63,
+    "volume": 42065.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:07:00",
+    "open": 205.63,
+    "high": 205.74,
+    "low": 205.56,
+    "close": 205.6,
+    "volume": 32858.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:08:00",
+    "open": 205.59,
+    "high": 205.69,
+    "low": 205.46,
+    "close": 205.46,
+    "volume": 16313.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:09:00",
+    "open": 205.48,
+    "high": 205.59,
+    "low": 205.37,
+    "close": 205.45,
+    "volume": 30915.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:10:00",
+    "open": 205.44,
+    "high": 205.5,
+    "low": 205.25,
+    "close": 205.27,
+    "volume": 27600.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:11:00",
+    "open": 205.27,
+    "high": 205.5,
+    "low": 205.25,
+    "close": 205.36,
+    "volume": 46421.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:12:00",
+    "open": 205.36,
+    "high": 205.49,
+    "low": 205.3,
+    "close": 205.49,
+    "volume": 28017.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:13:00",
+    "open": 205.4,
+    "high": 205.6,
+    "low": 205.4,
+    "close": 205.59,
+    "volume": 38421.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:14:00",
+    "open": 205.58,
+    "high": 205.61,
+    "low": 205.5,
+    "close": 205.61,
+    "volume": 17139.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:15:00",
+    "open": 205.61,
+    "high": 205.7,
+    "low": 205.53,
+    "close": 205.53,
+    "volume": 13623.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:16:00",
+    "open": 205.52,
+    "high": 205.7,
+    "low": 205.5,
+    "close": 205.53,
+    "volume": 23314.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:17:00",
+    "open": 205.54,
+    "high": 205.64,
+    "low": 205.41,
+    "close": 205.45,
+    "volume": 37932.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:18:00",
+    "open": 205.45,
+    "high": 205.45,
+    "low": 205.4,
+    "close": 205.4,
+    "volume": 17148.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:19:00",
+    "open": 205.4,
+    "high": 205.5,
+    "low": 205.3,
+    "close": 205.41,
+    "volume": 25492.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:20:00",
+    "open": 205.41,
+    "high": 205.43,
+    "low": 205.35,
+    "close": 205.4,
+    "volume": 11067.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:21:00",
+    "open": 205.4,
+    "high": 205.57,
+    "low": 205.37,
+    "close": 205.39,
+    "volume": 16342.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:22:00",
+    "open": 205.39,
+    "high": 205.5,
+    "low": 205.31,
+    "close": 205.4,
+    "volume": 41038.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:23:00",
+    "open": 205.4,
+    "high": 205.45,
+    "low": 205.33,
+    "close": 205.42,
+    "volume": 11876.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:24:00",
+    "open": 205.42,
+    "high": 205.57,
+    "low": 205.39,
+    "close": 205.55,
+    "volume": 26466.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:25:00",
+    "open": 205.56,
+    "high": 205.83,
+    "low": 205.55,
+    "close": 205.83,
+    "volume": 40495.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:26:00",
+    "open": 205.83,
+    "high": 205.85,
+    "low": 205.73,
+    "close": 205.77,
+    "volume": 12602.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:27:00",
+    "open": 205.78,
+    "high": 205.86,
+    "low": 205.72,
+    "close": 205.86,
+    "volume": 57159.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:28:00",
+    "open": 205.86,
+    "high": 205.9,
+    "low": 205.75,
+    "close": 205.86,
+    "volume": 23431.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:29:00",
+    "open": 205.86,
+    "high": 205.9,
+    "low": 205.78,
+    "close": 205.81,
+    "volume": 28107.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:30:00",
+    "open": 205.84,
+    "high": 205.94,
+    "low": 205.8,
+    "close": 205.8,
+    "volume": 30545.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:31:00",
+    "open": 205.78,
+    "high": 205.83,
+    "low": 205.75,
+    "close": 205.83,
+    "volume": 27939.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:32:00",
+    "open": 205.83,
+    "high": 205.9,
+    "low": 205.66,
+    "close": 205.66,
+    "volume": 26307.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:33:00",
+    "open": 205.7,
+    "high": 205.89,
+    "low": 205.66,
+    "close": 205.77,
+    "volume": 34087.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:34:00",
+    "open": 205.77,
+    "high": 205.85,
+    "low": 205.65,
+    "close": 205.65,
+    "volume": 28335.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:35:00",
+    "open": 205.69,
+    "high": 205.87,
+    "low": 205.68,
+    "close": 205.74,
+    "volume": 33467.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:36:00",
+    "open": 205.71,
+    "high": 205.74,
+    "low": 205.53,
+    "close": 205.54,
+    "volume": 28831.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:37:00",
+    "open": 205.58,
+    "high": 205.67,
+    "low": 205.5,
+    "close": 205.5,
+    "volume": 28508.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:38:00",
+    "open": 205.5,
+    "high": 205.62,
+    "low": 205.36,
+    "close": 205.62,
+    "volume": 47850.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:39:00",
+    "open": 205.62,
+    "high": 205.77,
+    "low": 205.59,
+    "close": 205.63,
+    "volume": 30452.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:40:00",
+    "open": 205.59,
+    "high": 205.59,
+    "low": 205.4,
+    "close": 205.45,
+    "volume": 20836.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:41:00",
+    "open": 205.45,
+    "high": 205.5,
+    "low": 205.25,
+    "close": 205.25,
+    "volume": 33261.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:42:00",
+    "open": 205.3,
+    "high": 205.42,
+    "low": 205.18,
+    "close": 205.41,
+    "volume": 25583.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:43:00",
+    "open": 205.42,
+    "high": 205.62,
+    "low": 205.41,
+    "close": 205.47,
+    "volume": 66192.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:44:00",
+    "open": 205.47,
+    "high": 205.56,
+    "low": 205.39,
+    "close": 205.43,
+    "volume": 36096.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:45:00",
+    "open": 205.41,
+    "high": 205.41,
+    "low": 205.26,
+    "close": 205.28,
+    "volume": 15935.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:46:00",
+    "open": 205.35,
+    "high": 205.36,
+    "low": 205.25,
+    "close": 205.3,
+    "volume": 18361.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:47:00",
+    "open": 205.3,
+    "high": 205.35,
+    "low": 205.11,
+    "close": 205.11,
+    "volume": 34154.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:48:00",
+    "open": 205.12,
+    "high": 205.24,
+    "low": 205.03,
+    "close": 205.1,
+    "volume": 28948.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:49:00",
+    "open": 205.16,
+    "high": 205.16,
+    "low": 205.02,
+    "close": 205.09,
+    "volume": 35794.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:50:00",
+    "open": 205.09,
+    "high": 205.1,
+    "low": 204.84,
+    "close": 204.95,
+    "volume": 75904.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:51:00",
+    "open": 204.99,
+    "high": 205.07,
+    "low": 204.89,
+    "close": 205.0,
+    "volume": 109798.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:52:00",
+    "open": 204.96,
+    "high": 205.19,
+    "low": 204.96,
+    "close": 205.14,
+    "volume": 27683.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:53:00",
+    "open": 205.13,
+    "high": 205.2,
+    "low": 205.03,
+    "close": 205.06,
+    "volume": 31058.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:54:00",
+    "open": 205.11,
+    "high": 205.2,
+    "low": 205.03,
+    "close": 205.08,
+    "volume": 21133.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:55:00",
+    "open": 205.1,
+    "high": 205.1,
+    "low": 205.0,
+    "close": 205.1,
+    "volume": 27245.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:56:00",
+    "open": 205.1,
+    "high": 205.44,
+    "low": 205.1,
+    "close": 205.27,
+    "volume": 73400.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:57:00",
+    "open": 205.35,
+    "high": 205.35,
+    "low": 204.9,
+    "close": 204.92,
+    "volume": 109397.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:58:00",
+    "open": 204.92,
+    "high": 204.95,
+    "low": 204.83,
+    "close": 204.87,
+    "volume": 140361.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T14:59:00",
+    "open": 204.87,
+    "high": 205.05,
+    "low": 204.85,
+    "close": 204.96,
+    "volume": 129035.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:00:00",
+    "open": 204.96,
+    "high": 205.0,
+    "low": 204.55,
+    "close": 204.55,
+    "volume": 74770.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:01:00",
+    "open": 204.56,
+    "high": 204.78,
+    "low": 204.55,
+    "close": 204.68,
+    "volume": 58020.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:02:00",
+    "open": 204.66,
+    "high": 204.85,
+    "low": 204.66,
+    "close": 204.84,
+    "volume": 69541.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:03:00",
+    "open": 204.84,
+    "high": 204.91,
+    "low": 204.0,
+    "close": 204.76,
+    "volume": 470863.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:04:00",
+    "open": 204.76,
+    "high": 204.76,
+    "low": 204.57,
+    "close": 204.69,
+    "volume": 59392.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:05:00",
+    "open": 204.7,
+    "high": 204.7,
+    "low": 204.5,
+    "close": 204.58,
+    "volume": 51535.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:06:00",
+    "open": 204.52,
+    "high": 204.6,
+    "low": 204.39,
+    "close": 204.46,
+    "volume": 49362.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:07:00",
+    "open": 204.46,
+    "high": 204.46,
+    "low": 204.32,
+    "close": 204.4,
+    "volume": 30228.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:08:00",
+    "open": 204.4,
+    "high": 204.45,
+    "low": 204.26,
+    "close": 204.45,
+    "volume": 74490.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:09:00",
+    "open": 204.38,
+    "high": 204.75,
+    "low": 204.3,
+    "close": 204.67,
+    "volume": 63297.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:10:00",
+    "open": 204.66,
+    "high": 204.78,
+    "low": 204.62,
+    "close": 204.69,
+    "volume": 70854.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:11:00",
+    "open": 204.69,
+    "high": 204.78,
+    "low": 204.64,
+    "close": 204.75,
+    "volume": 60945.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:12:00",
+    "open": 204.79,
+    "high": 204.85,
+    "low": 204.65,
+    "close": 204.82,
+    "volume": 86362.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:13:00",
+    "open": 204.75,
+    "high": 204.9,
+    "low": 204.56,
+    "close": 204.84,
+    "volume": 76185.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:14:00",
+    "open": 204.86,
+    "high": 204.99,
+    "low": 204.69,
+    "close": 204.98,
+    "volume": 106635.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:15:00",
+    "open": 204.93,
+    "high": 205.05,
+    "low": 204.8,
+    "close": 204.81,
+    "volume": 129047.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:16:00",
+    "open": 204.79,
+    "high": 204.93,
+    "low": 204.71,
+    "close": 204.83,
+    "volume": 105062.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:17:00",
+    "open": 204.81,
+    "high": 204.91,
+    "low": 204.7,
+    "close": 204.88,
+    "volume": 64827.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:18:00",
+    "open": 204.8,
+    "high": 204.98,
+    "low": 204.71,
+    "close": 204.8,
+    "volume": 145045.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:19:00",
+    "open": 204.77,
+    "high": 204.89,
+    "low": 204.75,
+    "close": 204.77,
+    "volume": 84478.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:20:00",
+    "open": 204.79,
+    "high": 204.88,
+    "low": 204.6,
+    "close": 204.62,
+    "volume": 116806.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:21:00",
+    "open": 204.69,
+    "high": 204.7,
+    "low": 203.8,
+    "close": 204.5,
+    "volume": 332432.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:22:00",
+    "open": 204.5,
+    "high": 204.68,
+    "low": 204.4,
+    "close": 204.58,
+    "volume": 94061.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:23:00",
+    "open": 204.58,
+    "high": 204.75,
+    "low": 204.51,
+    "close": 204.67,
+    "volume": 198015.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:24:00",
+    "open": 204.78,
+    "high": 204.78,
+    "low": 204.49,
+    "close": 204.63,
+    "volume": 234304.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:25:00",
+    "open": 204.7,
+    "high": 204.89,
+    "low": 204.62,
+    "close": 204.89,
+    "volume": 214597.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:26:00",
+    "open": 204.88,
+    "high": 204.89,
+    "low": 204.51,
+    "close": 204.74,
+    "volume": 187556.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:27:00",
+    "open": 204.73,
+    "high": 204.73,
+    "low": 204.5,
+    "close": 204.62,
+    "volume": 186527.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:28:00",
+    "open": 204.61,
+    "high": 204.82,
+    "low": 204.52,
+    "close": 204.79,
+    "volume": 143650.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-02-13T15:29:00",
+    "open": 204.82,
+    "high": 204.85,
+    "low": 204.7,
+    "close": 204.7,
+    "volume": 106885.0,
+    "symbol": "ASHOKLEY",
+    "source": "dhan_intraday_1m"
+  }
+]

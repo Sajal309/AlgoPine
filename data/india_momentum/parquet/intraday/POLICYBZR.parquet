@@ -1,0 +1,3752 @@
+[
+  {
+    "timestamp": "2025-12-11T09:15:00",
+    "open": 1925.7,
+    "high": 1929.0,
+    "low": 1915.1,
+    "close": 1916.0,
+    "volume": 5028.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:16:00",
+    "open": 1915.9,
+    "high": 1917.0,
+    "low": 1912.3,
+    "close": 1914.9,
+    "volume": 6427.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:17:00",
+    "open": 1915.6,
+    "high": 1917.2,
+    "low": 1914.3,
+    "close": 1915.7,
+    "volume": 2235.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:18:00",
+    "open": 1914.9,
+    "high": 1916.8,
+    "low": 1914.1,
+    "close": 1914.1,
+    "volume": 891.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:19:00",
+    "open": 1915.5,
+    "high": 1916.7,
+    "low": 1914.7,
+    "close": 1915.5,
+    "volume": 495.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:20:00",
+    "open": 1915.4,
+    "high": 1918.6,
+    "low": 1914.1,
+    "close": 1918.6,
+    "volume": 995.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:21:00",
+    "open": 1920.0,
+    "high": 1920.0,
+    "low": 1917.4,
+    "close": 1919.8,
+    "volume": 532.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:22:00",
+    "open": 1920.0,
+    "high": 1923.1,
+    "low": 1920.0,
+    "close": 1920.0,
+    "volume": 690.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:23:00",
+    "open": 1920.5,
+    "high": 1923.2,
+    "low": 1918.5,
+    "close": 1918.5,
+    "volume": 3130.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:24:00",
+    "open": 1918.6,
+    "high": 1920.2,
+    "low": 1918.0,
+    "close": 1918.9,
+    "volume": 492.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:25:00",
+    "open": 1918.1,
+    "high": 1921.0,
+    "low": 1918.1,
+    "close": 1919.5,
+    "volume": 1367.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:26:00",
+    "open": 1919.6,
+    "high": 1920.6,
+    "low": 1918.9,
+    "close": 1918.9,
+    "volume": 776.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:27:00",
+    "open": 1919.1,
+    "high": 1920.4,
+    "low": 1918.5,
+    "close": 1920.4,
+    "volume": 185.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:28:00",
+    "open": 1921.5,
+    "high": 1921.5,
+    "low": 1919.4,
+    "close": 1919.4,
+    "volume": 621.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:29:00",
+    "open": 1919.7,
+    "high": 1920.6,
+    "low": 1919.0,
+    "close": 1920.6,
+    "volume": 126.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:30:00",
+    "open": 1919.4,
+    "high": 1924.2,
+    "low": 1919.4,
+    "close": 1920.5,
+    "volume": 1561.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:31:00",
+    "open": 1920.0,
+    "high": 1921.9,
+    "low": 1919.0,
+    "close": 1920.8,
+    "volume": 338.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:32:00",
+    "open": 1920.7,
+    "high": 1922.2,
+    "low": 1920.0,
+    "close": 1920.0,
+    "volume": 113.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:33:00",
+    "open": 1921.0,
+    "high": 1921.5,
+    "low": 1918.0,
+    "close": 1918.0,
+    "volume": 1376.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:34:00",
+    "open": 1917.0,
+    "high": 1918.4,
+    "low": 1916.3,
+    "close": 1917.4,
+    "volume": 171.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:35:00",
+    "open": 1917.6,
+    "high": 1917.8,
+    "low": 1913.5,
+    "close": 1913.5,
+    "volume": 523.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:36:00",
+    "open": 1914.3,
+    "high": 1916.5,
+    "low": 1913.7,
+    "close": 1913.7,
+    "volume": 681.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:37:00",
+    "open": 1914.5,
+    "high": 1914.5,
+    "low": 1912.0,
+    "close": 1913.6,
+    "volume": 1737.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:38:00",
+    "open": 1912.0,
+    "high": 1912.7,
+    "low": 1910.1,
+    "close": 1911.4,
+    "volume": 1216.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:39:00",
+    "open": 1910.4,
+    "high": 1911.5,
+    "low": 1909.8,
+    "close": 1911.5,
+    "volume": 440.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:40:00",
+    "open": 1911.1,
+    "high": 1911.1,
+    "low": 1906.7,
+    "close": 1906.9,
+    "volume": 679.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:41:00",
+    "open": 1906.0,
+    "high": 1906.8,
+    "low": 1904.3,
+    "close": 1904.5,
+    "volume": 1423.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:42:00",
+    "open": 1905.4,
+    "high": 1905.4,
+    "low": 1903.7,
+    "close": 1904.9,
+    "volume": 923.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:43:00",
+    "open": 1904.9,
+    "high": 1909.5,
+    "low": 1904.9,
+    "close": 1908.1,
+    "volume": 1416.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:44:00",
+    "open": 1909.5,
+    "high": 1909.7,
+    "low": 1907.2,
+    "close": 1908.8,
+    "volume": 391.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:45:00",
+    "open": 1908.4,
+    "high": 1910.0,
+    "low": 1908.4,
+    "close": 1909.0,
+    "volume": 564.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:46:00",
+    "open": 1908.3,
+    "high": 1911.5,
+    "low": 1907.3,
+    "close": 1911.5,
+    "volume": 822.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:47:00",
+    "open": 1910.1,
+    "high": 1910.9,
+    "low": 1909.3,
+    "close": 1910.9,
+    "volume": 405.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:48:00",
+    "open": 1913.0,
+    "high": 1917.5,
+    "low": 1913.0,
+    "close": 1916.5,
+    "volume": 2393.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:49:00",
+    "open": 1915.0,
+    "high": 1919.8,
+    "low": 1915.0,
+    "close": 1919.1,
+    "volume": 2255.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:50:00",
+    "open": 1919.1,
+    "high": 1919.1,
+    "low": 1917.8,
+    "close": 1918.5,
+    "volume": 525.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:51:00",
+    "open": 1917.9,
+    "high": 1920.0,
+    "low": 1917.9,
+    "close": 1917.9,
+    "volume": 1387.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:52:00",
+    "open": 1918.7,
+    "high": 1918.7,
+    "low": 1916.7,
+    "close": 1917.0,
+    "volume": 340.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:53:00",
+    "open": 1916.7,
+    "high": 1917.7,
+    "low": 1916.7,
+    "close": 1916.8,
+    "volume": 394.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:54:00",
+    "open": 1917.5,
+    "high": 1917.7,
+    "low": 1916.8,
+    "close": 1917.7,
+    "volume": 89.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:55:00",
+    "open": 1918.8,
+    "high": 1919.8,
+    "low": 1917.0,
+    "close": 1917.0,
+    "volume": 585.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:56:00",
+    "open": 1918.0,
+    "high": 1918.0,
+    "low": 1915.0,
+    "close": 1915.2,
+    "volume": 617.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:57:00",
+    "open": 1915.3,
+    "high": 1915.3,
+    "low": 1912.0,
+    "close": 1912.0,
+    "volume": 921.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:58:00",
+    "open": 1912.7,
+    "high": 1914.6,
+    "low": 1912.0,
+    "close": 1912.6,
+    "volume": 1135.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T09:59:00",
+    "open": 1914.2,
+    "high": 1915.0,
+    "low": 1912.0,
+    "close": 1912.0,
+    "volume": 831.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:00:00",
+    "open": 1913.1,
+    "high": 1916.9,
+    "low": 1913.1,
+    "close": 1914.4,
+    "volume": 727.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:01:00",
+    "open": 1915.0,
+    "high": 1915.9,
+    "low": 1915.0,
+    "close": 1915.9,
+    "volume": 19.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:02:00",
+    "open": 1915.0,
+    "high": 1915.0,
+    "low": 1912.4,
+    "close": 1913.3,
+    "volume": 1233.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:03:00",
+    "open": 1913.3,
+    "high": 1914.1,
+    "low": 1912.3,
+    "close": 1912.3,
+    "volume": 310.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:04:00",
+    "open": 1913.2,
+    "high": 1915.4,
+    "low": 1912.4,
+    "close": 1915.3,
+    "volume": 379.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:05:00",
+    "open": 1915.9,
+    "high": 1917.2,
+    "low": 1915.2,
+    "close": 1917.2,
+    "volume": 457.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:06:00",
+    "open": 1917.7,
+    "high": 1920.0,
+    "low": 1917.7,
+    "close": 1919.3,
+    "volume": 1184.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:07:00",
+    "open": 1918.9,
+    "high": 1919.0,
+    "low": 1917.2,
+    "close": 1918.0,
+    "volume": 707.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:08:00",
+    "open": 1918.0,
+    "high": 1918.6,
+    "low": 1917.2,
+    "close": 1917.9,
+    "volume": 187.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:09:00",
+    "open": 1918.0,
+    "high": 1919.0,
+    "low": 1918.0,
+    "close": 1918.2,
+    "volume": 135.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:10:00",
+    "open": 1918.2,
+    "high": 1919.0,
+    "low": 1917.0,
+    "close": 1917.3,
+    "volume": 1949.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:11:00",
+    "open": 1917.3,
+    "high": 1917.3,
+    "low": 1916.3,
+    "close": 1916.3,
+    "volume": 29.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:12:00",
+    "open": 1917.1,
+    "high": 1918.0,
+    "low": 1917.0,
+    "close": 1917.6,
+    "volume": 890.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:13:00",
+    "open": 1917.2,
+    "high": 1917.5,
+    "low": 1917.2,
+    "close": 1917.5,
+    "volume": 102.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:14:00",
+    "open": 1919.0,
+    "high": 1919.9,
+    "low": 1917.2,
+    "close": 1918.1,
+    "volume": 932.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:15:00",
+    "open": 1918.6,
+    "high": 1920.0,
+    "low": 1918.6,
+    "close": 1919.1,
+    "volume": 191.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:16:00",
+    "open": 1919.1,
+    "high": 1921.2,
+    "low": 1918.7,
+    "close": 1918.7,
+    "volume": 4762.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:17:00",
+    "open": 1917.2,
+    "high": 1919.9,
+    "low": 1916.9,
+    "close": 1919.9,
+    "volume": 1231.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:18:00",
+    "open": 1918.9,
+    "high": 1919.9,
+    "low": 1917.9,
+    "close": 1918.0,
+    "volume": 1567.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:19:00",
+    "open": 1917.5,
+    "high": 1918.5,
+    "low": 1917.0,
+    "close": 1917.6,
+    "volume": 444.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:20:00",
+    "open": 1918.4,
+    "high": 1918.4,
+    "low": 1917.3,
+    "close": 1917.5,
+    "volume": 61.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:21:00",
+    "open": 1917.4,
+    "high": 1917.8,
+    "low": 1915.0,
+    "close": 1915.0,
+    "volume": 974.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:22:00",
+    "open": 1915.4,
+    "high": 1915.9,
+    "low": 1915.0,
+    "close": 1915.0,
+    "volume": 600.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:23:00",
+    "open": 1915.5,
+    "high": 1916.9,
+    "low": 1915.5,
+    "close": 1916.4,
+    "volume": 271.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:24:00",
+    "open": 1916.9,
+    "high": 1918.0,
+    "low": 1915.0,
+    "close": 1915.0,
+    "volume": 899.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:25:00",
+    "open": 1916.5,
+    "high": 1916.8,
+    "low": 1915.7,
+    "close": 1916.0,
+    "volume": 35.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:26:00",
+    "open": 1916.6,
+    "high": 1916.6,
+    "low": 1915.0,
+    "close": 1915.1,
+    "volume": 372.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:27:00",
+    "open": 1916.6,
+    "high": 1916.6,
+    "low": 1916.6,
+    "close": 1916.6,
+    "volume": 2.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:28:00",
+    "open": 1916.6,
+    "high": 1916.6,
+    "low": 1915.3,
+    "close": 1915.8,
+    "volume": 215.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:29:00",
+    "open": 1915.8,
+    "high": 1916.9,
+    "low": 1915.3,
+    "close": 1915.5,
+    "volume": 136.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:30:00",
+    "open": 1915.6,
+    "high": 1916.5,
+    "low": 1915.5,
+    "close": 1915.5,
+    "volume": 245.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:31:00",
+    "open": 1915.6,
+    "high": 1915.7,
+    "low": 1915.6,
+    "close": 1915.7,
+    "volume": 63.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:32:00",
+    "open": 1915.7,
+    "high": 1916.5,
+    "low": 1915.7,
+    "close": 1916.1,
+    "volume": 112.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:33:00",
+    "open": 1916.1,
+    "high": 1916.9,
+    "low": 1916.1,
+    "close": 1916.1,
+    "volume": 147.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:34:00",
+    "open": 1916.5,
+    "high": 1916.5,
+    "low": 1916.1,
+    "close": 1916.1,
+    "volume": 198.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:35:00",
+    "open": 1916.2,
+    "high": 1916.2,
+    "low": 1916.1,
+    "close": 1916.1,
+    "volume": 4.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:36:00",
+    "open": 1916.1,
+    "high": 1916.1,
+    "low": 1916.1,
+    "close": 1916.1,
+    "volume": 1.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:37:00",
+    "open": 1916.1,
+    "high": 1916.1,
+    "low": 1915.0,
+    "close": 1915.0,
+    "volume": 795.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:38:00",
+    "open": 1915.0,
+    "high": 1915.0,
+    "low": 1913.6,
+    "close": 1913.6,
+    "volume": 671.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:39:00",
+    "open": 1913.6,
+    "high": 1915.0,
+    "low": 1913.0,
+    "close": 1915.0,
+    "volume": 742.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:40:00",
+    "open": 1915.1,
+    "high": 1916.0,
+    "low": 1915.1,
+    "close": 1916.0,
+    "volume": 76.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:41:00",
+    "open": 1915.1,
+    "high": 1916.0,
+    "low": 1915.1,
+    "close": 1916.0,
+    "volume": 178.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:42:00",
+    "open": 1916.0,
+    "high": 1917.1,
+    "low": 1916.0,
+    "close": 1916.3,
+    "volume": 169.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:43:00",
+    "open": 1916.4,
+    "high": 1917.0,
+    "low": 1916.3,
+    "close": 1917.0,
+    "volume": 21.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:44:00",
+    "open": 1918.0,
+    "high": 1919.5,
+    "low": 1917.2,
+    "close": 1918.6,
+    "volume": 1035.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:45:00",
+    "open": 1919.0,
+    "high": 1919.8,
+    "low": 1918.8,
+    "close": 1918.8,
+    "volume": 113.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:46:00",
+    "open": 1919.8,
+    "high": 1919.8,
+    "low": 1918.4,
+    "close": 1918.5,
+    "volume": 1341.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:47:00",
+    "open": 1918.6,
+    "high": 1919.7,
+    "low": 1918.6,
+    "close": 1918.8,
+    "volume": 61.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:48:00",
+    "open": 1918.8,
+    "high": 1918.8,
+    "low": 1916.3,
+    "close": 1916.7,
+    "volume": 1994.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:49:00",
+    "open": 1916.7,
+    "high": 1917.6,
+    "low": 1916.6,
+    "close": 1917.6,
+    "volume": 515.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:50:00",
+    "open": 1917.6,
+    "high": 1918.5,
+    "low": 1916.6,
+    "close": 1918.5,
+    "volume": 60.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:51:00",
+    "open": 1919.0,
+    "high": 1919.6,
+    "low": 1918.4,
+    "close": 1918.4,
+    "volume": 313.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:52:00",
+    "open": 1918.0,
+    "high": 1918.0,
+    "low": 1917.6,
+    "close": 1918.0,
+    "volume": 207.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:53:00",
+    "open": 1918.7,
+    "high": 1918.7,
+    "low": 1918.0,
+    "close": 1918.0,
+    "volume": 54.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:54:00",
+    "open": 1918.0,
+    "high": 1918.1,
+    "low": 1918.0,
+    "close": 1918.0,
+    "volume": 4.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:55:00",
+    "open": 1918.0,
+    "high": 1918.2,
+    "low": 1916.1,
+    "close": 1916.1,
+    "volume": 736.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:56:00",
+    "open": 1917.1,
+    "high": 1921.8,
+    "low": 1917.1,
+    "close": 1920.0,
+    "volume": 8592.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:57:00",
+    "open": 1920.5,
+    "high": 1921.4,
+    "low": 1919.2,
+    "close": 1920.3,
+    "volume": 2648.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:58:00",
+    "open": 1920.8,
+    "high": 1924.9,
+    "low": 1920.0,
+    "close": 1924.8,
+    "volume": 14489.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T10:59:00",
+    "open": 1923.8,
+    "high": 1927.0,
+    "low": 1923.8,
+    "close": 1926.0,
+    "volume": 1557.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:00:00",
+    "open": 1926.0,
+    "high": 1931.6,
+    "low": 1925.8,
+    "close": 1930.7,
+    "volume": 3435.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:01:00",
+    "open": 1931.4,
+    "high": 1932.7,
+    "low": 1930.5,
+    "close": 1932.1,
+    "volume": 2697.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:02:00",
+    "open": 1932.1,
+    "high": 1933.2,
+    "low": 1930.9,
+    "close": 1932.1,
+    "volume": 3228.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:03:00",
+    "open": 1931.2,
+    "high": 1931.8,
+    "low": 1928.5,
+    "close": 1928.5,
+    "volume": 1794.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:04:00",
+    "open": 1928.8,
+    "high": 1930.0,
+    "low": 1925.1,
+    "close": 1926.0,
+    "volume": 2561.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:05:00",
+    "open": 1925.2,
+    "high": 1925.9,
+    "low": 1924.2,
+    "close": 1924.3,
+    "volume": 1887.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:06:00",
+    "open": 1924.4,
+    "high": 1926.9,
+    "low": 1924.3,
+    "close": 1926.1,
+    "volume": 1324.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:07:00",
+    "open": 1926.1,
+    "high": 1927.7,
+    "low": 1926.1,
+    "close": 1927.7,
+    "volume": 635.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:08:00",
+    "open": 1927.6,
+    "high": 1928.4,
+    "low": 1927.0,
+    "close": 1927.5,
+    "volume": 1147.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:09:00",
+    "open": 1927.8,
+    "high": 1929.0,
+    "low": 1927.5,
+    "close": 1928.5,
+    "volume": 587.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:10:00",
+    "open": 1928.9,
+    "high": 1929.9,
+    "low": 1928.4,
+    "close": 1929.5,
+    "volume": 2992.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:11:00",
+    "open": 1929.5,
+    "high": 1930.1,
+    "low": 1928.6,
+    "close": 1929.9,
+    "volume": 1000.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:12:00",
+    "open": 1929.5,
+    "high": 1930.3,
+    "low": 1928.6,
+    "close": 1929.0,
+    "volume": 1112.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:13:00",
+    "open": 1928.9,
+    "high": 1929.4,
+    "low": 1927.5,
+    "close": 1928.7,
+    "volume": 1259.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:14:00",
+    "open": 1927.8,
+    "high": 1928.9,
+    "low": 1923.8,
+    "close": 1925.2,
+    "volume": 1759.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:15:00",
+    "open": 1924.5,
+    "high": 1926.5,
+    "low": 1924.5,
+    "close": 1925.3,
+    "volume": 839.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:16:00",
+    "open": 1925.3,
+    "high": 1926.3,
+    "low": 1924.0,
+    "close": 1926.3,
+    "volume": 804.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:17:00",
+    "open": 1925.1,
+    "high": 1927.4,
+    "low": 1925.1,
+    "close": 1926.2,
+    "volume": 660.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:18:00",
+    "open": 1926.2,
+    "high": 1928.5,
+    "low": 1926.2,
+    "close": 1927.0,
+    "volume": 681.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:19:00",
+    "open": 1927.6,
+    "high": 1928.6,
+    "low": 1926.8,
+    "close": 1928.6,
+    "volume": 737.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:20:00",
+    "open": 1927.8,
+    "high": 1929.0,
+    "low": 1927.5,
+    "close": 1928.3,
+    "volume": 1013.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:21:00",
+    "open": 1927.5,
+    "high": 1928.6,
+    "low": 1926.7,
+    "close": 1926.8,
+    "volume": 544.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:22:00",
+    "open": 1926.8,
+    "high": 1927.9,
+    "low": 1926.5,
+    "close": 1927.9,
+    "volume": 479.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:23:00",
+    "open": 1926.9,
+    "high": 1928.2,
+    "low": 1926.8,
+    "close": 1928.2,
+    "volume": 430.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:24:00",
+    "open": 1927.2,
+    "high": 1928.7,
+    "low": 1926.9,
+    "close": 1928.6,
+    "volume": 1031.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:25:00",
+    "open": 1928.5,
+    "high": 1928.8,
+    "low": 1927.0,
+    "close": 1927.0,
+    "volume": 1058.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:26:00",
+    "open": 1927.0,
+    "high": 1928.8,
+    "low": 1927.0,
+    "close": 1927.6,
+    "volume": 787.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:27:00",
+    "open": 1927.6,
+    "high": 1928.8,
+    "low": 1927.6,
+    "close": 1928.0,
+    "volume": 2630.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:28:00",
+    "open": 1927.4,
+    "high": 1928.4,
+    "low": 1927.3,
+    "close": 1927.4,
+    "volume": 1061.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:29:00",
+    "open": 1928.4,
+    "high": 1928.4,
+    "low": 1926.5,
+    "close": 1927.8,
+    "volume": 774.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:30:00",
+    "open": 1926.5,
+    "high": 1928.4,
+    "low": 1926.5,
+    "close": 1928.4,
+    "volume": 659.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:31:00",
+    "open": 1927.8,
+    "high": 1928.4,
+    "low": 1927.3,
+    "close": 1928.2,
+    "volume": 776.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:32:00",
+    "open": 1927.3,
+    "high": 1928.4,
+    "low": 1927.3,
+    "close": 1928.4,
+    "volume": 541.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:33:00",
+    "open": 1928.0,
+    "high": 1928.4,
+    "low": 1928.0,
+    "close": 1928.4,
+    "volume": 487.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:34:00",
+    "open": 1928.0,
+    "high": 1928.4,
+    "low": 1927.2,
+    "close": 1928.1,
+    "volume": 926.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:35:00",
+    "open": 1927.9,
+    "high": 1928.4,
+    "low": 1926.8,
+    "close": 1928.3,
+    "volume": 479.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:36:00",
+    "open": 1927.2,
+    "high": 1927.2,
+    "low": 1924.9,
+    "close": 1925.4,
+    "volume": 2037.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:37:00",
+    "open": 1925.4,
+    "high": 1926.8,
+    "low": 1924.7,
+    "close": 1926.4,
+    "volume": 2207.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:38:00",
+    "open": 1926.2,
+    "high": 1926.2,
+    "low": 1924.0,
+    "close": 1925.2,
+    "volume": 967.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:39:00",
+    "open": 1925.2,
+    "high": 1926.5,
+    "low": 1924.9,
+    "close": 1926.4,
+    "volume": 558.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:40:00",
+    "open": 1926.4,
+    "high": 1926.5,
+    "low": 1925.5,
+    "close": 1926.5,
+    "volume": 580.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:41:00",
+    "open": 1926.0,
+    "high": 1926.8,
+    "low": 1925.2,
+    "close": 1926.7,
+    "volume": 940.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:42:00",
+    "open": 1925.7,
+    "high": 1927.4,
+    "low": 1924.0,
+    "close": 1924.2,
+    "volume": 1600.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:43:00",
+    "open": 1924.2,
+    "high": 1926.9,
+    "low": 1924.2,
+    "close": 1925.2,
+    "volume": 552.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:44:00",
+    "open": 1925.2,
+    "high": 1926.9,
+    "low": 1925.2,
+    "close": 1926.8,
+    "volume": 493.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:45:00",
+    "open": 1925.7,
+    "high": 1927.2,
+    "low": 1925.7,
+    "close": 1926.8,
+    "volume": 604.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:46:00",
+    "open": 1925.8,
+    "high": 1927.3,
+    "low": 1925.8,
+    "close": 1926.2,
+    "volume": 505.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:47:00",
+    "open": 1926.6,
+    "high": 1927.2,
+    "low": 1926.4,
+    "close": 1927.0,
+    "volume": 432.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:48:00",
+    "open": 1927.0,
+    "high": 1928.0,
+    "low": 1926.6,
+    "close": 1927.7,
+    "volume": 672.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:49:00",
+    "open": 1927.7,
+    "high": 1928.4,
+    "low": 1927.5,
+    "close": 1928.4,
+    "volume": 520.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:50:00",
+    "open": 1928.4,
+    "high": 1928.4,
+    "low": 1927.5,
+    "close": 1928.4,
+    "volume": 463.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:51:00",
+    "open": 1928.3,
+    "high": 1928.4,
+    "low": 1927.6,
+    "close": 1928.4,
+    "volume": 572.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:52:00",
+    "open": 1928.4,
+    "high": 1931.0,
+    "low": 1927.8,
+    "close": 1930.0,
+    "volume": 1610.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:53:00",
+    "open": 1930.7,
+    "high": 1931.0,
+    "low": 1930.0,
+    "close": 1930.1,
+    "volume": 1098.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:54:00",
+    "open": 1930.9,
+    "high": 1931.7,
+    "low": 1929.5,
+    "close": 1931.3,
+    "volume": 1082.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:55:00",
+    "open": 1932.1,
+    "high": 1933.9,
+    "low": 1928.0,
+    "close": 1930.8,
+    "volume": 7271.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:56:00",
+    "open": 1930.0,
+    "high": 1932.6,
+    "low": 1930.0,
+    "close": 1931.7,
+    "volume": 583.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:57:00",
+    "open": 1931.7,
+    "high": 1932.7,
+    "low": 1931.3,
+    "close": 1931.5,
+    "volume": 864.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:58:00",
+    "open": 1932.2,
+    "high": 1932.2,
+    "low": 1930.5,
+    "close": 1932.0,
+    "volume": 129.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T11:59:00",
+    "open": 1930.9,
+    "high": 1932.0,
+    "low": 1930.1,
+    "close": 1931.2,
+    "volume": 706.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:00:00",
+    "open": 1931.2,
+    "high": 1931.9,
+    "low": 1930.5,
+    "close": 1930.7,
+    "volume": 191.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:01:00",
+    "open": 1931.0,
+    "high": 1932.0,
+    "low": 1930.7,
+    "close": 1931.3,
+    "volume": 229.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:02:00",
+    "open": 1932.0,
+    "high": 1933.0,
+    "low": 1931.5,
+    "close": 1933.0,
+    "volume": 567.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:03:00",
+    "open": 1932.7,
+    "high": 1934.0,
+    "low": 1932.2,
+    "close": 1933.9,
+    "volume": 394.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:04:00",
+    "open": 1934.8,
+    "high": 1935.9,
+    "low": 1934.5,
+    "close": 1935.9,
+    "volume": 1684.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:05:00",
+    "open": 1935.6,
+    "high": 1938.4,
+    "low": 1935.6,
+    "close": 1938.4,
+    "volume": 1995.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:06:00",
+    "open": 1938.1,
+    "high": 1938.9,
+    "low": 1936.1,
+    "close": 1937.3,
+    "volume": 1888.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:07:00",
+    "open": 1937.3,
+    "high": 1938.2,
+    "low": 1937.0,
+    "close": 1938.0,
+    "volume": 438.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:08:00",
+    "open": 1938.0,
+    "high": 1938.0,
+    "low": 1936.8,
+    "close": 1937.5,
+    "volume": 461.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:09:00",
+    "open": 1937.5,
+    "high": 1939.3,
+    "low": 1937.1,
+    "close": 1938.0,
+    "volume": 1100.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:10:00",
+    "open": 1937.5,
+    "high": 1938.4,
+    "low": 1935.1,
+    "close": 1935.9,
+    "volume": 475.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:11:00",
+    "open": 1935.1,
+    "high": 1936.0,
+    "low": 1934.9,
+    "close": 1935.0,
+    "volume": 266.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:12:00",
+    "open": 1935.0,
+    "high": 1935.6,
+    "low": 1932.9,
+    "close": 1932.9,
+    "volume": 863.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:13:00",
+    "open": 1933.6,
+    "high": 1934.7,
+    "low": 1933.6,
+    "close": 1934.4,
+    "volume": 43.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:14:00",
+    "open": 1934.4,
+    "high": 1935.0,
+    "low": 1934.0,
+    "close": 1935.0,
+    "volume": 1534.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:15:00",
+    "open": 1934.8,
+    "high": 1936.0,
+    "low": 1934.8,
+    "close": 1936.0,
+    "volume": 55.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:16:00",
+    "open": 1935.7,
+    "high": 1936.0,
+    "low": 1935.6,
+    "close": 1935.7,
+    "volume": 641.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:17:00",
+    "open": 1935.6,
+    "high": 1936.0,
+    "low": 1935.0,
+    "close": 1935.8,
+    "volume": 531.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:18:00",
+    "open": 1935.8,
+    "high": 1937.9,
+    "low": 1935.0,
+    "close": 1936.5,
+    "volume": 2245.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:19:00",
+    "open": 1937.0,
+    "high": 1937.0,
+    "low": 1935.2,
+    "close": 1936.4,
+    "volume": 1720.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:20:00",
+    "open": 1935.6,
+    "high": 1936.0,
+    "low": 1935.2,
+    "close": 1935.6,
+    "volume": 583.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:21:00",
+    "open": 1936.0,
+    "high": 1936.0,
+    "low": 1932.5,
+    "close": 1932.5,
+    "volume": 2019.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:22:00",
+    "open": 1933.0,
+    "high": 1935.9,
+    "low": 1933.0,
+    "close": 1935.0,
+    "volume": 303.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:23:00",
+    "open": 1935.9,
+    "high": 1935.9,
+    "low": 1933.8,
+    "close": 1935.2,
+    "volume": 1055.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:24:00",
+    "open": 1935.3,
+    "high": 1937.9,
+    "low": 1935.2,
+    "close": 1936.4,
+    "volume": 1065.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:25:00",
+    "open": 1936.6,
+    "high": 1938.0,
+    "low": 1936.4,
+    "close": 1937.8,
+    "volume": 832.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:26:00",
+    "open": 1937.8,
+    "high": 1940.2,
+    "low": 1936.7,
+    "close": 1940.2,
+    "volume": 5409.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:27:00",
+    "open": 1940.2,
+    "high": 1941.5,
+    "low": 1940.0,
+    "close": 1940.3,
+    "volume": 609.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:28:00",
+    "open": 1940.1,
+    "high": 1941.5,
+    "low": 1940.1,
+    "close": 1941.4,
+    "volume": 756.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:29:00",
+    "open": 1940.5,
+    "high": 1941.4,
+    "low": 1940.4,
+    "close": 1940.4,
+    "volume": 549.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:30:00",
+    "open": 1940.0,
+    "high": 1941.5,
+    "low": 1940.0,
+    "close": 1940.4,
+    "volume": 185.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:31:00",
+    "open": 1940.9,
+    "high": 1940.9,
+    "low": 1940.0,
+    "close": 1940.1,
+    "volume": 928.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:32:00",
+    "open": 1940.4,
+    "high": 1941.0,
+    "low": 1940.0,
+    "close": 1940.0,
+    "volume": 388.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:33:00",
+    "open": 1940.4,
+    "high": 1941.0,
+    "low": 1940.0,
+    "close": 1940.4,
+    "volume": 305.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:34:00",
+    "open": 1940.1,
+    "high": 1940.7,
+    "low": 1940.0,
+    "close": 1940.0,
+    "volume": 636.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:35:00",
+    "open": 1940.0,
+    "high": 1940.4,
+    "low": 1940.0,
+    "close": 1940.3,
+    "volume": 173.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:36:00",
+    "open": 1940.0,
+    "high": 1940.4,
+    "low": 1938.6,
+    "close": 1938.6,
+    "volume": 2058.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:37:00",
+    "open": 1939.3,
+    "high": 1940.5,
+    "low": 1938.6,
+    "close": 1940.3,
+    "volume": 1465.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:38:00",
+    "open": 1941.0,
+    "high": 1941.7,
+    "low": 1940.0,
+    "close": 1940.0,
+    "volume": 585.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:39:00",
+    "open": 1940.1,
+    "high": 1941.3,
+    "low": 1940.0,
+    "close": 1940.4,
+    "volume": 60.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:40:00",
+    "open": 1940.9,
+    "high": 1941.0,
+    "low": 1940.0,
+    "close": 1941.0,
+    "volume": 84.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:41:00",
+    "open": 1940.8,
+    "high": 1941.0,
+    "low": 1940.1,
+    "close": 1941.0,
+    "volume": 277.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:42:00",
+    "open": 1940.6,
+    "high": 1943.3,
+    "low": 1940.6,
+    "close": 1941.4,
+    "volume": 1804.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:43:00",
+    "open": 1942.4,
+    "high": 1942.4,
+    "low": 1941.3,
+    "close": 1942.3,
+    "volume": 712.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:44:00",
+    "open": 1941.4,
+    "high": 1942.9,
+    "low": 1941.4,
+    "close": 1942.3,
+    "volume": 94.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:45:00",
+    "open": 1942.3,
+    "high": 1943.0,
+    "low": 1942.2,
+    "close": 1942.2,
+    "volume": 514.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:46:00",
+    "open": 1942.2,
+    "high": 1943.0,
+    "low": 1941.0,
+    "close": 1943.0,
+    "volume": 913.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:47:00",
+    "open": 1942.9,
+    "high": 1943.0,
+    "low": 1941.6,
+    "close": 1942.9,
+    "volume": 280.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:48:00",
+    "open": 1942.9,
+    "high": 1943.6,
+    "low": 1941.6,
+    "close": 1942.3,
+    "volume": 1080.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:49:00",
+    "open": 1942.5,
+    "high": 1943.9,
+    "low": 1942.0,
+    "close": 1942.2,
+    "volume": 425.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:50:00",
+    "open": 1942.2,
+    "high": 1942.2,
+    "low": 1941.6,
+    "close": 1941.6,
+    "volume": 261.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:51:00",
+    "open": 1941.6,
+    "high": 1942.2,
+    "low": 1941.3,
+    "close": 1942.2,
+    "volume": 420.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:52:00",
+    "open": 1942.2,
+    "high": 1942.2,
+    "low": 1941.3,
+    "close": 1942.2,
+    "volume": 575.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:53:00",
+    "open": 1941.6,
+    "high": 1942.5,
+    "low": 1941.5,
+    "close": 1941.9,
+    "volume": 296.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:54:00",
+    "open": 1941.9,
+    "high": 1941.9,
+    "low": 1940.4,
+    "close": 1940.4,
+    "volume": 4093.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:55:00",
+    "open": 1940.4,
+    "high": 1940.9,
+    "low": 1940.3,
+    "close": 1940.5,
+    "volume": 163.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:56:00",
+    "open": 1940.9,
+    "high": 1940.9,
+    "low": 1939.9,
+    "close": 1940.9,
+    "volume": 4337.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:57:00",
+    "open": 1940.2,
+    "high": 1940.9,
+    "low": 1939.9,
+    "close": 1939.9,
+    "volume": 1002.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:58:00",
+    "open": 1940.0,
+    "high": 1940.2,
+    "low": 1939.3,
+    "close": 1939.3,
+    "volume": 1170.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T12:59:00",
+    "open": 1939.8,
+    "high": 1940.0,
+    "low": 1938.0,
+    "close": 1939.0,
+    "volume": 1223.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:00:00",
+    "open": 1938.3,
+    "high": 1939.0,
+    "low": 1938.3,
+    "close": 1939.0,
+    "volume": 773.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:01:00",
+    "open": 1938.9,
+    "high": 1940.4,
+    "low": 1938.9,
+    "close": 1940.0,
+    "volume": 800.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:02:00",
+    "open": 1940.0,
+    "high": 1940.6,
+    "low": 1938.7,
+    "close": 1940.6,
+    "volume": 607.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:03:00",
+    "open": 1940.0,
+    "high": 1940.6,
+    "low": 1939.0,
+    "close": 1939.8,
+    "volume": 768.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:04:00",
+    "open": 1939.9,
+    "high": 1939.9,
+    "low": 1938.0,
+    "close": 1938.9,
+    "volume": 773.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:05:00",
+    "open": 1939.0,
+    "high": 1939.4,
+    "low": 1938.0,
+    "close": 1938.0,
+    "volume": 780.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:06:00",
+    "open": 1938.0,
+    "high": 1938.6,
+    "low": 1936.5,
+    "close": 1936.6,
+    "volume": 1648.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:07:00",
+    "open": 1937.0,
+    "high": 1937.9,
+    "low": 1935.3,
+    "close": 1937.8,
+    "volume": 2167.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:08:00",
+    "open": 1937.8,
+    "high": 1937.8,
+    "low": 1936.1,
+    "close": 1937.1,
+    "volume": 563.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:09:00",
+    "open": 1937.3,
+    "high": 1938.0,
+    "low": 1936.6,
+    "close": 1937.6,
+    "volume": 1062.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:10:00",
+    "open": 1937.3,
+    "high": 1938.2,
+    "low": 1936.7,
+    "close": 1936.7,
+    "volume": 849.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:11:00",
+    "open": 1937.6,
+    "high": 1939.4,
+    "low": 1937.0,
+    "close": 1939.4,
+    "volume": 1209.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:12:00",
+    "open": 1939.0,
+    "high": 1939.9,
+    "low": 1937.0,
+    "close": 1937.2,
+    "volume": 839.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:13:00",
+    "open": 1938.0,
+    "high": 1938.3,
+    "low": 1937.0,
+    "close": 1937.9,
+    "volume": 720.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:14:00",
+    "open": 1937.9,
+    "high": 1939.5,
+    "low": 1937.6,
+    "close": 1939.5,
+    "volume": 2147.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:15:00",
+    "open": 1938.6,
+    "high": 1940.0,
+    "low": 1937.9,
+    "close": 1939.7,
+    "volume": 1520.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:16:00",
+    "open": 1939.9,
+    "high": 1940.0,
+    "low": 1939.2,
+    "close": 1940.0,
+    "volume": 1057.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:17:00",
+    "open": 1940.0,
+    "high": 1940.0,
+    "low": 1938.4,
+    "close": 1939.8,
+    "volume": 1049.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:18:00",
+    "open": 1939.9,
+    "high": 1941.2,
+    "low": 1939.0,
+    "close": 1941.0,
+    "volume": 2877.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:19:00",
+    "open": 1941.0,
+    "high": 1941.0,
+    "low": 1940.0,
+    "close": 1940.0,
+    "volume": 638.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:20:00",
+    "open": 1940.0,
+    "high": 1940.0,
+    "low": 1937.6,
+    "close": 1938.6,
+    "volume": 2443.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:21:00",
+    "open": 1938.2,
+    "high": 1938.8,
+    "low": 1936.6,
+    "close": 1937.6,
+    "volume": 3202.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:22:00",
+    "open": 1937.6,
+    "high": 1938.6,
+    "low": 1936.6,
+    "close": 1938.6,
+    "volume": 2297.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:23:00",
+    "open": 1938.2,
+    "high": 1938.7,
+    "low": 1937.4,
+    "close": 1937.4,
+    "volume": 1096.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:24:00",
+    "open": 1937.6,
+    "high": 1938.9,
+    "low": 1937.4,
+    "close": 1938.0,
+    "volume": 1038.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:25:00",
+    "open": 1938.1,
+    "high": 1938.9,
+    "low": 1936.7,
+    "close": 1936.7,
+    "volume": 924.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:26:00",
+    "open": 1937.5,
+    "high": 1938.1,
+    "low": 1936.5,
+    "close": 1937.8,
+    "volume": 794.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:27:00",
+    "open": 1937.8,
+    "high": 1938.7,
+    "low": 1937.6,
+    "close": 1938.4,
+    "volume": 680.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:28:00",
+    "open": 1938.6,
+    "high": 1938.8,
+    "low": 1937.3,
+    "close": 1938.4,
+    "volume": 843.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:29:00",
+    "open": 1938.4,
+    "high": 1938.9,
+    "low": 1937.4,
+    "close": 1938.6,
+    "volume": 1058.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:30:00",
+    "open": 1938.6,
+    "high": 1938.7,
+    "low": 1936.4,
+    "close": 1937.5,
+    "volume": 3259.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:31:00",
+    "open": 1937.0,
+    "high": 1938.0,
+    "low": 1936.5,
+    "close": 1936.7,
+    "volume": 917.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:32:00",
+    "open": 1937.6,
+    "high": 1937.9,
+    "low": 1935.5,
+    "close": 1937.4,
+    "volume": 1909.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:33:00",
+    "open": 1937.3,
+    "high": 1937.4,
+    "low": 1936.3,
+    "close": 1936.8,
+    "volume": 1168.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:34:00",
+    "open": 1936.5,
+    "high": 1937.4,
+    "low": 1935.9,
+    "close": 1935.9,
+    "volume": 1736.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:35:00",
+    "open": 1937.0,
+    "high": 1937.6,
+    "low": 1935.7,
+    "close": 1937.6,
+    "volume": 1108.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:36:00",
+    "open": 1936.6,
+    "high": 1937.6,
+    "low": 1935.7,
+    "close": 1936.7,
+    "volume": 1677.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:37:00",
+    "open": 1936.8,
+    "high": 1937.3,
+    "low": 1933.5,
+    "close": 1936.3,
+    "volume": 3492.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:38:00",
+    "open": 1936.3,
+    "high": 1936.6,
+    "low": 1935.8,
+    "close": 1936.1,
+    "volume": 963.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:39:00",
+    "open": 1936.7,
+    "high": 1936.7,
+    "low": 1934.6,
+    "close": 1934.9,
+    "volume": 1115.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:40:00",
+    "open": 1934.8,
+    "high": 1935.4,
+    "low": 1933.6,
+    "close": 1933.9,
+    "volume": 4101.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:41:00",
+    "open": 1934.7,
+    "high": 1934.9,
+    "low": 1933.8,
+    "close": 1934.6,
+    "volume": 1762.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:42:00",
+    "open": 1934.0,
+    "high": 1934.8,
+    "low": 1933.9,
+    "close": 1934.4,
+    "volume": 832.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:43:00",
+    "open": 1934.6,
+    "high": 1934.9,
+    "low": 1933.5,
+    "close": 1934.8,
+    "volume": 1628.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:44:00",
+    "open": 1934.0,
+    "high": 1935.1,
+    "low": 1932.2,
+    "close": 1933.4,
+    "volume": 1284.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:45:00",
+    "open": 1933.4,
+    "high": 1934.0,
+    "low": 1932.8,
+    "close": 1933.1,
+    "volume": 684.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:46:00",
+    "open": 1933.4,
+    "high": 1934.8,
+    "low": 1933.4,
+    "close": 1934.8,
+    "volume": 924.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:47:00",
+    "open": 1934.8,
+    "high": 1935.3,
+    "low": 1933.9,
+    "close": 1934.2,
+    "volume": 1996.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:48:00",
+    "open": 1934.5,
+    "high": 1935.2,
+    "low": 1933.8,
+    "close": 1934.0,
+    "volume": 1169.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:49:00",
+    "open": 1934.3,
+    "high": 1935.3,
+    "low": 1933.7,
+    "close": 1934.5,
+    "volume": 2626.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:50:00",
+    "open": 1934.5,
+    "high": 1934.5,
+    "low": 1933.1,
+    "close": 1934.3,
+    "volume": 1310.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:51:00",
+    "open": 1934.3,
+    "high": 1934.5,
+    "low": 1933.3,
+    "close": 1934.1,
+    "volume": 686.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:52:00",
+    "open": 1933.5,
+    "high": 1934.3,
+    "low": 1933.0,
+    "close": 1933.9,
+    "volume": 763.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:53:00",
+    "open": 1933.7,
+    "high": 1934.1,
+    "low": 1932.5,
+    "close": 1932.9,
+    "volume": 1966.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:54:00",
+    "open": 1933.9,
+    "high": 1934.2,
+    "low": 1932.9,
+    "close": 1934.0,
+    "volume": 682.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:55:00",
+    "open": 1934.1,
+    "high": 1934.4,
+    "low": 1933.2,
+    "close": 1934.0,
+    "volume": 742.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:56:00",
+    "open": 1934.1,
+    "high": 1934.5,
+    "low": 1933.6,
+    "close": 1933.9,
+    "volume": 1014.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:57:00",
+    "open": 1934.4,
+    "high": 1934.8,
+    "low": 1933.6,
+    "close": 1933.7,
+    "volume": 669.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:58:00",
+    "open": 1934.7,
+    "high": 1934.7,
+    "low": 1933.6,
+    "close": 1934.6,
+    "volume": 860.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T13:59:00",
+    "open": 1934.6,
+    "high": 1934.7,
+    "low": 1933.3,
+    "close": 1933.3,
+    "volume": 1025.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:00:00",
+    "open": 1933.8,
+    "high": 1934.0,
+    "low": 1933.3,
+    "close": 1934.0,
+    "volume": 743.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:01:00",
+    "open": 1934.5,
+    "high": 1934.6,
+    "low": 1933.5,
+    "close": 1934.6,
+    "volume": 789.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:02:00",
+    "open": 1934.6,
+    "high": 1934.6,
+    "low": 1933.5,
+    "close": 1933.6,
+    "volume": 722.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:03:00",
+    "open": 1934.6,
+    "high": 1934.6,
+    "low": 1933.5,
+    "close": 1933.8,
+    "volume": 975.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:04:00",
+    "open": 1933.8,
+    "high": 1934.0,
+    "low": 1932.3,
+    "close": 1932.3,
+    "volume": 1459.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:05:00",
+    "open": 1933.2,
+    "high": 1933.4,
+    "low": 1932.3,
+    "close": 1932.3,
+    "volume": 903.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:06:00",
+    "open": 1933.0,
+    "high": 1933.0,
+    "low": 1932.3,
+    "close": 1933.0,
+    "volume": 846.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:07:00",
+    "open": 1933.0,
+    "high": 1933.0,
+    "low": 1932.2,
+    "close": 1933.0,
+    "volume": 880.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:08:00",
+    "open": 1933.0,
+    "high": 1933.6,
+    "low": 1932.3,
+    "close": 1933.0,
+    "volume": 6374.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:09:00",
+    "open": 1933.0,
+    "high": 1933.0,
+    "low": 1932.3,
+    "close": 1933.0,
+    "volume": 770.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:10:00",
+    "open": 1933.0,
+    "high": 1933.0,
+    "low": 1932.3,
+    "close": 1932.3,
+    "volume": 783.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:11:00",
+    "open": 1932.9,
+    "high": 1933.0,
+    "low": 1932.3,
+    "close": 1932.8,
+    "volume": 746.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:12:00",
+    "open": 1932.9,
+    "high": 1933.0,
+    "low": 1931.3,
+    "close": 1932.5,
+    "volume": 1503.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:13:00",
+    "open": 1932.5,
+    "high": 1933.0,
+    "low": 1931.9,
+    "close": 1932.7,
+    "volume": 558.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:14:00",
+    "open": 1932.7,
+    "high": 1932.7,
+    "low": 1931.5,
+    "close": 1932.3,
+    "volume": 1014.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:15:00",
+    "open": 1932.3,
+    "high": 1933.7,
+    "low": 1932.3,
+    "close": 1933.0,
+    "volume": 632.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:16:00",
+    "open": 1933.0,
+    "high": 1933.0,
+    "low": 1933.0,
+    "close": 1933.0,
+    "volume": 770.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:17:00",
+    "open": 1933.0,
+    "high": 1934.5,
+    "low": 1932.7,
+    "close": 1934.5,
+    "volume": 1789.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:18:00",
+    "open": 1934.3,
+    "high": 1934.7,
+    "low": 1933.5,
+    "close": 1934.5,
+    "volume": 866.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:19:00",
+    "open": 1934.6,
+    "high": 1934.8,
+    "low": 1933.6,
+    "close": 1934.8,
+    "volume": 1522.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:20:00",
+    "open": 1934.8,
+    "high": 1938.0,
+    "low": 1934.8,
+    "close": 1937.9,
+    "volume": 1057.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:21:00",
+    "open": 1937.7,
+    "high": 1938.0,
+    "low": 1937.2,
+    "close": 1938.0,
+    "volume": 755.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:22:00",
+    "open": 1938.0,
+    "high": 1938.0,
+    "low": 1937.3,
+    "close": 1937.3,
+    "volume": 671.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:23:00",
+    "open": 1938.0,
+    "high": 1938.0,
+    "low": 1937.0,
+    "close": 1937.9,
+    "volume": 953.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:24:00",
+    "open": 1937.7,
+    "high": 1938.1,
+    "low": 1936.8,
+    "close": 1937.1,
+    "volume": 867.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:25:00",
+    "open": 1937.2,
+    "high": 1938.8,
+    "low": 1937.2,
+    "close": 1938.0,
+    "volume": 875.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:26:00",
+    "open": 1938.0,
+    "high": 1938.0,
+    "low": 1935.4,
+    "close": 1935.8,
+    "volume": 731.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:27:00",
+    "open": 1935.9,
+    "high": 1936.4,
+    "low": 1935.4,
+    "close": 1936.2,
+    "volume": 899.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:28:00",
+    "open": 1936.2,
+    "high": 1937.2,
+    "low": 1936.2,
+    "close": 1936.7,
+    "volume": 497.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:29:00",
+    "open": 1936.9,
+    "high": 1937.5,
+    "low": 1936.8,
+    "close": 1937.4,
+    "volume": 732.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:30:00",
+    "open": 1937.4,
+    "high": 1937.5,
+    "low": 1937.1,
+    "close": 1937.4,
+    "volume": 771.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:31:00",
+    "open": 1937.4,
+    "high": 1938.0,
+    "low": 1937.0,
+    "close": 1938.0,
+    "volume": 685.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:32:00",
+    "open": 1937.9,
+    "high": 1937.9,
+    "low": 1936.3,
+    "close": 1937.0,
+    "volume": 2205.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:33:00",
+    "open": 1937.0,
+    "high": 1937.0,
+    "low": 1936.9,
+    "close": 1937.0,
+    "volume": 770.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:34:00",
+    "open": 1937.0,
+    "high": 1937.0,
+    "low": 1936.1,
+    "close": 1937.0,
+    "volume": 690.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:35:00",
+    "open": 1937.0,
+    "high": 1937.0,
+    "low": 1936.9,
+    "close": 1936.9,
+    "volume": 1117.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:36:00",
+    "open": 1937.0,
+    "high": 1937.4,
+    "low": 1936.2,
+    "close": 1937.0,
+    "volume": 1233.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:37:00",
+    "open": 1937.0,
+    "high": 1937.0,
+    "low": 1936.8,
+    "close": 1936.8,
+    "volume": 2056.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:38:00",
+    "open": 1936.8,
+    "high": 1937.0,
+    "low": 1936.1,
+    "close": 1937.0,
+    "volume": 709.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:39:00",
+    "open": 1937.0,
+    "high": 1937.0,
+    "low": 1935.1,
+    "close": 1936.2,
+    "volume": 882.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:40:00",
+    "open": 1936.2,
+    "high": 1936.4,
+    "low": 1935.1,
+    "close": 1935.1,
+    "volume": 635.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:41:00",
+    "open": 1936.0,
+    "high": 1936.0,
+    "low": 1934.0,
+    "close": 1934.0,
+    "volume": 1471.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:42:00",
+    "open": 1934.8,
+    "high": 1935.6,
+    "low": 1934.1,
+    "close": 1935.0,
+    "volume": 2058.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:43:00",
+    "open": 1935.0,
+    "high": 1935.1,
+    "low": 1933.4,
+    "close": 1933.4,
+    "volume": 945.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:44:00",
+    "open": 1934.2,
+    "high": 1934.9,
+    "low": 1933.4,
+    "close": 1934.9,
+    "volume": 843.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:45:00",
+    "open": 1934.9,
+    "high": 1934.9,
+    "low": 1933.9,
+    "close": 1934.3,
+    "volume": 774.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:46:00",
+    "open": 1934.6,
+    "high": 1935.0,
+    "low": 1933.3,
+    "close": 1933.7,
+    "volume": 3302.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:47:00",
+    "open": 1934.8,
+    "high": 1935.0,
+    "low": 1934.1,
+    "close": 1934.9,
+    "volume": 720.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:48:00",
+    "open": 1935.0,
+    "high": 1935.0,
+    "low": 1934.7,
+    "close": 1935.0,
+    "volume": 1290.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:49:00",
+    "open": 1935.0,
+    "high": 1935.0,
+    "low": 1933.0,
+    "close": 1934.1,
+    "volume": 1624.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:50:00",
+    "open": 1934.6,
+    "high": 1934.9,
+    "low": 1933.4,
+    "close": 1934.3,
+    "volume": 1088.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:51:00",
+    "open": 1934.1,
+    "high": 1935.0,
+    "low": 1933.8,
+    "close": 1935.0,
+    "volume": 1561.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:52:00",
+    "open": 1935.0,
+    "high": 1935.0,
+    "low": 1934.3,
+    "close": 1935.0,
+    "volume": 1590.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:53:00",
+    "open": 1935.0,
+    "high": 1935.0,
+    "low": 1934.6,
+    "close": 1934.7,
+    "volume": 1013.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:54:00",
+    "open": 1934.7,
+    "high": 1934.7,
+    "low": 1933.6,
+    "close": 1934.5,
+    "volume": 1453.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:55:00",
+    "open": 1934.5,
+    "high": 1934.8,
+    "low": 1934.0,
+    "close": 1934.8,
+    "volume": 926.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:56:00",
+    "open": 1934.8,
+    "high": 1934.8,
+    "low": 1934.0,
+    "close": 1934.5,
+    "volume": 694.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:57:00",
+    "open": 1934.6,
+    "high": 1935.0,
+    "low": 1934.0,
+    "close": 1934.9,
+    "volume": 1079.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:58:00",
+    "open": 1935.0,
+    "high": 1935.0,
+    "low": 1934.1,
+    "close": 1935.0,
+    "volume": 1299.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T14:59:00",
+    "open": 1935.0,
+    "high": 1935.0,
+    "low": 1934.7,
+    "close": 1934.9,
+    "volume": 1233.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:00:00",
+    "open": 1935.0,
+    "high": 1941.8,
+    "low": 1935.0,
+    "close": 1940.6,
+    "volume": 17333.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:01:00",
+    "open": 1940.9,
+    "high": 1940.9,
+    "low": 1940.6,
+    "close": 1940.6,
+    "volume": 597.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:02:00",
+    "open": 1940.7,
+    "high": 1941.4,
+    "low": 1940.6,
+    "close": 1941.3,
+    "volume": 2809.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:03:00",
+    "open": 1941.1,
+    "high": 1941.4,
+    "low": 1941.1,
+    "close": 1941.1,
+    "volume": 1888.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:04:00",
+    "open": 1941.1,
+    "high": 1942.1,
+    "low": 1941.0,
+    "close": 1941.2,
+    "volume": 2034.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:05:00",
+    "open": 1941.9,
+    "high": 1942.0,
+    "low": 1941.2,
+    "close": 1941.8,
+    "volume": 1336.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:06:00",
+    "open": 1941.8,
+    "high": 1942.8,
+    "low": 1941.2,
+    "close": 1942.4,
+    "volume": 2178.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:07:00",
+    "open": 1942.7,
+    "high": 1944.8,
+    "low": 1942.4,
+    "close": 1944.5,
+    "volume": 3813.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:08:00",
+    "open": 1944.8,
+    "high": 1944.8,
+    "low": 1944.1,
+    "close": 1944.1,
+    "volume": 1933.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:09:00",
+    "open": 1944.4,
+    "high": 1948.6,
+    "low": 1944.1,
+    "close": 1948.2,
+    "volume": 9064.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:10:00",
+    "open": 1948.2,
+    "high": 1950.9,
+    "low": 1948.2,
+    "close": 1950.2,
+    "volume": 4669.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:11:00",
+    "open": 1950.4,
+    "high": 1951.0,
+    "low": 1950.0,
+    "close": 1950.9,
+    "volume": 3728.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:12:00",
+    "open": 1950.9,
+    "high": 1950.9,
+    "low": 1949.6,
+    "close": 1950.3,
+    "volume": 16875.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:13:00",
+    "open": 1950.1,
+    "high": 1951.9,
+    "low": 1950.1,
+    "close": 1951.3,
+    "volume": 3037.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:14:00",
+    "open": 1950.9,
+    "high": 1951.7,
+    "low": 1949.6,
+    "close": 1949.7,
+    "volume": 13443.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:15:00",
+    "open": 1950.0,
+    "high": 1950.4,
+    "low": 1948.7,
+    "close": 1948.7,
+    "volume": 11541.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:16:00",
+    "open": 1948.6,
+    "high": 1950.2,
+    "low": 1948.6,
+    "close": 1950.2,
+    "volume": 4664.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:17:00",
+    "open": 1950.1,
+    "high": 1950.4,
+    "low": 1949.4,
+    "close": 1950.2,
+    "volume": 7288.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:18:00",
+    "open": 1950.0,
+    "high": 1950.4,
+    "low": 1948.8,
+    "close": 1949.9,
+    "volume": 7560.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:19:00",
+    "open": 1949.9,
+    "high": 1949.9,
+    "low": 1948.1,
+    "close": 1948.7,
+    "volume": 8126.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:20:00",
+    "open": 1948.5,
+    "high": 1948.5,
+    "low": 1944.8,
+    "close": 1946.1,
+    "volume": 8355.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:21:00",
+    "open": 1945.8,
+    "high": 1951.3,
+    "low": 1945.8,
+    "close": 1950.9,
+    "volume": 11815.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:22:00",
+    "open": 1950.2,
+    "high": 1951.0,
+    "low": 1949.0,
+    "close": 1951.0,
+    "volume": 18343.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:23:00",
+    "open": 1950.8,
+    "high": 1950.8,
+    "low": 1948.6,
+    "close": 1949.9,
+    "volume": 19233.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:24:00",
+    "open": 1949.3,
+    "high": 1950.2,
+    "low": 1947.3,
+    "close": 1948.8,
+    "volume": 20320.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:25:00",
+    "open": 1948.7,
+    "high": 1950.0,
+    "low": 1947.2,
+    "close": 1950.0,
+    "volume": 20654.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:26:00",
+    "open": 1950.0,
+    "high": 1951.0,
+    "low": 1949.6,
+    "close": 1950.2,
+    "volume": 19291.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:27:00",
+    "open": 1950.3,
+    "high": 1951.0,
+    "low": 1946.7,
+    "close": 1946.7,
+    "volume": 4103.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:28:00",
+    "open": 1946.7,
+    "high": 1946.7,
+    "low": 1945.0,
+    "close": 1946.0,
+    "volume": 2454.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2025-12-11T15:29:00",
+    "open": 1946.0,
+    "high": 1946.0,
+    "low": 1941.7,
+    "close": 1943.1,
+    "volume": 2552.0,
+    "symbol": "POLICYBZR",
+    "source": "dhan_intraday_1m"
+  }
+]

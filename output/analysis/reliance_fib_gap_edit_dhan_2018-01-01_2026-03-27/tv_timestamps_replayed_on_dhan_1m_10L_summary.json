@@ -1,0 +1,18 @@
+{
+  "window": {
+    "from": "2025-09-18",
+    "to": "2026-03-24"
+  },
+  "trade_count": 18,
+  "starting_capital_inr": 1000000.0,
+  "tradingview_net_pnl_inr": 28038.55,
+  "tradingview_ending_capital_inr": 1028038.55,
+  "dhan_replayed_net_pnl_inr": 29349.6,
+  "dhan_replayed_ending_capital_inr": 1029349.6,
+  "delta_dhan_minus_tv_inr": 1311.05,
+  "dhan_replayed_win_rate_pct": 83.33,
+  "dhan_replayed_profit_factor": 15.1861,
+  "same_or_better_than_tv_trade_count": 17,
+  "worse_than_tv_trade_count": 1,
+  "fallback_exit_count": 0
+}

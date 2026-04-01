@@ -1,0 +1,13 @@
+{
+  "interval": "tv_window",
+  "initial_capital_inr": 1000000.0,
+  "final_capital_inr": 1037832.3,
+  "net_pnl_inr": 37832.3,
+  "return_pct": 3.78,
+  "trades": 121,
+  "profit_factor": 1.862,
+  "win_rate_pct": 40.5,
+  "avg_trade_inr": 312.66,
+  "max_drawdown_inr": 6216.82,
+  "max_drawdown_pct": 0.62
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "period": "2021",
+    "start_capital_inr": 1000000.0,
+    "end_capital_inr": 1019321.57,
+    "net_pnl_inr": 19321.57,
+    "return_pct": 1.93,
+    "trades": 64,
+    "win_rate_pct": 39.06,
+    "profit_factor": 1.573,
+    "avg_trade_inr": 301.9,
+    "max_drawdown_inr": 12164.87
+  },
+  {
+    "period": "2022",
+    "start_capital_inr": 1019321.57,
+    "end_capital_inr": 940826.65,
+    "net_pnl_inr": -78494.92,
+    "return_pct": -7.7,
+    "trades": 69,
+    "win_rate_pct": 34.78,
+    "profit_factor": 0.315,
+    "avg_trade_inr": -1137.61,
+    "max_drawdown_inr": 91292.35
+  },
+  {
+    "period": "2023",
+    "start_capital_inr": 940826.65,
+    "end_capital_inr": 939230.94,
+    "net_pnl_inr": -1595.71,
+    "return_pct": -0.17,
+    "trades": 102,
+    "win_rate_pct": 38.24,
+    "profit_factor": 0.961,
+    "avg_trade_inr": -15.64,
+    "max_drawdown_inr": 13409.91
+  },
+  {
+    "period": "2024",
+    "start_capital_inr": 939230.94,
+    "end_capital_inr": 949053.73,
+    "net_pnl_inr": 9822.79,
+    "return_pct": 1.05,
+    "trades": 99,
+    "win_rate_pct": 38.38,
+    "profit_factor": 1.282,
+    "avg_trade_inr": 99.22,
+    "max_drawdown_inr": 7904.07
+  },
+  {
+    "period": "2025",
+    "start_capital_inr": 949053.73,
+    "end_capital_inr": 950736.15,
+    "net_pnl_inr": 1682.42,
+    "return_pct": 0.18,
+    "trades": 92,
+    "win_rate_pct": 44.57,
+    "profit_factor": 1.044,
+    "avg_trade_inr": 18.29,
+    "max_drawdown_inr": 11275.5
+  },
+  {
+    "period": "2026",
+    "start_capital_inr": 950736.15,
+    "end_capital_inr": 982460.81,
+    "net_pnl_inr": 31724.66,
+    "return_pct": 3.34,
+    "trades": 16,
+    "win_rate_pct": 56.25,
+    "profit_factor": 16.029,
+    "avg_trade_inr": 1982.79,
+    "max_drawdown_inr": 924.19
+  }
+]

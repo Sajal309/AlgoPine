@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 376.1,
+    "high": 379.6,
+    "low": 375.3,
+    "close": 377.6,
+    "volume": 329956.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 378.55,
+    "high": 385.9,
+    "low": 377.5,
+    "close": 383.05,
+    "volume": 449899.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 385.65,
+    "high": 389.0,
+    "low": 383.2,
+    "close": 385.45,
+    "volume": 639227.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 388.9,
+    "high": 388.9,
+    "low": 378.9,
+    "close": 380.8,
+    "volume": 482205.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 382.1,
+    "high": 382.75,
+    "low": 375.05,
+    "close": 376.55,
+    "volume": 478146.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 377.65,
+    "high": 394.2,
+    "low": 376.4,
+    "close": 389.45,
+    "volume": 1106620.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 389.95,
+    "high": 390.85,
+    "low": 383.95,
+    "close": 388.0,
+    "volume": 329228.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 389.0,
+    "high": 396.6,
+    "low": 387.05,
+    "close": 388.9,
+    "volume": 638993.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 388.9,
+    "high": 399.0,
+    "low": 388.4,
+    "close": 391.75,
+    "volume": 892452.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 393.0,
+    "high": 400.1,
+    "low": 388.05,
+    "close": 389.4,
+    "volume": 801682.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 391.25,
+    "high": 393.8,
+    "low": 385.65,
+    "close": 388.9,
+    "volume": 637584.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 390.0,
+    "high": 392.0,
+    "low": 387.85,
+    "close": 390.6,
+    "volume": 331823.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 391.0,
+    "high": 398.7,
+    "low": 388.3,
+    "close": 390.2,
+    "volume": 923708.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 391.0,
+    "high": 392.95,
+    "low": 388.05,
+    "close": 390.9,
+    "volume": 393380.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 392.3,
+    "high": 395.3,
+    "low": 390.45,
+    "close": 393.2,
+    "volume": 579074.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 394.0,
+    "high": 395.25,
+    "low": 388.0,
+    "close": 389.6,
+    "volume": 510700.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 388.05,
+    "high": 391.2,
+    "low": 385.0,
+    "close": 386.55,
+    "volume": 437684.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 388.0,
+    "high": 389.0,
+    "low": 381.0,
+    "close": 383.35,
+    "volume": 408562.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 383.35,
+    "high": 385.7,
+    "low": 379.05,
+    "close": 380.4,
+    "volume": 313850.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 380.0,
+    "high": 380.05,
+    "low": 371.5,
+    "close": 374.6,
+    "volume": 501448.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 374.65,
+    "high": 381.0,
+    "low": 370.1,
+    "close": 372.85,
+    "volume": 417374.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 372.85,
+    "high": 376.2,
+    "low": 371.0,
+    "close": 374.9,
+    "volume": 199058.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 375.75,
+    "high": 380.95,
+    "low": 373.5,
+    "close": 379.6,
+    "volume": 279854.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 379.6,
+    "high": 382.8,
+    "low": 379.0,
+    "close": 380.6,
+    "volume": 298752.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 380.6,
+    "high": 383.05,
+    "low": 376.55,
+    "close": 377.45,
+    "volume": 269106.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 377.5,
+    "high": 380.55,
+    "low": 376.0,
+    "close": 377.35,
+    "volume": 309941.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 378.7,
+    "high": 382.1,
+    "low": 373.1,
+    "close": 375.25,
+    "volume": 334224.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 375.2,
+    "high": 381.95,
+    "low": 373.1,
+    "close": 380.5,
+    "volume": 381620.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 383.0,
+    "high": 383.0,
+    "low": 376.55,
+    "close": 378.0,
+    "volume": 352041.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 378.05,
+    "high": 385.6,
+    "low": 377.45,
+    "close": 381.8,
+    "volume": 600197.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 382.9,
+    "high": 384.3,
+    "low": 370.0,
+    "close": 375.0,
+    "volume": 398564.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 376.15,
+    "high": 376.95,
+    "low": 370.0,
+    "close": 371.8,
+    "volume": 499520.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 374.1,
+    "high": 378.5,
+    "low": 372.6,
+    "close": 376.55,
+    "volume": 454463.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 376.6,
+    "high": 377.5,
+    "low": 370.75,
+    "close": 374.8,
+    "volume": 487906.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 376.1,
+    "high": 376.6,
+    "low": 371.8,
+    "close": 372.65,
+    "volume": 302076.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 375.0,
+    "high": 376.95,
+    "low": 372.7,
+    "close": 375.1,
+    "volume": 67762.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 378.0,
+    "high": 381.4,
+    "low": 375.75,
+    "close": 379.3,
+    "volume": 518815.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 381.65,
+    "high": 385.0,
+    "low": 376.5,
+    "close": 381.7,
+    "volume": 374700.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 383.0,
+    "high": 383.2,
+    "low": 378.45,
+    "close": 380.45,
+    "volume": 343034.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 382.0,
+    "high": 383.0,
+    "low": 376.1,
+    "close": 377.9,
+    "volume": 276534.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 377.95,
+    "high": 388.0,
+    "low": 377.95,
+    "close": 385.85,
+    "volume": 568580.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 387.0,
+    "high": 387.9,
+    "low": 380.85,
+    "close": 382.8,
+    "volume": 329093.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 384.9,
+    "high": 385.0,
+    "low": 379.0,
+    "close": 379.95,
+    "volume": 318152.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 379.95,
+    "high": 392.6,
+    "low": 379.5,
+    "close": 388.65,
+    "volume": 792351.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 389.15,
+    "high": 391.0,
+    "low": 383.1,
+    "close": 385.1,
+    "volume": 401749.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 385.55,
+    "high": 392.0,
+    "low": 380.0,
+    "close": 390.5,
+    "volume": 959594.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 404.95,
+    "high": 419.5,
+    "low": 384.1,
+    "close": 391.8,
+    "volume": 19375432.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 389.5,
+    "high": 399.25,
+    "low": 387.15,
+    "close": 392.65,
+    "volume": 1465034.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 394.0,
+    "high": 394.65,
+    "low": 384.8,
+    "close": 386.55,
+    "volume": 831103.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 388.5,
+    "high": 398.2,
+    "low": 387.9,
+    "close": 397.1,
+    "volume": 922213.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 397.15,
+    "high": 401.8,
+    "low": 392.0,
+    "close": 393.3,
+    "volume": 515815.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 393.8,
+    "high": 394.55,
+    "low": 388.75,
+    "close": 393.0,
+    "volume": 345678.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 393.0,
+    "high": 398.95,
+    "low": 392.0,
+    "close": 395.3,
+    "volume": 679377.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 394.0,
+    "high": 394.65,
+    "low": 387.0,
+    "close": 389.8,
+    "volume": 422930.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 391.0,
+    "high": 391.05,
+    "low": 386.7,
+    "close": 390.2,
+    "volume": 333594.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 391.0,
+    "high": 393.2,
+    "low": 386.0,
+    "close": 386.85,
+    "volume": 365324.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 386.0,
+    "high": 386.85,
+    "low": 381.4,
+    "close": 384.75,
+    "volume": 415110.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 384.05,
+    "high": 385.8,
+    "low": 379.25,
+    "close": 380.8,
+    "volume": 414285.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 380.7,
+    "high": 383.35,
+    "low": 378.0,
+    "close": 379.75,
+    "volume": 386120.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 380.95,
+    "high": 382.0,
+    "low": 376.65,
+    "close": 377.95,
+    "volume": 328550.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 379.2,
+    "high": 382.8,
+    "low": 377.4,
+    "close": 380.8,
+    "volume": 316093.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 383.0,
+    "high": 383.0,
+    "low": 378.4,
+    "close": 382.3,
+    "volume": 336980.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 384.35,
+    "high": 384.35,
+    "low": 379.7,
+    "close": 380.45,
+    "volume": 370652.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 382.35,
+    "high": 382.35,
+    "low": 374.5,
+    "close": 377.1,
+    "volume": 341256.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 377.5,
+    "high": 379.6,
+    "low": 369.3,
+    "close": 370.05,
+    "volume": 569843.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 372.4,
+    "high": 372.4,
+    "low": 368.15,
+    "close": 369.65,
+    "volume": 388395.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 370.0,
+    "high": 371.95,
+    "low": 362.0,
+    "close": 363.05,
+    "volume": 511583.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 366.05,
+    "high": 367.0,
+    "low": 350.1,
+    "close": 351.15,
+    "volume": 682596.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 351.8,
+    "high": 355.15,
+    "low": 345.05,
+    "close": 349.7,
+    "volume": 867839.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 352.2,
+    "high": 363.1,
+    "low": 351.15,
+    "close": 353.8,
+    "volume": 881059.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 355.9,
+    "high": 358.85,
+    "low": 351.0,
+    "close": 357.0,
+    "volume": 318695.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 359.25,
+    "high": 361.8,
+    "low": 354.5,
+    "close": 356.95,
+    "volume": 375112.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 363.0,
+    "high": 382.8,
+    "low": 360.65,
+    "close": 376.3,
+    "volume": 10283210.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 374.0,
+    "high": 375.95,
+    "low": 370.6,
+    "close": 372.5,
+    "volume": 597731.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 372.5,
+    "high": 372.65,
+    "low": 364.0,
+    "close": 367.55,
+    "volume": 421635.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 366.0,
+    "high": 367.3,
+    "low": 361.1,
+    "close": 364.2,
+    "volume": 357061.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 365.9,
+    "high": 371.7,
+    "low": 363.45,
+    "close": 369.8,
+    "volume": 417538.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 370.2,
+    "high": 376.45,
+    "low": 369.0,
+    "close": 374.95,
+    "volume": 438482.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 375.95,
+    "high": 392.7,
+    "low": 373.4,
+    "close": 383.4,
+    "volume": 1862889.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 384.0,
+    "high": 384.75,
+    "low": 376.35,
+    "close": 379.7,
+    "volume": 339257.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 377.85,
+    "high": 382.8,
+    "low": 375.55,
+    "close": 376.4,
+    "volume": 283089.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 376.0,
+    "high": 380.3,
+    "low": 372.45,
+    "close": 376.6,
+    "volume": 376839.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 373.65,
+    "high": 375.9,
+    "low": 365.9,
+    "close": 368.1,
+    "volume": 537049.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 369.55,
+    "high": 375.85,
+    "low": 369.5,
+    "close": 373.9,
+    "volume": 410166.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 375.8,
+    "high": 376.7,
+    "low": 369.4,
+    "close": 375.7,
+    "volume": 316338.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 375.4,
+    "high": 377.9,
+    "low": 371.45,
+    "close": 376.95,
+    "volume": 406773.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 376.0,
+    "high": 379.7,
+    "low": 371.15,
+    "close": 372.7,
+    "volume": 318296.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 372.7,
+    "high": 376.6,
+    "low": 368.1,
+    "close": 375.05,
+    "volume": 483658.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 374.7,
+    "high": 377.0,
+    "low": 372.0,
+    "close": 375.9,
+    "volume": 237522.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 375.9,
+    "high": 376.15,
+    "low": 366.85,
+    "close": 368.65,
+    "volume": 374128.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 367.45,
+    "high": 369.0,
+    "low": 360.65,
+    "close": 361.65,
+    "volume": 424559.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 361.65,
+    "high": 362.05,
+    "low": 352.55,
+    "close": 357.95,
+    "volume": 568662.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 358.05,
+    "high": 365.5,
+    "low": 355.8,
+    "close": 363.0,
+    "volume": 664023.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 362.0,
+    "high": 365.7,
+    "low": 360.1,
+    "close": 362.0,
+    "volume": 303834.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 362.0,
+    "high": 363.75,
+    "low": 353.3,
+    "close": 354.6,
+    "volume": 497481.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 354.0,
+    "high": 355.7,
+    "low": 349.35,
+    "close": 353.45,
+    "volume": 362111.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 351.5,
+    "high": 352.95,
+    "low": 343.6,
+    "close": 345.75,
+    "volume": 648340.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 342.2,
+    "high": 345.75,
+    "low": 338.05,
+    "close": 340.0,
+    "volume": 627315.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 342.0,
+    "high": 348.4,
+    "low": 341.2,
+    "close": 346.45,
+    "volume": 461444.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 347.8,
+    "high": 357.75,
+    "low": 345.3,
+    "close": 352.8,
+    "volume": 926961.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 352.0,
+    "high": 355.2,
+    "low": 346.15,
+    "close": 350.15,
+    "volume": 643789.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 350.15,
+    "high": 357.0,
+    "low": 350.15,
+    "close": 355.6,
+    "volume": 510117.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 355.6,
+    "high": 357.05,
+    "low": 349.3,
+    "close": 354.95,
+    "volume": 452707.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 355.0,
+    "high": 375.75,
+    "low": 349.65,
+    "close": 371.95,
+    "volume": 1128755.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 371.95,
+    "high": 374.55,
+    "low": 367.0,
+    "close": 370.7,
+    "volume": 405994.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 366.0,
+    "high": 375.1,
+    "low": 360.85,
+    "close": 373.0,
+    "volume": 733767.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 443.0,
+    "high": 444.0,
+    "low": 412.0,
+    "close": 429.7,
+    "volume": 14490359.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 429.7,
+    "high": 448.0,
+    "low": 426.5,
+    "close": 442.9,
+    "volume": 3803325.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 442.9,
+    "high": 456.4,
+    "low": 439.05,
+    "close": 453.6,
+    "volume": 2812963.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 451.2,
+    "high": 452.85,
+    "low": 437.55,
+    "close": 440.95,
+    "volume": 1339511.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 448.9,
+    "high": 471.9,
+    "low": 443.15,
+    "close": 470.4,
+    "volume": 3345576.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 470.9,
+    "high": 474.7,
+    "low": 463.2,
+    "close": 467.8,
+    "volume": 1469669.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 470.0,
+    "high": 470.0,
+    "low": 459.35,
+    "close": 467.15,
+    "volume": 796989.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 466.1,
+    "high": 468.0,
+    "low": 461.0,
+    "close": 465.6,
+    "volume": 870683.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 459.2,
+    "high": 460.0,
+    "low": 443.1,
+    "close": 446.4,
+    "volume": 739623.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 446.4,
+    "high": 462.25,
+    "low": 445.0,
+    "close": 455.25,
+    "volume": 824674.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 451.0,
+    "high": 456.95,
+    "low": 448.65,
+    "close": 454.95,
+    "volume": 447858.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 454.95,
+    "high": 468.8,
+    "low": 453.6,
+    "close": 460.15,
+    "volume": 691400.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 463.5,
+    "high": 466.95,
+    "low": 451.35,
+    "close": 454.45,
+    "volume": 621000.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 451.0,
+    "high": 454.35,
+    "low": 446.75,
+    "close": 450.65,
+    "volume": 471668.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 454.0,
+    "high": 457.0,
+    "low": 441.2,
+    "close": 446.7,
+    "volume": 536594.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 442.35,
+    "high": 453.05,
+    "low": 437.0,
+    "close": 449.8,
+    "volume": 683693.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 451.0,
+    "high": 458.35,
+    "low": 448.1,
+    "close": 456.35,
+    "volume": 470877.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 455.5,
+    "high": 457.9,
+    "low": 453.2,
+    "close": 455.7,
+    "volume": 401307.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 457.5,
+    "high": 462.95,
+    "low": 445.0,
+    "close": 447.15,
+    "volume": 517682.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 416.0,
+    "high": 450.25,
+    "low": 416.0,
+    "close": 432.95,
+    "volume": 1046432.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 422.95,
+    "high": 427.7,
+    "low": 400.0,
+    "close": 412.5,
+    "volume": 966227.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 412.0,
+    "high": 423.7,
+    "low": 407.85,
+    "close": 421.85,
+    "volume": 1124290.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 419.5,
+    "high": 423.75,
+    "low": 412.0,
+    "close": 419.35,
+    "volume": 661199.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 404.65,
+    "high": 411.4,
+    "low": 399.4,
+    "close": 409.25,
+    "volume": 719433.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 413.65,
+    "high": 428.35,
+    "low": 412.4,
+    "close": 427.4,
+    "volume": 733989.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 426.05,
+    "high": 431.4,
+    "low": 422.15,
+    "close": 430.15,
+    "volume": 847379.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 430.0,
+    "high": 456.75,
+    "low": 420.3,
+    "close": 446.2,
+    "volume": 3142764.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 447.95,
+    "high": 447.95,
+    "low": 419.25,
+    "close": 420.75,
+    "volume": 1148207.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 420.95,
+    "high": 429.35,
+    "low": 412.65,
+    "close": 425.15,
+    "volume": 1349323.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 425.15,
+    "high": 428.9,
+    "low": 416.4,
+    "close": 424.95,
+    "volume": 479552.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 424.95,
+    "high": 437.65,
+    "low": 422.75,
+    "close": 432.9,
+    "volume": 470759.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 425.9,
+    "high": 425.9,
+    "low": 410.35,
+    "close": 411.85,
+    "volume": 427752.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 415.2,
+    "high": 430.0,
+    "low": 413.0,
+    "close": 427.35,
+    "volume": 1189269.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 420.95,
+    "high": 422.0,
+    "low": 401.65,
+    "close": 405.15,
+    "volume": 641070.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 411.85,
+    "high": 419.6,
+    "low": 403.8,
+    "close": 418.7,
+    "volume": 603175.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 423.0,
+    "high": 435.5,
+    "low": 421.05,
+    "close": 431.25,
+    "volume": 849799.0,
+    "symbol": "AARTIIND",
+    "source": "dhan_daily"
+  }
+]

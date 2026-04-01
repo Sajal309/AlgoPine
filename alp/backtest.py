@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from collections import defaultdict
 import csv
-from datetime import UTC, date, datetime
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -10,7 +10,8 @@ from .backfill import backfill_option_rolling_atm, backfill_spot_1m, load_candle
 from .bar_builder import CandleAggregator, fill_missing_minute_bars
 from .config import AppConfig
 from .dhan_market_data import DhanHistoricalClient
-from .models import BacktestResult, BacktestTrade, Candle, DailyOHLC, SignalEvent
+from .models import BacktestResult, BacktestTrade, Candle, DailyOHLC, PendingEntryOrder, PivotLevels, SignalEvent
+from .security_mapper import HigherTimeframeMapper, aggregate_on_source_close
 from .strategy_engine import BankNiftyFibStrategy
 
 
@@ -22,7 +23,9 @@ def run_backtest(
     signal_candles: list[Candle] | None = None,
     signal_source: str = "dhan_spot_1m",
     include_options: bool = True,
+    pivot_lookup: dict[date, PivotLevels] | None = None,
 ) -> BacktestResult:
+    warmup_start = start - timedelta(days=14)
     ce_by_time: dict[datetime, Candle] = {}
     pe_by_time: dict[datetime, Candle] = {}
     if include_options:
@@ -31,77 +34,79 @@ def run_backtest(
         ce_by_time = {candle.timestamp: candle for candle in load_candles_from_parquet(ce_paths, "rolling_ce")}
         pe_by_time = {candle.timestamp: candle for candle in load_candles_from_parquet(pe_paths, "rolling_pe")}
     if signal_candles is None:
-        spot_paths = backfill_spot_1m(config, client, start, end)
-        spot_candles = fill_missing_minute_bars(load_candles_from_parquet(spot_paths, "spot_1m"))
-        base_interval_minutes = 1
+        spot_paths = backfill_spot_1m(config, client, warmup_start, end)
+        spot_1m = fill_missing_minute_bars(load_candles_from_parquet(spot_paths, "spot_1m"))
+        spot_candles = aggregate_candles(spot_1m, 5, "dhan_spot_5m", 1)
     else:
-        spot_candles = [candle for candle in signal_candles if start <= candle.trade_date <= end]
-        base_interval_minutes = 5
+        spot_candles = [candle for candle in signal_candles if warmup_start <= candle.trade_date <= end]
 
     strategy = BankNiftyFibStrategy(config.strategy)
-    five_min_builder = CandleAggregator(5, "spot_5m") if base_interval_minutes != 5 else None
-    fifteen_min_builder = CandleAggregator(15, "spot_15m")
+    fifteen_min_mapper = HigherTimeframeMapper(
+        target_interval_minutes=15,
+        source_interval_minutes=5,
+        mode="realtime",
+        source="raw_15m",
+    )
     signals: list[SignalEvent] = []
     trades: list[BacktestTrade] = []
     bars: list[dict] = []
     daily_lookup = build_daily_lookup(spot_candles)
     entry_option_candle: Candle | None = None
+    pending_entry: PendingEntryOrder | None = None
+    active_stop_order: float | None = None
 
     for candle in spot_candles:
-        signals.extend(strategy.on_new_trade_day(candle.timestamp))
-        previous_daily = latest_previous_daily(daily_lookup, candle.trade_date)
-        if previous_daily:
-            strategy.set_previous_day(previous_daily)
-        if base_interval_minutes == 5:
-            strategy.update_5m_bar(candle)
+        day_reset_signals = strategy.on_new_trade_day(candle.timestamp)
+        if start <= candle.trade_date <= end:
+            signals.extend(day_reset_signals)
+        pivot_source = "dhan_daily"
+        if pivot_lookup and candle.trade_date in pivot_lookup:
+            strategy.set_pivots(pivot_lookup[candle.trade_date])
+            pivot_source = "tradingview"
         else:
-            assert five_min_builder is not None
-            completed_5m = five_min_builder.add_candle(candle)
-            if completed_5m:
-                strategy.update_5m_bar(completed_5m)
-        completed_15m = fifteen_min_builder.add_candle(candle)
-        if completed_15m:
-            strategy.update_15m_bar(completed_15m)
+            previous_daily = latest_previous_daily(daily_lookup, candle.trade_date)
+            if previous_daily:
+                strategy.set_previous_day(previous_daily)
 
-        signals.extend(strategy.refresh_armed_pivot(candle.timestamp))
-        bars.append(
-            {
-                "timestamp": candle.timestamp.isoformat(),
-                "source": candle.source,
-                "open": candle.open,
-                "high": candle.high,
-                "low": candle.low,
-                "close": candle.close,
-                "volume": candle.volume,
-                "overlay_vwap": candle.vwap,
-                "atr_5m": strategy.state.indicators.atr_5m,
-                "vwap_15m": strategy.state.indicators.vwap_15m,
-                "close_15m": strategy.state.indicators.close_15m,
-                "candidate_long_pivot": strategy.state.indicators.candidate_long_pivot,
-                "candidate_short_pivot": strategy.state.indicators.candidate_short_pivot,
-                "armed_direction": strategy.state.armed_direction,
-                "armed_pivot": strategy.state.armed_pivot,
-                "active_stop": strategy.state.active_stop,
-            }
-        )
-        if strategy.state.position is None:
-            entry_signal = strategy.evaluate_touch_entry(
-                candle.timestamp,
-                candle.low,
-                candle.high,
-                candle.close,
-                contract_expiry=candle.timestamp.date().isoformat(),
-                contract_security_id=f"rolling-{strategy.state.last_trade_date}-{config.strategy.underlying_symbol}",
+        just_filled_entry = False
+        if pending_entry is not None:
+            entry_signal = strategy.activate_pending_entry(
+                pending_entry,
+                fill_timestamp=candle.timestamp,
+                fill_price=candle.open,
+                bar_high=candle.high,
+                bar_low=candle.low,
             )
-            if entry_signal:
+            if start <= candle.trade_date <= end:
                 signals.append(entry_signal)
                 if include_options:
                     entry_option_candle = ce_by_time.get(candle.timestamp) if strategy.state.position and strategy.state.position.direction == "long" else pe_by_time.get(candle.timestamp)
                 if strategy.state.position and entry_option_candle:
                     strategy.state.position.option_entry_price = entry_option_candle.close
-        else:
-            exit_signal = strategy.evaluate_exit(candle.timestamp, candle.low, candle.high, candle.close)
-            if exit_signal:
+            active_stop_order = None
+            pending_entry = None
+            just_filled_entry = True
+
+        strategy.update_5m_bar(candle)
+        mapped_15m = fifteen_min_mapper.advance(candle)
+        strategy.set_15m_context(
+            close_15m=mapped_15m.visible_close,
+            vwap_15m=mapped_15m.visible_vwap,
+        )
+
+        exited_this_bar = False
+        if strategy.state.position is not None:
+            exit_signal = evaluate_historical_exit(
+                strategy=strategy,
+                timestamp=candle.timestamp,
+                low=candle.low,
+                high=candle.high,
+                close=candle.close,
+                active_stop_order=active_stop_order,
+                just_filled_entry=just_filled_entry,
+            )
+            if exit_signal and start <= candle.trade_date <= end:
+                exited_this_bar = True
                 signals.append(exit_signal)
                 option_entry_price = None
                 option_exit_price = None
@@ -139,6 +144,49 @@ def run_backtest(
                     )
                 )
                 entry_option_candle = None
+                active_stop_order = None
+
+        new_signals = strategy.refresh_armed_pivot(candle.timestamp)
+        if start <= candle.trade_date <= end:
+            signals.extend(new_signals)
+            bars.append(
+                {
+                    "timestamp": candle.timestamp.isoformat(),
+                    "source": candle.source,
+                    "open": candle.open,
+                    "high": candle.high,
+                    "low": candle.low,
+                    "close": candle.close,
+                    "volume": candle.volume,
+                    "overlay_vwap": candle.vwap,
+                    "atr_5m": strategy.state.indicators.atr_5m,
+                    "raw_15m_close": mapped_15m.raw_close,
+                    "raw_15m_vwap": mapped_15m.raw_vwap,
+                    "raw_15m_timestamp": mapped_15m.raw_timestamp.isoformat() if mapped_15m.raw_timestamp else None,
+                    "mapped_15m_close": strategy.state.indicators.close_15m,
+                    "mapped_15m_vwap": strategy.state.indicators.vwap_15m,
+                    "candidate_long_pivot": strategy.state.indicators.candidate_long_pivot,
+                    "candidate_short_pivot": strategy.state.indicators.candidate_short_pivot,
+                    "armed_direction": strategy.state.armed_direction,
+                    "armed_pivot": strategy.state.armed_pivot,
+                    "active_stop": active_stop_order,
+                    "pivot_source": pivot_source,
+                    "pivot_center": strategy.state.pivots.pivot if strategy.state.pivots else None,
+                    "pivot_r1": strategy.state.pivots.r1 if strategy.state.pivots else None,
+                    "pivot_s1": strategy.state.pivots.s1 if strategy.state.pivots else None,
+                }
+            )
+        if strategy.state.position is not None:
+            active_stop_order = strategy.update_active_stop(high=candle.high, low=candle.low)
+        if strategy.state.position is None and pending_entry is None and not exited_this_bar:
+            pending_entry = strategy.plan_touch_entry(
+                candle.timestamp,
+                candle.low,
+                candle.high,
+                candle.close,
+                contract_expiry=candle.timestamp.date().isoformat(),
+                contract_security_id=f"rolling-{strategy.state.last_trade_date}-{config.strategy.underlying_symbol}",
+            )
 
     equity_curve = build_equity_curve(trades, pnl_basis="option" if include_options else "underlying")
     return BacktestResult(
@@ -155,6 +203,29 @@ def run_backtest(
         },
         bars=bars,
     )
+
+
+def evaluate_historical_exit(
+    strategy: BankNiftyFibStrategy,
+    timestamp: datetime,
+    low: float,
+    high: float,
+    close: float,
+    active_stop_order: float | None,
+    just_filled_entry: bool,
+) -> SignalEvent | None:
+    position = strategy.state.position
+    if position is None:
+        return None
+    if strategy._is_eod(timestamp):
+        return strategy.build_exit_signal(timestamp, close, "eod")
+    if just_filled_entry or active_stop_order is None:
+        return None
+    if position.direction == "long" and low <= active_stop_order:
+        return strategy.build_exit_signal(timestamp, active_stop_order, "stop")
+    if position.direction == "short" and high >= active_stop_order:
+        return strategy.build_exit_signal(timestamp, active_stop_order, "stop")
+    return None
 
 
 def parse_tradingview_export_csv(path: Path, timezone: str = "Asia/Kolkata") -> list[Candle]:
@@ -180,6 +251,37 @@ def parse_tradingview_export_csv(path: Path, timezone: str = "Asia/Kolkata") -> 
     return candles
 
 
+def parse_tradingview_pivot_lookup(path: Path, timezone: str = "Asia/Kolkata") -> dict[date, PivotLevels]:
+    zone = ZoneInfo(timezone)
+    pivots: dict[date, PivotLevels] = {}
+    with path.open("r", encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        for row in reader:
+            timestamp_utc = datetime.fromtimestamp(int(float(row["time"])), UTC)
+            trade_date = timestamp_utc.astimezone(zone).date()
+            if trade_date in pivots:
+                continue
+            r1 = float(row["Fib R1"])
+            r2 = float(row["Fib R2"])
+            r3 = float(row["Fib R3"])
+            s1 = float(row["Fib S1"])
+            s2 = float(row["Fib S2"])
+            s3 = float(row["Fib S3"])
+            pivot = (r1 + s1) / 2.0
+            day_range = r3 - pivot
+            pivots[trade_date] = PivotLevels(
+                pivot=pivot,
+                r1=r1,
+                r2=r2,
+                r3=r3,
+                s1=s1,
+                s2=s2,
+                s3=s3,
+                day_range=day_range,
+            )
+    return pivots
+
+
 def build_dhan_spot_5m_with_tradingview_overlay(
     config: AppConfig,
     client: DhanHistoricalClient,
@@ -187,10 +289,11 @@ def build_dhan_spot_5m_with_tradingview_overlay(
     end: date,
     overlay_candles: list[Candle],
 ) -> list[Candle]:
-    spot_paths = backfill_spot_1m(config, client, start, end)
+    warmup_start = start - timedelta(days=14)
+    spot_paths = backfill_spot_1m(config, client, warmup_start, end)
     spot_1m = fill_missing_minute_bars(load_candles_from_parquet(spot_paths, "spot_1m"))
-    spot_5m = aggregate_candles(spot_1m, 5, "dhan_spot_5m")
-    overlay_by_time = {candle.timestamp: candle for candle in overlay_candles if start <= candle.trade_date <= end}
+    spot_5m = aggregate_candles(spot_1m, 5, "dhan_spot_5m", 1)
+    overlay_by_time = {candle.timestamp: candle for candle in overlay_candles if warmup_start <= candle.trade_date <= end}
     merged: list[Candle] = []
     for candle in spot_5m:
         overlay = overlay_by_time.get(candle.timestamp)
@@ -206,14 +309,14 @@ def build_dhan_spot_5m_with_tradingview_overlay(
                 source="dhan_ohlc_tv_volume_5m" if overlay is not None else "dhan_spot_5m",
             )
         )
-    return [candle for candle in merged if start <= candle.trade_date <= end]
+    return [candle for candle in merged if warmup_start <= candle.trade_date <= end]
 
 
-def aggregate_candles(candles: list[Candle], interval_minutes: int, source: str) -> list[Candle]:
+def aggregate_candles(candles: list[Candle], interval_minutes: int, source: str, source_interval_minutes: int) -> list[Candle]:
     aggregator = CandleAggregator(interval_minutes, source)
     aggregated: list[Candle] = []
     for candle in candles:
-        completed = aggregator.add_candle(candle)
+        completed = aggregate_on_source_close(aggregator, candle, source_interval_minutes)
         if completed:
             aggregated.append(completed)
     completed = aggregator.flush()

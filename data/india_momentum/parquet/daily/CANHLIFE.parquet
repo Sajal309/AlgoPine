@@ -1,0 +1,1092 @@
+[
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 106.0,
+    "high": 112.8,
+    "low": 106.0,
+    "close": 111.42,
+    "volume": 63162574.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 112.02,
+    "high": 112.7,
+    "low": 106.61,
+    "close": 110.4,
+    "volume": 6356381.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 110.1,
+    "high": 110.1,
+    "low": 108.0,
+    "close": 108.62,
+    "volume": 684509.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 108.0,
+    "high": 113.8,
+    "low": 107.1,
+    "close": 113.05,
+    "volume": 7314219.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 113.0,
+    "high": 125.99,
+    "low": 111.37,
+    "close": 121.73,
+    "volume": 15955481.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 121.7,
+    "high": 123.8,
+    "low": 119.05,
+    "close": 121.54,
+    "volume": 4562382.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 120.95,
+    "high": 124.0,
+    "low": 116.5,
+    "close": 120.47,
+    "volume": 4768100.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 120.0,
+    "high": 120.73,
+    "low": 115.3,
+    "close": 117.32,
+    "volume": 2701251.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 117.0,
+    "high": 119.74,
+    "low": 117.0,
+    "close": 118.14,
+    "volume": 2277725.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 118.0,
+    "high": 119.59,
+    "low": 115.41,
+    "close": 116.36,
+    "volume": 982643.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 116.36,
+    "high": 118.72,
+    "low": 114.56,
+    "close": 117.72,
+    "volume": 1310274.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 119.0,
+    "high": 123.65,
+    "low": 117.52,
+    "close": 118.46,
+    "volume": 2277731.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 120.15,
+    "high": 122.0,
+    "low": 118.2,
+    "close": 121.51,
+    "volume": 1711567.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 119.87,
+    "high": 125.79,
+    "low": 119.87,
+    "close": 122.86,
+    "volume": 1951024.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 122.8,
+    "high": 128.2,
+    "low": 120.13,
+    "close": 121.04,
+    "volume": 1726317.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 121.0,
+    "high": 122.13,
+    "low": 120.53,
+    "close": 121.04,
+    "volume": 693217.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 121.04,
+    "high": 123.4,
+    "low": 120.75,
+    "close": 121.39,
+    "volume": 1081478.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 121.0,
+    "high": 122.9,
+    "low": 120.0,
+    "close": 120.99,
+    "volume": 586970.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 119.5,
+    "high": 121.9,
+    "low": 115.53,
+    "close": 120.31,
+    "volume": 1823506.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 120.39,
+    "high": 122.11,
+    "low": 119.52,
+    "close": 120.44,
+    "volume": 824509.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 121.0,
+    "high": 121.07,
+    "low": 117.5,
+    "close": 119.37,
+    "volume": 731144.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 120.45,
+    "high": 124.66,
+    "low": 118.07,
+    "close": 121.63,
+    "volume": 1418404.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 121.62,
+    "high": 124.22,
+    "low": 120.53,
+    "close": 123.23,
+    "volume": 956566.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 122.0,
+    "high": 123.5,
+    "low": 121.0,
+    "close": 122.61,
+    "volume": 821118.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 123.5,
+    "high": 127.0,
+    "low": 121.8,
+    "close": 123.1,
+    "volume": 1192667.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 122.0,
+    "high": 123.34,
+    "low": 121.9,
+    "close": 122.82,
+    "volume": 635095.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 122.4,
+    "high": 127.54,
+    "low": 122.4,
+    "close": 125.0,
+    "volume": 1047936.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 126.0,
+    "high": 126.62,
+    "low": 124.15,
+    "close": 124.77,
+    "volume": 947342.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 124.77,
+    "high": 124.77,
+    "low": 121.56,
+    "close": 123.04,
+    "volume": 535176.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 123.24,
+    "high": 124.36,
+    "low": 122.23,
+    "close": 122.64,
+    "volume": 521455.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 122.0,
+    "high": 123.4,
+    "low": 119.84,
+    "close": 122.9,
+    "volume": 832653.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 122.9,
+    "high": 123.24,
+    "low": 121.09,
+    "close": 121.89,
+    "volume": 420658.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 120.6,
+    "high": 122.33,
+    "low": 120.1,
+    "close": 121.06,
+    "volume": 465170.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 121.0,
+    "high": 123.42,
+    "low": 120.03,
+    "close": 122.67,
+    "volume": 622205.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 122.53,
+    "high": 124.92,
+    "low": 121.28,
+    "close": 121.89,
+    "volume": 1779044.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 122.0,
+    "high": 123.98,
+    "low": 119.65,
+    "close": 122.58,
+    "volume": 1289924.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 122.8,
+    "high": 123.13,
+    "low": 121.16,
+    "close": 121.89,
+    "volume": 396816.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 121.5,
+    "high": 121.64,
+    "low": 117.72,
+    "close": 118.84,
+    "volume": 2076647.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 118.88,
+    "high": 123.0,
+    "low": 118.88,
+    "close": 121.84,
+    "volume": 645188.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 121.75,
+    "high": 124.38,
+    "low": 121.26,
+    "close": 123.56,
+    "volume": 2790083.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 122.0,
+    "high": 125.86,
+    "low": 122.0,
+    "close": 124.41,
+    "volume": 2483780.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 124.0,
+    "high": 126.9,
+    "low": 121.88,
+    "close": 125.84,
+    "volume": 1296044.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 126.0,
+    "high": 128.28,
+    "low": 124.99,
+    "close": 127.59,
+    "volume": 1534587.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 127.59,
+    "high": 128.89,
+    "low": 126.1,
+    "close": 127.14,
+    "volume": 524118.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 129.0,
+    "high": 135.0,
+    "low": 127.0,
+    "close": 133.23,
+    "volume": 1595035.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 157.11,
+    "high": 157.11,
+    "low": 133.12,
+    "close": 141.09,
+    "volume": 9183002.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 140.19,
+    "high": 153.2,
+    "low": 137.71,
+    "close": 145.43,
+    "volume": 8940679.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 145.45,
+    "high": 156.0,
+    "low": 145.0,
+    "close": 151.64,
+    "volume": 5276118.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 152.08,
+    "high": 157.8,
+    "low": 149.32,
+    "close": 150.13,
+    "volume": 1793586.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 150.82,
+    "high": 152.69,
+    "low": 148.0,
+    "close": 149.02,
+    "volume": 1493049.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 149.95,
+    "high": 150.96,
+    "low": 147.59,
+    "close": 148.17,
+    "volume": 919278.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 148.22,
+    "high": 148.7,
+    "low": 146.0,
+    "close": 146.48,
+    "volume": 336600.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 146.48,
+    "high": 150.82,
+    "low": 144.38,
+    "close": 149.7,
+    "volume": 974615.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 149.94,
+    "high": 150.85,
+    "low": 147.11,
+    "close": 148.05,
+    "volume": 545469.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 149.16,
+    "high": 151.79,
+    "low": 145.75,
+    "close": 148.99,
+    "volume": 2630197.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 149.95,
+    "high": 155.1,
+    "low": 148.85,
+    "close": 153.12,
+    "volume": 1258787.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 154.5,
+    "high": 156.0,
+    "low": 147.87,
+    "close": 149.02,
+    "volume": 2072099.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 149.0,
+    "high": 150.14,
+    "low": 144.27,
+    "close": 147.28,
+    "volume": 1332929.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 147.29,
+    "high": 148.94,
+    "low": 144.54,
+    "close": 145.54,
+    "volume": 548068.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 150.7,
+    "high": 150.7,
+    "low": 140.8,
+    "close": 141.63,
+    "volume": 1656553.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 141.89,
+    "high": 143.86,
+    "low": 140.65,
+    "close": 143.02,
+    "volume": 2163290.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 143.98,
+    "high": 144.8,
+    "low": 139.27,
+    "close": 141.06,
+    "volume": 1941988.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 141.0,
+    "high": 141.59,
+    "low": 137.75,
+    "close": 139.92,
+    "volume": 2046462.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 140.4,
+    "high": 140.4,
+    "low": 138.0,
+    "close": 139.21,
+    "volume": 1211550.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 139.17,
+    "high": 140.9,
+    "low": 135.76,
+    "close": 136.52,
+    "volume": 1046353.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 136.5,
+    "high": 153.9,
+    "low": 136.5,
+    "close": 149.69,
+    "volume": 17936386.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 149.81,
+    "high": 153.53,
+    "low": 145.79,
+    "close": 146.52,
+    "volume": 1711794.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 147.23,
+    "high": 147.77,
+    "low": 144.0,
+    "close": 146.86,
+    "volume": 1401169.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 148.3,
+    "high": 151.0,
+    "low": 145.91,
+    "close": 146.37,
+    "volume": 1324974.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 148.1,
+    "high": 151.38,
+    "low": 144.81,
+    "close": 146.04,
+    "volume": 1914125.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 144.05,
+    "high": 149.82,
+    "low": 144.05,
+    "close": 147.33,
+    "volume": 1017899.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 148.24,
+    "high": 153.0,
+    "low": 146.13,
+    "close": 148.73,
+    "volume": 716983.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 146.51,
+    "high": 151.8,
+    "low": 146.51,
+    "close": 148.29,
+    "volume": 585546.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 153.09,
+    "high": 157.0,
+    "low": 143.6,
+    "close": 144.98,
+    "volume": 1049994.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 144.95,
+    "high": 147.7,
+    "low": 142.55,
+    "close": 146.08,
+    "volume": 2419552.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 146.08,
+    "high": 146.4,
+    "low": 142.5,
+    "close": 144.99,
+    "volume": 624591.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 144.0,
+    "high": 149.61,
+    "low": 143.7,
+    "close": 144.89,
+    "volume": 2544474.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 144.55,
+    "high": 149.29,
+    "low": 144.55,
+    "close": 147.35,
+    "volume": 870069.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 147.35,
+    "high": 150.7,
+    "low": 146.01,
+    "close": 146.51,
+    "volume": 492612.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 146.52,
+    "high": 150.1,
+    "low": 143.41,
+    "close": 148.64,
+    "volume": 2961407.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 150.58,
+    "high": 150.58,
+    "low": 146.74,
+    "close": 147.09,
+    "volume": 1350049.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 147.25,
+    "high": 153.72,
+    "low": 146.19,
+    "close": 151.61,
+    "volume": 1626233.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 151.61,
+    "high": 159.0,
+    "low": 151.61,
+    "close": 153.87,
+    "volume": 2057741.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 154.9,
+    "high": 154.9,
+    "low": 149.76,
+    "close": 152.1,
+    "volume": 690975.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 152.1,
+    "high": 152.98,
+    "low": 150.4,
+    "close": 151.56,
+    "volume": 379337.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 151.01,
+    "high": 154.01,
+    "low": 147.29,
+    "close": 148.76,
+    "volume": 408680.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 147.35,
+    "high": 150.39,
+    "low": 147.35,
+    "close": 149.57,
+    "volume": 304584.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 149.56,
+    "high": 150.67,
+    "low": 146.66,
+    "close": 147.76,
+    "volume": 309069.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 147.76,
+    "high": 150.79,
+    "low": 146.35,
+    "close": 149.64,
+    "volume": 604954.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 149.78,
+    "high": 151.98,
+    "low": 148.02,
+    "close": 149.98,
+    "volume": 426825.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 151.7,
+    "high": 151.7,
+    "low": 145.01,
+    "close": 146.76,
+    "volume": 772588.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 145.1,
+    "high": 147.85,
+    "low": 140.8,
+    "close": 143.14,
+    "volume": 6315675.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 136.45,
+    "high": 144.79,
+    "low": 135.0,
+    "close": 143.44,
+    "volume": 898601.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 140.56,
+    "high": 143.88,
+    "low": 138.89,
+    "close": 143.28,
+    "volume": 948678.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 143.28,
+    "high": 145.5,
+    "low": 142.62,
+    "close": 144.24,
+    "volume": 513467.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 144.9,
+    "high": 146.74,
+    "low": 143.5,
+    "close": 145.91,
+    "volume": 1401880.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 142.0,
+    "high": 147.62,
+    "low": 140.35,
+    "close": 145.68,
+    "volume": 688449.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 145.02,
+    "high": 148.5,
+    "low": 144.05,
+    "close": 147.71,
+    "volume": 854275.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 146.75,
+    "high": 151.59,
+    "low": 146.75,
+    "close": 148.63,
+    "volume": 1309945.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 148.63,
+    "high": 148.63,
+    "low": 144.05,
+    "close": 145.87,
+    "volume": 1152063.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 145.0,
+    "high": 145.83,
+    "low": 138.7,
+    "close": 140.3,
+    "volume": 277623.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 140.3,
+    "high": 149.63,
+    "low": 138.8,
+    "close": 145.6,
+    "volume": 1562948.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 145.45,
+    "high": 149.15,
+    "low": 144.12,
+    "close": 147.85,
+    "volume": 765000.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 148.0,
+    "high": 149.98,
+    "low": 146.77,
+    "close": 147.3,
+    "volume": 332337.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 144.5,
+    "high": 146.45,
+    "low": 142.94,
+    "close": 144.58,
+    "volume": 515359.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 144.39,
+    "high": 146.76,
+    "low": 144.25,
+    "close": 145.66,
+    "volume": 255549.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 145.02,
+    "high": 145.15,
+    "low": 140.0,
+    "close": 141.02,
+    "volume": 407992.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 142.49,
+    "high": 145.11,
+    "low": 139.77,
+    "close": 144.48,
+    "volume": 621718.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 143.05,
+    "high": 145.33,
+    "low": 140.1,
+    "close": 141.39,
+    "volume": 812743.0,
+    "symbol": "CANHLIFE",
+    "source": "dhan_daily"
+  }
+]

@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 141100.0,
+    "high": 145500.0,
+    "low": 140955.0,
+    "close": 144835.0,
+    "volume": 6252.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 145200.0,
+    "high": 155000.0,
+    "low": 144185.0,
+    "close": 153885.0,
+    "volume": 32632.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 153885.0,
+    "high": 154200.0,
+    "low": 150250.0,
+    "close": 150550.0,
+    "volume": 8962.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 152550.0,
+    "high": 155000.0,
+    "low": 149200.0,
+    "close": 149655.0,
+    "volume": 12184.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 150390.0,
+    "high": 150505.0,
+    "low": 147700.0,
+    "close": 148100.0,
+    "volume": 4806.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 148840.0,
+    "high": 149595.0,
+    "low": 146600.0,
+    "close": 147075.0,
+    "volume": 8159.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 148050.0,
+    "high": 149770.0,
+    "low": 146700.0,
+    "close": 149315.0,
+    "volume": 4638.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 149400.0,
+    "high": 150535.0,
+    "low": 145000.0,
+    "close": 145255.0,
+    "volume": 10906.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 145890.0,
+    "high": 147200.0,
+    "low": 145330.0,
+    "close": 146480.0,
+    "volume": 7349.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 146500.0,
+    "high": 148400.0,
+    "low": 146085.0,
+    "close": 146570.0,
+    "volume": 6578.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 147300.0,
+    "high": 148890.0,
+    "low": 146885.0,
+    "close": 147400.0,
+    "volume": 4443.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 148050.0,
+    "high": 152200.0,
+    "low": 147800.0,
+    "close": 150890.0,
+    "volume": 13098.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 151200.0,
+    "high": 152355.0,
+    "low": 149600.0,
+    "close": 150230.0,
+    "volume": 6242.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 150980.0,
+    "high": 151500.0,
+    "low": 148800.0,
+    "close": 149050.0,
+    "volume": 4567.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 149650.0,
+    "high": 151250.0,
+    "low": 148010.0,
+    "close": 149705.0,
+    "volume": 11008.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 150000.0,
+    "high": 154195.0,
+    "low": 149125.0,
+    "close": 152850.0,
+    "volume": 10863.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 153000.0,
+    "high": 156400.0,
+    "low": 152995.0,
+    "close": 155935.0,
+    "volume": 12421.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 155400.0,
+    "high": 155885.0,
+    "low": 153030.0,
+    "close": 153745.0,
+    "volume": 5737.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 153710.0,
+    "high": 153710.0,
+    "low": 150000.0,
+    "close": 150435.0,
+    "volume": 5811.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 150890.0,
+    "high": 151360.0,
+    "low": 148000.0,
+    "close": 148545.0,
+    "volume": 5719.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 149820.0,
+    "high": 149820.0,
+    "low": 145070.0,
+    "close": 145885.0,
+    "volume": 9306.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 147285.0,
+    "high": 148305.0,
+    "low": 145420.0,
+    "close": 145820.0,
+    "volume": 7375.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 146600.0,
+    "high": 149995.0,
+    "low": 145800.0,
+    "close": 148740.0,
+    "volume": 8100.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 148740.0,
+    "high": 154500.0,
+    "low": 147405.0,
+    "close": 153195.0,
+    "volume": 11930.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 153190.0,
+    "high": 153195.0,
+    "low": 150860.0,
+    "close": 152350.0,
+    "volume": 4800.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 152350.0,
+    "high": 154300.0,
+    "low": 151110.0,
+    "close": 153720.0,
+    "volume": 7514.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 153720.0,
+    "high": 160150.0,
+    "low": 152500.0,
+    "close": 155210.0,
+    "volume": 15979.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 156100.0,
+    "high": 157525.0,
+    "low": 155215.0,
+    "close": 156355.0,
+    "volume": 6422.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 156400.0,
+    "high": 157340.0,
+    "low": 153355.0,
+    "close": 155395.0,
+    "volume": 8693.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 154600.0,
+    "high": 157200.0,
+    "low": 154600.0,
+    "close": 156885.0,
+    "volume": 4616.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 156550.0,
+    "high": 158700.0,
+    "low": 156355.0,
+    "close": 157695.0,
+    "volume": 7557.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 157695.0,
+    "high": 157770.0,
+    "low": 155000.0,
+    "close": 155310.0,
+    "volume": 5500.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 156100.0,
+    "high": 156990.0,
+    "low": 154705.0,
+    "close": 155255.0,
+    "volume": 4769.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 156100.0,
+    "high": 156450.0,
+    "low": 155115.0,
+    "close": 155940.0,
+    "volume": 3587.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 156780.0,
+    "high": 163400.0,
+    "low": 156535.0,
+    "close": 161695.0,
+    "volume": 15860.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 161100.0,
+    "high": 162750.0,
+    "low": 160215.0,
+    "close": 161680.0,
+    "volume": 2188.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 161980.0,
+    "high": 163000.0,
+    "low": 160285.0,
+    "close": 162295.0,
+    "volume": 6570.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 161055.0,
+    "high": 163600.0,
+    "low": 159400.0,
+    "close": 160190.0,
+    "volume": 7853.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 160190.0,
+    "high": 161690.0,
+    "low": 159090.0,
+    "close": 159335.0,
+    "volume": 4430.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 160200.0,
+    "high": 162065.0,
+    "low": 157900.0,
+    "close": 158195.0,
+    "volume": 7325.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 160000.0,
+    "high": 160100.0,
+    "low": 158400.0,
+    "close": 159900.0,
+    "volume": 3671.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 160100.0,
+    "high": 160560.0,
+    "low": 157700.0,
+    "close": 158135.0,
+    "volume": 4107.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 159000.0,
+    "high": 159105.0,
+    "low": 157250.0,
+    "close": 157515.0,
+    "volume": 3835.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 157800.0,
+    "high": 159640.0,
+    "low": 157800.0,
+    "close": 158360.0,
+    "volume": 3088.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 159150.0,
+    "high": 159495.0,
+    "low": 157550.0,
+    "close": 157915.0,
+    "volume": 3650.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 158955.0,
+    "high": 159440.0,
+    "low": 156805.0,
+    "close": 157255.0,
+    "volume": 3826.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 157885.0,
+    "high": 159300.0,
+    "low": 155665.0,
+    "close": 158765.0,
+    "volume": 3830.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 159500.0,
+    "high": 159505.0,
+    "low": 157320.0,
+    "close": 157825.0,
+    "volume": 3056.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 158620.0,
+    "high": 158695.0,
+    "low": 157220.0,
+    "close": 158165.0,
+    "volume": 2691.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 158365.0,
+    "high": 159320.0,
+    "low": 157300.0,
+    "close": 157775.0,
+    "volume": 3575.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 158300.0,
+    "high": 159300.0,
+    "low": 158000.0,
+    "close": 158315.0,
+    "volume": 3192.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 158475.0,
+    "high": 159700.0,
+    "low": 156220.0,
+    "close": 157400.0,
+    "volume": 14236.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 158500.0,
+    "high": 158990.0,
+    "low": 156750.0,
+    "close": 157135.0,
+    "volume": 4449.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 157500.0,
+    "high": 157510.0,
+    "low": 154650.0,
+    "close": 155210.0,
+    "volume": 6029.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 155600.0,
+    "high": 155655.0,
+    "low": 153100.0,
+    "close": 153355.0,
+    "volume": 4529.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 153500.0,
+    "high": 154500.0,
+    "low": 151505.0,
+    "close": 151950.0,
+    "volume": 5220.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 152500.0,
+    "high": 154750.0,
+    "low": 152000.0,
+    "close": 152435.0,
+    "volume": 7022.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 153000.0,
+    "high": 157450.0,
+    "low": 151810.0,
+    "close": 155455.0,
+    "volume": 13719.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 155000.0,
+    "high": 155200.0,
+    "low": 153655.0,
+    "close": 154780.0,
+    "volume": 3067.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 155200.0,
+    "high": 155700.0,
+    "low": 153515.0,
+    "close": 154490.0,
+    "volume": 3665.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 155000.0,
+    "high": 155000.0,
+    "low": 153405.0,
+    "close": 153750.0,
+    "volume": 2344.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 153750.0,
+    "high": 153905.0,
+    "low": 152000.0,
+    "close": 152420.0,
+    "volume": 3564.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 152500.0,
+    "high": 153000.0,
+    "low": 151600.0,
+    "close": 152420.0,
+    "volume": 3132.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 152445.0,
+    "high": 155695.0,
+    "low": 152445.0,
+    "close": 154505.0,
+    "volume": 7318.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 154500.0,
+    "high": 154665.0,
+    "low": 151750.0,
+    "close": 152040.0,
+    "volume": 3887.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 153000.0,
+    "high": 153995.0,
+    "low": 151735.0,
+    "close": 153625.0,
+    "volume": 3170.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 153650.0,
+    "high": 154300.0,
+    "low": 152800.0,
+    "close": 153210.0,
+    "volume": 2243.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 153300.0,
+    "high": 155000.0,
+    "low": 152240.0,
+    "close": 153500.0,
+    "volume": 2444.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 153490.0,
+    "high": 153490.0,
+    "low": 151600.0,
+    "close": 152345.0,
+    "volume": 3580.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 152820.0,
+    "high": 153135.0,
+    "low": 151000.0,
+    "close": 151675.0,
+    "volume": 3400.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 152300.0,
+    "high": 153950.0,
+    "low": 150300.0,
+    "close": 153560.0,
+    "volume": 3905.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 153610.0,
+    "high": 153700.0,
+    "low": 152000.0,
+    "close": 152550.0,
+    "volume": 2546.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 152550.0,
+    "high": 153400.0,
+    "low": 151160.0,
+    "close": 153155.0,
+    "volume": 2843.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 152500.0,
+    "high": 153355.0,
+    "low": 152400.0,
+    "close": 152655.0,
+    "volume": 1967.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 152700.0,
+    "high": 153295.0,
+    "low": 151120.0,
+    "close": 151755.0,
+    "volume": 2903.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 153000.0,
+    "high": 153000.0,
+    "low": 151330.0,
+    "close": 152260.0,
+    "volume": 4410.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 153000.0,
+    "high": 155385.0,
+    "low": 152260.0,
+    "close": 153580.0,
+    "volume": 8953.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 153930.0,
+    "high": 154260.0,
+    "low": 153400.0,
+    "close": 153900.0,
+    "volume": 2771.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 154880.0,
+    "high": 154880.0,
+    "low": 153025.0,
+    "close": 153360.0,
+    "volume": 2988.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 153400.0,
+    "high": 153885.0,
+    "low": 151025.0,
+    "close": 151435.0,
+    "volume": 4115.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 152200.0,
+    "high": 152295.0,
+    "low": 150000.0,
+    "close": 150205.0,
+    "volume": 3539.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 151000.0,
+    "high": 151000.0,
+    "low": 148000.0,
+    "close": 148760.0,
+    "volume": 6672.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 148800.0,
+    "high": 155205.0,
+    "low": 148170.0,
+    "close": 151090.0,
+    "volume": 8688.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 151505.0,
+    "high": 153460.0,
+    "low": 151500.0,
+    "close": 152855.0,
+    "volume": 6063.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 152500.0,
+    "high": 153115.0,
+    "low": 151220.0,
+    "close": 151535.0,
+    "volume": 2867.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 151600.0,
+    "high": 151960.0,
+    "low": 150470.0,
+    "close": 150685.0,
+    "volume": 3834.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 150750.0,
+    "high": 151765.0,
+    "low": 149700.0,
+    "close": 150405.0,
+    "volume": 4627.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 151585.0,
+    "high": 151585.0,
+    "low": 149625.0,
+    "close": 150195.0,
+    "volume": 3349.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 150205.0,
+    "high": 150600.0,
+    "low": 149550.0,
+    "close": 150135.0,
+    "volume": 3436.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 150250.0,
+    "high": 150255.0,
+    "low": 148100.0,
+    "close": 148720.0,
+    "volume": 4338.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 148500.0,
+    "high": 149725.0,
+    "low": 146520.0,
+    "close": 147095.0,
+    "volume": 4120.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 147795.0,
+    "high": 149500.0,
+    "low": 145340.0,
+    "close": 148735.0,
+    "volume": 4581.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 149395.0,
+    "high": 149745.0,
+    "low": 147115.0,
+    "close": 147710.0,
+    "volume": 3618.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 148000.0,
+    "high": 148005.0,
+    "low": 145305.0,
+    "close": 145665.0,
+    "volume": 5287.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 145600.0,
+    "high": 145665.0,
+    "low": 142535.0,
+    "close": 142840.0,
+    "volume": 8096.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 143000.0,
+    "high": 145135.0,
+    "low": 141505.0,
+    "close": 143045.0,
+    "volume": 5832.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 144000.0,
+    "high": 144000.0,
+    "low": 141750.0,
+    "close": 143235.0,
+    "volume": 6432.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 142900.0,
+    "high": 142900.0,
+    "low": 137740.0,
+    "close": 140050.0,
+    "volume": 10269.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 140200.0,
+    "high": 142800.0,
+    "low": 140200.0,
+    "close": 142275.0,
+    "volume": 5051.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 142675.0,
+    "high": 142850.0,
+    "low": 136800.0,
+    "close": 137475.0,
+    "volume": 7285.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 139000.0,
+    "high": 139000.0,
+    "low": 135450.0,
+    "close": 135810.0,
+    "volume": 5335.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 136200.0,
+    "high": 136800.0,
+    "low": 134430.0,
+    "close": 134935.0,
+    "volume": 6515.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 135500.0,
+    "high": 135500.0,
+    "low": 130400.0,
+    "close": 130915.0,
+    "volume": 10020.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 130900.0,
+    "high": 133000.0,
+    "low": 130025.0,
+    "close": 132165.0,
+    "volume": 18857.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 133000.0,
+    "high": 134355.0,
+    "low": 131455.0,
+    "close": 132295.0,
+    "volume": 3220.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 132295.0,
+    "high": 134200.0,
+    "low": 131200.0,
+    "close": 133765.0,
+    "volume": 4177.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 137645.0,
+    "high": 137645.0,
+    "low": 135010.0,
+    "close": 136650.0,
+    "volume": 5922.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 137000.0,
+    "high": 139800.0,
+    "low": 136010.0,
+    "close": 137640.0,
+    "volume": 5376.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 138455.0,
+    "high": 138455.0,
+    "low": 134600.0,
+    "close": 134970.0,
+    "volume": 4836.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 134970.0,
+    "high": 149070.0,
+    "low": 133740.0,
+    "close": 146455.0,
+    "volume": 64381.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 147000.0,
+    "high": 147555.0,
+    "low": 143250.0,
+    "close": 145310.0,
+    "volume": 13111.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 145420.0,
+    "high": 149310.0,
+    "low": 145420.0,
+    "close": 148640.0,
+    "volume": 15161.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 149500.0,
+    "high": 152450.0,
+    "low": 149375.0,
+    "close": 151740.0,
+    "volume": 11807.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 152000.0,
+    "high": 152450.0,
+    "low": 149800.0,
+    "close": 151210.0,
+    "volume": 8080.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 150750.0,
+    "high": 151500.0,
+    "low": 148505.0,
+    "close": 150105.0,
+    "volume": 7131.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 150105.0,
+    "high": 150990.0,
+    "low": 146100.0,
+    "close": 147075.0,
+    "volume": 6265.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 147690.0,
+    "high": 148550.0,
+    "low": 146565.0,
+    "close": 147970.0,
+    "volume": 5191.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 147970.0,
+    "high": 148990.0,
+    "low": 147350.0,
+    "close": 147760.0,
+    "volume": 4021.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 147760.0,
+    "high": 148160.0,
+    "low": 144800.0,
+    "close": 145605.0,
+    "volume": 4071.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 144145.0,
+    "high": 147195.0,
+    "low": 144145.0,
+    "close": 146390.0,
+    "volume": 5043.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 146645.0,
+    "high": 146660.0,
+    "low": 144350.0,
+    "close": 145760.0,
+    "volume": 4613.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 145700.0,
+    "high": 146200.0,
+    "low": 142630.0,
+    "close": 143950.0,
+    "volume": 7790.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 145000.0,
+    "high": 148000.0,
+    "low": 144245.0,
+    "close": 147585.0,
+    "volume": 7166.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 147350.0,
+    "high": 147815.0,
+    "low": 143100.0,
+    "close": 143520.0,
+    "volume": 8204.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 144000.0,
+    "high": 144700.0,
+    "low": 140400.0,
+    "close": 140985.0,
+    "volume": 14866.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 136480.0,
+    "high": 139600.0,
+    "low": 136100.0,
+    "close": 138825.0,
+    "volume": 6735.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 137480.0,
+    "high": 138490.0,
+    "low": 134395.0,
+    "close": 135050.0,
+    "volume": 9847.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 136015.0,
+    "high": 140500.0,
+    "low": 136015.0,
+    "close": 140215.0,
+    "volume": 12556.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 140010.0,
+    "high": 142500.0,
+    "low": 138250.0,
+    "close": 138780.0,
+    "volume": 9417.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 135910.0,
+    "high": 137380.0,
+    "low": 134505.0,
+    "close": 134925.0,
+    "volume": 6888.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 136500.0,
+    "high": 138445.0,
+    "low": 136500.0,
+    "close": 137285.0,
+    "volume": 8283.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 138000.0,
+    "high": 138000.0,
+    "low": 135800.0,
+    "close": 136255.0,
+    "volume": 5145.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 135795.0,
+    "high": 138250.0,
+    "low": 134435.0,
+    "close": 138005.0,
+    "volume": 5563.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 136500.0,
+    "high": 137930.0,
+    "low": 134500.0,
+    "close": 134920.0,
+    "volume": 4972.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 135455.0,
+    "high": 135455.0,
+    "low": 131100.0,
+    "close": 132345.0,
+    "volume": 7644.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 133695.0,
+    "high": 134280.0,
+    "low": 132480.0,
+    "close": 132750.0,
+    "volume": 5574.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 133580.0,
+    "high": 135000.0,
+    "low": 133155.0,
+    "close": 133890.0,
+    "volume": 5578.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 132795.0,
+    "high": 132795.0,
+    "low": 130380.0,
+    "close": 130545.0,
+    "volume": 6110.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 131940.0,
+    "high": 132250.0,
+    "low": 127015.0,
+    "close": 127535.0,
+    "volume": 12604.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 127515.0,
+    "high": 127515.0,
+    "low": 123455.0,
+    "close": 124975.0,
+    "volume": 7960.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 127900.0,
+    "high": 128860.0,
+    "low": 125500.0,
+    "close": 127645.0,
+    "volume": 7980.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 128785.0,
+    "high": 130900.0,
+    "low": 128465.0,
+    "close": 129970.0,
+    "volume": 7281.0,
+    "symbol": "MRF",
+    "source": "dhan_daily"
+  }
+]

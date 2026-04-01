@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 1271.5,
+    "high": 1297.4,
+    "low": 1262.7,
+    "close": 1289.9,
+    "volume": 101828.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 1292.6,
+    "high": 1303.3,
+    "low": 1280.6,
+    "close": 1289.7,
+    "volume": 96893.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 1296.0,
+    "high": 1320.0,
+    "low": 1290.7,
+    "close": 1306.0,
+    "volume": 114652.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 1324.3,
+    "high": 1325.9,
+    "low": 1288.0,
+    "close": 1290.1,
+    "volume": 115449.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 1291.8,
+    "high": 1327.0,
+    "low": 1283.0,
+    "close": 1301.9,
+    "volume": 117664.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 1305.0,
+    "high": 1308.4,
+    "low": 1284.0,
+    "close": 1285.8,
+    "volume": 58511.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 1290.3,
+    "high": 1296.2,
+    "low": 1269.2,
+    "close": 1274.6,
+    "volume": 83920.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 1286.0,
+    "high": 1299.0,
+    "low": 1271.5,
+    "close": 1275.6,
+    "volume": 91742.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 1282.0,
+    "high": 1286.8,
+    "low": 1231.0,
+    "close": 1233.9,
+    "volume": 184611.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 1237.3,
+    "high": 1304.0,
+    "low": 1231.8,
+    "close": 1288.7,
+    "volume": 355864.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 1288.6,
+    "high": 1305.6,
+    "low": 1267.7,
+    "close": 1281.9,
+    "volume": 109857.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 1282.2,
+    "high": 1290.0,
+    "low": 1269.0,
+    "close": 1275.7,
+    "volume": 94177.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 1276.0,
+    "high": 1279.5,
+    "low": 1260.4,
+    "close": 1273.0,
+    "volume": 152306.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 1277.4,
+    "high": 1300.5,
+    "low": 1264.8,
+    "close": 1280.8,
+    "volume": 120719.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 1285.9,
+    "high": 1291.6,
+    "low": 1278.5,
+    "close": 1281.2,
+    "volume": 102379.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 1287.0,
+    "high": 1288.8,
+    "low": 1250.0,
+    "close": 1256.1,
+    "volume": 143152.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 1260.0,
+    "high": 1260.6,
+    "low": 1231.0,
+    "close": 1244.5,
+    "volume": 113215.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 1244.4,
+    "high": 1246.0,
+    "low": 1225.0,
+    "close": 1235.2,
+    "volume": 86362.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 1229.2,
+    "high": 1234.9,
+    "low": 1203.6,
+    "close": 1206.5,
+    "volume": 106451.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 1216.0,
+    "high": 1247.5,
+    "low": 1199.6,
+    "close": 1223.0,
+    "volume": 214455.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 1234.8,
+    "high": 1259.8,
+    "low": 1222.0,
+    "close": 1257.4,
+    "volume": 140901.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 1257.4,
+    "high": 1268.6,
+    "low": 1249.5,
+    "close": 1261.0,
+    "volume": 122556.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 1261.0,
+    "high": 1299.0,
+    "low": 1255.0,
+    "close": 1297.8,
+    "volume": 134747.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 1305.6,
+    "high": 1359.8,
+    "low": 1304.2,
+    "close": 1350.9,
+    "volume": 577681.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 1360.0,
+    "high": 1388.8,
+    "low": 1339.1,
+    "close": 1385.6,
+    "volume": 179767.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 1385.7,
+    "high": 1407.0,
+    "low": 1380.8,
+    "close": 1391.9,
+    "volume": 153443.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 1390.0,
+    "high": 1413.0,
+    "low": 1382.8,
+    "close": 1401.9,
+    "volume": 110832.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 1402.0,
+    "high": 1428.4,
+    "low": 1393.9,
+    "close": 1425.4,
+    "volume": 90905.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 1428.7,
+    "high": 1462.9,
+    "low": 1423.5,
+    "close": 1447.1,
+    "volume": 144871.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 1442.0,
+    "high": 1452.0,
+    "low": 1424.9,
+    "close": 1439.9,
+    "volume": 130344.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 1436.8,
+    "high": 1460.0,
+    "low": 1425.0,
+    "close": 1429.1,
+    "volume": 83604.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 1428.7,
+    "high": 1450.7,
+    "low": 1417.0,
+    "close": 1443.5,
+    "volume": 102908.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 1444.0,
+    "high": 1460.0,
+    "low": 1440.0,
+    "close": 1445.1,
+    "volume": 51527.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 1443.8,
+    "high": 1443.8,
+    "low": 1400.2,
+    "close": 1404.1,
+    "volume": 84565.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 1411.8,
+    "high": 1419.6,
+    "low": 1382.1,
+    "close": 1403.9,
+    "volume": 83063.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 1403.9,
+    "high": 1458.0,
+    "low": 1400.0,
+    "close": 1452.0,
+    "volume": 90583.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 1453.0,
+    "high": 1467.8,
+    "low": 1436.3,
+    "close": 1442.1,
+    "volume": 127081.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 1442.0,
+    "high": 1469.6,
+    "low": 1432.3,
+    "close": 1435.2,
+    "volume": 84888.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 1435.2,
+    "high": 1487.2,
+    "low": 1432.8,
+    "close": 1484.1,
+    "volume": 139147.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 1484.4,
+    "high": 1496.3,
+    "low": 1475.5,
+    "close": 1488.5,
+    "volume": 78760.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 1434.0,
+    "high": 1483.8,
+    "low": 1352.1,
+    "close": 1471.5,
+    "volume": 605148.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 1482.2,
+    "high": 1482.2,
+    "low": 1430.0,
+    "close": 1445.4,
+    "volume": 101601.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 1449.4,
+    "high": 1479.8,
+    "low": 1399.8,
+    "close": 1418.4,
+    "volume": 142339.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 1424.8,
+    "high": 1439.6,
+    "low": 1410.0,
+    "close": 1426.6,
+    "volume": 79275.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 1434.0,
+    "high": 1465.2,
+    "low": 1421.5,
+    "close": 1429.6,
+    "volume": 167916.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 1420.0,
+    "high": 1488.0,
+    "low": 1420.0,
+    "close": 1461.6,
+    "volume": 397795.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 1462.1,
+    "high": 1479.2,
+    "low": 1412.9,
+    "close": 1460.0,
+    "volume": 197526.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 1467.0,
+    "high": 1514.7,
+    "low": 1455.3,
+    "close": 1493.7,
+    "volume": 178725.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 1482.0,
+    "high": 1489.7,
+    "low": 1450.2,
+    "close": 1469.3,
+    "volume": 93670.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 1475.9,
+    "high": 1486.3,
+    "low": 1456.1,
+    "close": 1470.3,
+    "volume": 92965.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 1470.3,
+    "high": 1506.0,
+    "low": 1466.6,
+    "close": 1474.5,
+    "volume": 136906.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 1481.8,
+    "high": 1483.4,
+    "low": 1457.1,
+    "close": 1467.9,
+    "volume": 74551.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 1469.8,
+    "high": 1481.9,
+    "low": 1460.2,
+    "close": 1473.1,
+    "volume": 149783.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 1475.0,
+    "high": 1481.1,
+    "low": 1446.4,
+    "close": 1463.9,
+    "volume": 83604.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 1460.2,
+    "high": 1479.0,
+    "low": 1449.9,
+    "close": 1468.8,
+    "volume": 61291.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 1466.0,
+    "high": 1476.8,
+    "low": 1460.3,
+    "close": 1467.2,
+    "volume": 45178.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 1468.8,
+    "high": 1472.0,
+    "low": 1445.1,
+    "close": 1449.9,
+    "volume": 71831.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 1443.1,
+    "high": 1456.0,
+    "low": 1401.0,
+    "close": 1410.6,
+    "volume": 127833.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 1410.6,
+    "high": 1420.0,
+    "low": 1385.0,
+    "close": 1394.5,
+    "volume": 51008.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 1398.0,
+    "high": 1469.9,
+    "low": 1394.5,
+    "close": 1462.6,
+    "volume": 253697.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 1463.0,
+    "high": 1479.9,
+    "low": 1455.0,
+    "close": 1476.9,
+    "volume": 97935.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 1476.0,
+    "high": 1514.9,
+    "low": 1450.2,
+    "close": 1492.5,
+    "volume": 218089.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 1493.0,
+    "high": 1519.7,
+    "low": 1483.7,
+    "close": 1490.6,
+    "volume": 115661.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 1497.6,
+    "high": 1497.6,
+    "low": 1446.3,
+    "close": 1453.8,
+    "volume": 54399.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 1446.2,
+    "high": 1454.9,
+    "low": 1410.2,
+    "close": 1415.5,
+    "volume": 70340.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 1423.6,
+    "high": 1427.8,
+    "low": 1407.6,
+    "close": 1415.7,
+    "volume": 40602.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 1419.8,
+    "high": 1443.0,
+    "low": 1400.3,
+    "close": 1434.5,
+    "volume": 66557.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 1433.7,
+    "high": 1459.6,
+    "low": 1419.6,
+    "close": 1425.4,
+    "volume": 151668.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 1420.5,
+    "high": 1424.4,
+    "low": 1394.5,
+    "close": 1414.8,
+    "volume": 74782.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 1422.8,
+    "high": 1424.0,
+    "low": 1394.9,
+    "close": 1402.6,
+    "volume": 68393.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 1411.8,
+    "high": 1461.9,
+    "low": 1405.0,
+    "close": 1446.1,
+    "volume": 138476.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 1457.2,
+    "high": 1474.8,
+    "low": 1448.8,
+    "close": 1470.4,
+    "volume": 72775.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 1469.8,
+    "high": 1469.8,
+    "low": 1448.5,
+    "close": 1454.8,
+    "volume": 33266.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 1456.8,
+    "high": 1460.4,
+    "low": 1433.0,
+    "close": 1438.0,
+    "volume": 51471.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 1438.0,
+    "high": 1456.8,
+    "low": 1428.6,
+    "close": 1434.2,
+    "volume": 40530.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 1450.0,
+    "high": 1499.6,
+    "low": 1446.5,
+    "close": 1460.3,
+    "volume": 333491.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 1466.0,
+    "high": 1470.0,
+    "low": 1410.0,
+    "close": 1433.8,
+    "volume": 228356.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 1442.8,
+    "high": 1442.8,
+    "low": 1418.0,
+    "close": 1428.3,
+    "volume": 122373.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 1432.3,
+    "high": 1462.8,
+    "low": 1418.4,
+    "close": 1456.4,
+    "volume": 129360.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 1456.4,
+    "high": 1528.0,
+    "low": 1451.0,
+    "close": 1523.0,
+    "volume": 504291.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 1520.0,
+    "high": 1531.0,
+    "low": 1478.0,
+    "close": 1493.5,
+    "volume": 736850.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 1480.0,
+    "high": 1481.0,
+    "low": 1432.0,
+    "close": 1461.0,
+    "volume": 1024359.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 1455.0,
+    "high": 1468.5,
+    "low": 1440.0,
+    "close": 1451.5,
+    "volume": 346118.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 1452.5,
+    "high": 1493.0,
+    "low": 1452.5,
+    "close": 1480.5,
+    "volume": 367603.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 1485.0,
+    "high": 1485.0,
+    "low": 1448.5,
+    "close": 1458.5,
+    "volume": 232327.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 1459.0,
+    "high": 1476.0,
+    "low": 1453.0,
+    "close": 1468.2,
+    "volume": 251732.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 1475.0,
+    "high": 1505.2,
+    "low": 1467.5,
+    "close": 1492.9,
+    "volume": 357422.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 1493.0,
+    "high": 1504.9,
+    "low": 1467.4,
+    "close": 1478.5,
+    "volume": 209224.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 1478.1,
+    "high": 1492.8,
+    "low": 1465.8,
+    "close": 1478.9,
+    "volume": 226135.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 1479.1,
+    "high": 1487.4,
+    "low": 1440.0,
+    "close": 1449.0,
+    "volume": 364207.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 1448.0,
+    "high": 1464.6,
+    "low": 1415.0,
+    "close": 1424.6,
+    "volume": 247569.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 1417.7,
+    "high": 1432.2,
+    "low": 1400.4,
+    "close": 1417.5,
+    "volume": 216981.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 1420.0,
+    "high": 1427.2,
+    "low": 1402.1,
+    "close": 1420.1,
+    "volume": 196706.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 1413.1,
+    "high": 1450.9,
+    "low": 1413.0,
+    "close": 1435.0,
+    "volume": 317448.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 1448.0,
+    "high": 1501.9,
+    "low": 1442.1,
+    "close": 1474.5,
+    "volume": 795884.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 1468.0,
+    "high": 1489.0,
+    "low": 1450.5,
+    "close": 1455.7,
+    "volume": 416788.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 1455.0,
+    "high": 1456.4,
+    "low": 1416.9,
+    "close": 1421.4,
+    "volume": 661994.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 1414.0,
+    "high": 1425.9,
+    "low": 1354.7,
+    "close": 1364.7,
+    "volume": 508413.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 1380.0,
+    "high": 1402.5,
+    "low": 1367.6,
+    "close": 1383.3,
+    "volume": 344673.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 1385.1,
+    "high": 1385.2,
+    "low": 1324.6,
+    "close": 1332.6,
+    "volume": 425570.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 1310.3,
+    "high": 1329.9,
+    "low": 1234.0,
+    "close": 1265.2,
+    "volume": 1490354.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 1268.8,
+    "high": 1334.0,
+    "low": 1265.0,
+    "close": 1322.5,
+    "volume": 851885.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 1323.8,
+    "high": 1333.9,
+    "low": 1296.7,
+    "close": 1330.1,
+    "volume": 503864.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 1320.0,
+    "high": 1355.4,
+    "low": 1300.0,
+    "close": 1345.4,
+    "volume": 302411.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 1345.4,
+    "high": 1356.9,
+    "low": 1210.9,
+    "close": 1246.3,
+    "volume": 1899671.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 1230.3,
+    "high": 1289.0,
+    "low": 1223.0,
+    "close": 1283.2,
+    "volume": 954796.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 1350.0,
+    "high": 1385.0,
+    "low": 1336.8,
+    "close": 1361.5,
+    "volume": 457838.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 1362.9,
+    "high": 1396.5,
+    "low": 1338.6,
+    "close": 1391.9,
+    "volume": 225253.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 1387.0,
+    "high": 1395.2,
+    "low": 1365.0,
+    "close": 1379.6,
+    "volume": 121013.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 1382.0,
+    "high": 1382.0,
+    "low": 1324.5,
+    "close": 1354.0,
+    "volume": 254887.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 1375.0,
+    "high": 1403.1,
+    "low": 1365.0,
+    "close": 1385.6,
+    "volume": 182026.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 1394.0,
+    "high": 1406.3,
+    "low": 1368.0,
+    "close": 1386.0,
+    "volume": 266150.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 1370.0,
+    "high": 1392.5,
+    "low": 1302.9,
+    "close": 1324.2,
+    "volume": 585522.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 1324.0,
+    "high": 1344.0,
+    "low": 1302.1,
+    "close": 1310.5,
+    "volume": 454852.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 1297.4,
+    "high": 1319.4,
+    "low": 1280.7,
+    "close": 1299.7,
+    "volume": 298028.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 1259.6,
+    "high": 1293.2,
+    "low": 1235.4,
+    "close": 1287.3,
+    "volume": 837645.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 1286.9,
+    "high": 1297.0,
+    "low": 1266.3,
+    "close": 1290.8,
+    "volume": 534242.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 1298.9,
+    "high": 1320.0,
+    "low": 1296.4,
+    "close": 1317.2,
+    "volume": 293183.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 1323.0,
+    "high": 1324.1,
+    "low": 1283.5,
+    "close": 1293.6,
+    "volume": 380851.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 1298.4,
+    "high": 1311.0,
+    "low": 1280.8,
+    "close": 1289.8,
+    "volume": 187016.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 1298.6,
+    "high": 1300.0,
+    "low": 1248.7,
+    "close": 1263.5,
+    "volume": 456618.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 1270.0,
+    "high": 1288.0,
+    "low": 1256.6,
+    "close": 1275.8,
+    "volume": 249614.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 1281.8,
+    "high": 1282.0,
+    "low": 1261.9,
+    "close": 1274.9,
+    "volume": 175943.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 1278.0,
+    "high": 1294.2,
+    "low": 1267.7,
+    "close": 1280.9,
+    "volume": 209363.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 1269.0,
+    "high": 1280.0,
+    "low": 1231.0,
+    "close": 1244.9,
+    "volume": 416379.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 1188.8,
+    "high": 1237.1,
+    "low": 1187.8,
+    "close": 1206.5,
+    "volume": 478751.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 1200.0,
+    "high": 1210.1,
+    "low": 1178.1,
+    "close": 1196.5,
+    "volume": 759299.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 1200.1,
+    "high": 1246.0,
+    "low": 1200.1,
+    "close": 1238.1,
+    "volume": 365340.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 1243.5,
+    "high": 1264.6,
+    "low": 1221.2,
+    "close": 1225.1,
+    "volume": 204216.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 1200.0,
+    "high": 1222.5,
+    "low": 1171.1,
+    "close": 1208.4,
+    "volume": 228552.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 1224.0,
+    "high": 1243.5,
+    "low": 1220.0,
+    "close": 1238.0,
+    "volume": 201281.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 1235.1,
+    "high": 1246.8,
+    "low": 1208.3,
+    "close": 1212.5,
+    "volume": 176763.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 1204.1,
+    "high": 1207.9,
+    "low": 1175.6,
+    "close": 1183.8,
+    "volume": 329254.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 1189.0,
+    "high": 1189.0,
+    "low": 1152.0,
+    "close": 1158.6,
+    "volume": 272719.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 1150.0,
+    "high": 1171.0,
+    "low": 1136.8,
+    "close": 1158.8,
+    "volume": 366061.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 1170.0,
+    "high": 1170.5,
+    "low": 1149.5,
+    "close": 1157.4,
+    "volume": 294411.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 1169.0,
+    "high": 1195.0,
+    "low": 1158.0,
+    "close": 1178.6,
+    "volume": 719132.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 1153.5,
+    "high": 1165.0,
+    "low": 1144.9,
+    "close": 1151.0,
+    "volume": 174882.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 1158.2,
+    "high": 1175.0,
+    "low": 1142.5,
+    "close": 1147.5,
+    "volume": 178025.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 1140.0,
+    "high": 1141.8,
+    "low": 1096.9,
+    "close": 1110.6,
+    "volume": 388532.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 1150.0,
+    "high": 1158.4,
+    "low": 1108.9,
+    "close": 1150.3,
+    "volume": 385998.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 1156.0,
+    "high": 1206.8,
+    "low": 1149.9,
+    "close": 1201.0,
+    "volume": 540971.0,
+    "symbol": "NUVAMA",
+    "source": "dhan_daily"
+  }
+]

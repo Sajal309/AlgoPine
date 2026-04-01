@@ -1,0 +1,65 @@
+{
+  "strategy": "Rejection Strategy",
+  "underlying": "BANKNIFTY",
+  "initial_capital": 100000.0,
+  "data_range": {
+    "from": "2025-09-08",
+    "to": "2026-03-27"
+  },
+  "settings": {
+    "morning_session": "09:15-11:15",
+    "afternoon_session": "15:00-15:30",
+    "enabled_pivots": [
+      "S2",
+      "S3",
+      "PP",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "confirmation_tf_minutes": 15,
+    "ema_length": 24,
+    "atr_length": 14,
+    "initial_atr_mult": 0.0,
+    "trail_atr_mult": 1.0,
+    "fib_gap_filter": false,
+    "eod_exit": false,
+    "rsi_divergence_filter": false
+  },
+  "summary": {
+    "total_trades": 179,
+    "net_pnl_points": 3553.52,
+    "net_pnl_pct_of_initial": 3.55,
+    "gross_profit_points": 5871.0,
+    "gross_loss_points": 2317.48,
+    "profit_factor": 2.533,
+    "win_rate_pct": 53.63,
+    "avg_trade_points": 19.85,
+    "max_drawdown_points": 373.97,
+    "max_drawdown_pct_of_initial": 0.37,
+    "long_trades": 121,
+    "short_trades": 58
+  },
+  "segments": [
+    {
+      "from": "2025-09-08",
+      "to": "2026-03-27",
+      "trades": 179,
+      "summary": {
+        "total_trades": 179,
+        "net_pnl_points": 3553.52,
+        "net_pnl_pct_of_initial": 3.55,
+        "gross_profit_points": 5871.0,
+        "gross_loss_points": 2317.48,
+        "profit_factor": 2.533,
+        "win_rate_pct": 53.63,
+        "avg_trade_points": 19.85,
+        "max_drawdown_points": 373.97,
+        "max_drawdown_pct_of_initial": 0.37,
+        "long_trades": 121,
+        "short_trades": 58
+      }
+    }
+  ],
+  "output_dir": "/Users/sajal/Documents/AlgoPine/output/analysis/rejection_strategy_dhan_2025-09-08_2026-03-27"
+}

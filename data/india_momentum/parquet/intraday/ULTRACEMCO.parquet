@@ -1,0 +1,7502 @@
+[
+  {
+    "timestamp": "2026-01-27T09:15:00",
+    "open": 12544.0,
+    "high": 12744.0,
+    "low": 12500.0,
+    "close": 12681.0,
+    "volume": 29823.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:16:00",
+    "open": 12692.0,
+    "high": 12775.0,
+    "low": 12661.0,
+    "close": 12769.0,
+    "volume": 17238.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:17:00",
+    "open": 12773.0,
+    "high": 12784.0,
+    "low": 12702.0,
+    "close": 12732.0,
+    "volume": 17613.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:18:00",
+    "open": 12728.0,
+    "high": 12816.0,
+    "low": 12717.0,
+    "close": 12797.0,
+    "volume": 26383.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:19:00",
+    "open": 12789.0,
+    "high": 12825.0,
+    "low": 12779.0,
+    "close": 12802.0,
+    "volume": 9476.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:20:00",
+    "open": 12805.0,
+    "high": 12810.0,
+    "low": 12770.0,
+    "close": 12806.0,
+    "volume": 8241.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:21:00",
+    "open": 12804.0,
+    "high": 12812.0,
+    "low": 12790.0,
+    "close": 12800.0,
+    "volume": 5094.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:22:00",
+    "open": 12800.0,
+    "high": 12808.0,
+    "low": 12771.0,
+    "close": 12802.0,
+    "volume": 4525.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:23:00",
+    "open": 12803.0,
+    "high": 12807.0,
+    "low": 12778.0,
+    "close": 12790.0,
+    "volume": 4088.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:24:00",
+    "open": 12795.0,
+    "high": 12800.0,
+    "low": 12738.0,
+    "close": 12744.0,
+    "volume": 8727.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:25:00",
+    "open": 12744.0,
+    "high": 12760.0,
+    "low": 12731.0,
+    "close": 12740.0,
+    "volume": 8822.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:26:00",
+    "open": 12736.0,
+    "high": 12750.0,
+    "low": 12731.0,
+    "close": 12736.0,
+    "volume": 3368.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:27:00",
+    "open": 12725.0,
+    "high": 12725.0,
+    "low": 12698.0,
+    "close": 12706.0,
+    "volume": 6169.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:28:00",
+    "open": 12707.0,
+    "high": 12715.0,
+    "low": 12700.0,
+    "close": 12700.0,
+    "volume": 2487.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:29:00",
+    "open": 12705.0,
+    "high": 12705.0,
+    "low": 12621.0,
+    "close": 12624.0,
+    "volume": 10487.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:30:00",
+    "open": 12627.0,
+    "high": 12640.0,
+    "low": 12611.0,
+    "close": 12622.0,
+    "volume": 6129.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:31:00",
+    "open": 12629.0,
+    "high": 12667.0,
+    "low": 12625.0,
+    "close": 12654.0,
+    "volume": 4043.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:32:00",
+    "open": 12654.0,
+    "high": 12659.0,
+    "low": 12631.0,
+    "close": 12642.0,
+    "volume": 4052.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:33:00",
+    "open": 12639.0,
+    "high": 12690.0,
+    "low": 12635.0,
+    "close": 12687.0,
+    "volume": 3689.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:34:00",
+    "open": 12687.0,
+    "high": 12713.0,
+    "low": 12686.0,
+    "close": 12704.0,
+    "volume": 3460.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:35:00",
+    "open": 12698.0,
+    "high": 12726.0,
+    "low": 12692.0,
+    "close": 12725.0,
+    "volume": 2175.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:36:00",
+    "open": 12723.0,
+    "high": 12725.0,
+    "low": 12703.0,
+    "close": 12715.0,
+    "volume": 1674.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:37:00",
+    "open": 12715.0,
+    "high": 12729.0,
+    "low": 12707.0,
+    "close": 12721.0,
+    "volume": 1857.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:38:00",
+    "open": 12719.0,
+    "high": 12739.0,
+    "low": 12714.0,
+    "close": 12731.0,
+    "volume": 5019.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:39:00",
+    "open": 12732.0,
+    "high": 12733.0,
+    "low": 12706.0,
+    "close": 12708.0,
+    "volume": 2564.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:40:00",
+    "open": 12710.0,
+    "high": 12713.0,
+    "low": 12700.0,
+    "close": 12705.0,
+    "volume": 2434.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:41:00",
+    "open": 12704.0,
+    "high": 12715.0,
+    "low": 12695.0,
+    "close": 12700.0,
+    "volume": 3180.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:42:00",
+    "open": 12703.0,
+    "high": 12724.0,
+    "low": 12702.0,
+    "close": 12702.0,
+    "volume": 2331.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:43:00",
+    "open": 12706.0,
+    "high": 12737.0,
+    "low": 12703.0,
+    "close": 12732.0,
+    "volume": 2478.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:44:00",
+    "open": 12732.0,
+    "high": 12734.0,
+    "low": 12715.0,
+    "close": 12718.0,
+    "volume": 1868.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:45:00",
+    "open": 12719.0,
+    "high": 12719.0,
+    "low": 12701.0,
+    "close": 12706.0,
+    "volume": 3285.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:46:00",
+    "open": 12710.0,
+    "high": 12710.0,
+    "low": 12704.0,
+    "close": 12706.0,
+    "volume": 611.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:47:00",
+    "open": 12706.0,
+    "high": 12733.0,
+    "low": 12700.0,
+    "close": 12728.0,
+    "volume": 3369.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:48:00",
+    "open": 12723.0,
+    "high": 12729.0,
+    "low": 12714.0,
+    "close": 12729.0,
+    "volume": 1404.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:49:00",
+    "open": 12727.0,
+    "high": 12727.0,
+    "low": 12716.0,
+    "close": 12724.0,
+    "volume": 1361.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:50:00",
+    "open": 12724.0,
+    "high": 12727.0,
+    "low": 12703.0,
+    "close": 12708.0,
+    "volume": 1347.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:51:00",
+    "open": 12705.0,
+    "high": 12705.0,
+    "low": 12700.0,
+    "close": 12700.0,
+    "volume": 2067.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:52:00",
+    "open": 12705.0,
+    "high": 12710.0,
+    "low": 12700.0,
+    "close": 12705.0,
+    "volume": 1551.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:53:00",
+    "open": 12705.0,
+    "high": 12711.0,
+    "low": 12693.0,
+    "close": 12702.0,
+    "volume": 2509.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:54:00",
+    "open": 12702.0,
+    "high": 12706.0,
+    "low": 12699.0,
+    "close": 12700.0,
+    "volume": 2496.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:55:00",
+    "open": 12696.0,
+    "high": 12706.0,
+    "low": 12692.0,
+    "close": 12700.0,
+    "volume": 5940.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:56:00",
+    "open": 12700.0,
+    "high": 12703.0,
+    "low": 12687.0,
+    "close": 12690.0,
+    "volume": 4518.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:57:00",
+    "open": 12685.0,
+    "high": 12693.0,
+    "low": 12681.0,
+    "close": 12685.0,
+    "volume": 1365.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:58:00",
+    "open": 12683.0,
+    "high": 12685.0,
+    "low": 12651.0,
+    "close": 12658.0,
+    "volume": 1217.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T09:59:00",
+    "open": 12658.0,
+    "high": 12669.0,
+    "low": 12650.0,
+    "close": 12660.0,
+    "volume": 2302.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:00:00",
+    "open": 12667.0,
+    "high": 12675.0,
+    "low": 12665.0,
+    "close": 12669.0,
+    "volume": 3455.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:01:00",
+    "open": 12668.0,
+    "high": 12670.0,
+    "low": 12666.0,
+    "close": 12668.0,
+    "volume": 799.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:02:00",
+    "open": 12668.0,
+    "high": 12670.0,
+    "low": 12646.0,
+    "close": 12660.0,
+    "volume": 3707.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:03:00",
+    "open": 12660.0,
+    "high": 12670.0,
+    "low": 12653.0,
+    "close": 12669.0,
+    "volume": 1068.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:04:00",
+    "open": 12670.0,
+    "high": 12670.0,
+    "low": 12656.0,
+    "close": 12666.0,
+    "volume": 829.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:05:00",
+    "open": 12664.0,
+    "high": 12670.0,
+    "low": 12653.0,
+    "close": 12657.0,
+    "volume": 1148.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:06:00",
+    "open": 12654.0,
+    "high": 12659.0,
+    "low": 12650.0,
+    "close": 12654.0,
+    "volume": 1198.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:07:00",
+    "open": 12652.0,
+    "high": 12659.0,
+    "low": 12651.0,
+    "close": 12654.0,
+    "volume": 1037.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:08:00",
+    "open": 12655.0,
+    "high": 12655.0,
+    "low": 12647.0,
+    "close": 12655.0,
+    "volume": 935.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:09:00",
+    "open": 12655.0,
+    "high": 12665.0,
+    "low": 12654.0,
+    "close": 12655.0,
+    "volume": 3439.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:10:00",
+    "open": 12655.0,
+    "high": 12660.0,
+    "low": 12651.0,
+    "close": 12652.0,
+    "volume": 1882.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:11:00",
+    "open": 12651.0,
+    "high": 12670.0,
+    "low": 12650.0,
+    "close": 12670.0,
+    "volume": 5527.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:12:00",
+    "open": 12670.0,
+    "high": 12680.0,
+    "low": 12663.0,
+    "close": 12674.0,
+    "volume": 2276.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:13:00",
+    "open": 12678.0,
+    "high": 12680.0,
+    "low": 12669.0,
+    "close": 12680.0,
+    "volume": 2939.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:14:00",
+    "open": 12680.0,
+    "high": 12686.0,
+    "low": 12679.0,
+    "close": 12680.0,
+    "volume": 3123.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:15:00",
+    "open": 12680.0,
+    "high": 12684.0,
+    "low": 12672.0,
+    "close": 12680.0,
+    "volume": 2119.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:16:00",
+    "open": 12680.0,
+    "high": 12699.0,
+    "low": 12679.0,
+    "close": 12680.0,
+    "volume": 4206.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:17:00",
+    "open": 12680.0,
+    "high": 12703.0,
+    "low": 12680.0,
+    "close": 12700.0,
+    "volume": 9954.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:18:00",
+    "open": 12700.0,
+    "high": 12709.0,
+    "low": 12695.0,
+    "close": 12700.0,
+    "volume": 7096.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:19:00",
+    "open": 12699.0,
+    "high": 12700.0,
+    "low": 12694.0,
+    "close": 12700.0,
+    "volume": 976.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:20:00",
+    "open": 12700.0,
+    "high": 12731.0,
+    "low": 12699.0,
+    "close": 12724.0,
+    "volume": 5624.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:21:00",
+    "open": 12729.0,
+    "high": 12738.0,
+    "low": 12720.0,
+    "close": 12723.0,
+    "volume": 3296.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:22:00",
+    "open": 12723.0,
+    "high": 12737.0,
+    "low": 12718.0,
+    "close": 12719.0,
+    "volume": 1577.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:23:00",
+    "open": 12722.0,
+    "high": 12723.0,
+    "low": 12700.0,
+    "close": 12702.0,
+    "volume": 1811.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:24:00",
+    "open": 12701.0,
+    "high": 12736.0,
+    "low": 12700.0,
+    "close": 12736.0,
+    "volume": 2542.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:25:00",
+    "open": 12731.0,
+    "high": 12736.0,
+    "low": 12728.0,
+    "close": 12733.0,
+    "volume": 1233.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:26:00",
+    "open": 12736.0,
+    "high": 12754.0,
+    "low": 12727.0,
+    "close": 12746.0,
+    "volume": 3238.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:27:00",
+    "open": 12742.0,
+    "high": 12745.0,
+    "low": 12703.0,
+    "close": 12709.0,
+    "volume": 3997.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:28:00",
+    "open": 12715.0,
+    "high": 12715.0,
+    "low": 12700.0,
+    "close": 12700.0,
+    "volume": 1625.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:29:00",
+    "open": 12697.0,
+    "high": 12710.0,
+    "low": 12695.0,
+    "close": 12704.0,
+    "volume": 2101.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:30:00",
+    "open": 12705.0,
+    "high": 12707.0,
+    "low": 12678.0,
+    "close": 12681.0,
+    "volume": 5549.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:31:00",
+    "open": 12678.0,
+    "high": 12682.0,
+    "low": 12650.0,
+    "close": 12658.0,
+    "volume": 4541.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:32:00",
+    "open": 12657.0,
+    "high": 12660.0,
+    "low": 12636.0,
+    "close": 12660.0,
+    "volume": 2136.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:33:00",
+    "open": 12654.0,
+    "high": 12654.0,
+    "low": 12635.0,
+    "close": 12647.0,
+    "volume": 1247.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:34:00",
+    "open": 12640.0,
+    "high": 12664.0,
+    "low": 12640.0,
+    "close": 12657.0,
+    "volume": 1494.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:35:00",
+    "open": 12657.0,
+    "high": 12664.0,
+    "low": 12648.0,
+    "close": 12659.0,
+    "volume": 938.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:36:00",
+    "open": 12658.0,
+    "high": 12667.0,
+    "low": 12651.0,
+    "close": 12665.0,
+    "volume": 720.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:37:00",
+    "open": 12664.0,
+    "high": 12684.0,
+    "low": 12661.0,
+    "close": 12684.0,
+    "volume": 579.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:38:00",
+    "open": 12684.0,
+    "high": 12700.0,
+    "low": 12684.0,
+    "close": 12699.0,
+    "volume": 1603.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:39:00",
+    "open": 12699.0,
+    "high": 12708.0,
+    "low": 12699.0,
+    "close": 12702.0,
+    "volume": 1293.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:40:00",
+    "open": 12703.0,
+    "high": 12703.0,
+    "low": 12690.0,
+    "close": 12696.0,
+    "volume": 1139.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:41:00",
+    "open": 12698.0,
+    "high": 12698.0,
+    "low": 12673.0,
+    "close": 12675.0,
+    "volume": 1481.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:42:00",
+    "open": 12673.0,
+    "high": 12680.0,
+    "low": 12659.0,
+    "close": 12676.0,
+    "volume": 1246.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:43:00",
+    "open": 12672.0,
+    "high": 12684.0,
+    "low": 12672.0,
+    "close": 12682.0,
+    "volume": 894.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:44:00",
+    "open": 12684.0,
+    "high": 12684.0,
+    "low": 12665.0,
+    "close": 12682.0,
+    "volume": 1179.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:45:00",
+    "open": 12682.0,
+    "high": 12686.0,
+    "low": 12661.0,
+    "close": 12670.0,
+    "volume": 1213.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:46:00",
+    "open": 12670.0,
+    "high": 12670.0,
+    "low": 12660.0,
+    "close": 12666.0,
+    "volume": 847.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:47:00",
+    "open": 12668.0,
+    "high": 12671.0,
+    "low": 12659.0,
+    "close": 12670.0,
+    "volume": 739.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:48:00",
+    "open": 12668.0,
+    "high": 12675.0,
+    "low": 12662.0,
+    "close": 12662.0,
+    "volume": 1813.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:49:00",
+    "open": 12662.0,
+    "high": 12671.0,
+    "low": 12662.0,
+    "close": 12670.0,
+    "volume": 1085.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:50:00",
+    "open": 12670.0,
+    "high": 12670.0,
+    "low": 12660.0,
+    "close": 12666.0,
+    "volume": 1190.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:51:00",
+    "open": 12660.0,
+    "high": 12668.0,
+    "low": 12660.0,
+    "close": 12667.0,
+    "volume": 694.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:52:00",
+    "open": 12659.0,
+    "high": 12675.0,
+    "low": 12659.0,
+    "close": 12670.0,
+    "volume": 2651.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:53:00",
+    "open": 12670.0,
+    "high": 12671.0,
+    "low": 12668.0,
+    "close": 12668.0,
+    "volume": 2969.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:54:00",
+    "open": 12669.0,
+    "high": 12671.0,
+    "low": 12665.0,
+    "close": 12670.0,
+    "volume": 3546.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:55:00",
+    "open": 12674.0,
+    "high": 12683.0,
+    "low": 12668.0,
+    "close": 12670.0,
+    "volume": 5280.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:56:00",
+    "open": 12669.0,
+    "high": 12670.0,
+    "low": 12668.0,
+    "close": 12669.0,
+    "volume": 1075.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:57:00",
+    "open": 12669.0,
+    "high": 12674.0,
+    "low": 12669.0,
+    "close": 12670.0,
+    "volume": 3097.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:58:00",
+    "open": 12670.0,
+    "high": 12670.0,
+    "low": 12665.0,
+    "close": 12668.0,
+    "volume": 1427.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T10:59:00",
+    "open": 12669.0,
+    "high": 12670.0,
+    "low": 12665.0,
+    "close": 12667.0,
+    "volume": 1024.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:00:00",
+    "open": 12668.0,
+    "high": 12678.0,
+    "low": 12665.0,
+    "close": 12670.0,
+    "volume": 3013.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:01:00",
+    "open": 12670.0,
+    "high": 12673.0,
+    "low": 12665.0,
+    "close": 12667.0,
+    "volume": 2056.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:02:00",
+    "open": 12666.0,
+    "high": 12684.0,
+    "low": 12665.0,
+    "close": 12680.0,
+    "volume": 2282.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:03:00",
+    "open": 12681.0,
+    "high": 12682.0,
+    "low": 12675.0,
+    "close": 12678.0,
+    "volume": 898.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:04:00",
+    "open": 12678.0,
+    "high": 12682.0,
+    "low": 12677.0,
+    "close": 12680.0,
+    "volume": 1084.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:05:00",
+    "open": 12679.0,
+    "high": 12682.0,
+    "low": 12676.0,
+    "close": 12678.0,
+    "volume": 847.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:06:00",
+    "open": 12678.0,
+    "high": 12678.0,
+    "low": 12667.0,
+    "close": 12670.0,
+    "volume": 945.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:07:00",
+    "open": 12672.0,
+    "high": 12675.0,
+    "low": 12670.0,
+    "close": 12674.0,
+    "volume": 616.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:08:00",
+    "open": 12674.0,
+    "high": 12682.0,
+    "low": 12672.0,
+    "close": 12680.0,
+    "volume": 860.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:09:00",
+    "open": 12680.0,
+    "high": 12683.0,
+    "low": 12672.0,
+    "close": 12672.0,
+    "volume": 1774.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:10:00",
+    "open": 12673.0,
+    "high": 12680.0,
+    "low": 12666.0,
+    "close": 12668.0,
+    "volume": 2455.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:11:00",
+    "open": 12665.0,
+    "high": 12674.0,
+    "low": 12653.0,
+    "close": 12657.0,
+    "volume": 2010.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:12:00",
+    "open": 12655.0,
+    "high": 12670.0,
+    "low": 12653.0,
+    "close": 12662.0,
+    "volume": 739.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:13:00",
+    "open": 12662.0,
+    "high": 12668.0,
+    "low": 12659.0,
+    "close": 12664.0,
+    "volume": 748.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:14:00",
+    "open": 12660.0,
+    "high": 12660.0,
+    "low": 12650.0,
+    "close": 12654.0,
+    "volume": 2112.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:15:00",
+    "open": 12654.0,
+    "high": 12659.0,
+    "low": 12649.0,
+    "close": 12650.0,
+    "volume": 2778.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:16:00",
+    "open": 12650.0,
+    "high": 12655.0,
+    "low": 12643.0,
+    "close": 12647.0,
+    "volume": 1999.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:17:00",
+    "open": 12650.0,
+    "high": 12659.0,
+    "low": 12641.0,
+    "close": 12649.0,
+    "volume": 1200.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:18:00",
+    "open": 12649.0,
+    "high": 12650.0,
+    "low": 12636.0,
+    "close": 12643.0,
+    "volume": 1244.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:19:00",
+    "open": 12644.0,
+    "high": 12644.0,
+    "low": 12592.0,
+    "close": 12592.0,
+    "volume": 4021.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:20:00",
+    "open": 12597.0,
+    "high": 12617.0,
+    "low": 12594.0,
+    "close": 12617.0,
+    "volume": 5024.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:21:00",
+    "open": 12617.0,
+    "high": 12630.0,
+    "low": 12617.0,
+    "close": 12627.0,
+    "volume": 1284.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:22:00",
+    "open": 12626.0,
+    "high": 12626.0,
+    "low": 12617.0,
+    "close": 12618.0,
+    "volume": 889.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:23:00",
+    "open": 12618.0,
+    "high": 12625.0,
+    "low": 12618.0,
+    "close": 12625.0,
+    "volume": 1904.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:24:00",
+    "open": 12625.0,
+    "high": 12627.0,
+    "low": 12624.0,
+    "close": 12627.0,
+    "volume": 914.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:25:00",
+    "open": 12631.0,
+    "high": 12631.0,
+    "low": 12618.0,
+    "close": 12619.0,
+    "volume": 1083.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:26:00",
+    "open": 12619.0,
+    "high": 12629.0,
+    "low": 12605.0,
+    "close": 12627.0,
+    "volume": 1003.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:27:00",
+    "open": 12627.0,
+    "high": 12635.0,
+    "low": 12618.0,
+    "close": 12632.0,
+    "volume": 1097.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:28:00",
+    "open": 12635.0,
+    "high": 12645.0,
+    "low": 12631.0,
+    "close": 12640.0,
+    "volume": 1653.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:29:00",
+    "open": 12635.0,
+    "high": 12639.0,
+    "low": 12623.0,
+    "close": 12624.0,
+    "volume": 1028.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:30:00",
+    "open": 12627.0,
+    "high": 12642.0,
+    "low": 12626.0,
+    "close": 12640.0,
+    "volume": 880.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:31:00",
+    "open": 12640.0,
+    "high": 12645.0,
+    "low": 12636.0,
+    "close": 12642.0,
+    "volume": 945.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:32:00",
+    "open": 12642.0,
+    "high": 12649.0,
+    "low": 12642.0,
+    "close": 12646.0,
+    "volume": 2237.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:33:00",
+    "open": 12645.0,
+    "high": 12650.0,
+    "low": 12643.0,
+    "close": 12645.0,
+    "volume": 842.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:34:00",
+    "open": 12645.0,
+    "high": 12645.0,
+    "low": 12632.0,
+    "close": 12636.0,
+    "volume": 694.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:35:00",
+    "open": 12636.0,
+    "high": 12648.0,
+    "low": 12634.0,
+    "close": 12648.0,
+    "volume": 727.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:36:00",
+    "open": 12646.0,
+    "high": 12650.0,
+    "low": 12641.0,
+    "close": 12650.0,
+    "volume": 925.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:37:00",
+    "open": 12650.0,
+    "high": 12653.0,
+    "low": 12648.0,
+    "close": 12650.0,
+    "volume": 4151.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:38:00",
+    "open": 12650.0,
+    "high": 12650.0,
+    "low": 12645.0,
+    "close": 12646.0,
+    "volume": 543.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:39:00",
+    "open": 12646.0,
+    "high": 12650.0,
+    "low": 12646.0,
+    "close": 12650.0,
+    "volume": 684.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:40:00",
+    "open": 12650.0,
+    "high": 12651.0,
+    "low": 12634.0,
+    "close": 12641.0,
+    "volume": 1556.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:41:00",
+    "open": 12641.0,
+    "high": 12651.0,
+    "low": 12636.0,
+    "close": 12651.0,
+    "volume": 731.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:42:00",
+    "open": 12650.0,
+    "high": 12650.0,
+    "low": 12643.0,
+    "close": 12649.0,
+    "volume": 1932.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:43:00",
+    "open": 12649.0,
+    "high": 12655.0,
+    "low": 12647.0,
+    "close": 12648.0,
+    "volume": 2174.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:44:00",
+    "open": 12650.0,
+    "high": 12672.0,
+    "low": 12649.0,
+    "close": 12672.0,
+    "volume": 2148.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:45:00",
+    "open": 12671.0,
+    "high": 12685.0,
+    "low": 12671.0,
+    "close": 12685.0,
+    "volume": 1922.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:46:00",
+    "open": 12680.0,
+    "high": 12680.0,
+    "low": 12672.0,
+    "close": 12678.0,
+    "volume": 1532.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:47:00",
+    "open": 12681.0,
+    "high": 12700.0,
+    "low": 12679.0,
+    "close": 12696.0,
+    "volume": 3770.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:48:00",
+    "open": 12694.0,
+    "high": 12694.0,
+    "low": 12682.0,
+    "close": 12688.0,
+    "volume": 818.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:49:00",
+    "open": 12688.0,
+    "high": 12690.0,
+    "low": 12671.0,
+    "close": 12683.0,
+    "volume": 656.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:50:00",
+    "open": 12683.0,
+    "high": 12684.0,
+    "low": 12667.0,
+    "close": 12673.0,
+    "volume": 354.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:51:00",
+    "open": 12673.0,
+    "high": 12674.0,
+    "low": 12654.0,
+    "close": 12667.0,
+    "volume": 941.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:52:00",
+    "open": 12667.0,
+    "high": 12675.0,
+    "low": 12660.0,
+    "close": 12670.0,
+    "volume": 624.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:53:00",
+    "open": 12673.0,
+    "high": 12678.0,
+    "low": 12652.0,
+    "close": 12656.0,
+    "volume": 872.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:54:00",
+    "open": 12656.0,
+    "high": 12658.0,
+    "low": 12654.0,
+    "close": 12655.0,
+    "volume": 390.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:55:00",
+    "open": 12654.0,
+    "high": 12655.0,
+    "low": 12642.0,
+    "close": 12653.0,
+    "volume": 3241.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:56:00",
+    "open": 12653.0,
+    "high": 12663.0,
+    "low": 12653.0,
+    "close": 12656.0,
+    "volume": 2505.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:57:00",
+    "open": 12656.0,
+    "high": 12660.0,
+    "low": 12652.0,
+    "close": 12659.0,
+    "volume": 434.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:58:00",
+    "open": 12659.0,
+    "high": 12671.0,
+    "low": 12656.0,
+    "close": 12666.0,
+    "volume": 2269.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T11:59:00",
+    "open": 12664.0,
+    "high": 12670.0,
+    "low": 12660.0,
+    "close": 12669.0,
+    "volume": 507.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:00:00",
+    "open": 12670.0,
+    "high": 12672.0,
+    "low": 12661.0,
+    "close": 12672.0,
+    "volume": 625.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:01:00",
+    "open": 12672.0,
+    "high": 12680.0,
+    "low": 12666.0,
+    "close": 12677.0,
+    "volume": 697.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:02:00",
+    "open": 12678.0,
+    "high": 12680.0,
+    "low": 12676.0,
+    "close": 12680.0,
+    "volume": 689.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:03:00",
+    "open": 12679.0,
+    "high": 12686.0,
+    "low": 12671.0,
+    "close": 12686.0,
+    "volume": 1022.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:04:00",
+    "open": 12686.0,
+    "high": 12690.0,
+    "low": 12676.0,
+    "close": 12678.0,
+    "volume": 701.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:05:00",
+    "open": 12675.0,
+    "high": 12684.0,
+    "low": 12675.0,
+    "close": 12684.0,
+    "volume": 471.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:06:00",
+    "open": 12678.0,
+    "high": 12689.0,
+    "low": 12677.0,
+    "close": 12677.0,
+    "volume": 706.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:07:00",
+    "open": 12676.0,
+    "high": 12682.0,
+    "low": 12664.0,
+    "close": 12665.0,
+    "volume": 2573.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:08:00",
+    "open": 12665.0,
+    "high": 12676.0,
+    "low": 12661.0,
+    "close": 12676.0,
+    "volume": 957.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:09:00",
+    "open": 12677.0,
+    "high": 12684.0,
+    "low": 12674.0,
+    "close": 12679.0,
+    "volume": 428.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:10:00",
+    "open": 12680.0,
+    "high": 12687.0,
+    "low": 12671.0,
+    "close": 12686.0,
+    "volume": 801.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:11:00",
+    "open": 12683.0,
+    "high": 12690.0,
+    "low": 12680.0,
+    "close": 12690.0,
+    "volume": 420.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:12:00",
+    "open": 12690.0,
+    "high": 12698.0,
+    "low": 12668.0,
+    "close": 12680.0,
+    "volume": 2180.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:13:00",
+    "open": 12680.0,
+    "high": 12696.0,
+    "low": 12674.0,
+    "close": 12680.0,
+    "volume": 2469.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:14:00",
+    "open": 12680.0,
+    "high": 12680.0,
+    "low": 12674.0,
+    "close": 12679.0,
+    "volume": 617.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:15:00",
+    "open": 12678.0,
+    "high": 12688.0,
+    "low": 12672.0,
+    "close": 12677.0,
+    "volume": 1053.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:16:00",
+    "open": 12677.0,
+    "high": 12688.0,
+    "low": 12676.0,
+    "close": 12688.0,
+    "volume": 1614.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:17:00",
+    "open": 12685.0,
+    "high": 12700.0,
+    "low": 12679.0,
+    "close": 12699.0,
+    "volume": 1211.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:18:00",
+    "open": 12700.0,
+    "high": 12700.0,
+    "low": 12690.0,
+    "close": 12690.0,
+    "volume": 1573.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:19:00",
+    "open": 12690.0,
+    "high": 12700.0,
+    "low": 12690.0,
+    "close": 12700.0,
+    "volume": 1004.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:20:00",
+    "open": 12700.0,
+    "high": 12710.0,
+    "low": 12695.0,
+    "close": 12704.0,
+    "volume": 1756.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:21:00",
+    "open": 12704.0,
+    "high": 12719.0,
+    "low": 12704.0,
+    "close": 12718.0,
+    "volume": 1394.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:22:00",
+    "open": 12713.0,
+    "high": 12724.0,
+    "low": 12713.0,
+    "close": 12719.0,
+    "volume": 1240.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:23:00",
+    "open": 12719.0,
+    "high": 12719.0,
+    "low": 12710.0,
+    "close": 12714.0,
+    "volume": 1279.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:24:00",
+    "open": 12711.0,
+    "high": 12720.0,
+    "low": 12706.0,
+    "close": 12714.0,
+    "volume": 3501.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:25:00",
+    "open": 12710.0,
+    "high": 12713.0,
+    "low": 12698.0,
+    "close": 12704.0,
+    "volume": 9854.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:26:00",
+    "open": 12703.0,
+    "high": 12703.0,
+    "low": 12681.0,
+    "close": 12684.0,
+    "volume": 1597.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:27:00",
+    "open": 12687.0,
+    "high": 12689.0,
+    "low": 12675.0,
+    "close": 12686.0,
+    "volume": 688.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:28:00",
+    "open": 12686.0,
+    "high": 12686.0,
+    "low": 12661.0,
+    "close": 12671.0,
+    "volume": 2459.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:29:00",
+    "open": 12669.0,
+    "high": 12676.0,
+    "low": 12663.0,
+    "close": 12666.0,
+    "volume": 5256.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:30:00",
+    "open": 12665.0,
+    "high": 12670.0,
+    "low": 12655.0,
+    "close": 12670.0,
+    "volume": 1303.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:31:00",
+    "open": 12675.0,
+    "high": 12697.0,
+    "low": 12675.0,
+    "close": 12685.0,
+    "volume": 1341.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:32:00",
+    "open": 12681.0,
+    "high": 12684.0,
+    "low": 12666.0,
+    "close": 12681.0,
+    "volume": 946.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:33:00",
+    "open": 12681.0,
+    "high": 12684.0,
+    "low": 12667.0,
+    "close": 12671.0,
+    "volume": 956.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:34:00",
+    "open": 12671.0,
+    "high": 12680.0,
+    "low": 12667.0,
+    "close": 12680.0,
+    "volume": 851.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:35:00",
+    "open": 12679.0,
+    "high": 12684.0,
+    "low": 12679.0,
+    "close": 12684.0,
+    "volume": 2814.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:36:00",
+    "open": 12684.0,
+    "high": 12684.0,
+    "low": 12678.0,
+    "close": 12680.0,
+    "volume": 1140.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:37:00",
+    "open": 12680.0,
+    "high": 12680.0,
+    "low": 12678.0,
+    "close": 12680.0,
+    "volume": 558.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:38:00",
+    "open": 12680.0,
+    "high": 12680.0,
+    "low": 12679.0,
+    "close": 12680.0,
+    "volume": 1605.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:39:00",
+    "open": 12679.0,
+    "high": 12685.0,
+    "low": 12679.0,
+    "close": 12680.0,
+    "volume": 893.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:40:00",
+    "open": 12680.0,
+    "high": 12683.0,
+    "low": 12679.0,
+    "close": 12681.0,
+    "volume": 854.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:41:00",
+    "open": 12681.0,
+    "high": 12683.0,
+    "low": 12671.0,
+    "close": 12676.0,
+    "volume": 2441.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:42:00",
+    "open": 12674.0,
+    "high": 12683.0,
+    "low": 12670.0,
+    "close": 12680.0,
+    "volume": 1747.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:43:00",
+    "open": 12679.0,
+    "high": 12683.0,
+    "low": 12679.0,
+    "close": 12680.0,
+    "volume": 561.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:44:00",
+    "open": 12680.0,
+    "high": 12683.0,
+    "low": 12678.0,
+    "close": 12683.0,
+    "volume": 740.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:45:00",
+    "open": 12680.0,
+    "high": 12683.0,
+    "low": 12675.0,
+    "close": 12683.0,
+    "volume": 1345.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:46:00",
+    "open": 12679.0,
+    "high": 12682.0,
+    "low": 12679.0,
+    "close": 12682.0,
+    "volume": 996.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:47:00",
+    "open": 12680.0,
+    "high": 12685.0,
+    "low": 12677.0,
+    "close": 12678.0,
+    "volume": 2707.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:48:00",
+    "open": 12678.0,
+    "high": 12696.0,
+    "low": 12678.0,
+    "close": 12695.0,
+    "volume": 857.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:49:00",
+    "open": 12695.0,
+    "high": 12700.0,
+    "low": 12692.0,
+    "close": 12694.0,
+    "volume": 686.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:50:00",
+    "open": 12694.0,
+    "high": 12701.0,
+    "low": 12693.0,
+    "close": 12699.0,
+    "volume": 1729.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:51:00",
+    "open": 12694.0,
+    "high": 12702.0,
+    "low": 12690.0,
+    "close": 12701.0,
+    "volume": 1369.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:52:00",
+    "open": 12699.0,
+    "high": 12715.0,
+    "low": 12695.0,
+    "close": 12708.0,
+    "volume": 3474.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:53:00",
+    "open": 12701.0,
+    "high": 12710.0,
+    "low": 12700.0,
+    "close": 12706.0,
+    "volume": 7178.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:54:00",
+    "open": 12701.0,
+    "high": 12711.0,
+    "low": 12699.0,
+    "close": 12706.0,
+    "volume": 4069.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:55:00",
+    "open": 12706.0,
+    "high": 12708.0,
+    "low": 12699.0,
+    "close": 12705.0,
+    "volume": 1530.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:56:00",
+    "open": 12707.0,
+    "high": 12710.0,
+    "low": 12704.0,
+    "close": 12707.0,
+    "volume": 456.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:57:00",
+    "open": 12708.0,
+    "high": 12710.0,
+    "low": 12707.0,
+    "close": 12709.0,
+    "volume": 382.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:58:00",
+    "open": 12709.0,
+    "high": 12714.0,
+    "low": 12700.0,
+    "close": 12700.0,
+    "volume": 3071.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T12:59:00",
+    "open": 12699.0,
+    "high": 12700.0,
+    "low": 12696.0,
+    "close": 12696.0,
+    "volume": 654.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:00:00",
+    "open": 12696.0,
+    "high": 12696.0,
+    "low": 12684.0,
+    "close": 12688.0,
+    "volume": 1177.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:01:00",
+    "open": 12687.0,
+    "high": 12690.0,
+    "low": 12676.0,
+    "close": 12690.0,
+    "volume": 894.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:02:00",
+    "open": 12689.0,
+    "high": 12695.0,
+    "low": 12685.0,
+    "close": 12694.0,
+    "volume": 508.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:03:00",
+    "open": 12693.0,
+    "high": 12695.0,
+    "low": 12690.0,
+    "close": 12691.0,
+    "volume": 777.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:04:00",
+    "open": 12691.0,
+    "high": 12691.0,
+    "low": 12681.0,
+    "close": 12685.0,
+    "volume": 780.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:05:00",
+    "open": 12685.0,
+    "high": 12688.0,
+    "low": 12681.0,
+    "close": 12688.0,
+    "volume": 774.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:06:00",
+    "open": 12687.0,
+    "high": 12695.0,
+    "low": 12687.0,
+    "close": 12695.0,
+    "volume": 640.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:07:00",
+    "open": 12694.0,
+    "high": 12697.0,
+    "low": 12693.0,
+    "close": 12696.0,
+    "volume": 1022.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:08:00",
+    "open": 12695.0,
+    "high": 12699.0,
+    "low": 12691.0,
+    "close": 12696.0,
+    "volume": 590.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:09:00",
+    "open": 12696.0,
+    "high": 12697.0,
+    "low": 12688.0,
+    "close": 12693.0,
+    "volume": 831.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:10:00",
+    "open": 12693.0,
+    "high": 12693.0,
+    "low": 12683.0,
+    "close": 12687.0,
+    "volume": 832.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:11:00",
+    "open": 12687.0,
+    "high": 12689.0,
+    "low": 12680.0,
+    "close": 12689.0,
+    "volume": 1097.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:12:00",
+    "open": 12690.0,
+    "high": 12693.0,
+    "low": 12689.0,
+    "close": 12691.0,
+    "volume": 778.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:13:00",
+    "open": 12691.0,
+    "high": 12692.0,
+    "low": 12683.0,
+    "close": 12689.0,
+    "volume": 686.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:14:00",
+    "open": 12689.0,
+    "high": 12693.0,
+    "low": 12688.0,
+    "close": 12692.0,
+    "volume": 878.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:15:00",
+    "open": 12693.0,
+    "high": 12695.0,
+    "low": 12686.0,
+    "close": 12694.0,
+    "volume": 733.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:16:00",
+    "open": 12693.0,
+    "high": 12696.0,
+    "low": 12688.0,
+    "close": 12692.0,
+    "volume": 1650.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:17:00",
+    "open": 12693.0,
+    "high": 12693.0,
+    "low": 12683.0,
+    "close": 12690.0,
+    "volume": 542.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:18:00",
+    "open": 12690.0,
+    "high": 12690.0,
+    "low": 12687.0,
+    "close": 12689.0,
+    "volume": 692.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:19:00",
+    "open": 12688.0,
+    "high": 12694.0,
+    "low": 12685.0,
+    "close": 12694.0,
+    "volume": 826.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:20:00",
+    "open": 12694.0,
+    "high": 12695.0,
+    "low": 12688.0,
+    "close": 12690.0,
+    "volume": 638.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:21:00",
+    "open": 12690.0,
+    "high": 12697.0,
+    "low": 12687.0,
+    "close": 12690.0,
+    "volume": 651.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:22:00",
+    "open": 12695.0,
+    "high": 12699.0,
+    "low": 12689.0,
+    "close": 12699.0,
+    "volume": 930.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:23:00",
+    "open": 12694.0,
+    "high": 12695.0,
+    "low": 12688.0,
+    "close": 12690.0,
+    "volume": 1275.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:24:00",
+    "open": 12690.0,
+    "high": 12690.0,
+    "low": 12689.0,
+    "close": 12690.0,
+    "volume": 532.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:25:00",
+    "open": 12689.0,
+    "high": 12698.0,
+    "low": 12685.0,
+    "close": 12698.0,
+    "volume": 1351.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:26:00",
+    "open": 12698.0,
+    "high": 12700.0,
+    "low": 12694.0,
+    "close": 12700.0,
+    "volume": 727.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:27:00",
+    "open": 12700.0,
+    "high": 12702.0,
+    "low": 12697.0,
+    "close": 12702.0,
+    "volume": 625.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:28:00",
+    "open": 12705.0,
+    "high": 12706.0,
+    "low": 12698.0,
+    "close": 12704.0,
+    "volume": 392.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:29:00",
+    "open": 12705.0,
+    "high": 12710.0,
+    "low": 12703.0,
+    "close": 12707.0,
+    "volume": 1127.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:30:00",
+    "open": 12707.0,
+    "high": 12709.0,
+    "low": 12700.0,
+    "close": 12701.0,
+    "volume": 607.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:31:00",
+    "open": 12706.0,
+    "high": 12708.0,
+    "low": 12700.0,
+    "close": 12703.0,
+    "volume": 652.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:32:00",
+    "open": 12703.0,
+    "high": 12704.0,
+    "low": 12700.0,
+    "close": 12704.0,
+    "volume": 901.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:33:00",
+    "open": 12704.0,
+    "high": 12709.0,
+    "low": 12701.0,
+    "close": 12704.0,
+    "volume": 748.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:34:00",
+    "open": 12704.0,
+    "high": 12704.0,
+    "low": 12700.0,
+    "close": 12701.0,
+    "volume": 622.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:35:00",
+    "open": 12702.0,
+    "high": 12704.0,
+    "low": 12694.0,
+    "close": 12695.0,
+    "volume": 2398.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:36:00",
+    "open": 12695.0,
+    "high": 12695.0,
+    "low": 12694.0,
+    "close": 12695.0,
+    "volume": 706.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:37:00",
+    "open": 12694.0,
+    "high": 12698.0,
+    "low": 12694.0,
+    "close": 12695.0,
+    "volume": 673.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:38:00",
+    "open": 12694.0,
+    "high": 12698.0,
+    "low": 12693.0,
+    "close": 12693.0,
+    "volume": 1137.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:39:00",
+    "open": 12692.0,
+    "high": 12694.0,
+    "low": 12659.0,
+    "close": 12663.0,
+    "volume": 16250.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:40:00",
+    "open": 12660.0,
+    "high": 12661.0,
+    "low": 12649.0,
+    "close": 12650.0,
+    "volume": 4111.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:41:00",
+    "open": 12650.0,
+    "high": 12650.0,
+    "low": 12649.0,
+    "close": 12650.0,
+    "volume": 2213.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:42:00",
+    "open": 12649.0,
+    "high": 12650.0,
+    "low": 12648.0,
+    "close": 12650.0,
+    "volume": 626.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:43:00",
+    "open": 12650.0,
+    "high": 12650.0,
+    "low": 12646.0,
+    "close": 12650.0,
+    "volume": 1421.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:44:00",
+    "open": 12650.0,
+    "high": 12652.0,
+    "low": 12649.0,
+    "close": 12650.0,
+    "volume": 2783.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:45:00",
+    "open": 12649.0,
+    "high": 12654.0,
+    "low": 12649.0,
+    "close": 12650.0,
+    "volume": 2146.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:46:00",
+    "open": 12650.0,
+    "high": 12650.0,
+    "low": 12649.0,
+    "close": 12650.0,
+    "volume": 1350.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:47:00",
+    "open": 12650.0,
+    "high": 12653.0,
+    "low": 12649.0,
+    "close": 12650.0,
+    "volume": 738.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:48:00",
+    "open": 12649.0,
+    "high": 12650.0,
+    "low": 12644.0,
+    "close": 12644.0,
+    "volume": 1390.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:49:00",
+    "open": 12642.0,
+    "high": 12647.0,
+    "low": 12623.0,
+    "close": 12625.0,
+    "volume": 1579.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:50:00",
+    "open": 12625.0,
+    "high": 12625.0,
+    "low": 12622.0,
+    "close": 12625.0,
+    "volume": 1964.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:51:00",
+    "open": 12622.0,
+    "high": 12629.0,
+    "low": 12622.0,
+    "close": 12625.0,
+    "volume": 1222.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:52:00",
+    "open": 12624.0,
+    "high": 12625.0,
+    "low": 12624.0,
+    "close": 12625.0,
+    "volume": 3880.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:53:00",
+    "open": 12624.0,
+    "high": 12626.0,
+    "low": 12624.0,
+    "close": 12625.0,
+    "volume": 1667.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:54:00",
+    "open": 12625.0,
+    "high": 12628.0,
+    "low": 12624.0,
+    "close": 12625.0,
+    "volume": 1729.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:55:00",
+    "open": 12624.0,
+    "high": 12627.0,
+    "low": 12624.0,
+    "close": 12625.0,
+    "volume": 941.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:56:00",
+    "open": 12624.0,
+    "high": 12629.0,
+    "low": 12624.0,
+    "close": 12625.0,
+    "volume": 1540.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:57:00",
+    "open": 12625.0,
+    "high": 12629.0,
+    "low": 12624.0,
+    "close": 12625.0,
+    "volume": 6066.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:58:00",
+    "open": 12625.0,
+    "high": 12629.0,
+    "low": 12624.0,
+    "close": 12625.0,
+    "volume": 12988.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T13:59:00",
+    "open": 12625.0,
+    "high": 12626.0,
+    "low": 12612.0,
+    "close": 12616.0,
+    "volume": 2181.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:00:00",
+    "open": 12612.0,
+    "high": 12620.0,
+    "low": 12612.0,
+    "close": 12616.0,
+    "volume": 573.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:01:00",
+    "open": 12614.0,
+    "high": 12618.0,
+    "low": 12596.0,
+    "close": 12600.0,
+    "volume": 3126.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:02:00",
+    "open": 12599.0,
+    "high": 12603.0,
+    "low": 12587.0,
+    "close": 12590.0,
+    "volume": 1350.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:03:00",
+    "open": 12594.0,
+    "high": 12596.0,
+    "low": 12588.0,
+    "close": 12591.0,
+    "volume": 750.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:04:00",
+    "open": 12589.0,
+    "high": 12591.0,
+    "low": 12555.0,
+    "close": 12563.0,
+    "volume": 1917.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:05:00",
+    "open": 12560.0,
+    "high": 12576.0,
+    "low": 12558.0,
+    "close": 12576.0,
+    "volume": 806.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:06:00",
+    "open": 12570.0,
+    "high": 12573.0,
+    "low": 12567.0,
+    "close": 12573.0,
+    "volume": 872.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:07:00",
+    "open": 12572.0,
+    "high": 12580.0,
+    "low": 12570.0,
+    "close": 12575.0,
+    "volume": 884.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:08:00",
+    "open": 12574.0,
+    "high": 12585.0,
+    "low": 12574.0,
+    "close": 12583.0,
+    "volume": 840.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:09:00",
+    "open": 12581.0,
+    "high": 12584.0,
+    "low": 12579.0,
+    "close": 12583.0,
+    "volume": 680.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:10:00",
+    "open": 12581.0,
+    "high": 12591.0,
+    "low": 12579.0,
+    "close": 12590.0,
+    "volume": 1140.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:11:00",
+    "open": 12591.0,
+    "high": 12593.0,
+    "low": 12588.0,
+    "close": 12591.0,
+    "volume": 767.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:12:00",
+    "open": 12589.0,
+    "high": 12600.0,
+    "low": 12589.0,
+    "close": 12600.0,
+    "volume": 1321.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:13:00",
+    "open": 12595.0,
+    "high": 12600.0,
+    "low": 12593.0,
+    "close": 12597.0,
+    "volume": 1038.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:14:00",
+    "open": 12593.0,
+    "high": 12597.0,
+    "low": 12587.0,
+    "close": 12592.0,
+    "volume": 854.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:15:00",
+    "open": 12588.0,
+    "high": 12594.0,
+    "low": 12587.0,
+    "close": 12590.0,
+    "volume": 613.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:16:00",
+    "open": 12590.0,
+    "high": 12591.0,
+    "low": 12583.0,
+    "close": 12585.0,
+    "volume": 732.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:17:00",
+    "open": 12582.0,
+    "high": 12593.0,
+    "low": 12582.0,
+    "close": 12593.0,
+    "volume": 841.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:18:00",
+    "open": 12591.0,
+    "high": 12595.0,
+    "low": 12589.0,
+    "close": 12593.0,
+    "volume": 708.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:19:00",
+    "open": 12591.0,
+    "high": 12598.0,
+    "low": 12591.0,
+    "close": 12597.0,
+    "volume": 859.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:20:00",
+    "open": 12594.0,
+    "high": 12596.0,
+    "low": 12582.0,
+    "close": 12585.0,
+    "volume": 882.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:21:00",
+    "open": 12584.0,
+    "high": 12588.0,
+    "low": 12582.0,
+    "close": 12587.0,
+    "volume": 741.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:22:00",
+    "open": 12585.0,
+    "high": 12592.0,
+    "low": 12585.0,
+    "close": 12589.0,
+    "volume": 734.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:23:00",
+    "open": 12587.0,
+    "high": 12588.0,
+    "low": 12574.0,
+    "close": 12587.0,
+    "volume": 1201.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:24:00",
+    "open": 12581.0,
+    "high": 12589.0,
+    "low": 12580.0,
+    "close": 12588.0,
+    "volume": 1481.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:25:00",
+    "open": 12587.0,
+    "high": 12598.0,
+    "low": 12587.0,
+    "close": 12598.0,
+    "volume": 699.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:26:00",
+    "open": 12594.0,
+    "high": 12600.0,
+    "low": 12594.0,
+    "close": 12599.0,
+    "volume": 879.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:27:00",
+    "open": 12597.0,
+    "high": 12600.0,
+    "low": 12590.0,
+    "close": 12594.0,
+    "volume": 1113.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:28:00",
+    "open": 12594.0,
+    "high": 12600.0,
+    "low": 12589.0,
+    "close": 12599.0,
+    "volume": 611.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:29:00",
+    "open": 12599.0,
+    "high": 12600.0,
+    "low": 12596.0,
+    "close": 12600.0,
+    "volume": 3778.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:30:00",
+    "open": 12599.0,
+    "high": 12600.0,
+    "low": 12598.0,
+    "close": 12600.0,
+    "volume": 1728.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:31:00",
+    "open": 12600.0,
+    "high": 12605.0,
+    "low": 12599.0,
+    "close": 12600.0,
+    "volume": 1512.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:32:00",
+    "open": 12599.0,
+    "high": 12600.0,
+    "low": 12593.0,
+    "close": 12599.0,
+    "volume": 1358.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:33:00",
+    "open": 12593.0,
+    "high": 12600.0,
+    "low": 12589.0,
+    "close": 12599.0,
+    "volume": 839.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:34:00",
+    "open": 12595.0,
+    "high": 12599.0,
+    "low": 12589.0,
+    "close": 12597.0,
+    "volume": 815.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:35:00",
+    "open": 12590.0,
+    "high": 12600.0,
+    "low": 12590.0,
+    "close": 12599.0,
+    "volume": 601.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:36:00",
+    "open": 12595.0,
+    "high": 12599.0,
+    "low": 12593.0,
+    "close": 12599.0,
+    "volume": 855.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:37:00",
+    "open": 12595.0,
+    "high": 12600.0,
+    "low": 12593.0,
+    "close": 12600.0,
+    "volume": 776.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:38:00",
+    "open": 12596.0,
+    "high": 12600.0,
+    "low": 12596.0,
+    "close": 12600.0,
+    "volume": 5279.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:39:00",
+    "open": 12600.0,
+    "high": 12601.0,
+    "low": 12599.0,
+    "close": 12600.0,
+    "volume": 5583.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:40:00",
+    "open": 12599.0,
+    "high": 12619.0,
+    "low": 12599.0,
+    "close": 12609.0,
+    "volume": 11509.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:41:00",
+    "open": 12606.0,
+    "high": 12612.0,
+    "low": 12605.0,
+    "close": 12609.0,
+    "volume": 1425.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:42:00",
+    "open": 12607.0,
+    "high": 12621.0,
+    "low": 12605.0,
+    "close": 12618.0,
+    "volume": 1152.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:43:00",
+    "open": 12617.0,
+    "high": 12619.0,
+    "low": 12609.0,
+    "close": 12616.0,
+    "volume": 2683.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:44:00",
+    "open": 12616.0,
+    "high": 12618.0,
+    "low": 12608.0,
+    "close": 12608.0,
+    "volume": 977.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:45:00",
+    "open": 12610.0,
+    "high": 12620.0,
+    "low": 12595.0,
+    "close": 12600.0,
+    "volume": 4992.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:46:00",
+    "open": 12600.0,
+    "high": 12604.0,
+    "low": 12596.0,
+    "close": 12600.0,
+    "volume": 1639.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:47:00",
+    "open": 12598.0,
+    "high": 12600.0,
+    "low": 12594.0,
+    "close": 12600.0,
+    "volume": 1000.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:48:00",
+    "open": 12600.0,
+    "high": 12600.0,
+    "low": 12599.0,
+    "close": 12600.0,
+    "volume": 8173.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:49:00",
+    "open": 12600.0,
+    "high": 12600.0,
+    "low": 12599.0,
+    "close": 12600.0,
+    "volume": 2456.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:50:00",
+    "open": 12600.0,
+    "high": 12603.0,
+    "low": 12597.0,
+    "close": 12600.0,
+    "volume": 3584.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:51:00",
+    "open": 12600.0,
+    "high": 12600.0,
+    "low": 12593.0,
+    "close": 12594.0,
+    "volume": 2215.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:52:00",
+    "open": 12595.0,
+    "high": 12598.0,
+    "low": 12592.0,
+    "close": 12592.0,
+    "volume": 1853.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:53:00",
+    "open": 12590.0,
+    "high": 12595.0,
+    "low": 12585.0,
+    "close": 12585.0,
+    "volume": 1071.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:54:00",
+    "open": 12588.0,
+    "high": 12594.0,
+    "low": 12585.0,
+    "close": 12593.0,
+    "volume": 1365.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:55:00",
+    "open": 12591.0,
+    "high": 12596.0,
+    "low": 12591.0,
+    "close": 12593.0,
+    "volume": 4172.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:56:00",
+    "open": 12593.0,
+    "high": 12595.0,
+    "low": 12586.0,
+    "close": 12592.0,
+    "volume": 1614.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:57:00",
+    "open": 12592.0,
+    "high": 12592.0,
+    "low": 12583.0,
+    "close": 12587.0,
+    "volume": 1515.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:58:00",
+    "open": 12588.0,
+    "high": 12588.0,
+    "low": 12577.0,
+    "close": 12580.0,
+    "volume": 3554.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T14:59:00",
+    "open": 12580.0,
+    "high": 12582.0,
+    "low": 12577.0,
+    "close": 12579.0,
+    "volume": 7668.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:00:00",
+    "open": 12579.0,
+    "high": 12580.0,
+    "low": 12565.0,
+    "close": 12567.0,
+    "volume": 3427.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:01:00",
+    "open": 12566.0,
+    "high": 12578.0,
+    "low": 12555.0,
+    "close": 12569.0,
+    "volume": 5372.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:02:00",
+    "open": 12577.0,
+    "high": 12580.0,
+    "low": 12573.0,
+    "close": 12579.0,
+    "volume": 4862.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:03:00",
+    "open": 12580.0,
+    "high": 12600.0,
+    "low": 12577.0,
+    "close": 12600.0,
+    "volume": 6991.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:04:00",
+    "open": 12600.0,
+    "high": 12600.0,
+    "low": 12591.0,
+    "close": 12595.0,
+    "volume": 3866.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:05:00",
+    "open": 12595.0,
+    "high": 12600.0,
+    "low": 12590.0,
+    "close": 12600.0,
+    "volume": 6572.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:06:00",
+    "open": 12600.0,
+    "high": 12601.0,
+    "low": 12590.0,
+    "close": 12600.0,
+    "volume": 5504.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:07:00",
+    "open": 12599.0,
+    "high": 12600.0,
+    "low": 12585.0,
+    "close": 12586.0,
+    "volume": 3694.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:08:00",
+    "open": 12591.0,
+    "high": 12595.0,
+    "low": 12588.0,
+    "close": 12589.0,
+    "volume": 2840.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:09:00",
+    "open": 12589.0,
+    "high": 12591.0,
+    "low": 12571.0,
+    "close": 12590.0,
+    "volume": 5560.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:10:00",
+    "open": 12588.0,
+    "high": 12592.0,
+    "low": 12584.0,
+    "close": 12591.0,
+    "volume": 3198.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:11:00",
+    "open": 12591.0,
+    "high": 12599.0,
+    "low": 12588.0,
+    "close": 12595.0,
+    "volume": 2880.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:12:00",
+    "open": 12597.0,
+    "high": 12600.0,
+    "low": 12596.0,
+    "close": 12598.0,
+    "volume": 2265.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:13:00",
+    "open": 12600.0,
+    "high": 12600.0,
+    "low": 12597.0,
+    "close": 12600.0,
+    "volume": 2230.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:14:00",
+    "open": 12600.0,
+    "high": 12600.0,
+    "low": 12596.0,
+    "close": 12600.0,
+    "volume": 3060.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:15:00",
+    "open": 12600.0,
+    "high": 12600.0,
+    "low": 12596.0,
+    "close": 12597.0,
+    "volume": 2557.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:16:00",
+    "open": 12600.0,
+    "high": 12600.0,
+    "low": 12590.0,
+    "close": 12593.0,
+    "volume": 2307.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:17:00",
+    "open": 12593.0,
+    "high": 12594.0,
+    "low": 12586.0,
+    "close": 12591.0,
+    "volume": 2154.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:18:00",
+    "open": 12593.0,
+    "high": 12600.0,
+    "low": 12581.0,
+    "close": 12586.0,
+    "volume": 2743.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:19:00",
+    "open": 12587.0,
+    "high": 12593.0,
+    "low": 12580.0,
+    "close": 12586.0,
+    "volume": 3042.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:20:00",
+    "open": 12589.0,
+    "high": 12593.0,
+    "low": 12575.0,
+    "close": 12592.0,
+    "volume": 5864.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:21:00",
+    "open": 12592.0,
+    "high": 12600.0,
+    "low": 12579.0,
+    "close": 12580.0,
+    "volume": 3193.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:22:00",
+    "open": 12580.0,
+    "high": 12581.0,
+    "low": 12576.0,
+    "close": 12580.0,
+    "volume": 2869.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:23:00",
+    "open": 12581.0,
+    "high": 12581.0,
+    "low": 12575.0,
+    "close": 12581.0,
+    "volume": 3000.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:24:00",
+    "open": 12581.0,
+    "high": 12600.0,
+    "low": 12580.0,
+    "close": 12600.0,
+    "volume": 3146.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:25:00",
+    "open": 12599.0,
+    "high": 12599.0,
+    "low": 12586.0,
+    "close": 12596.0,
+    "volume": 2443.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:26:00",
+    "open": 12595.0,
+    "high": 12600.0,
+    "low": 12589.0,
+    "close": 12598.0,
+    "volume": 1984.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:27:00",
+    "open": 12599.0,
+    "high": 12599.0,
+    "low": 12581.0,
+    "close": 12583.0,
+    "volume": 1927.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:28:00",
+    "open": 12587.0,
+    "high": 12600.0,
+    "low": 12580.0,
+    "close": 12593.0,
+    "volume": 2651.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-27T15:29:00",
+    "open": 12581.0,
+    "high": 12605.0,
+    "low": 12581.0,
+    "close": 12590.0,
+    "volume": 5011.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:15:00",
+    "open": 12758.0,
+    "high": 12758.0,
+    "low": 12666.0,
+    "close": 12701.0,
+    "volume": 4367.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:16:00",
+    "open": 12703.0,
+    "high": 12712.0,
+    "low": 12671.0,
+    "close": 12673.0,
+    "volume": 1544.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:17:00",
+    "open": 12679.0,
+    "high": 12679.0,
+    "low": 12669.0,
+    "close": 12670.0,
+    "volume": 850.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:18:00",
+    "open": 12676.0,
+    "high": 12712.0,
+    "low": 12676.0,
+    "close": 12701.0,
+    "volume": 1144.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:19:00",
+    "open": 12704.0,
+    "high": 12706.0,
+    "low": 12699.0,
+    "close": 12704.0,
+    "volume": 620.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:20:00",
+    "open": 12697.0,
+    "high": 12702.0,
+    "low": 12680.0,
+    "close": 12680.0,
+    "volume": 835.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:21:00",
+    "open": 12679.0,
+    "high": 12682.0,
+    "low": 12678.0,
+    "close": 12680.0,
+    "volume": 292.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:22:00",
+    "open": 12680.0,
+    "high": 12680.0,
+    "low": 12653.0,
+    "close": 12654.0,
+    "volume": 921.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:23:00",
+    "open": 12652.0,
+    "high": 12658.0,
+    "low": 12650.0,
+    "close": 12656.0,
+    "volume": 631.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:24:00",
+    "open": 12658.0,
+    "high": 12672.0,
+    "low": 12652.0,
+    "close": 12669.0,
+    "volume": 516.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:25:00",
+    "open": 12664.0,
+    "high": 12690.0,
+    "low": 12664.0,
+    "close": 12685.0,
+    "volume": 767.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:26:00",
+    "open": 12682.0,
+    "high": 12698.0,
+    "low": 12681.0,
+    "close": 12684.0,
+    "volume": 654.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:27:00",
+    "open": 12681.0,
+    "high": 12684.0,
+    "low": 12665.0,
+    "close": 12665.0,
+    "volume": 610.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:28:00",
+    "open": 12665.0,
+    "high": 12668.0,
+    "low": 12664.0,
+    "close": 12667.0,
+    "volume": 362.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:29:00",
+    "open": 12663.0,
+    "high": 12668.0,
+    "low": 12635.0,
+    "close": 12635.0,
+    "volume": 1600.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:30:00",
+    "open": 12632.0,
+    "high": 12633.0,
+    "low": 12610.0,
+    "close": 12610.0,
+    "volume": 1360.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:31:00",
+    "open": 12610.0,
+    "high": 12636.0,
+    "low": 12610.0,
+    "close": 12631.0,
+    "volume": 579.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:32:00",
+    "open": 12630.0,
+    "high": 12640.0,
+    "low": 12627.0,
+    "close": 12637.0,
+    "volume": 1524.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:33:00",
+    "open": 12637.0,
+    "high": 12641.0,
+    "low": 12626.0,
+    "close": 12626.0,
+    "volume": 247.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:34:00",
+    "open": 12630.0,
+    "high": 12632.0,
+    "low": 12613.0,
+    "close": 12632.0,
+    "volume": 553.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:35:00",
+    "open": 12627.0,
+    "high": 12628.0,
+    "low": 12608.0,
+    "close": 12612.0,
+    "volume": 1191.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:36:00",
+    "open": 12615.0,
+    "high": 12618.0,
+    "low": 12597.0,
+    "close": 12597.0,
+    "volume": 628.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:37:00",
+    "open": 12591.0,
+    "high": 12606.0,
+    "low": 12586.0,
+    "close": 12606.0,
+    "volume": 556.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:38:00",
+    "open": 12606.0,
+    "high": 12606.0,
+    "low": 12594.0,
+    "close": 12594.0,
+    "volume": 444.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:39:00",
+    "open": 12593.0,
+    "high": 12599.0,
+    "low": 12589.0,
+    "close": 12599.0,
+    "volume": 410.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:40:00",
+    "open": 12600.0,
+    "high": 12604.0,
+    "low": 12590.0,
+    "close": 12590.0,
+    "volume": 704.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:41:00",
+    "open": 12594.0,
+    "high": 12594.0,
+    "low": 12578.0,
+    "close": 12580.0,
+    "volume": 444.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:42:00",
+    "open": 12578.0,
+    "high": 12583.0,
+    "low": 12575.0,
+    "close": 12581.0,
+    "volume": 493.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:43:00",
+    "open": 12584.0,
+    "high": 12600.0,
+    "low": 12578.0,
+    "close": 12582.0,
+    "volume": 2591.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:44:00",
+    "open": 12589.0,
+    "high": 12589.0,
+    "low": 12555.0,
+    "close": 12560.0,
+    "volume": 621.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:45:00",
+    "open": 12558.0,
+    "high": 12574.0,
+    "low": 12555.0,
+    "close": 12571.0,
+    "volume": 660.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:46:00",
+    "open": 12568.0,
+    "high": 12574.0,
+    "low": 12560.0,
+    "close": 12566.0,
+    "volume": 392.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:47:00",
+    "open": 12564.0,
+    "high": 12565.0,
+    "low": 12554.0,
+    "close": 12559.0,
+    "volume": 667.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:48:00",
+    "open": 12560.0,
+    "high": 12571.0,
+    "low": 12557.0,
+    "close": 12557.0,
+    "volume": 1422.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:49:00",
+    "open": 12562.0,
+    "high": 12609.0,
+    "low": 12555.0,
+    "close": 12608.0,
+    "volume": 7653.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:50:00",
+    "open": 12604.0,
+    "high": 12620.0,
+    "low": 12604.0,
+    "close": 12612.0,
+    "volume": 1272.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:51:00",
+    "open": 12616.0,
+    "high": 12630.0,
+    "low": 12600.0,
+    "close": 12619.0,
+    "volume": 1061.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:52:00",
+    "open": 12621.0,
+    "high": 12621.0,
+    "low": 12608.0,
+    "close": 12608.0,
+    "volume": 629.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:53:00",
+    "open": 12608.0,
+    "high": 12615.0,
+    "low": 12602.0,
+    "close": 12605.0,
+    "volume": 644.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:54:00",
+    "open": 12610.0,
+    "high": 12624.0,
+    "low": 12607.0,
+    "close": 12622.0,
+    "volume": 739.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:55:00",
+    "open": 12625.0,
+    "high": 12644.0,
+    "low": 12622.0,
+    "close": 12638.0,
+    "volume": 798.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:56:00",
+    "open": 12633.0,
+    "high": 12637.0,
+    "low": 12630.0,
+    "close": 12630.0,
+    "volume": 232.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:57:00",
+    "open": 12630.0,
+    "high": 12640.0,
+    "low": 12630.0,
+    "close": 12632.0,
+    "volume": 848.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:58:00",
+    "open": 12630.0,
+    "high": 12635.0,
+    "low": 12622.0,
+    "close": 12635.0,
+    "volume": 463.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T09:59:00",
+    "open": 12635.0,
+    "high": 12638.0,
+    "low": 12630.0,
+    "close": 12631.0,
+    "volume": 206.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:00:00",
+    "open": 12630.0,
+    "high": 12631.0,
+    "low": 12628.0,
+    "close": 12631.0,
+    "volume": 166.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:01:00",
+    "open": 12631.0,
+    "high": 12631.0,
+    "low": 12623.0,
+    "close": 12629.0,
+    "volume": 1232.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:02:00",
+    "open": 12627.0,
+    "high": 12631.0,
+    "low": 12623.0,
+    "close": 12628.0,
+    "volume": 1270.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:03:00",
+    "open": 12626.0,
+    "high": 12634.0,
+    "low": 12622.0,
+    "close": 12628.0,
+    "volume": 3907.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:04:00",
+    "open": 12624.0,
+    "high": 12633.0,
+    "low": 12623.0,
+    "close": 12628.0,
+    "volume": 632.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:05:00",
+    "open": 12630.0,
+    "high": 12630.0,
+    "low": 12623.0,
+    "close": 12623.0,
+    "volume": 375.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:06:00",
+    "open": 12623.0,
+    "high": 12625.0,
+    "low": 12596.0,
+    "close": 12606.0,
+    "volume": 786.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:07:00",
+    "open": 12607.0,
+    "high": 12624.0,
+    "low": 12601.0,
+    "close": 12622.0,
+    "volume": 498.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:08:00",
+    "open": 12620.0,
+    "high": 12630.0,
+    "low": 12613.0,
+    "close": 12623.0,
+    "volume": 565.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:09:00",
+    "open": 12626.0,
+    "high": 12628.0,
+    "low": 12621.0,
+    "close": 12624.0,
+    "volume": 443.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:10:00",
+    "open": 12621.0,
+    "high": 12623.0,
+    "low": 12614.0,
+    "close": 12615.0,
+    "volume": 431.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:11:00",
+    "open": 12615.0,
+    "high": 12630.0,
+    "low": 12611.0,
+    "close": 12623.0,
+    "volume": 795.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:12:00",
+    "open": 12623.0,
+    "high": 12625.0,
+    "low": 12617.0,
+    "close": 12624.0,
+    "volume": 285.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:13:00",
+    "open": 12624.0,
+    "high": 12625.0,
+    "low": 12620.0,
+    "close": 12623.0,
+    "volume": 265.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:14:00",
+    "open": 12620.0,
+    "high": 12635.0,
+    "low": 12620.0,
+    "close": 12630.0,
+    "volume": 263.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:15:00",
+    "open": 12630.0,
+    "high": 12633.0,
+    "low": 12623.0,
+    "close": 12629.0,
+    "volume": 294.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:16:00",
+    "open": 12629.0,
+    "high": 12630.0,
+    "low": 12618.0,
+    "close": 12620.0,
+    "volume": 330.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:17:00",
+    "open": 12624.0,
+    "high": 12630.0,
+    "low": 12619.0,
+    "close": 12620.0,
+    "volume": 500.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:18:00",
+    "open": 12620.0,
+    "high": 12624.0,
+    "low": 12615.0,
+    "close": 12618.0,
+    "volume": 358.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:19:00",
+    "open": 12618.0,
+    "high": 12628.0,
+    "low": 12609.0,
+    "close": 12628.0,
+    "volume": 598.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:20:00",
+    "open": 12627.0,
+    "high": 12629.0,
+    "low": 12618.0,
+    "close": 12624.0,
+    "volume": 313.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:21:00",
+    "open": 12617.0,
+    "high": 12622.0,
+    "low": 12607.0,
+    "close": 12608.0,
+    "volume": 328.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:22:00",
+    "open": 12608.0,
+    "high": 12619.0,
+    "low": 12607.0,
+    "close": 12610.0,
+    "volume": 308.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:23:00",
+    "open": 12611.0,
+    "high": 12632.0,
+    "low": 12611.0,
+    "close": 12622.0,
+    "volume": 348.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:24:00",
+    "open": 12628.0,
+    "high": 12632.0,
+    "low": 12620.0,
+    "close": 12628.0,
+    "volume": 364.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:25:00",
+    "open": 12628.0,
+    "high": 12635.0,
+    "low": 12625.0,
+    "close": 12634.0,
+    "volume": 360.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:26:00",
+    "open": 12631.0,
+    "high": 12640.0,
+    "low": 12630.0,
+    "close": 12640.0,
+    "volume": 460.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:27:00",
+    "open": 12642.0,
+    "high": 12642.0,
+    "low": 12616.0,
+    "close": 12628.0,
+    "volume": 487.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:28:00",
+    "open": 12628.0,
+    "high": 12640.0,
+    "low": 12624.0,
+    "close": 12637.0,
+    "volume": 240.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:29:00",
+    "open": 12638.0,
+    "high": 12638.0,
+    "low": 12630.0,
+    "close": 12630.0,
+    "volume": 123.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:30:00",
+    "open": 12631.0,
+    "high": 12633.0,
+    "low": 12630.0,
+    "close": 12630.0,
+    "volume": 113.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:31:00",
+    "open": 12632.0,
+    "high": 12635.0,
+    "low": 12630.0,
+    "close": 12630.0,
+    "volume": 259.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:32:00",
+    "open": 12634.0,
+    "high": 12642.0,
+    "low": 12629.0,
+    "close": 12642.0,
+    "volume": 645.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:33:00",
+    "open": 12643.0,
+    "high": 12643.0,
+    "low": 12635.0,
+    "close": 12636.0,
+    "volume": 292.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:34:00",
+    "open": 12641.0,
+    "high": 12643.0,
+    "low": 12638.0,
+    "close": 12640.0,
+    "volume": 110.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:35:00",
+    "open": 12642.0,
+    "high": 12645.0,
+    "low": 12634.0,
+    "close": 12634.0,
+    "volume": 188.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:36:00",
+    "open": 12636.0,
+    "high": 12636.0,
+    "low": 12626.0,
+    "close": 12630.0,
+    "volume": 1235.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:37:00",
+    "open": 12629.0,
+    "high": 12633.0,
+    "low": 12624.0,
+    "close": 12629.0,
+    "volume": 437.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:38:00",
+    "open": 12631.0,
+    "high": 12631.0,
+    "low": 12625.0,
+    "close": 12625.0,
+    "volume": 255.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:39:00",
+    "open": 12627.0,
+    "high": 12627.0,
+    "low": 12607.0,
+    "close": 12607.0,
+    "volume": 443.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:40:00",
+    "open": 12611.0,
+    "high": 12611.0,
+    "low": 12604.0,
+    "close": 12610.0,
+    "volume": 415.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:41:00",
+    "open": 12607.0,
+    "high": 12622.0,
+    "low": 12607.0,
+    "close": 12619.0,
+    "volume": 339.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:42:00",
+    "open": 12615.0,
+    "high": 12625.0,
+    "low": 12615.0,
+    "close": 12615.0,
+    "volume": 253.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:43:00",
+    "open": 12619.0,
+    "high": 12624.0,
+    "low": 12613.0,
+    "close": 12624.0,
+    "volume": 233.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:44:00",
+    "open": 12624.0,
+    "high": 12629.0,
+    "low": 12617.0,
+    "close": 12617.0,
+    "volume": 246.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:45:00",
+    "open": 12623.0,
+    "high": 12628.0,
+    "low": 12618.0,
+    "close": 12628.0,
+    "volume": 251.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:46:00",
+    "open": 12627.0,
+    "high": 12628.0,
+    "low": 12620.0,
+    "close": 12621.0,
+    "volume": 355.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:47:00",
+    "open": 12627.0,
+    "high": 12628.0,
+    "low": 12620.0,
+    "close": 12625.0,
+    "volume": 271.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:48:00",
+    "open": 12625.0,
+    "high": 12628.0,
+    "low": 12625.0,
+    "close": 12625.0,
+    "volume": 237.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:49:00",
+    "open": 12625.0,
+    "high": 12627.0,
+    "low": 12617.0,
+    "close": 12617.0,
+    "volume": 283.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:50:00",
+    "open": 12607.0,
+    "high": 12608.0,
+    "low": 12598.0,
+    "close": 12603.0,
+    "volume": 783.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:51:00",
+    "open": 12603.0,
+    "high": 12615.0,
+    "low": 12596.0,
+    "close": 12600.0,
+    "volume": 3562.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:52:00",
+    "open": 12599.0,
+    "high": 12599.0,
+    "low": 12587.0,
+    "close": 12590.0,
+    "volume": 384.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:53:00",
+    "open": 12589.0,
+    "high": 12590.0,
+    "low": 12589.0,
+    "close": 12589.0,
+    "volume": 447.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:54:00",
+    "open": 12589.0,
+    "high": 12600.0,
+    "low": 12579.0,
+    "close": 12600.0,
+    "volume": 843.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:55:00",
+    "open": 12600.0,
+    "high": 12602.0,
+    "low": 12592.0,
+    "close": 12596.0,
+    "volume": 309.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:56:00",
+    "open": 12597.0,
+    "high": 12607.0,
+    "low": 12588.0,
+    "close": 12604.0,
+    "volume": 498.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:57:00",
+    "open": 12606.0,
+    "high": 12613.0,
+    "low": 12605.0,
+    "close": 12609.0,
+    "volume": 372.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:58:00",
+    "open": 12609.0,
+    "high": 12615.0,
+    "low": 12603.0,
+    "close": 12613.0,
+    "volume": 314.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T10:59:00",
+    "open": 12612.0,
+    "high": 12615.0,
+    "low": 12608.0,
+    "close": 12615.0,
+    "volume": 360.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:00:00",
+    "open": 12614.0,
+    "high": 12616.0,
+    "low": 12607.0,
+    "close": 12609.0,
+    "volume": 406.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:01:00",
+    "open": 12609.0,
+    "high": 12626.0,
+    "low": 12608.0,
+    "close": 12621.0,
+    "volume": 355.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:02:00",
+    "open": 12621.0,
+    "high": 12631.0,
+    "low": 12619.0,
+    "close": 12623.0,
+    "volume": 410.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:03:00",
+    "open": 12622.0,
+    "high": 12625.0,
+    "low": 12616.0,
+    "close": 12623.0,
+    "volume": 301.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:04:00",
+    "open": 12624.0,
+    "high": 12625.0,
+    "low": 12617.0,
+    "close": 12618.0,
+    "volume": 419.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:05:00",
+    "open": 12623.0,
+    "high": 12623.0,
+    "low": 12609.0,
+    "close": 12619.0,
+    "volume": 683.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:06:00",
+    "open": 12619.0,
+    "high": 12622.0,
+    "low": 12613.0,
+    "close": 12620.0,
+    "volume": 550.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:07:00",
+    "open": 12620.0,
+    "high": 12626.0,
+    "low": 12618.0,
+    "close": 12622.0,
+    "volume": 349.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:08:00",
+    "open": 12622.0,
+    "high": 12635.0,
+    "low": 12618.0,
+    "close": 12626.0,
+    "volume": 395.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:09:00",
+    "open": 12626.0,
+    "high": 12630.0,
+    "low": 12622.0,
+    "close": 12625.0,
+    "volume": 355.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:10:00",
+    "open": 12635.0,
+    "high": 12635.0,
+    "low": 12624.0,
+    "close": 12629.0,
+    "volume": 1704.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:11:00",
+    "open": 12629.0,
+    "high": 12633.0,
+    "low": 12625.0,
+    "close": 12626.0,
+    "volume": 544.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:12:00",
+    "open": 12625.0,
+    "high": 12630.0,
+    "low": 12622.0,
+    "close": 12625.0,
+    "volume": 600.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:13:00",
+    "open": 12626.0,
+    "high": 12626.0,
+    "low": 12621.0,
+    "close": 12625.0,
+    "volume": 158.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:14:00",
+    "open": 12625.0,
+    "high": 12625.0,
+    "low": 12603.0,
+    "close": 12609.0,
+    "volume": 513.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:15:00",
+    "open": 12609.0,
+    "high": 12619.0,
+    "low": 12609.0,
+    "close": 12611.0,
+    "volume": 337.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:16:00",
+    "open": 12612.0,
+    "high": 12613.0,
+    "low": 12602.0,
+    "close": 12603.0,
+    "volume": 336.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:17:00",
+    "open": 12605.0,
+    "high": 12615.0,
+    "low": 12604.0,
+    "close": 12612.0,
+    "volume": 786.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:18:00",
+    "open": 12613.0,
+    "high": 12613.0,
+    "low": 12605.0,
+    "close": 12611.0,
+    "volume": 347.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:19:00",
+    "open": 12609.0,
+    "high": 12616.0,
+    "low": 12600.0,
+    "close": 12606.0,
+    "volume": 1679.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:20:00",
+    "open": 12610.0,
+    "high": 12616.0,
+    "low": 12606.0,
+    "close": 12613.0,
+    "volume": 328.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:21:00",
+    "open": 12611.0,
+    "high": 12628.0,
+    "low": 12609.0,
+    "close": 12625.0,
+    "volume": 369.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:22:00",
+    "open": 12624.0,
+    "high": 12632.0,
+    "low": 12622.0,
+    "close": 12630.0,
+    "volume": 321.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:23:00",
+    "open": 12632.0,
+    "high": 12632.0,
+    "low": 12626.0,
+    "close": 12630.0,
+    "volume": 209.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:24:00",
+    "open": 12630.0,
+    "high": 12630.0,
+    "low": 12621.0,
+    "close": 12625.0,
+    "volume": 400.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:25:00",
+    "open": 12621.0,
+    "high": 12629.0,
+    "low": 12620.0,
+    "close": 12625.0,
+    "volume": 978.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:26:00",
+    "open": 12625.0,
+    "high": 12626.0,
+    "low": 12617.0,
+    "close": 12617.0,
+    "volume": 545.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:27:00",
+    "open": 12622.0,
+    "high": 12623.0,
+    "low": 12615.0,
+    "close": 12615.0,
+    "volume": 420.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:28:00",
+    "open": 12617.0,
+    "high": 12625.0,
+    "low": 12617.0,
+    "close": 12621.0,
+    "volume": 341.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:29:00",
+    "open": 12622.0,
+    "high": 12633.0,
+    "low": 12622.0,
+    "close": 12630.0,
+    "volume": 484.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:30:00",
+    "open": 12630.0,
+    "high": 12634.0,
+    "low": 12626.0,
+    "close": 12626.0,
+    "volume": 1116.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:31:00",
+    "open": 12628.0,
+    "high": 12630.0,
+    "low": 12625.0,
+    "close": 12625.0,
+    "volume": 282.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:32:00",
+    "open": 12627.0,
+    "high": 12631.0,
+    "low": 12627.0,
+    "close": 12630.0,
+    "volume": 386.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:33:00",
+    "open": 12630.0,
+    "high": 12631.0,
+    "low": 12623.0,
+    "close": 12629.0,
+    "volume": 265.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:34:00",
+    "open": 12627.0,
+    "high": 12630.0,
+    "low": 12601.0,
+    "close": 12601.0,
+    "volume": 511.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:35:00",
+    "open": 12603.0,
+    "high": 12604.0,
+    "low": 12594.0,
+    "close": 12602.0,
+    "volume": 653.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:36:00",
+    "open": 12603.0,
+    "high": 12621.0,
+    "low": 12602.0,
+    "close": 12616.0,
+    "volume": 527.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:37:00",
+    "open": 12614.0,
+    "high": 12618.0,
+    "low": 12610.0,
+    "close": 12616.0,
+    "volume": 306.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:38:00",
+    "open": 12618.0,
+    "high": 12621.0,
+    "low": 12612.0,
+    "close": 12620.0,
+    "volume": 383.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:39:00",
+    "open": 12618.0,
+    "high": 12620.0,
+    "low": 12614.0,
+    "close": 12616.0,
+    "volume": 310.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:40:00",
+    "open": 12618.0,
+    "high": 12626.0,
+    "low": 12616.0,
+    "close": 12626.0,
+    "volume": 503.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:41:00",
+    "open": 12625.0,
+    "high": 12625.0,
+    "low": 12619.0,
+    "close": 12622.0,
+    "volume": 361.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:42:00",
+    "open": 12622.0,
+    "high": 12625.0,
+    "low": 12617.0,
+    "close": 12622.0,
+    "volume": 343.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:43:00",
+    "open": 12620.0,
+    "high": 12621.0,
+    "low": 12615.0,
+    "close": 12617.0,
+    "volume": 390.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:44:00",
+    "open": 12620.0,
+    "high": 12620.0,
+    "low": 12614.0,
+    "close": 12620.0,
+    "volume": 352.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:45:00",
+    "open": 12619.0,
+    "high": 12620.0,
+    "low": 12611.0,
+    "close": 12616.0,
+    "volume": 359.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:46:00",
+    "open": 12616.0,
+    "high": 12624.0,
+    "low": 12616.0,
+    "close": 12619.0,
+    "volume": 474.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:47:00",
+    "open": 12619.0,
+    "high": 12623.0,
+    "low": 12609.0,
+    "close": 12617.0,
+    "volume": 610.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:48:00",
+    "open": 12621.0,
+    "high": 12623.0,
+    "low": 12616.0,
+    "close": 12619.0,
+    "volume": 231.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:49:00",
+    "open": 12619.0,
+    "high": 12622.0,
+    "low": 12618.0,
+    "close": 12619.0,
+    "volume": 338.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:50:00",
+    "open": 12619.0,
+    "high": 12623.0,
+    "low": 12615.0,
+    "close": 12617.0,
+    "volume": 544.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:51:00",
+    "open": 12622.0,
+    "high": 12622.0,
+    "low": 12613.0,
+    "close": 12617.0,
+    "volume": 286.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:52:00",
+    "open": 12620.0,
+    "high": 12622.0,
+    "low": 12617.0,
+    "close": 12620.0,
+    "volume": 318.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:53:00",
+    "open": 12620.0,
+    "high": 12622.0,
+    "low": 12618.0,
+    "close": 12621.0,
+    "volume": 311.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:54:00",
+    "open": 12620.0,
+    "high": 12621.0,
+    "low": 12596.0,
+    "close": 12599.0,
+    "volume": 857.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:55:00",
+    "open": 12603.0,
+    "high": 12603.0,
+    "low": 12587.0,
+    "close": 12587.0,
+    "volume": 497.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:56:00",
+    "open": 12587.0,
+    "high": 12593.0,
+    "low": 12583.0,
+    "close": 12587.0,
+    "volume": 322.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:57:00",
+    "open": 12588.0,
+    "high": 12593.0,
+    "low": 12585.0,
+    "close": 12585.0,
+    "volume": 342.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:58:00",
+    "open": 12589.0,
+    "high": 12589.0,
+    "low": 12570.0,
+    "close": 12571.0,
+    "volume": 326.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T11:59:00",
+    "open": 12573.0,
+    "high": 12578.0,
+    "low": 12570.0,
+    "close": 12572.0,
+    "volume": 258.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:00:00",
+    "open": 12570.0,
+    "high": 12581.0,
+    "low": 12570.0,
+    "close": 12574.0,
+    "volume": 239.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:01:00",
+    "open": 12576.0,
+    "high": 12582.0,
+    "low": 12575.0,
+    "close": 12582.0,
+    "volume": 305.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:02:00",
+    "open": 12582.0,
+    "high": 12586.0,
+    "low": 12581.0,
+    "close": 12583.0,
+    "volume": 151.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:03:00",
+    "open": 12586.0,
+    "high": 12598.0,
+    "low": 12585.0,
+    "close": 12585.0,
+    "volume": 264.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:04:00",
+    "open": 12585.0,
+    "high": 12596.0,
+    "low": 12585.0,
+    "close": 12596.0,
+    "volume": 179.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:05:00",
+    "open": 12596.0,
+    "high": 12596.0,
+    "low": 12585.0,
+    "close": 12585.0,
+    "volume": 354.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:06:00",
+    "open": 12589.0,
+    "high": 12589.0,
+    "low": 12580.0,
+    "close": 12580.0,
+    "volume": 273.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:07:00",
+    "open": 12587.0,
+    "high": 12602.0,
+    "low": 12587.0,
+    "close": 12590.0,
+    "volume": 239.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:08:00",
+    "open": 12595.0,
+    "high": 12598.0,
+    "low": 12592.0,
+    "close": 12594.0,
+    "volume": 178.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:09:00",
+    "open": 12598.0,
+    "high": 12605.0,
+    "low": 12594.0,
+    "close": 12594.0,
+    "volume": 293.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:10:00",
+    "open": 12594.0,
+    "high": 12603.0,
+    "low": 12592.0,
+    "close": 12593.0,
+    "volume": 219.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:11:00",
+    "open": 12592.0,
+    "high": 12599.0,
+    "low": 12591.0,
+    "close": 12597.0,
+    "volume": 226.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:12:00",
+    "open": 12594.0,
+    "high": 12596.0,
+    "low": 12590.0,
+    "close": 12596.0,
+    "volume": 143.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:13:00",
+    "open": 12597.0,
+    "high": 12600.0,
+    "low": 12596.0,
+    "close": 12599.0,
+    "volume": 252.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:14:00",
+    "open": 12599.0,
+    "high": 12603.0,
+    "low": 12597.0,
+    "close": 12599.0,
+    "volume": 182.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:15:00",
+    "open": 12598.0,
+    "high": 12600.0,
+    "low": 12592.0,
+    "close": 12593.0,
+    "volume": 184.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:16:00",
+    "open": 12593.0,
+    "high": 12595.0,
+    "low": 12592.0,
+    "close": 12594.0,
+    "volume": 248.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:17:00",
+    "open": 12596.0,
+    "high": 12599.0,
+    "low": 12592.0,
+    "close": 12599.0,
+    "volume": 549.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:18:00",
+    "open": 12593.0,
+    "high": 12598.0,
+    "low": 12590.0,
+    "close": 12593.0,
+    "volume": 359.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:19:00",
+    "open": 12596.0,
+    "high": 12599.0,
+    "low": 12596.0,
+    "close": 12598.0,
+    "volume": 234.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:20:00",
+    "open": 12599.0,
+    "high": 12612.0,
+    "low": 12595.0,
+    "close": 12604.0,
+    "volume": 1054.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:21:00",
+    "open": 12602.0,
+    "high": 12617.0,
+    "low": 12599.0,
+    "close": 12599.0,
+    "volume": 727.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:22:00",
+    "open": 12603.0,
+    "high": 12605.0,
+    "low": 12599.0,
+    "close": 12600.0,
+    "volume": 338.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:23:00",
+    "open": 12603.0,
+    "high": 12617.0,
+    "low": 12602.0,
+    "close": 12617.0,
+    "volume": 328.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:24:00",
+    "open": 12617.0,
+    "high": 12620.0,
+    "low": 12607.0,
+    "close": 12609.0,
+    "volume": 328.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:25:00",
+    "open": 12610.0,
+    "high": 12615.0,
+    "low": 12607.0,
+    "close": 12607.0,
+    "volume": 327.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:26:00",
+    "open": 12608.0,
+    "high": 12614.0,
+    "low": 12599.0,
+    "close": 12609.0,
+    "volume": 841.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:27:00",
+    "open": 12612.0,
+    "high": 12616.0,
+    "low": 12607.0,
+    "close": 12614.0,
+    "volume": 305.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:28:00",
+    "open": 12616.0,
+    "high": 12617.0,
+    "low": 12607.0,
+    "close": 12615.0,
+    "volume": 287.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:29:00",
+    "open": 12615.0,
+    "high": 12615.0,
+    "low": 12603.0,
+    "close": 12609.0,
+    "volume": 393.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:30:00",
+    "open": 12608.0,
+    "high": 12615.0,
+    "low": 12608.0,
+    "close": 12610.0,
+    "volume": 242.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:31:00",
+    "open": 12613.0,
+    "high": 12613.0,
+    "low": 12604.0,
+    "close": 12607.0,
+    "volume": 227.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:32:00",
+    "open": 12604.0,
+    "high": 12608.0,
+    "low": 12604.0,
+    "close": 12606.0,
+    "volume": 286.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:33:00",
+    "open": 12607.0,
+    "high": 12608.0,
+    "low": 12606.0,
+    "close": 12608.0,
+    "volume": 332.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:34:00",
+    "open": 12606.0,
+    "high": 12607.0,
+    "low": 12604.0,
+    "close": 12606.0,
+    "volume": 257.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:35:00",
+    "open": 12607.0,
+    "high": 12610.0,
+    "low": 12606.0,
+    "close": 12608.0,
+    "volume": 242.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:36:00",
+    "open": 12610.0,
+    "high": 12614.0,
+    "low": 12608.0,
+    "close": 12608.0,
+    "volume": 301.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:37:00",
+    "open": 12607.0,
+    "high": 12610.0,
+    "low": 12604.0,
+    "close": 12610.0,
+    "volume": 241.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:38:00",
+    "open": 12614.0,
+    "high": 12622.0,
+    "low": 12607.0,
+    "close": 12611.0,
+    "volume": 905.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:39:00",
+    "open": 12611.0,
+    "high": 12616.0,
+    "low": 12610.0,
+    "close": 12616.0,
+    "volume": 274.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:40:00",
+    "open": 12616.0,
+    "high": 12618.0,
+    "low": 12609.0,
+    "close": 12612.0,
+    "volume": 681.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:41:00",
+    "open": 12611.0,
+    "high": 12615.0,
+    "low": 12608.0,
+    "close": 12615.0,
+    "volume": 305.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:42:00",
+    "open": 12615.0,
+    "high": 12617.0,
+    "low": 12610.0,
+    "close": 12611.0,
+    "volume": 463.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:43:00",
+    "open": 12615.0,
+    "high": 12616.0,
+    "low": 12611.0,
+    "close": 12614.0,
+    "volume": 410.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:44:00",
+    "open": 12613.0,
+    "high": 12615.0,
+    "low": 12612.0,
+    "close": 12615.0,
+    "volume": 248.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:45:00",
+    "open": 12613.0,
+    "high": 12615.0,
+    "low": 12602.0,
+    "close": 12608.0,
+    "volume": 344.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:46:00",
+    "open": 12608.0,
+    "high": 12616.0,
+    "low": 12608.0,
+    "close": 12616.0,
+    "volume": 294.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:47:00",
+    "open": 12616.0,
+    "high": 12641.0,
+    "low": 12616.0,
+    "close": 12641.0,
+    "volume": 641.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:48:00",
+    "open": 12643.0,
+    "high": 12643.0,
+    "low": 12637.0,
+    "close": 12640.0,
+    "volume": 232.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:49:00",
+    "open": 12640.0,
+    "high": 12641.0,
+    "low": 12638.0,
+    "close": 12640.0,
+    "volume": 193.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:50:00",
+    "open": 12640.0,
+    "high": 12645.0,
+    "low": 12634.0,
+    "close": 12642.0,
+    "volume": 538.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:51:00",
+    "open": 12645.0,
+    "high": 12658.0,
+    "low": 12644.0,
+    "close": 12650.0,
+    "volume": 484.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:52:00",
+    "open": 12654.0,
+    "high": 12658.0,
+    "low": 12649.0,
+    "close": 12653.0,
+    "volume": 228.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:53:00",
+    "open": 12656.0,
+    "high": 12656.0,
+    "low": 12637.0,
+    "close": 12644.0,
+    "volume": 264.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:54:00",
+    "open": 12645.0,
+    "high": 12647.0,
+    "low": 12641.0,
+    "close": 12642.0,
+    "volume": 141.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:55:00",
+    "open": 12645.0,
+    "high": 12645.0,
+    "low": 12629.0,
+    "close": 12634.0,
+    "volume": 350.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:56:00",
+    "open": 12634.0,
+    "high": 12645.0,
+    "low": 12629.0,
+    "close": 12644.0,
+    "volume": 521.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:57:00",
+    "open": 12640.0,
+    "high": 12645.0,
+    "low": 12635.0,
+    "close": 12638.0,
+    "volume": 116.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:58:00",
+    "open": 12639.0,
+    "high": 12639.0,
+    "low": 12636.0,
+    "close": 12637.0,
+    "volume": 115.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T12:59:00",
+    "open": 12637.0,
+    "high": 12638.0,
+    "low": 12630.0,
+    "close": 12632.0,
+    "volume": 129.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:00:00",
+    "open": 12632.0,
+    "high": 12636.0,
+    "low": 12629.0,
+    "close": 12634.0,
+    "volume": 218.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:01:00",
+    "open": 12636.0,
+    "high": 12637.0,
+    "low": 12634.0,
+    "close": 12635.0,
+    "volume": 72.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:02:00",
+    "open": 12636.0,
+    "high": 12639.0,
+    "low": 12635.0,
+    "close": 12639.0,
+    "volume": 108.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:03:00",
+    "open": 12639.0,
+    "high": 12639.0,
+    "low": 12632.0,
+    "close": 12634.0,
+    "volume": 218.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:04:00",
+    "open": 12634.0,
+    "high": 12637.0,
+    "low": 12630.0,
+    "close": 12635.0,
+    "volume": 115.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:05:00",
+    "open": 12634.0,
+    "high": 12636.0,
+    "low": 12630.0,
+    "close": 12635.0,
+    "volume": 142.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:06:00",
+    "open": 12635.0,
+    "high": 12635.0,
+    "low": 12634.0,
+    "close": 12635.0,
+    "volume": 102.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:07:00",
+    "open": 12635.0,
+    "high": 12635.0,
+    "low": 12634.0,
+    "close": 12635.0,
+    "volume": 106.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:08:00",
+    "open": 12635.0,
+    "high": 12637.0,
+    "low": 12634.0,
+    "close": 12634.0,
+    "volume": 341.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:09:00",
+    "open": 12636.0,
+    "high": 12637.0,
+    "low": 12634.0,
+    "close": 12634.0,
+    "volume": 182.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:10:00",
+    "open": 12635.0,
+    "high": 12635.0,
+    "low": 12628.0,
+    "close": 12628.0,
+    "volume": 319.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:11:00",
+    "open": 12630.0,
+    "high": 12632.0,
+    "low": 12628.0,
+    "close": 12632.0,
+    "volume": 172.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:12:00",
+    "open": 12632.0,
+    "high": 12632.0,
+    "low": 12630.0,
+    "close": 12632.0,
+    "volume": 80.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:13:00",
+    "open": 12632.0,
+    "high": 12632.0,
+    "low": 12620.0,
+    "close": 12622.0,
+    "volume": 706.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:14:00",
+    "open": 12622.0,
+    "high": 12630.0,
+    "low": 12622.0,
+    "close": 12630.0,
+    "volume": 224.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:15:00",
+    "open": 12630.0,
+    "high": 12630.0,
+    "low": 12625.0,
+    "close": 12626.0,
+    "volume": 204.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:16:00",
+    "open": 12626.0,
+    "high": 12629.0,
+    "low": 12625.0,
+    "close": 12627.0,
+    "volume": 119.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:17:00",
+    "open": 12627.0,
+    "high": 12630.0,
+    "low": 12625.0,
+    "close": 12625.0,
+    "volume": 279.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:18:00",
+    "open": 12624.0,
+    "high": 12624.0,
+    "low": 12621.0,
+    "close": 12621.0,
+    "volume": 541.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:19:00",
+    "open": 12622.0,
+    "high": 12624.0,
+    "low": 12618.0,
+    "close": 12621.0,
+    "volume": 426.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:20:00",
+    "open": 12620.0,
+    "high": 12624.0,
+    "low": 12619.0,
+    "close": 12622.0,
+    "volume": 257.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:21:00",
+    "open": 12622.0,
+    "high": 12624.0,
+    "low": 12621.0,
+    "close": 12622.0,
+    "volume": 188.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:22:00",
+    "open": 12622.0,
+    "high": 12626.0,
+    "low": 12621.0,
+    "close": 12626.0,
+    "volume": 155.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:23:00",
+    "open": 12626.0,
+    "high": 12627.0,
+    "low": 12621.0,
+    "close": 12624.0,
+    "volume": 291.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:24:00",
+    "open": 12623.0,
+    "high": 12635.0,
+    "low": 12623.0,
+    "close": 12633.0,
+    "volume": 485.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:25:00",
+    "open": 12635.0,
+    "high": 12635.0,
+    "low": 12629.0,
+    "close": 12632.0,
+    "volume": 220.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:26:00",
+    "open": 12633.0,
+    "high": 12633.0,
+    "low": 12627.0,
+    "close": 12630.0,
+    "volume": 190.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:27:00",
+    "open": 12630.0,
+    "high": 12637.0,
+    "low": 12629.0,
+    "close": 12633.0,
+    "volume": 192.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:28:00",
+    "open": 12637.0,
+    "high": 12637.0,
+    "low": 12626.0,
+    "close": 12627.0,
+    "volume": 294.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:29:00",
+    "open": 12628.0,
+    "high": 12631.0,
+    "low": 12616.0,
+    "close": 12631.0,
+    "volume": 612.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:30:00",
+    "open": 12629.0,
+    "high": 12635.0,
+    "low": 12629.0,
+    "close": 12632.0,
+    "volume": 323.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:31:00",
+    "open": 12630.0,
+    "high": 12636.0,
+    "low": 12626.0,
+    "close": 12629.0,
+    "volume": 239.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:32:00",
+    "open": 12629.0,
+    "high": 12629.0,
+    "low": 12627.0,
+    "close": 12629.0,
+    "volume": 310.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:33:00",
+    "open": 12629.0,
+    "high": 12636.0,
+    "low": 12628.0,
+    "close": 12635.0,
+    "volume": 473.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:34:00",
+    "open": 12636.0,
+    "high": 12637.0,
+    "low": 12633.0,
+    "close": 12634.0,
+    "volume": 234.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:35:00",
+    "open": 12634.0,
+    "high": 12637.0,
+    "low": 12633.0,
+    "close": 12636.0,
+    "volume": 134.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:36:00",
+    "open": 12637.0,
+    "high": 12638.0,
+    "low": 12634.0,
+    "close": 12634.0,
+    "volume": 255.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:37:00",
+    "open": 12638.0,
+    "high": 12638.0,
+    "low": 12634.0,
+    "close": 12636.0,
+    "volume": 161.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:38:00",
+    "open": 12638.0,
+    "high": 12638.0,
+    "low": 12634.0,
+    "close": 12637.0,
+    "volume": 114.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:39:00",
+    "open": 12637.0,
+    "high": 12637.0,
+    "low": 12634.0,
+    "close": 12635.0,
+    "volume": 113.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:40:00",
+    "open": 12637.0,
+    "high": 12637.0,
+    "low": 12634.0,
+    "close": 12635.0,
+    "volume": 486.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:41:00",
+    "open": 12637.0,
+    "high": 12655.0,
+    "low": 12634.0,
+    "close": 12655.0,
+    "volume": 2097.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:42:00",
+    "open": 12656.0,
+    "high": 12665.0,
+    "low": 12656.0,
+    "close": 12659.0,
+    "volume": 589.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:43:00",
+    "open": 12658.0,
+    "high": 12665.0,
+    "low": 12658.0,
+    "close": 12665.0,
+    "volume": 457.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:44:00",
+    "open": 12665.0,
+    "high": 12685.0,
+    "low": 12664.0,
+    "close": 12683.0,
+    "volume": 795.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:45:00",
+    "open": 12683.0,
+    "high": 12684.0,
+    "low": 12673.0,
+    "close": 12680.0,
+    "volume": 380.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:46:00",
+    "open": 12682.0,
+    "high": 12682.0,
+    "low": 12670.0,
+    "close": 12677.0,
+    "volume": 229.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:47:00",
+    "open": 12676.0,
+    "high": 12687.0,
+    "low": 12675.0,
+    "close": 12686.0,
+    "volume": 352.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:48:00",
+    "open": 12686.0,
+    "high": 12690.0,
+    "low": 12685.0,
+    "close": 12690.0,
+    "volume": 443.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:49:00",
+    "open": 12690.0,
+    "high": 12711.0,
+    "low": 12690.0,
+    "close": 12703.0,
+    "volume": 1727.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:50:00",
+    "open": 12702.0,
+    "high": 12715.0,
+    "low": 12701.0,
+    "close": 12715.0,
+    "volume": 297.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:51:00",
+    "open": 12715.0,
+    "high": 12715.0,
+    "low": 12711.0,
+    "close": 12711.0,
+    "volume": 366.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:52:00",
+    "open": 12712.0,
+    "high": 12713.0,
+    "low": 12705.0,
+    "close": 12712.0,
+    "volume": 352.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:53:00",
+    "open": 12712.0,
+    "high": 12712.0,
+    "low": 12702.0,
+    "close": 12707.0,
+    "volume": 408.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:54:00",
+    "open": 12707.0,
+    "high": 12711.0,
+    "low": 12707.0,
+    "close": 12710.0,
+    "volume": 320.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:55:00",
+    "open": 12710.0,
+    "high": 12724.0,
+    "low": 12709.0,
+    "close": 12717.0,
+    "volume": 1693.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:56:00",
+    "open": 12717.0,
+    "high": 12719.0,
+    "low": 12707.0,
+    "close": 12713.0,
+    "volume": 322.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:57:00",
+    "open": 12713.0,
+    "high": 12721.0,
+    "low": 12706.0,
+    "close": 12708.0,
+    "volume": 785.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:58:00",
+    "open": 12708.0,
+    "high": 12709.0,
+    "low": 12701.0,
+    "close": 12706.0,
+    "volume": 360.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T13:59:00",
+    "open": 12706.0,
+    "high": 12713.0,
+    "low": 12706.0,
+    "close": 12713.0,
+    "volume": 131.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:00:00",
+    "open": 12712.0,
+    "high": 12717.0,
+    "low": 12706.0,
+    "close": 12707.0,
+    "volume": 436.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:01:00",
+    "open": 12704.0,
+    "high": 12715.0,
+    "low": 12704.0,
+    "close": 12715.0,
+    "volume": 169.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:02:00",
+    "open": 12714.0,
+    "high": 12717.0,
+    "low": 12703.0,
+    "close": 12711.0,
+    "volume": 526.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:03:00",
+    "open": 12711.0,
+    "high": 12714.0,
+    "low": 12706.0,
+    "close": 12709.0,
+    "volume": 273.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:04:00",
+    "open": 12706.0,
+    "high": 12709.0,
+    "low": 12690.0,
+    "close": 12694.0,
+    "volume": 425.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:05:00",
+    "open": 12693.0,
+    "high": 12696.0,
+    "low": 12687.0,
+    "close": 12687.0,
+    "volume": 765.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:06:00",
+    "open": 12684.0,
+    "high": 12684.0,
+    "low": 12671.0,
+    "close": 12671.0,
+    "volume": 793.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:07:00",
+    "open": 12674.0,
+    "high": 12685.0,
+    "low": 12670.0,
+    "close": 12670.0,
+    "volume": 1801.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:08:00",
+    "open": 12670.0,
+    "high": 12671.0,
+    "low": 12656.0,
+    "close": 12661.0,
+    "volume": 979.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:09:00",
+    "open": 12659.0,
+    "high": 12661.0,
+    "low": 12650.0,
+    "close": 12650.0,
+    "volume": 516.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:10:00",
+    "open": 12649.0,
+    "high": 12661.0,
+    "low": 12645.0,
+    "close": 12661.0,
+    "volume": 1269.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:11:00",
+    "open": 12657.0,
+    "high": 12667.0,
+    "low": 12655.0,
+    "close": 12667.0,
+    "volume": 378.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:12:00",
+    "open": 12666.0,
+    "high": 12676.0,
+    "low": 12666.0,
+    "close": 12671.0,
+    "volume": 262.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:13:00",
+    "open": 12672.0,
+    "high": 12672.0,
+    "low": 12662.0,
+    "close": 12662.0,
+    "volume": 245.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:14:00",
+    "open": 12662.0,
+    "high": 12666.0,
+    "low": 12662.0,
+    "close": 12666.0,
+    "volume": 178.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:15:00",
+    "open": 12665.0,
+    "high": 12667.0,
+    "low": 12662.0,
+    "close": 12667.0,
+    "volume": 254.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:16:00",
+    "open": 12666.0,
+    "high": 12670.0,
+    "low": 12664.0,
+    "close": 12670.0,
+    "volume": 238.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:17:00",
+    "open": 12668.0,
+    "high": 12675.0,
+    "low": 12668.0,
+    "close": 12675.0,
+    "volume": 305.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:18:00",
+    "open": 12674.0,
+    "high": 12685.0,
+    "low": 12674.0,
+    "close": 12685.0,
+    "volume": 800.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:19:00",
+    "open": 12682.0,
+    "high": 12688.0,
+    "low": 12672.0,
+    "close": 12681.0,
+    "volume": 529.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:20:00",
+    "open": 12678.0,
+    "high": 12682.0,
+    "low": 12672.0,
+    "close": 12679.0,
+    "volume": 357.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:21:00",
+    "open": 12677.0,
+    "high": 12684.0,
+    "low": 12676.0,
+    "close": 12684.0,
+    "volume": 536.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:22:00",
+    "open": 12684.0,
+    "high": 12685.0,
+    "low": 12679.0,
+    "close": 12681.0,
+    "volume": 503.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:23:00",
+    "open": 12681.0,
+    "high": 12687.0,
+    "low": 12681.0,
+    "close": 12687.0,
+    "volume": 340.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:24:00",
+    "open": 12685.0,
+    "high": 12689.0,
+    "low": 12677.0,
+    "close": 12689.0,
+    "volume": 640.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:25:00",
+    "open": 12688.0,
+    "high": 12692.0,
+    "low": 12687.0,
+    "close": 12692.0,
+    "volume": 504.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:26:00",
+    "open": 12690.0,
+    "high": 12695.0,
+    "low": 12690.0,
+    "close": 12695.0,
+    "volume": 582.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:27:00",
+    "open": 12695.0,
+    "high": 12699.0,
+    "low": 12686.0,
+    "close": 12693.0,
+    "volume": 692.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:28:00",
+    "open": 12692.0,
+    "high": 12699.0,
+    "low": 12692.0,
+    "close": 12699.0,
+    "volume": 567.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:29:00",
+    "open": 12697.0,
+    "high": 12711.0,
+    "low": 12697.0,
+    "close": 12710.0,
+    "volume": 962.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:30:00",
+    "open": 12709.0,
+    "high": 12711.0,
+    "low": 12699.0,
+    "close": 12710.0,
+    "volume": 1332.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:31:00",
+    "open": 12711.0,
+    "high": 12712.0,
+    "low": 12708.0,
+    "close": 12712.0,
+    "volume": 1116.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:32:00",
+    "open": 12711.0,
+    "high": 12717.0,
+    "low": 12711.0,
+    "close": 12717.0,
+    "volume": 1665.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:33:00",
+    "open": 12716.0,
+    "high": 12719.0,
+    "low": 12708.0,
+    "close": 12713.0,
+    "volume": 1209.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:34:00",
+    "open": 12712.0,
+    "high": 12715.0,
+    "low": 12710.0,
+    "close": 12714.0,
+    "volume": 1530.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:35:00",
+    "open": 12715.0,
+    "high": 12718.0,
+    "low": 12707.0,
+    "close": 12712.0,
+    "volume": 1258.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:36:00",
+    "open": 12712.0,
+    "high": 12719.0,
+    "low": 12711.0,
+    "close": 12717.0,
+    "volume": 1948.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:37:00",
+    "open": 12717.0,
+    "high": 12719.0,
+    "low": 12705.0,
+    "close": 12706.0,
+    "volume": 1707.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:38:00",
+    "open": 12707.0,
+    "high": 12707.0,
+    "low": 12697.0,
+    "close": 12699.0,
+    "volume": 667.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:39:00",
+    "open": 12700.0,
+    "high": 12709.0,
+    "low": 12700.0,
+    "close": 12709.0,
+    "volume": 1046.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:40:00",
+    "open": 12709.0,
+    "high": 12714.0,
+    "low": 12709.0,
+    "close": 12713.0,
+    "volume": 900.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:41:00",
+    "open": 12715.0,
+    "high": 12715.0,
+    "low": 12703.0,
+    "close": 12711.0,
+    "volume": 1084.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:42:00",
+    "open": 12712.0,
+    "high": 12713.0,
+    "low": 12703.0,
+    "close": 12709.0,
+    "volume": 858.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:43:00",
+    "open": 12709.0,
+    "high": 12711.0,
+    "low": 12707.0,
+    "close": 12710.0,
+    "volume": 1084.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:44:00",
+    "open": 12709.0,
+    "high": 12710.0,
+    "low": 12701.0,
+    "close": 12708.0,
+    "volume": 819.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:45:00",
+    "open": 12709.0,
+    "high": 12709.0,
+    "low": 12694.0,
+    "close": 12694.0,
+    "volume": 1592.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:46:00",
+    "open": 12688.0,
+    "high": 12699.0,
+    "low": 12686.0,
+    "close": 12691.0,
+    "volume": 2462.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:47:00",
+    "open": 12697.0,
+    "high": 12701.0,
+    "low": 12689.0,
+    "close": 12691.0,
+    "volume": 3174.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:48:00",
+    "open": 12689.0,
+    "high": 12691.0,
+    "low": 12685.0,
+    "close": 12688.0,
+    "volume": 3516.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:49:00",
+    "open": 12689.0,
+    "high": 12697.0,
+    "low": 12688.0,
+    "close": 12695.0,
+    "volume": 5988.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:50:00",
+    "open": 12694.0,
+    "high": 12699.0,
+    "low": 12690.0,
+    "close": 12693.0,
+    "volume": 12375.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:51:00",
+    "open": 12694.0,
+    "high": 12697.0,
+    "low": 12693.0,
+    "close": 12697.0,
+    "volume": 1165.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:52:00",
+    "open": 12697.0,
+    "high": 12703.0,
+    "low": 12687.0,
+    "close": 12694.0,
+    "volume": 1096.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:53:00",
+    "open": 12695.0,
+    "high": 12695.0,
+    "low": 12689.0,
+    "close": 12694.0,
+    "volume": 756.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:54:00",
+    "open": 12693.0,
+    "high": 12695.0,
+    "low": 12692.0,
+    "close": 12693.0,
+    "volume": 548.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:55:00",
+    "open": 12694.0,
+    "high": 12694.0,
+    "low": 12689.0,
+    "close": 12693.0,
+    "volume": 508.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:56:00",
+    "open": 12693.0,
+    "high": 12697.0,
+    "low": 12692.0,
+    "close": 12697.0,
+    "volume": 535.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:57:00",
+    "open": 12697.0,
+    "high": 12704.0,
+    "low": 12695.0,
+    "close": 12704.0,
+    "volume": 7203.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:58:00",
+    "open": 12704.0,
+    "high": 12715.0,
+    "low": 12702.0,
+    "close": 12703.0,
+    "volume": 2544.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T14:59:00",
+    "open": 12707.0,
+    "high": 12710.0,
+    "low": 12703.0,
+    "close": 12709.0,
+    "volume": 467.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:00:00",
+    "open": 12708.0,
+    "high": 12709.0,
+    "low": 12697.0,
+    "close": 12698.0,
+    "volume": 1236.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:01:00",
+    "open": 12699.0,
+    "high": 12704.0,
+    "low": 12698.0,
+    "close": 12703.0,
+    "volume": 2055.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:02:00",
+    "open": 12703.0,
+    "high": 12705.0,
+    "low": 12703.0,
+    "close": 12704.0,
+    "volume": 818.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:03:00",
+    "open": 12705.0,
+    "high": 12707.0,
+    "low": 12704.0,
+    "close": 12706.0,
+    "volume": 705.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:04:00",
+    "open": 12707.0,
+    "high": 12719.0,
+    "low": 12706.0,
+    "close": 12717.0,
+    "volume": 1489.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:05:00",
+    "open": 12717.0,
+    "high": 12725.0,
+    "low": 12717.0,
+    "close": 12724.0,
+    "volume": 970.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:06:00",
+    "open": 12725.0,
+    "high": 12727.0,
+    "low": 12723.0,
+    "close": 12727.0,
+    "volume": 1804.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:07:00",
+    "open": 12727.0,
+    "high": 12729.0,
+    "low": 12727.0,
+    "close": 12728.0,
+    "volume": 773.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:08:00",
+    "open": 12729.0,
+    "high": 12729.0,
+    "low": 12725.0,
+    "close": 12725.0,
+    "volume": 2275.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:09:00",
+    "open": 12725.0,
+    "high": 12727.0,
+    "low": 12723.0,
+    "close": 12724.0,
+    "volume": 2366.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:10:00",
+    "open": 12726.0,
+    "high": 12726.0,
+    "low": 12723.0,
+    "close": 12723.0,
+    "volume": 1290.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:11:00",
+    "open": 12724.0,
+    "high": 12726.0,
+    "low": 12723.0,
+    "close": 12723.0,
+    "volume": 1132.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:12:00",
+    "open": 12725.0,
+    "high": 12725.0,
+    "low": 12721.0,
+    "close": 12722.0,
+    "volume": 992.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:13:00",
+    "open": 12727.0,
+    "high": 12729.0,
+    "low": 12725.0,
+    "close": 12726.0,
+    "volume": 3309.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:14:00",
+    "open": 12726.0,
+    "high": 12729.0,
+    "low": 12720.0,
+    "close": 12725.0,
+    "volume": 2960.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:15:00",
+    "open": 12725.0,
+    "high": 12728.0,
+    "low": 12725.0,
+    "close": 12726.0,
+    "volume": 1307.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:16:00",
+    "open": 12725.0,
+    "high": 12727.0,
+    "low": 12709.0,
+    "close": 12723.0,
+    "volume": 4516.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:17:00",
+    "open": 12722.0,
+    "high": 12728.0,
+    "low": 12715.0,
+    "close": 12718.0,
+    "volume": 4124.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:18:00",
+    "open": 12717.0,
+    "high": 12728.0,
+    "low": 12717.0,
+    "close": 12723.0,
+    "volume": 2191.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:19:00",
+    "open": 12724.0,
+    "high": 12726.0,
+    "low": 12720.0,
+    "close": 12722.0,
+    "volume": 1793.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:20:00",
+    "open": 12720.0,
+    "high": 12726.0,
+    "low": 12720.0,
+    "close": 12722.0,
+    "volume": 2508.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:21:00",
+    "open": 12724.0,
+    "high": 12726.0,
+    "low": 12722.0,
+    "close": 12725.0,
+    "volume": 1241.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:22:00",
+    "open": 12726.0,
+    "high": 12730.0,
+    "low": 12725.0,
+    "close": 12727.0,
+    "volume": 2759.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:23:00",
+    "open": 12728.0,
+    "high": 12728.0,
+    "low": 12725.0,
+    "close": 12725.0,
+    "volume": 1374.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:24:00",
+    "open": 12725.0,
+    "high": 12725.0,
+    "low": 12701.0,
+    "close": 12703.0,
+    "volume": 3370.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:25:00",
+    "open": 12703.0,
+    "high": 12705.0,
+    "low": 12680.0,
+    "close": 12692.0,
+    "volume": 3528.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:26:00",
+    "open": 12697.0,
+    "high": 12697.0,
+    "low": 12693.0,
+    "close": 12693.0,
+    "volume": 977.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:27:00",
+    "open": 12694.0,
+    "high": 12697.0,
+    "low": 12694.0,
+    "close": 12696.0,
+    "volume": 1055.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:28:00",
+    "open": 12696.0,
+    "high": 12701.0,
+    "low": 12680.0,
+    "close": 12680.0,
+    "volume": 1423.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  },
+  {
+    "timestamp": "2026-01-29T15:29:00",
+    "open": 12685.0,
+    "high": 12701.0,
+    "low": 12669.0,
+    "close": 12671.0,
+    "volume": 402.0,
+    "symbol": "ULTRACEMCO",
+    "source": "dhan_intraday_1m"
+  }
+]

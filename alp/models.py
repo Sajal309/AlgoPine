@@ -111,6 +111,23 @@ class PositionState:
     option_exit_price: float | None = None
 
 
+@dataclass(frozen=True)
+class PendingEntryOrder:
+    direction: Direction
+    signal_timestamp: datetime
+    fill_timestamp: datetime
+    signal_reference_price: float
+    entry_pivot_price: float
+    selected_strike: int
+    selected_option_type: OptionSide
+    selected_expiry: str
+    selected_security_id: str
+    quantity: int
+    initial_atr_stop: float
+    extreme_since_signal: float
+    correlation_id: str
+
+
 @dataclass
 class StrategyState:
     last_trade_date: date | None = None

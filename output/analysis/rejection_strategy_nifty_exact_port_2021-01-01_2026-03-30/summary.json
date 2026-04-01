@@ -1,0 +1,70 @@
+{
+  "strategy": "Rejection Strategy Nifty50 Exact Port",
+  "underlying": "NIFTY",
+  "data_range": {
+    "from": "2021-01-01",
+    "to": "2026-03-30"
+  },
+  "settings": {
+    "morning_session": "09:30-12:15",
+    "afternoon_session": "14:30-15:15",
+    "enabled_pivots": [
+      "PP",
+      "R1",
+      "R3"
+    ],
+    "entry_tf_minutes": 5,
+    "confirmation_tf_minutes": 15,
+    "ema_tf_minutes": 15,
+    "ema_length": 19,
+    "atr_length": 10,
+    "initial_atr_mult": 0.0,
+    "trail_atr_mult": 1.5,
+    "fib_gap_filter": false,
+    "min_pivot_gap_pct": 0.4,
+    "max_trades_per_session": 0,
+    "eod_exit": true,
+    "eod_time": "15:20",
+    "rsi_divergence_filter": false,
+    "rsi_length": 14,
+    "rsi_pivot_left": 5,
+    "rsi_pivot_right": 5,
+    "entry_expiry_bars": 1
+  },
+  "summary": {
+    "total_trades": 442,
+    "net_pnl_points": 50.93,
+    "net_pnl_pct_of_initial": 0.05,
+    "gross_profit_points": 5266.8,
+    "gross_loss_points": 5215.87,
+    "profit_factor": 1.01,
+    "win_rate_pct": 39.82,
+    "avg_trade_points": 0.12,
+    "max_drawdown_points": 1818.86,
+    "max_drawdown_pct_of_initial": 1.82,
+    "long_trades": 313,
+    "short_trades": 129
+  },
+  "segments": [
+    {
+      "from": "2021-01-01",
+      "to": "2026-03-30",
+      "trades": 442,
+      "summary": {
+        "total_trades": 442,
+        "net_pnl_points": 50.93,
+        "net_pnl_pct_of_initial": 0.05,
+        "gross_profit_points": 5266.8,
+        "gross_loss_points": 5215.87,
+        "profit_factor": 1.01,
+        "win_rate_pct": 39.82,
+        "avg_trade_points": 0.12,
+        "max_drawdown_points": 1818.86,
+        "max_drawdown_pct_of_initial": 1.82,
+        "long_trades": 313,
+        "short_trades": 129
+      }
+    }
+  ],
+  "output_dir": "/Users/sajal/Documents/AlgoPine/output/analysis/rejection_strategy_nifty_exact_port_2021-01-01_2026-03-30"
+}

@@ -1,0 +1,10 @@
+symbol,company_name,industry,setup_type,entry_time,exit_time,entry_price,exit_price,quantity,partial_exit_price,partial_exit_quantity,gross_pnl,transaction_costs,realized_pnl,realized_r,actual_risk_amount,risk_utilization,reason
+NATCOPHARM,NATCO Pharma Ltd.,Healthcare,potent_day,2025-12-12 09:31:00,2025-12-12 12:08:00,919.0,901.15,130,,0,-2320.5,263.1118,-2583.6118,-1.1134,2320.5,0.4658,hard_stop
+GMRAIRPORT,GMR Airports Ltd.,Services,potent_day,2025-12-15 09:33:00,2025-12-16 11:43:00,105.78,103.24,1123,,0,-2852.42,261.0514,-3113.4714,-1.0915,2852.42,0.5758,hard_stop
+KIRLOSENG,Kirloskar Oil Eng Ltd.,Capital Goods,potent_day,2025-12-18 10:17:00,2025-12-29 13:03:00,1257.0,1218.4,93,,0,-3589.8,256.087,-3845.887,-1.0713,3589.8,0.7304,hard_stop
+JKTYRE,JK Tyre & Industries Ltd.,Automobile and Auto Components,potent_day,2025-12-22 10:11:00,2026-01-06 09:42:00,492.15,503.2,222,524.0,55,3597.1,246.5464,3350.5536,1.404,2386.5,0.4856,hard_stop
+HEG,H.E.G. Ltd.,Capital Goods,potent_day,2025-12-30 09:44:00,2026-01-08 09:16:00,594.4,607.8707274462183,192,661.5999999999999,48,5165.3848,258.9894,4906.3954,1.1408,4300.8,0.8832,hard_stop
+KIRLOSENG,Kirloskar Oil Eng Ltd.,Capital Goods,potent_day,2026-02-12 09:46:00,2026-02-12 14:16:00,1381.2,1358.6,55,,0,-1243.0,167.5427,-1410.5427,-1.2097,1166.0,0.4764,hard_stop
+MFSL,Max Financial Services Ltd.,Financial Services,potent_day,2026-02-13 09:33:00,2026-02-16 09:16:00,1846.7,1817.3,40,,0,-1176.0,162.9494,-1338.9494,-1.1386,1176.0,0.4824,hard_stop
+SCI,Shipping Corporation of India Ltd.,Services,potent_day,2026-02-10 10:16:00,2026-02-19 15:29:00,268.25,259.1,251,,0,-2296.65,147.2595,-2443.9095,-0.9986,2447.25,0.9972,close_below_ema9
+AMBER,Amber Enterprises India Ltd.,Consumer Durables,potent_day,2026-02-11 09:55:00,2026-03-02 09:16:00,7570.0,7832.394168383087,11,8004.0,2,3229.5475,188.4101,3041.1374,1.8493,1644.5,0.6701,hard_stop

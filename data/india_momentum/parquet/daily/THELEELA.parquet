@@ -1,0 +1,1422 @@
+[
+  {
+    "timestamp": "2025-09-01T00:00:00",
+    "open": 399.0,
+    "high": 410.15,
+    "low": 392.0,
+    "close": 405.3,
+    "volume": 542011.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-02T00:00:00",
+    "open": 411.0,
+    "high": 421.3,
+    "low": 405.3,
+    "close": 419.2,
+    "volume": 348490.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-03T00:00:00",
+    "open": 419.2,
+    "high": 420.0,
+    "low": 411.45,
+    "close": 412.6,
+    "volume": 87302.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-04T00:00:00",
+    "open": 412.0,
+    "high": 422.35,
+    "low": 410.0,
+    "close": 411.15,
+    "volume": 109551.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-05T00:00:00",
+    "open": 410.0,
+    "high": 417.95,
+    "low": 404.05,
+    "close": 410.8,
+    "volume": 84959.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-08T00:00:00",
+    "open": 411.95,
+    "high": 414.0,
+    "low": 403.15,
+    "close": 404.2,
+    "volume": 84973.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-09T00:00:00",
+    "open": 405.95,
+    "high": 408.05,
+    "low": 399.0,
+    "close": 400.5,
+    "volume": 73253.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-10T00:00:00",
+    "open": 404.95,
+    "high": 419.0,
+    "low": 400.0,
+    "close": 416.55,
+    "volume": 330700.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-11T00:00:00",
+    "open": 416.8,
+    "high": 424.7,
+    "low": 409.1,
+    "close": 410.95,
+    "volume": 145773.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-12T00:00:00",
+    "open": 411.95,
+    "high": 432.5,
+    "low": 410.5,
+    "close": 419.6,
+    "volume": 390762.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:00",
+    "open": 418.95,
+    "high": 424.65,
+    "low": 409.0,
+    "close": 419.65,
+    "volume": 1931404.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-16T00:00:00",
+    "open": 421.9,
+    "high": 421.9,
+    "low": 409.55,
+    "close": 413.0,
+    "volume": 887586.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-17T00:00:00",
+    "open": 413.0,
+    "high": 428.9,
+    "low": 411.4,
+    "close": 428.0,
+    "volume": 1648107.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-18T00:00:00",
+    "open": 428.0,
+    "high": 434.75,
+    "low": 420.05,
+    "close": 423.25,
+    "volume": 394188.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-19T00:00:00",
+    "open": 428.7,
+    "high": 431.0,
+    "low": 418.35,
+    "close": 419.75,
+    "volume": 185567.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-22T00:00:00",
+    "open": 421.45,
+    "high": 434.8,
+    "low": 412.45,
+    "close": 432.0,
+    "volume": 1208690.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-23T00:00:00",
+    "open": 431.05,
+    "high": 445.85,
+    "low": 425.05,
+    "close": 437.45,
+    "volume": 783363.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-24T00:00:00",
+    "open": 439.0,
+    "high": 439.55,
+    "low": 428.25,
+    "close": 430.4,
+    "volume": 250572.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-25T00:00:00",
+    "open": 430.0,
+    "high": 439.1,
+    "low": 430.0,
+    "close": 431.05,
+    "volume": 226868.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-26T00:00:00",
+    "open": 428.25,
+    "high": 431.8,
+    "low": 417.5,
+    "close": 419.45,
+    "volume": 149704.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-29T00:00:00",
+    "open": 424.8,
+    "high": 424.8,
+    "low": 403.65,
+    "close": 414.9,
+    "volume": 1143573.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-09-30T00:00:00",
+    "open": 414.9,
+    "high": 419.4,
+    "low": 404.0,
+    "close": 413.0,
+    "volume": 357523.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-01T00:00:00",
+    "open": 417.95,
+    "high": 434.6,
+    "low": 413.7,
+    "close": 431.8,
+    "volume": 404508.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-03T00:00:00",
+    "open": 431.95,
+    "high": 434.0,
+    "low": 423.0,
+    "close": 431.55,
+    "volume": 666275.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-06T00:00:00",
+    "open": 435.0,
+    "high": 439.0,
+    "low": 424.35,
+    "close": 425.65,
+    "volume": 292304.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-07T00:00:00",
+    "open": 430.0,
+    "high": 430.0,
+    "low": 417.15,
+    "close": 419.9,
+    "volume": 212543.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-08T00:00:00",
+    "open": 419.9,
+    "high": 432.0,
+    "low": 418.95,
+    "close": 430.1,
+    "volume": 168958.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-09T00:00:00",
+    "open": 433.0,
+    "high": 449.0,
+    "low": 426.5,
+    "close": 446.05,
+    "volume": 738679.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-10T00:00:00",
+    "open": 448.5,
+    "high": 457.0,
+    "low": 443.9,
+    "close": 452.85,
+    "volume": 1116213.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-13T00:00:00",
+    "open": 449.9,
+    "high": 472.0,
+    "low": 446.25,
+    "close": 465.4,
+    "volume": 1685998.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-14T00:00:00",
+    "open": 469.0,
+    "high": 473.95,
+    "low": 427.45,
+    "close": 438.95,
+    "volume": 4111860.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-15T00:00:00",
+    "open": 446.75,
+    "high": 448.65,
+    "low": 430.7,
+    "close": 440.65,
+    "volume": 1649792.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-16T00:00:00",
+    "open": 440.95,
+    "high": 456.8,
+    "low": 437.0,
+    "close": 438.8,
+    "volume": 994268.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-17T00:00:00",
+    "open": 439.6,
+    "high": 449.8,
+    "low": 438.4,
+    "close": 441.65,
+    "volume": 288308.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-20T00:00:00",
+    "open": 441.65,
+    "high": 442.05,
+    "low": 434.25,
+    "close": 437.9,
+    "volume": 284301.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-21T00:00:00",
+    "open": 441.7,
+    "high": 442.85,
+    "low": 437.75,
+    "close": 440.3,
+    "volume": 65836.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-23T00:00:00",
+    "open": 440.7,
+    "high": 446.55,
+    "low": 433.2,
+    "close": 435.25,
+    "volume": 314904.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-24T00:00:00",
+    "open": 438.0,
+    "high": 438.8,
+    "low": 427.5,
+    "close": 428.7,
+    "volume": 314217.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-27T00:00:00",
+    "open": 429.45,
+    "high": 436.05,
+    "low": 426.35,
+    "close": 432.55,
+    "volume": 262502.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-28T00:00:00",
+    "open": 435.2,
+    "high": 435.9,
+    "low": 425.95,
+    "close": 428.65,
+    "volume": 216634.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-29T00:00:00",
+    "open": 428.65,
+    "high": 433.45,
+    "low": 422.3,
+    "close": 428.7,
+    "volume": 1037776.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-30T00:00:00",
+    "open": 429.15,
+    "high": 441.15,
+    "low": 419.85,
+    "close": 436.25,
+    "volume": 904269.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-10-31T00:00:00",
+    "open": 430.1,
+    "high": 445.0,
+    "low": 430.1,
+    "close": 433.7,
+    "volume": 459389.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-03T00:00:00",
+    "open": 431.3,
+    "high": 441.7,
+    "low": 429.0,
+    "close": 435.95,
+    "volume": 180487.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-04T00:00:00",
+    "open": 439.0,
+    "high": 443.7,
+    "low": 435.75,
+    "close": 440.25,
+    "volume": 442445.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "open": 437.0,
+    "high": 437.8,
+    "low": 416.0,
+    "close": 421.9,
+    "volume": 450031.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "open": 415.05,
+    "high": 439.9,
+    "low": 413.55,
+    "close": 436.6,
+    "volume": 400791.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "open": 436.25,
+    "high": 442.0,
+    "low": 425.15,
+    "close": 438.7,
+    "volume": 265694.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "open": 431.05,
+    "high": 437.85,
+    "low": 427.1,
+    "close": 431.5,
+    "volume": 178993.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "open": 431.0,
+    "high": 435.1,
+    "low": 428.05,
+    "close": 432.3,
+    "volume": 729884.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "open": 433.0,
+    "high": 440.55,
+    "low": 432.8,
+    "close": 435.7,
+    "volume": 573794.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "open": 438.7,
+    "high": 438.7,
+    "low": 426.1,
+    "close": 428.4,
+    "volume": 110719.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "open": 435.0,
+    "high": 440.0,
+    "low": 431.4,
+    "close": 437.9,
+    "volume": 237384.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "open": 438.95,
+    "high": 448.0,
+    "low": 427.35,
+    "close": 430.8,
+    "volume": 340462.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "open": 430.0,
+    "high": 430.5,
+    "low": 422.0,
+    "close": 426.8,
+    "volume": 244835.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "open": 426.8,
+    "high": 431.65,
+    "low": 425.0,
+    "close": 427.3,
+    "volume": 149056.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "open": 427.4,
+    "high": 427.45,
+    "low": 415.6,
+    "close": 417.0,
+    "volume": 336387.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "open": 418.85,
+    "high": 421.0,
+    "low": 394.75,
+    "close": 402.6,
+    "volume": 2643462.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "open": 396.0,
+    "high": 414.15,
+    "low": 396.0,
+    "close": 409.55,
+    "volume": 359661.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "open": 413.7,
+    "high": 416.8,
+    "low": 404.55,
+    "close": 414.25,
+    "volume": 231642.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "open": 417.95,
+    "high": 419.35,
+    "low": 409.6,
+    "close": 416.25,
+    "volume": 129513.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "open": 415.2,
+    "high": 415.2,
+    "low": 406.5,
+    "close": 411.75,
+    "volume": 252806.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "open": 412.05,
+    "high": 419.0,
+    "low": 410.55,
+    "close": 416.75,
+    "volume": 68123.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "open": 419.5,
+    "high": 419.5,
+    "low": 410.5,
+    "close": 415.15,
+    "volume": 106028.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "open": 412.55,
+    "high": 418.0,
+    "low": 403.2,
+    "close": 404.65,
+    "volume": 207555.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "open": 404.65,
+    "high": 409.2,
+    "low": 401.4,
+    "close": 404.25,
+    "volume": 39747.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-05T00:00:00",
+    "open": 404.25,
+    "high": 404.3,
+    "low": 395.2,
+    "close": 397.75,
+    "volume": 82731.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-08T00:00:00",
+    "open": 398.9,
+    "high": 399.05,
+    "low": 387.6,
+    "close": 389.65,
+    "volume": 132247.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-09T00:00:00",
+    "open": 389.65,
+    "high": 399.0,
+    "low": 384.5,
+    "close": 391.95,
+    "volume": 93298.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-10T00:00:00",
+    "open": 389.0,
+    "high": 404.35,
+    "low": 389.0,
+    "close": 390.5,
+    "volume": 219899.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-11T00:00:00",
+    "open": 390.95,
+    "high": 393.0,
+    "low": 386.5,
+    "close": 391.45,
+    "volume": 51484.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-12T00:00:00",
+    "open": 394.0,
+    "high": 402.35,
+    "low": 390.6,
+    "close": 397.65,
+    "volume": 344260.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-15T00:00:00",
+    "open": 394.6,
+    "high": 398.0,
+    "low": 393.25,
+    "close": 395.2,
+    "volume": 85222.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-16T00:00:00",
+    "open": 398.7,
+    "high": 417.0,
+    "low": 394.05,
+    "close": 414.0,
+    "volume": 403671.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-17T00:00:00",
+    "open": 414.05,
+    "high": 414.5,
+    "low": 406.05,
+    "close": 410.15,
+    "volume": 116798.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-18T00:00:00",
+    "open": 416.6,
+    "high": 420.4,
+    "low": 406.25,
+    "close": 413.15,
+    "volume": 150783.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-19T00:00:00",
+    "open": 407.95,
+    "high": 418.5,
+    "low": 407.95,
+    "close": 411.8,
+    "volume": 317102.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-22T00:00:00",
+    "open": 412.0,
+    "high": 416.5,
+    "low": 406.6,
+    "close": 413.35,
+    "volume": 158640.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-23T00:00:00",
+    "open": 413.35,
+    "high": 420.9,
+    "low": 411.25,
+    "close": 418.75,
+    "volume": 110443.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-24T00:00:00",
+    "open": 417.9,
+    "high": 423.65,
+    "low": 415.0,
+    "close": 420.95,
+    "volume": 105299.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-26T00:00:00",
+    "open": 424.0,
+    "high": 442.3,
+    "low": 419.2,
+    "close": 434.7,
+    "volume": 543010.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-29T00:00:00",
+    "open": 436.35,
+    "high": 438.55,
+    "low": 422.15,
+    "close": 424.7,
+    "volume": 135946.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-30T00:00:00",
+    "open": 423.0,
+    "high": 438.1,
+    "low": 415.8,
+    "close": 433.55,
+    "volume": 284942.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2025-12-31T00:00:00",
+    "open": 433.55,
+    "high": 437.0,
+    "low": 427.15,
+    "close": 433.55,
+    "volume": 120894.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-01T00:00:00",
+    "open": 433.3,
+    "high": 435.4,
+    "low": 430.85,
+    "close": 434.65,
+    "volume": 32712.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-02T00:00:00",
+    "open": 434.65,
+    "high": 451.0,
+    "low": 433.95,
+    "close": 445.15,
+    "volume": 477180.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-05T00:00:00",
+    "open": 445.15,
+    "high": 452.95,
+    "low": 430.15,
+    "close": 433.15,
+    "volume": 375482.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-06T00:00:00",
+    "open": 431.0,
+    "high": 431.0,
+    "low": 417.05,
+    "close": 419.95,
+    "volume": 651187.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-07T00:00:00",
+    "open": 419.95,
+    "high": 424.0,
+    "low": 418.55,
+    "close": 420.95,
+    "volume": 170546.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-08T00:00:00",
+    "open": 422.0,
+    "high": 429.7,
+    "low": 418.0,
+    "close": 418.55,
+    "volume": 107400.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-09T00:00:00",
+    "open": 419.0,
+    "high": 434.8,
+    "low": 415.25,
+    "close": 428.9,
+    "volume": 287618.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-12T00:00:00",
+    "open": 421.0,
+    "high": 436.3,
+    "low": 416.2,
+    "close": 432.8,
+    "volume": 248693.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-13T00:00:00",
+    "open": 433.3,
+    "high": 446.95,
+    "low": 433.3,
+    "close": 439.6,
+    "volume": 342464.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-14T00:00:00",
+    "open": 439.0,
+    "high": 454.0,
+    "low": 435.65,
+    "close": 452.25,
+    "volume": 522823.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-16T00:00:00",
+    "open": 452.0,
+    "high": 471.0,
+    "low": 438.0,
+    "close": 441.1,
+    "volume": 2480190.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:00",
+    "open": 444.55,
+    "high": 445.85,
+    "low": 423.0,
+    "close": 439.45,
+    "volume": 459916.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-20T00:00:00",
+    "open": 436.95,
+    "high": 436.95,
+    "low": 410.8,
+    "close": 418.85,
+    "volume": 731741.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-21T00:00:00",
+    "open": 418.85,
+    "high": 427.55,
+    "low": 401.5,
+    "close": 409.55,
+    "volume": 651561.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-22T00:00:00",
+    "open": 410.0,
+    "high": 413.4,
+    "low": 402.15,
+    "close": 405.4,
+    "volume": 152265.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-23T00:00:00",
+    "open": 413.85,
+    "high": 413.85,
+    "low": 402.25,
+    "close": 408.05,
+    "volume": 123819.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-27T00:00:00",
+    "open": 407.0,
+    "high": 414.2,
+    "low": 396.0,
+    "close": 409.5,
+    "volume": 350572.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-28T00:00:00",
+    "open": 409.5,
+    "high": 414.05,
+    "low": 405.3,
+    "close": 406.45,
+    "volume": 145816.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-29T00:00:00",
+    "open": 406.45,
+    "high": 407.7,
+    "low": 397.85,
+    "close": 401.5,
+    "volume": 1385204.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-01-30T00:00:00",
+    "open": 399.0,
+    "high": 424.0,
+    "low": 398.8,
+    "close": 421.0,
+    "volume": 2561815.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-01T00:00:00",
+    "open": 415.0,
+    "high": 433.55,
+    "low": 413.4,
+    "close": 425.45,
+    "volume": 124854.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-02T00:00:00",
+    "open": 430.95,
+    "high": 433.0,
+    "low": 415.0,
+    "close": 429.95,
+    "volume": 138200.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-03T00:00:00",
+    "open": 432.75,
+    "high": 449.9,
+    "low": 428.8,
+    "close": 447.7,
+    "volume": 365956.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-04T00:00:00",
+    "open": 444.95,
+    "high": 450.55,
+    "low": 437.75,
+    "close": 444.05,
+    "volume": 307701.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-05T00:00:00",
+    "open": 435.7,
+    "high": 446.4,
+    "low": 434.0,
+    "close": 435.85,
+    "volume": 135225.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00",
+    "open": 430.2,
+    "high": 435.5,
+    "low": 423.5,
+    "close": 433.7,
+    "volume": 129707.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-09T00:00:00",
+    "open": 434.05,
+    "high": 444.0,
+    "low": 428.8,
+    "close": 442.8,
+    "volume": 113922.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-10T00:00:00",
+    "open": 442.8,
+    "high": 450.95,
+    "low": 432.6,
+    "close": 443.7,
+    "volume": 269768.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "open": 448.1,
+    "high": 453.75,
+    "low": 441.0,
+    "close": 452.7,
+    "volume": 401289.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "open": 452.7,
+    "high": 453.6,
+    "low": 436.05,
+    "close": 447.3,
+    "volume": 210576.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "open": 440.2,
+    "high": 452.0,
+    "low": 436.1,
+    "close": 445.25,
+    "volume": 231036.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "open": 445.25,
+    "high": 447.9,
+    "low": 432.05,
+    "close": 437.75,
+    "volume": 89761.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "open": 437.75,
+    "high": 443.0,
+    "low": 434.15,
+    "close": 441.3,
+    "volume": 49379.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "open": 444.0,
+    "high": 445.6,
+    "low": 436.0,
+    "close": 442.0,
+    "volume": 92045.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "open": 438.8,
+    "high": 442.4,
+    "low": 432.5,
+    "close": 434.85,
+    "volume": 88033.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "open": 434.85,
+    "high": 440.25,
+    "low": 430.0,
+    "close": 435.45,
+    "volume": 78820.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "open": 434.0,
+    "high": 438.6,
+    "low": 432.05,
+    "close": 437.25,
+    "volume": 46123.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "open": 430.0,
+    "high": 440.3,
+    "low": 430.0,
+    "close": 437.8,
+    "volume": 70834.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "open": 441.0,
+    "high": 442.95,
+    "low": 436.3,
+    "close": 439.9,
+    "volume": 52629.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "open": 442.0,
+    "high": 445.45,
+    "low": 438.6,
+    "close": 441.0,
+    "volume": 71675.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "open": 450.0,
+    "high": 465.6,
+    "low": 430.2,
+    "close": 453.55,
+    "volume": 340643.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "open": 433.1,
+    "high": 453.55,
+    "low": 430.0,
+    "close": 442.45,
+    "volume": 339353.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "open": 436.05,
+    "high": 446.85,
+    "low": 430.0,
+    "close": 437.7,
+    "volume": 243577.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "open": 438.0,
+    "high": 440.05,
+    "low": 430.75,
+    "close": 433.0,
+    "volume": 217202.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "open": 425.0,
+    "high": 435.0,
+    "low": 425.0,
+    "close": 433.85,
+    "volume": 90462.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "open": 426.45,
+    "high": 442.0,
+    "low": 414.0,
+    "close": 432.25,
+    "volume": 185745.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "open": 438.4,
+    "high": 438.4,
+    "low": 423.1,
+    "close": 427.55,
+    "volume": 236926.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "open": 432.0,
+    "high": 440.95,
+    "low": 421.25,
+    "close": 436.3,
+    "volume": 380728.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "open": 429.75,
+    "high": 440.0,
+    "low": 415.3,
+    "close": 435.45,
+    "volume": 216740.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "open": 423.0,
+    "high": 434.9,
+    "low": 421.05,
+    "close": 432.2,
+    "volume": 194669.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "open": 427.0,
+    "high": 432.05,
+    "low": 413.45,
+    "close": 415.9,
+    "volume": 275535.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "open": 415.95,
+    "high": 419.6,
+    "low": 403.25,
+    "close": 407.85,
+    "volume": 375020.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "open": 415.0,
+    "high": 415.0,
+    "low": 405.85,
+    "close": 410.9,
+    "volume": 363468.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "open": 410.9,
+    "high": 419.05,
+    "low": 404.6,
+    "close": 407.4,
+    "volume": 261820.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "open": 414.4,
+    "high": 414.4,
+    "low": 395.1,
+    "close": 399.3,
+    "volume": 182898.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "open": 390.0,
+    "high": 402.95,
+    "low": 385.1,
+    "close": 393.75,
+    "volume": 202434.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-24T00:00:00",
+    "open": 415.0,
+    "high": 415.0,
+    "low": 392.55,
+    "close": 405.15,
+    "volume": 398606.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  },
+  {
+    "timestamp": "2026-03-25T00:00:00",
+    "open": 399.8,
+    "high": 417.0,
+    "low": 398.45,
+    "close": 414.75,
+    "volume": 840887.0,
+    "symbol": "THELEELA",
+    "source": "dhan_daily"
+  }
+]
