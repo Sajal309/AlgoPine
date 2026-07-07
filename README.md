@@ -76,3 +76,9 @@ Only repo-level control files should remain at the root:
 - Use `goc-backtest` to normalize TradingView trades and enrich them with GoCharting/browser-extracted option data.
 - Use `scripts/` for deeper post-processing and custom analysis runs.
 
+## LLM Wiki
+
+For repo-wide machine-readable project context, start with:
+
+- `llms.txt`
+- `docs/llm-wiki/README.md`

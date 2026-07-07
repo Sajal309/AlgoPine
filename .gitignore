@@ -1,0 +1,78 @@
+# macOS and editor metadata
+.DS_Store
+**/.DS_Store
+
+# Local credentials and machine-specific configuration
+.secrets/
+.env
+.env.*
+!.env.example
+**/local.toml
+
+# Python environments and generated metadata
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+*.log
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Databases and local data stores
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.duckdb
+*.parquet
+
+# Browser automation state and generated captures
+.playwright-cli/
+.commandcode/
+data/tradingview/
+Trading View MCP/trade-archive/
+Trading View MCP/tradingview-mcp-jackson*
+swing_autopilot/runtime/
+swing_autopilot/frontend/vite.config.js
+swing_autopilot/frontend/vite.config.d.ts
+
+# Generated market data, reports, scans, and backtests
+data/**
+!data/index_constituents/
+!data/index_constituents/**
+analysis_outputs/
+backtest_compare_output*/
+logs/
+output/
+runtime/
+scratch/
+ADXBB/
+Fibbvwap/
+Swing/
+hybrid_test/
+KotakNeo/
+Nifty_Backtest/
+Option_Backtest/
+nifty500_quarterwise_top80_tradingview_txt/
+dhan-watchlist-ohlcv-*
+ind_nifty500list.csv
+
+# Generated root-level reports and visual exports
+filtered_session_dashboard_*.svg
+filtered_session_stats_*.txt
+hourly_trade_stats_summary.csv
+new_hybrid100_daywise_all_ratios.xlsx
+trade_analysis_charts.png
+restored_codex_chats.md
+Backtesting Review - Cheat Sheet.pdf
+
+# Generated Crypto analysis artifacts; keep the Python analyzers
+Crypto/**/*.csv
+Crypto/**/*.png

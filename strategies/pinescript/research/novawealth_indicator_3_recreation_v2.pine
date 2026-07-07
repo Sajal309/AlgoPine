@@ -1,0 +1,49 @@
+//@version=6
+indicator("Novawealth Indicator 3 Recreation v2", overlay=false, precision=2)
+
+requireAboveAverageVolume = input.bool(true, "Require above-average volume")
+volumeSmaLength           = input.int(20, "Volume SMA length", minval=1)
+markRejectionsOnChart     = input.bool(false, "Mark rejection candles on chart")
+
+const float yellowThreshold = 20.0
+const float redThreshold    = 30.0
+
+candleRange               = high - low
+safeRange                 = candleRange > 0.0 ? candleRange : na
+upperWick                 = high - math.max(open, close)
+lowerWick                 = math.min(open, close) - low
+upperWickPct              = upperWick / safeRange * 100.0
+lowerWickPct              = lowerWick / safeRange * 100.0
+
+volumeSma                 = ta.sma(volume, volumeSmaLength)
+hasAboveAverageVolume     = volume > volumeSma
+volumePass                = not requireAboveAverageVolume or hasAboveAverageVolume
+
+isGreenBucket             = not na(upperWickPct) and upperWickPct < yellowThreshold
+isYellowBucket            = not na(upperWickPct) and upperWickPct >= yellowThreshold and upperWickPct < redThreshold
+isRedBucket               = not na(upperWickPct) and upperWickPct >= redThreshold
+isRejectionCandle         = isRedBucket and volumePass
+
+wickColor                 = isRedBucket ? color.rgb(245, 47, 70) :
+     isYellowBucket ? color.rgb(255, 219, 50) :
+     color.rgb(76, 175, 80)
+
+plot(upperWickPct, "Upper Wick % of Range", color=wickColor, style=plot.style_columns, linewidth=2)
+plot(lowerWickPct, "Lower Wick % of Range (line)", color=color.new(color.gray, 25), linewidth=1)
+
+plotshape(
+     markRejectionsOnChart and isRejectionCandle,
+     title="Rejection candle",
+     style=shape.triangledown,
+     location=location.abovebar,
+     color=color.rgb(245, 47, 70),
+     size=size.tiny,
+     force_overlay=true
+)
+
+hline(redThreshold, "Red zone (>30%)", color=color.rgb(245, 47, 70), linestyle=hline.style_dashed)
+hline(yellowThreshold, "Yellow zone (20-30%)", color=color.rgb(255, 219, 50), linestyle=hline.style_dotted)
+hline(0.0, "Zero", color=color.new(color.gray, 85))
+
+alertcondition(isGreenBucket, "Clean valid candle", "Upper wick is below the clean-candle threshold.")
+alertcondition(isRejectionCandle, "Rejection candle", "Upper wick rejection is in the red zone and passed the volume filter.")

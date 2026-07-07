@@ -275,25 +275,27 @@ class EdgeLiveBrowser:
     def ensure_open(self) -> None:
         script = f'''
         tell application "{self.app_name}"
-            repeat with windowIndex from 1 to count of windows
-                repeat with tabIndex from 1 to count of tabs of window windowIndex
-                    if URL of tab tabIndex of window windowIndex contains "gocharting.com/terminal" then
-                        set active tab index of window windowIndex to tabIndex
-                        set index of window windowIndex to 1
-                        activate
-                        return URL of active tab of front window
-                    end if
-                end repeat
-            end repeat
             if (count of windows) is 0 then
                 make new window
             end if
-            tell front window
+            set targetWindow to front window
+            if URL of active tab of targetWindow contains "gocharting.com/terminal" then
+                activate
+                return URL of active tab of targetWindow
+            end if
+            repeat with tabIndex from 1 to count of tabs of targetWindow
+                if URL of tab tabIndex of targetWindow contains "gocharting.com/terminal" then
+                    set active tab index of targetWindow to tabIndex
+                    activate
+                    return URL of active tab of targetWindow
+                end if
+            end repeat
+            tell targetWindow
                 make new tab with properties {{URL:"{self.gocharting_url}"}}
                 set active tab index to (count of tabs)
             end tell
             activate
-            return URL of active tab of front window
+            return URL of active tab of targetWindow
         end tell
         '''
         self._osascript(script)
@@ -490,7 +492,7 @@ class EdgeLiveBrowser:
         })()
         """
 
-        for _ in range(30):
+        for _ in range(60):
             payload = self._execute_js(bridge_script)
             if not payload:
                 time.sleep(1)

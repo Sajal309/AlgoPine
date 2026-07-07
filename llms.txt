@@ -1,0 +1,38 @@
+# AlgoPine
+
+AlgoPine is a multi-system trading workspace. The repo contains several independent but related applications:
+
+- `alp`: intraday Dhan-backed index/options execution and replay backtesting
+- `india_momentum`: end-of-day scanning plus next-day paper/live workflow for India cash momentum trading
+- `goc_backtest`: TradingView CSV to option-trade enrichment through GoCharting/browser automation
+- `algopine_platform` + `apps/api` + `apps/web`: local strategy lab for authoring, converting, backtesting, and reviewing Pine/Python strategies
+- `swing_autopilot`: isolated local-first swing trading platform with its own backend, worker, frontend, runtime, and tests
+
+## Start Here
+
+- [LLM Wiki Index](docs/llm-wiki/README.md): entry point for the full repo map
+- [Project Map](docs/llm-wiki/project-map.md): top-level directory guide and source/runtime boundaries
+- [Operations](docs/llm-wiki/operations.md): commands, configs, ports, tests, and scheduled jobs
+
+## Subsystems
+
+- [ALP](docs/llm-wiki/subsystems/alp.md): direct Dhan engine for intraday index/options workflows
+- [India Momentum](docs/llm-wiki/subsystems/india-momentum.md): scan, backfill, backtest, paper trading, and reporting
+- [GoCharting Backtest Utilities](docs/llm-wiki/subsystems/goc-backtest.md): TradingView CSV parsing plus browser-assisted option extraction
+- [AlgoPine Platform](docs/llm-wiki/subsystems/algopine-platform.md): strategy/indicator API, backtest service, and React UI
+- [Swing Autopilot](docs/llm-wiki/subsystems/swing-autopilot.md): isolated swing-trading platform with approval gates and watchlist sync
+
+## Important Boundaries
+
+- Prefer source code in `alp/`, `india_momentum/`, `goc_backtest/`, `algopine_platform/`, `apps/`, and `swing_autopilot/`.
+- Treat `output/`, `logs/`, `runtime/`, `swing_autopilot/runtime/`, `data/sqlite/*.db`, `data/tradingview/profile/`, `backtest_compare_output*`, and `__pycache__/` as generated/runtime state unless the task explicitly targets artifacts or forensic output.
+- Treat `strategies/` as strategy assets, not the main execution codebase.
+- Treat `scripts/` as research/utility helpers; useful, but not the canonical implementation path unless a task explicitly involves those scripts.
+
+## Fastest Run Paths
+
+- Root Python CLIs come from `pyproject.toml`: `alp`, `india-momentum`, `goc-backtest`
+- Platform API app: `python -m uvicorn apps.api.main:app --host 127.0.0.1 --port 8000`
+- Platform web app: `cd apps/web && npm run dev`
+- Swing Autopilot bootstrap: `cd swing_autopilot && ./scripts/bootstrap.sh`
+

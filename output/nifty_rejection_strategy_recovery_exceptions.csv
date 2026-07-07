@@ -1,3 +1,0 @@
-trade_no,underlying,entry_time,direction,option_side,requested_strike,stage,reason,details
-6,NIFTY,2025-09-09 15:10:00,LONG,CE,24900,extract_chart,ChartExtractionError,attempt_1:ChartExtractionError:Missing exit candle for 2025-09-10T09:15:00+05:30; attempt_2:ChartExtractionError:Missing exit candle for 2025-09-10T09:15:00+05:30; attempt_3:ChartExtractionError:Missing exit candle for 2025-09-10T09:15:00+05:30
-32,NIFTY,2025-10-28 15:10:00,LONG,CE,25950,extract_chart,ChartExtractionError,attempt_1:ChartExtractionError:Missing exit candle for 2025-10-29T09:15:00+05:30; attempt_2:ChartExtractionError:Missing exit candle for 2025-10-29T09:15:00+05:30; attempt_3:ChartExtractionError:Missing exit candle for 2025-10-29T09:15:00+05:30

@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+TV_CLI="/Users/sajal/tradingview-mcp-jackson/src/cli/index.js"
+RULES="/Users/sajal/tradingview-mcp-jackson/rules.json"
+
+save_session=1
+if [[ "${1:-}" == "--no-save" ]]; then
+  save_session=0
+  shift
+fi
+
+status_json=""
+if ! status_json="$(node "$TV_CLI" status 2>/dev/null)"; then
+  node "$TV_CLI" launch >/dev/null
+fi
+
+for _ in {1..10}; do
+  if status_json="$(node "$TV_CLI" status 2>/dev/null)"; then
+    break
+  fi
+  sleep 2
+done
+
+if [[ -z "$status_json" ]]; then
+  echo "TradingView CDP is not ready. Run tv-launch, wait a few seconds, then retry." >&2
+  exit 1
+fi
+
+brief_json="$(node "$TV_CLI" brief --rules "$RULES" "$@")"
+printf '%s\n' "$brief_json"
+
+if [[ "$save_session" -eq 1 ]]; then
+  save_json="$(node "$TV_CLI" session save --brief "$brief_json")"
+  printf '\n%s\n' "$save_json" >&2
+fi

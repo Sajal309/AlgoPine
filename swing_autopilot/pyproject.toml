@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swing-autopilot"
+version = "0.1.0"
+description = "Local-first swing trading orchestration platform for India cash equities."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "httpx>=0.28.0",
+    "sqlalchemy>=2.0.0",
+    "uvicorn>=0.30.0",
+    "pydantic>=2.8.0",
+    "playwright>=1.52.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[project.scripts]
+swing-autopilot-api = "backend.app:run"
+swing-autopilot-worker = "worker.scheduler:main"
+swing-autopilot-import-chartink = "worker.import_chartink_csv:main"
+
+[tool.setuptools]
+packages = [
+    "backend",
+    "backend.services",
+    "worker",
+    "worker.connectors",
+]

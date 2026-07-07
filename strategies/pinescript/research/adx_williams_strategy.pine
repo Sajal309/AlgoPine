@@ -1,0 +1,340 @@
+//@version=6
+// ADX and Williams %R Strategy
+// Based on the Jesse Python strategy converted to Pine Script v6.
+// Stop Loss options: SMA based, Fixed %, or ATR based. Picks smallest SL if multiple are enabled.
+// Trailing SL is based on ATR.
+// Opposite-signal liquidation is active.
+strategy(
+     "ADX Williams %R Strategy",
+     overlay=true,
+     pyramiding=0,
+     initial_capital=100000,
+     default_qty_type=strategy.percent_of_equity,
+     default_qty_value=100,
+     calc_on_every_tick=true,
+     calc_on_order_fills=true,
+     process_orders_on_close=true,
+     max_labels_count=500,
+     max_lines_count=100
+)
+
+// --- Input Parameters ---
+groupTrade = "Trade Controls"
+enableLong = input.bool(true, "Enable Long", group=groupTrade)
+enableShort = input.bool(true, "Enable Short", group=groupTrade)
+useSessionFilter = input.bool(false, "Use Session Filter", group=groupTrade)
+entrySession = input.session("0915-1530", "Entry Session", group=groupTrade)
+enableEodExit = input.bool(false, "Enable EOD Exit", group=groupTrade)
+eodHour = input.int(15, "EOD Exit Hour", minval=0, maxval=23, group=groupTrade)
+eodMinute = input.int(15, "EOD Exit Minute", minval=0, maxval=59, group=groupTrade)
+useMaxTradesPerDay = input.bool(true, "Limit Max Trades Per Day", group=groupTrade)
+maxTradesPerDay = input.int(1, "Max Trades Per Day", minval=1, group=groupTrade)
+
+groupTf = "Strategy Timeframe Filter"
+useTfFilter = input.bool(false, "Enable Timeframe Filter", group=groupTf)
+allowedTf = input.string("15", "Allowed Timeframe (minutes)", options=["1", "3", "5", "15", "30", "60", "240"], group=groupTf)
+
+groupAdx = "ADX / DMI Filter"
+adxTf = input.timeframe("", "ADX Timeframe", group=groupAdx)
+adxDiLength = input.int(14, "ADX DI Length", minval=1, group=groupAdx)
+adxThreshold = input.float(50.0, "ADX Threshold", minval=1.0, group=groupAdx)
+
+groupWilliams = "Williams %R Filter"
+williamsTf = input.timeframe("", "Williams %R Timeframe", group=groupWilliams)
+williamsLength = input.int(14, "Williams %R Length", minval=1, group=groupWilliams)
+williamsOversold = input.float(-80.0, "Williams %R Oversold Level (<=)", group=groupWilliams)
+williamsOverbought = input.float(-20.0, "Williams %R Overbought Level (>=)", group=groupWilliams)
+
+groupInitialSl = "Initial Stop Loss Settings"
+useSmaSl = input.bool(true, "Use SMA as Initial SL", group=groupInitialSl)
+smaLength = input.int(50, "SMA Length for Initial SL", minval=1, group=groupInitialSl)
+
+useFixedSl = input.bool(false, "Use Fixed % as Initial SL", group=groupInitialSl)
+fixedSlPct = input.float(1.0, "Fixed SL %", minval=0.01, step=0.1, group=groupInitialSl)
+
+useAtrSl = input.bool(false, "Use ATR as Initial SL", group=groupInitialSl)
+initAtrLength = input.int(14, "Initial ATR Length", minval=1, group=groupInitialSl)
+initAtrMult = input.float(1.5, "Initial ATR Multiplier", minval=0.1, step=0.1, group=groupInitialSl)
+useInitAtrTf = input.bool(false, "Use Separate TF for Initial ATR", group=groupInitialSl)
+initAtrTf = input.timeframe("", "Initial ATR Timeframe", group=groupInitialSl)
+
+useInitialSlBuffer = input.bool(true, "Use Initial SL Buffer", group=groupInitialSl)
+initialSlBufferTriggerPct = input.float(1.0, "Initial SL Buffer Trigger %", minval=0.0, step=0.05, group=groupInitialSl)
+initialSlBufferPct = input.float(0.1, "Initial SL Buffer %", minval=0.0, step=0.01, group=groupInitialSl)
+
+groupTrailingSl = "Trailing Stop Loss Settings"
+useTrailingSl = input.bool(true, "Use Trailing SL (ATR)", group=groupTrailingSl)
+trailAtrLength = input.int(14, "Trailing ATR Length", minval=1, group=groupTrailingSl)
+trailAtrMult = input.float(3.0, "Trailing ATR Multiplier", minval=0.1, step=0.1, group=groupTrailingSl)
+useTrailAtrTf = input.bool(false, "Use Separate TF for Trailing ATR", group=groupTrailingSl)
+trailAtrTf = input.timeframe("", "Trailing ATR Timeframe", group=groupTrailingSl)
+
+groupTarget = "Take Profit Target Settings"
+tpLookback = input.int(30, "TP High/Low Lookback", minval=1, group=groupTarget)
+
+groupVisual = "Visual Options"
+showLabels = input.bool(true, "Show Signals & SL/TP Labels", group=groupVisual)
+showSma = input.bool(true, "Plot SMA Basis", group=groupVisual)
+
+// --- Indicator Calculations ---
+
+// 1. ADX / DMI Calculation
+[diPlusLocal, diMinusLocal, adxLocal] = ta.dmi(adxDiLength, adxDiLength)
+
+diPlusHTF = request.security(syminfo.tickerid, adxTf, diPlusLocal, lookahead=barmerge.lookahead_off)
+diMinusHTF = request.security(syminfo.tickerid, adxTf, diMinusLocal, lookahead=barmerge.lookahead_off)
+adxHTF = request.security(syminfo.tickerid, adxTf, adxLocal, lookahead=barmerge.lookahead_off)
+
+isLocalAdxTf = adxTf == "" or adxTf == timeframe.period
+diPlus = isLocalAdxTf ? diPlusLocal : diPlusHTF
+diMinus = isLocalAdxTf ? diMinusLocal : diMinusHTF
+adxValue = isLocalAdxTf ? adxLocal : adxHTF
+
+// 2. Williams %R Calculation
+williamsLocal = ta.wpr(williamsLength)
+williamsHTF = request.security(syminfo.tickerid, williamsTf, williamsLocal, lookahead=barmerge.lookahead_off)
+
+isLocalWilliamsTf = williamsTf == "" or williamsTf == timeframe.period
+williamsValue = isLocalWilliamsTf ? williamsLocal : williamsHTF
+
+// 3. SMA & Extremums
+smaLocal = ta.sma(close, smaLength)
+highestHigh = ta.highest(high, tpLookback)
+lowestLow = ta.lowest(low, tpLookback)
+
+// 4. ATR Calculations for SL
+initAtrLocal = ta.atr(initAtrLength)
+initAtrHTF = request.security(syminfo.tickerid, initAtrTf, initAtrLocal, lookahead=barmerge.lookahead_off)
+initAtrVal = (useInitAtrTf and initAtrTf != "") ? initAtrHTF : initAtrLocal
+
+trailAtrLocal = ta.atr(trailAtrLength)
+trailAtrHTF = request.security(syminfo.tickerid, trailAtrTf, trailAtrLocal, lookahead=barmerge.lookahead_off)
+trailAtrVal = (useTrailAtrTf and trailAtrTf != "") ? trailAtrHTF : trailAtrLocal
+
+// --- Stop Loss Distance & Selection Calculations ---
+
+// Helper function to calculate distance percentage
+initialSlDistancePct(float entryPrice, float stopPrice) =>
+    not na(entryPrice) and entryPrice != 0 and not na(stopPrice) ? (math.abs(entryPrice - stopPrice) / math.abs(entryPrice)) * 100.0 : na
+
+// Initial Stop Loss Buffer application
+adjustInitialStop(float entryPrice, float stopPrice, int direction) =>
+    float adjustedStop = stopPrice
+    float riskPct = initialSlDistancePct(entryPrice, adjustedStop)
+    if useInitialSlBuffer and not na(riskPct) and riskPct < initialSlBufferTriggerPct
+        float bufferValue = entryPrice * initialSlBufferPct / 100.0
+        adjustedStop := direction == 1 ? adjustedStop - bufferValue : adjustedStop + bufferValue
+    adjustedStop
+
+// Calculate stop distances for long and short options
+float smaDistLong = useSmaSl and not na(smaLocal) and smaLocal < close ? close - smaLocal : na
+float fixedDistLong = useFixedSl ? close * (fixedSlPct / 100.0) : na
+float atrDistLong = useAtrSl and not na(initAtrVal) ? initAtrVal * initAtrMult : na
+
+float minSLDistLong = na
+if not na(smaDistLong)
+    minSLDistLong := na(minSLDistLong) ? smaDistLong : math.min(minSLDistLong, smaDistLong)
+if not na(fixedDistLong)
+    minSLDistLong := na(minSLDistLong) ? fixedDistLong : math.min(minSLDistLong, fixedDistLong)
+if not na(atrDistLong)
+    minSLDistLong := na(minSLDistLong) ? atrDistLong : math.min(minSLDistLong, atrDistLong)
+
+if na(minSLDistLong)
+    minSLDistLong := close * 0.01
+
+float smaDistShort = useSmaSl and not na(smaLocal) and smaLocal > close ? smaLocal - close : na
+float fixedDistShort = useFixedSl ? close * (fixedSlPct / 100.0) : na
+float atrDistShort = useAtrSl and not na(initAtrVal) ? initAtrVal * initAtrMult : na
+
+float minSLDistShort = na
+if not na(smaDistShort)
+    minSLDistShort := na(minSLDistShort) ? smaDistShort : math.min(minSLDistShort, smaDistShort)
+if not na(fixedDistShort)
+    minSLDistShort := na(minSLDistShort) ? fixedDistShort : math.min(minSLDistShort, fixedDistShort)
+if not na(atrDistShort)
+    minSLDistShort := na(minSLDistShort) ? atrDistShort : math.min(minSLDistShort, atrDistShort)
+
+if na(minSLDistShort)
+    minSLDistShort := close * 0.01
+
+// --- Entry / Exit Conditions ---
+shouldLong = not na(diPlus) and not na(diMinus) and not na(adxValue) and not na(williamsValue) and (diPlus > diMinus and adxValue > adxThreshold and williamsValue < williamsOversold)
+shouldShort = not na(diPlus) and not na(diMinus) and not na(adxValue) and not na(williamsValue) and (diPlus < diMinus and adxValue > adxThreshold and williamsValue > williamsOverbought)
+
+inSession = not useSessionFilter or not na(time(timeframe.period, entrySession))
+isCorrectTf = not useTfFilter or (timeframe.isminutes and timeframe.multiplier == str.tonumber(allowedTf))
+
+// EOD Exit logic
+eodCloseTimestamp = timestamp(
+     syminfo.timezone,
+     year(time_close, syminfo.timezone),
+     month(time_close, syminfo.timezone),
+     dayofmonth(time_close, syminfo.timezone),
+     eodHour,
+     eodMinute
+)
+eodExitNow = enableEodExit and time < eodCloseTimestamp and time_close >= eodCloseTimestamp
+eodForceFlatNow = enableEodExit and time >= eodCloseTimestamp and strategy.position_size != 0
+
+// --- State Variables ---
+var int tradeDirection = 0
+var float entrySL = na
+var float entryTP = na
+var float pendingSL = na
+var float pendingTP = na
+var int dailyTradeCount = 0
+
+var bool longEntryMarked = false
+var bool shortEntryMarked = false
+var bool longExitMarked = false
+var bool shortExitMarked = false
+var bool eodExitMarked = false
+
+newDay = ta.change(time("D")) != 0
+
+// Reset variables each day
+if newDay
+    dailyTradeCount := 0
+
+// Reset shapes on confirmed bar
+if barstate.isconfirmed
+    longEntryMarked := false
+    shortEntryMarked := false
+    longExitMarked := false
+    shortExitMarked := false
+    eodExitMarked := false
+
+dailyTradeLimitOk = not useMaxTradesPerDay or dailyTradeCount < maxTradesPerDay
+
+// --- Execution Logic ---
+
+if barstate.isconfirmed
+    // 1. Check EOD Exit
+    if (eodExitNow or eodForceFlatNow) and strategy.position_size != 0
+        eodExitMarked := true
+        longExitMarked := strategy.position_size > 0
+        shortExitMarked := strategy.position_size < 0
+        if showLabels
+            label.new(bar_index, close, "EOD Exit", style=strategy.position_size > 0 ? label.style_label_down : label.style_label_up, textcolor=color.white, color=color.fuchsia)
+        strategy.close_all(comment="EOD Exit")
+        
+    // 2. Entry Triggers
+    else if strategy.position_size == 0 and inSession and dailyTradeLimitOk and isCorrectTf
+        if shouldLong and enableLong
+            pendingSL := adjustInitialStop(close, close - minSLDistLong, 1)
+            pendingTP := highestHigh
+            strategy.entry("Long", strategy.long, comment="Long Entry")
+        else if shouldShort and enableShort
+            pendingSL := adjustInitialStop(close, close + minSLDistShort, -1)
+            pendingTP := lowestLow
+            strategy.entry("Short", strategy.short, comment="Short Entry")
+            
+    // 3. Opposite-Signal Exits (Liquidation)
+    else if strategy.position_size > 0 and shouldShort
+        longExitMarked := true
+        strategy.close("Long", comment="Liquidate (Opposite Signal)")
+    else if strategy.position_size < 0 and shouldLong
+        shortExitMarked := true
+        strategy.close("Short", comment="Liquidate (Opposite Signal)")
+
+// --- Capture Position Stats & Set Targets ---
+isNewLong = strategy.position_size > 0 and tradeDirection != 1
+isNewShort = strategy.position_size < 0 and tradeDirection != -1
+
+if isNewLong
+    tradeDirection := 1
+    dailyTradeCount += 1
+    entrySL := not na(pendingSL) ? pendingSL : adjustInitialStop(close, close - minSLDistLong, 1)
+    entryTP := not na(pendingTP) ? pendingTP : highestHigh
+    longEntryMarked := true
+    if showLabels
+        label.new(bar_index, close, "Long Entry\nSL: " + str.tostring(entrySL, "#.##") + "\nTP: " + str.tostring(entryTP, "#.##"), style=label.style_label_up, textcolor=color.white, color=color.green)
+
+if isNewShort
+    tradeDirection := -1
+    dailyTradeCount += 1
+    entrySL := not na(pendingSL) ? pendingSL : adjustInitialStop(close, close + minSLDistShort, -1)
+    entryTP := not na(pendingTP) ? pendingTP : lowestLow
+    shortEntryMarked := true
+    if showLabels
+        label.new(bar_index, close, "Short Entry\nSL: " + str.tostring(entrySL, "#.##") + "\nTP: " + str.tostring(entryTP, "#.##"), style=label.style_label_down, textcolor=color.white, color=color.red)
+
+// --- Update Trailing SL ---
+if useTrailingSl and strategy.position_size > 0
+    float trailStopLong = close - trailAtrVal * trailAtrMult
+    if not na(entrySL)
+        entrySL := math.max(entrySL, trailStopLong)
+    else
+        entrySL := trailStopLong
+
+if useTrailingSl and strategy.position_size < 0
+    float trailStopShort = close + trailAtrVal * trailAtrMult
+    if not na(entrySL)
+        entrySL := math.min(entrySL, trailStopShort)
+    else
+        entrySL := trailStopShort
+
+positionClosed = strategy.position_size == 0 and tradeDirection != 0
+if positionClosed
+    tradeDirection := 0
+    entrySL := na
+    entryTP := na
+    pendingSL := na
+    pendingTP := na
+
+// --- Submit SL & TP Orders ---
+if strategy.position_size > 0
+    strategy.exit("Long Exit", from_entry="Long", stop=entrySL, limit=entryTP, comment_loss="Stop Loss", comment_profit="Take Profit")
+else if strategy.position_size < 0
+    strategy.exit("Short Exit", from_entry="Short", stop=entrySL, limit=entryTP, comment_loss="Stop Loss", comment_profit="Take Profit")
+
+// --- Display Exit Labels for Closed Trades ---
+newClosedTrade = strategy.closedtrades > strategy.closedtrades[1]
+if newClosedTrade
+    closedTradeIndex = strategy.closedtrades - 1
+    closedTradeExitPrice = strategy.closedtrades.exit_price(closedTradeIndex)
+    closedTradeEntryId = strategy.closedtrades.entry_id(closedTradeIndex)
+    closedLongTrade = closedTradeEntryId == "Long"
+    exitLabelText = closedLongTrade ? "Long Exit" : "Short Exit"
+    exitLabelStyle = closedLongTrade ? label.style_label_down : label.style_label_up
+    if showLabels
+        label.new(bar_index, closedTradeExitPrice, exitLabelText, yloc=yloc.price, style=exitLabelStyle, textcolor=color.black, color=color.yellow)
+
+// --- Plotting and Visualizations ---
+plot(showSma and useSmaSl ? smaLocal : na, "SMA Stop Basis", color=color.orange, linewidth=2)
+plot(strategy.position_size != 0 ? entrySL : na, "Active Stop Loss", color=color.red, style=plot.style_linebr, linewidth=2)
+plot(strategy.position_size != 0 ? entryTP : na, "Active Take Profit", color=color.green, style=plot.style_linebr, linewidth=2)
+
+plotshape(shouldLong and strategy.position_size == 0, title="Long Signal Trigger", style=shape.triangleup, location=location.belowbar, color=color.green, size=size.small)
+plotshape(shouldShort and strategy.position_size == 0, title="Short Signal Trigger", style=shape.triangledown, location=location.abovebar, color=color.red, size=size.small)
+
+// --- Status Dashboard Table ---
+var table dashboard = table.new(position=position.top_right, columns=2, rows=6, bgcolor=color.new(color.black, 20), border_color=color.gray, border_width=1)
+
+if barstate.islast
+    table.cell(dashboard, 0, 0, "ADX & Williams %R", text_color=color.white, bgcolor=color.navy, text_size=size.small)
+    table.cell(dashboard, 1, 0, "Status", text_color=color.white, bgcolor=color.navy, text_size=size.small)
+    
+    string posText = "FLAT"
+    color posColor = color.gray
+    if strategy.position_size > 0
+        posText := "LONG"
+        posColor := color.green
+    else if strategy.position_size < 0
+        posText := "SHORT"
+        posColor := color.red
+        
+    table.cell(dashboard, 0, 1, "Position State", text_color=color.white, text_size=size.small)
+    table.cell(dashboard, 1, 1, posText, text_color=color.white, bgcolor=posColor, text_size=size.small)
+    
+    table.cell(dashboard, 0, 2, "ADX (Thresh: " + str.tostring(adxThreshold, "#") + ")", text_color=color.white, text_size=size.small)
+    table.cell(dashboard, 1, 2, str.tostring(adxValue, "#.##"), text_color=adxValue > adxThreshold ? color.green : color.red, text_size=size.small)
+    
+    table.cell(dashboard, 0, 3, "DI+ / DI-", text_color=color.white, text_size=size.small)
+    table.cell(dashboard, 1, 3, str.tostring(diPlus, "#.##") + " / " + str.tostring(diMinus, "#.##"), text_color=diPlus > diMinus ? color.green : color.red, text_size=size.small)
+    
+    table.cell(dashboard, 0, 4, "Williams %R", text_color=color.white, text_size=size.small)
+    table.cell(dashboard, 1, 4, str.tostring(williamsValue, "#.##"), text_color=(williamsValue < williamsOversold ? color.lime : (williamsValue > williamsOverbought ? color.red : color.white)), text_size=size.small)
+
+    table.cell(dashboard, 0, 5, "Active SL Price", text_color=color.white, text_size=size.small)
+    table.cell(dashboard, 1, 5, strategy.position_size != 0 ? str.tostring(entrySL, "#.##") : "N/A", text_color=color.yellow, text_size=size.small)

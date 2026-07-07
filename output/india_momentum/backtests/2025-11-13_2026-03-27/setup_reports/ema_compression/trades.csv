@@ -1,4 +1,0 @@
-symbol,company_name,industry,setup_type,entry_time,exit_time,entry_price,exit_price,quantity,partial_exit_price,partial_exit_quantity,gross_pnl,transaction_costs,realized_pnl,realized_r,actual_risk_amount,risk_utilization,reason
-JSL,Jindal Stainless Ltd.,Metals & Mining,ema_compression,2025-12-11 09:31:00,2025-12-11 10:14:00,794.0,770.95,151,,0,-3480.55,262.852,-3743.402,-1.0755,3480.55,0.6961,hard_stop
-EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,ema_compression,2025-12-11 09:49:00,2025-12-15 09:35:00,7294.0,7129.5,16,,0,-2632.0,256.6417,-2888.6417,-1.0975,2632.0,0.5284,hard_stop
-RRKABEL,R R Kabel Ltd.,Capital Goods,ema_compression,2025-12-15 10:17:00,2025-12-18 09:43:00,1453.5,1407.0,74,,0,-3441.0,235.4791,-3676.4791,-1.1115,3307.8,0.6677,hard_stop

@@ -1,0 +1,66 @@
+//@version=6
+strategy("Swing Autopilot Leaders 52WH", overlay=true, pyramiding=0, process_orders_on_close=true, calc_on_order_fills=true)
+
+grpCore = "Core"
+webhookSecret = input.string("replace-me", "Webhook Secret", group=grpCore)
+breakoutLookback = input.int(55, "Breakout lookback", minval=20, group=grpCore)
+emaLength = input.int(21, "Trend EMA", minval=5, group=grpCore)
+atrLength = input.int(14, "ATR length", minval=5, group=grpCore)
+atrStopMult = input.float(2.0, "ATR stop multiple", minval=0.5, step=0.1, group=grpCore)
+trailLookback = input.int(10, "Trail lookback", minval=3, group=grpCore)
+
+track = "leaders_52wh"
+ema21 = ta.ema(close, emaLength)
+atr = ta.atr(atrLength)
+highestBreakout = ta.highest(high, breakoutLookback)[1]
+volumeReady = volume > ta.sma(volume, 20) * 1.2
+
+entrySignal = close > highestBreakout and close > ema21 and volumeReady and strategy.position_size <= 0
+stopPrice = strategy.position_size > 0 ? strategy.position_avg_price - atr * atrStopMult : close - atr * atrStopMult
+trailSignal = strategy.position_size > 0 and close < ta.lowest(low, trailLookback)
+trendExitSignal = strategy.position_size > 0 and close < ema21
+
+buildSetupId() =>
+    track + ":" + syminfo.ticker + ":" + str.tostring(time("D"))
+
+buildChecksum(string action) =>
+    action + ":" + buildSetupId() + ":" + str.tostring(time_close)
+
+jsonPair(string key, string value) =>
+    "\"" + key + "\":\"" + value + "\""
+
+jsonNumber(string key, float value) =>
+    "\"" + key + "\":" + str.tostring(value, "#.##")
+
+buildPayload(string action, float entryPrice, float stopLevel, string trailState) =>
+    "{" +
+    jsonPair("secret", webhookSecret) + "," +
+    jsonPair("track", track) + "," +
+    jsonPair("symbol", syminfo.ticker) + "," +
+    jsonPair("action", action) + "," +
+    jsonPair("setup_id", buildSetupId()) + "," +
+    jsonNumber("entry_price", entryPrice) + "," +
+    jsonNumber("stop_price", stopLevel) + "," +
+    jsonPair("trail_state", trailState) + "," +
+    jsonPair("timestamp", str.tostring(time_close)) + "," +
+    jsonPair("checksum", buildChecksum(action)) +
+    "}"
+
+if entrySignal
+    strategy.entry("leaders-long", strategy.long)
+    alert(buildPayload("entry", close, stopPrice, "armed"), alert.freq_once_per_bar_close)
+
+if strategy.position_size > 0
+    strategy.exit("leaders-exit", "leaders-long", stop=stopPrice)
+
+if trailSignal
+    strategy.close("leaders-long")
+    alert(buildPayload("trail_exit", close, stopPrice, "break_low"), alert.freq_once_per_bar_close)
+
+if trendExitSignal
+    strategy.close("leaders-long")
+    alert(buildPayload("exit", close, stopPrice, "ema_failure"), alert.freq_once_per_bar_close)
+
+plot(ema21, "EMA 21", color=color.orange)
+plot(highestBreakout, "Breakout band", color=color.new(color.green, 30))
+

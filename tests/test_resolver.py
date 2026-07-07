@@ -41,6 +41,11 @@ class ResolverTests(unittest.TestCase):
         self.assertIn("NIFTY2632425500CE", candidates)
         self.assertIn("NIFTY26MAR25500CE", candidates)
 
+    def test_generate_sensex_candidates_include_weekly_and_monthly_patterns(self) -> None:
+        candidates = generate_symbol_candidates("SENSEX", date(2026, 3, 20), 72800, "PE")
+        self.assertIn("SENSEX2632472800PE", candidates)
+        self.assertIn("SENSEX26MAR72800PE", candidates)
+
     def test_resolve_nifty_weekly_from_fixture(self) -> None:
         trade = build_trade("NIFTY", 25500.0, "LONG", datetime(2026, 3, 20, 11, 55))
 
@@ -225,10 +230,12 @@ class ResolverTests(unittest.TestCase):
         self.assertEqual(contract.symbol, "NIFTY25N0425950CE")
         self.assertEqual(contract.expiry, "2025-11-04")
 
-    def test_resolve_banknifty_monthly_after_weekly_miss(self) -> None:
+    def test_resolve_banknifty_monthly_only(self) -> None:
         trade = build_trade("BANKNIFTY", 54264.7, "LONG", datetime(2025, 9, 8, 11, 55))
+        seen_queries: list[str] = []
 
         def fetch(query: str) -> SearchResponse:
+            seen_queries.append(query)
             symbol = query.removeprefix("NSE:")
             if symbol == "BANKNIFTY25SEP54300CE":
                 payload = fixture_payload("exact_search_banknifty_monthly.json")
@@ -239,6 +246,7 @@ class ResolverTests(unittest.TestCase):
         contract = resolve_option_contract(trade, fetch_search=fetch)
         self.assertEqual(contract.symbol, "BANKNIFTY25SEP54300CE")
         self.assertEqual(contract.expiry, "2025-09-30")
+        self.assertEqual(seen_queries, ["NSE:BANKNIFTY25SEP54300CE"])
 
     def test_raise_when_no_symbol_matches(self) -> None:
         trade = build_trade("BANKNIFTY", 54264.7, "SHORT", datetime(2025, 9, 8, 11, 55))

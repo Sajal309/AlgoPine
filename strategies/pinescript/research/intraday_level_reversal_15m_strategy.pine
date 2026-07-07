@@ -1,0 +1,341 @@
+//@version=6
+// Run on a 15 minute chart. Entries are armed only after three confirmed closes beyond a selected level.
+strategy(
+     "Intraday Level Reversal 15m",
+     overlay=true,
+     pyramiding=0,
+     initial_capital=100000,
+     default_qty_type=strategy.percent_of_equity,
+     default_qty_value=100,
+     calc_on_every_tick=true,
+     calc_on_order_fills=true,
+     process_orders_on_close=true,
+     max_labels_count=500,
+     max_lines_count=500
+)
+
+grpCore = "Core Setup"
+enableLong = input.bool(true, "Enable Long", group=grpCore)
+enableShort = input.bool(true, "Enable Short", group=grpCore)
+require15mChart = input.bool(true, "Require 15m Chart", group=grpCore)
+entrySession = input.session("0915-1200:23456", "Entry Session", group=grpCore)
+entryAnchor = input.string("Extreme", "Entry Anchor", options=["Extreme", "Close"], group=grpCore)
+entryOffsetPct = input.float(0.10, "Entry Limit Offset %", minval=0.0, step=0.01, group=grpCore)
+entryExpiryBars = input.int(4, "Entry Expiry Bars (0 = Session End)", minval=0, group=grpCore)
+useDailyTradeLimit = input.bool(true, "Use Daily Trade Limit", group=grpCore)
+maxTradesPerDay = input.int(1, "Max Trades Per Day", minval=1, group=grpCore)
+
+grpLevels = "Important Levels"
+useSameDayHighLow = input.bool(true, "Use Same Day High / Low", group=grpLevels)
+usePreviousDayHighLow = input.bool(true, "Use Previous Day High / Low", group=grpLevels)
+useRecentPivotLevels = input.bool(true, "Use Recent Reversal Pivot Levels", group=grpLevels)
+pivotLeft = input.int(4, "Pivot Left Bars", minval=1, group=grpLevels)
+pivotRight = input.int(4, "Pivot Right Bars", minval=1, group=grpLevels)
+pivotMaxAgeBars = input.int(96, "Max Pivot Age Bars", minval=1, group=grpLevels)
+
+grpManual = "Manual Support / Resistance"
+manualResistance1 = input.float(0.0, "Resistance 1 (0 = Off)", minval=0.0, step=0.05, group=grpManual)
+manualResistance2 = input.float(0.0, "Resistance 2 (0 = Off)", minval=0.0, step=0.05, group=grpManual)
+manualResistance3 = input.float(0.0, "Resistance 3 (0 = Off)", minval=0.0, step=0.05, group=grpManual)
+manualSupport1 = input.float(0.0, "Support 1 (0 = Off)", minval=0.0, step=0.05, group=grpManual)
+manualSupport2 = input.float(0.0, "Support 2 (0 = Off)", minval=0.0, step=0.05, group=grpManual)
+manualSupport3 = input.float(0.0, "Support 3 (0 = Off)", minval=0.0, step=0.05, group=grpManual)
+
+grpFilters = "Restrictive Filters"
+useRunFilter = input.bool(true, "Require Prior Intraday Run", group=grpFilters)
+minRunPct = input.float(0.75, "Min Run Before Setup %", minval=0.0, step=0.05, group=grpFilters)
+useMaxStretchFromLevel = input.bool(false, "Use Max Stretch From Broken Level", group=grpFilters)
+maxStretchFromLevelPct = input.float(1.50, "Max Stretch From Broken Level %", minval=0.0, step=0.05, group=grpFilters)
+
+grpRisk = "Risk / Exits"
+initialStopPct = input.float(0.50, "Initial SL %", minval=0.01, step=0.01, group=grpRisk)
+targetPct = input.float(1.00, "Target %", minval=0.01, step=0.01, group=grpRisk)
+weakCloseStopPct = input.float(0.10, "Weak First Close SL From Entry %", minval=0.0, step=0.01, group=grpRisk)
+partialQtyPct = input.float(40.0, "First Favorable Close Booking %", minval=1.0, maxval=99.0, step=1.0, group=grpRisk)
+trailBufferPct = input.float(0.02, "Trail Buffer Beyond Candle %", minval=0.0, step=0.01, group=grpRisk)
+
+grpDay = "Day Controls"
+useDailyGreenLock = input.bool(true, "Stop New Entries After Green Day", group=grpDay)
+minGreenLockProfit = input.float(0.0, "Min Realized Profit To Lock Day", step=1.0, group=grpDay)
+enableEodExit = input.bool(true, "Enable EOD Exit", group=grpDay)
+eodHour = input.int(15, "EOD Exit Hour", minval=0, maxval=23, group=grpDay)
+eodMinute = input.int(15, "EOD Exit Minute", minval=0, maxval=59, group=grpDay)
+
+grpVisual = "Visuals"
+showLevels = input.bool(true, "Show Levels", group=grpVisual)
+showTradeLines = input.bool(true, "Show Trade Lines", group=grpVisual)
+showSignals = input.bool(true, "Show Signals", group=grpVisual)
+
+dayTime = time("D")
+newDay = ta.change(dayTime) != 0
+patternOnSameDay = not na(dayTime[2]) and dayTime == dayTime[2]
+is15mChart = timeframe.isminutes and timeframe.multiplier == 15
+timeframeOk = not require15mChart or is15mChart
+inEntrySession = not na(time(timeframe.period, entrySession))
+
+eodCloseTimestamp = timestamp(
+     syminfo.timezone,
+     year(time_close, syminfo.timezone),
+     month(time_close, syminfo.timezone),
+     dayofmonth(time_close, syminfo.timezone),
+     eodHour,
+     eodMinute
+)
+eodExitBar = enableEodExit and time < eodCloseTimestamp and time_close >= eodCloseTimestamp
+beforeEod = not enableEodExit or time_close < eodCloseTimestamp
+
+previousDayHigh = request.security(syminfo.tickerid, "D", high[1], lookahead=barmerge.lookahead_on)
+previousDayLow = request.security(syminfo.tickerid, "D", low[1], lookahead=barmerge.lookahead_on)
+
+var float dayHigh = na
+var float dayLow = na
+float sameDayHighBefore = na
+float sameDayLowBefore = na
+
+if newDay or na(dayHigh) or na(dayLow)
+    sameDayHighBefore := na
+    sameDayLowBefore := na
+    dayHigh := high
+    dayLow := low
+else
+    sameDayHighBefore := dayHigh
+    sameDayLowBefore := dayLow
+    dayHigh := math.max(dayHigh, high)
+    dayLow := math.min(dayLow, low)
+
+pivotHighValue = ta.pivothigh(high, pivotLeft, pivotRight)
+pivotLowValue = ta.pivotlow(low, pivotLeft, pivotRight)
+
+var float recentPivotHigh = na
+var int recentPivotHighBar = na
+var float recentPivotLow = na
+var int recentPivotLowBar = na
+
+if not na(pivotHighValue)
+    recentPivotHigh := pivotHighValue
+    recentPivotHighBar := bar_index - pivotRight
+
+if not na(pivotLowValue)
+    recentPivotLow := pivotLowValue
+    recentPivotLowBar := bar_index - pivotRight
+
+recentResistanceLevel = recentPivotHigh[2]
+recentSupportLevel = recentPivotLow[2]
+recentResistanceActive = useRecentPivotLevels and not na(recentResistanceLevel) and not na(recentPivotHighBar[2]) and bar_index - recentPivotHighBar[2] <= pivotMaxAgeBars
+recentSupportActive = useRecentPivotLevels and not na(recentSupportLevel) and not na(recentPivotLowBar[2]) and bar_index - recentPivotLowBar[2] <= pivotMaxAgeBars
+
+validLevel(float level) =>
+    not na(level) and level > 0.0
+
+breaksResistance(float level) =>
+    validLevel(level) and patternOnSameDay and close[3] <= level and close[2] > level and close[1] > level and close > level and close[2] < close[1] and close[1] < close
+
+breaksSupport(float level) =>
+    validLevel(level) and patternOnSameDay and close[3] >= level and close[2] < level and close[1] < level and close < level and close[2] > close[1] and close[1] > close
+
+stretchFromLevelPct(float level) =>
+    validLevel(level) ? math.abs(close - level) / level * 100.0 : na
+
+var int pendingDirection = 0
+var int pendingBar = na
+var float pendingEntryPrice = na
+var float pendingBrokenLevel = na
+var string pendingLevelName = ""
+
+var int tradesToday = 0
+var float dayStartNetProfit = na
+
+var int tradeDirection = 0
+var int tradeEntryBar = na
+var float tradeEntryPrice = na
+var float initialStop = na
+var float targetPrice = na
+var float activeStop = na
+var bool firstPostEntryCloseHandled = false
+var bool partialBooked = false
+
+if na(dayStartNetProfit)
+    dayStartNetProfit := strategy.netprofit
+
+if newDay
+    if pendingDirection == 1
+        strategy.cancel("Long")
+    if pendingDirection == -1
+        strategy.cancel("Short")
+    pendingDirection := 0
+    pendingBar := na
+    pendingEntryPrice := na
+    pendingBrokenLevel := na
+    pendingLevelName := ""
+    tradesToday := 0
+    dayStartNetProfit := strategy.netprofit
+
+dayRealizedProfit = strategy.netprofit - dayStartNetProfit
+dailyGreenLocked = useDailyGreenLock and strategy.position_size == 0 and dayRealizedProfit > minGreenLockProfit
+dailyTradeLimitOk = not useDailyTradeLimit or tradesToday < maxTradesPerDay
+
+sameDayResistanceBreakLevel = sameDayHighBefore[2]
+sameDaySupportBreakLevel = sameDayLowBefore[2]
+
+float shortLevel = na
+string shortLevelName = ""
+if useSameDayHighLow and breaksResistance(sameDayResistanceBreakLevel)
+    shortLevel := sameDayResistanceBreakLevel
+    shortLevelName := "Same Day High"
+if na(shortLevel) and usePreviousDayHighLow and breaksResistance(previousDayHigh)
+    shortLevel := previousDayHigh
+    shortLevelName := "Previous Day High"
+if na(shortLevel) and manualResistance1 > 0 and breaksResistance(manualResistance1)
+    shortLevel := manualResistance1
+    shortLevelName := "Manual Resistance 1"
+if na(shortLevel) and manualResistance2 > 0 and breaksResistance(manualResistance2)
+    shortLevel := manualResistance2
+    shortLevelName := "Manual Resistance 2"
+if na(shortLevel) and manualResistance3 > 0 and breaksResistance(manualResistance3)
+    shortLevel := manualResistance3
+    shortLevelName := "Manual Resistance 3"
+if na(shortLevel) and recentResistanceActive and breaksResistance(recentResistanceLevel)
+    shortLevel := recentResistanceLevel
+    shortLevelName := "Recent Pivot Resistance"
+
+float longLevel = na
+string longLevelName = ""
+if useSameDayHighLow and breaksSupport(sameDaySupportBreakLevel)
+    longLevel := sameDaySupportBreakLevel
+    longLevelName := "Same Day Low"
+if na(longLevel) and usePreviousDayHighLow and breaksSupport(previousDayLow)
+    longLevel := previousDayLow
+    longLevelName := "Previous Day Low"
+if na(longLevel) and manualSupport1 > 0 and breaksSupport(manualSupport1)
+    longLevel := manualSupport1
+    longLevelName := "Manual Support 1"
+if na(longLevel) and manualSupport2 > 0 and breaksSupport(manualSupport2)
+    longLevel := manualSupport2
+    longLevelName := "Manual Support 2"
+if na(longLevel) and manualSupport3 > 0 and breaksSupport(manualSupport3)
+    longLevel := manualSupport3
+    longLevelName := "Manual Support 3"
+if na(longLevel) and recentSupportActive and breaksSupport(recentSupportLevel)
+    longLevel := recentSupportLevel
+    longLevelName := "Recent Pivot Support"
+
+shortRunPct = validLevel(dayLow) ? (close - dayLow) / dayLow * 100.0 : na
+longRunPct = validLevel(dayHigh) ? (dayHigh - close) / dayHigh * 100.0 : na
+shortRunOk = not useRunFilter or (not na(shortRunPct) and shortRunPct >= minRunPct)
+longRunOk = not useRunFilter or (not na(longRunPct) and longRunPct >= minRunPct)
+
+shortStretchPct = stretchFromLevelPct(shortLevel)
+longStretchPct = stretchFromLevelPct(longLevel)
+shortStretchOk = not useMaxStretchFromLevel or (not na(shortStretchPct) and shortStretchPct <= maxStretchFromLevelPct)
+longStretchOk = not useMaxStretchFromLevel or (not na(longStretchPct) and longStretchPct <= maxStretchFromLevelPct)
+
+shortSetupOk = enableShort and validLevel(shortLevel) and shortRunOk and shortStretchOk
+longSetupOk = enableLong and validLevel(longLevel) and longRunOk and longStretchOk
+canArmSetup = strategy.position_size == 0 and pendingDirection == 0 and timeframeOk and inEntrySession and beforeEod and dailyTradeLimitOk and not dailyGreenLocked
+
+if canArmSetup and shortSetupOk and not longSetupOk
+    pendingDirection := -1
+    pendingBar := bar_index
+    pendingEntryPrice := (entryAnchor == "Extreme" ? high : close) * (1.0 + entryOffsetPct / 100.0)
+    pendingBrokenLevel := shortLevel
+    pendingLevelName := shortLevelName
+    strategy.entry("Short", strategy.short, limit=pendingEntryPrice, comment="Short: " + pendingLevelName)
+
+if canArmSetup and longSetupOk and not shortSetupOk
+    pendingDirection := 1
+    pendingBar := bar_index
+    pendingEntryPrice := (entryAnchor == "Extreme" ? low : close) * (1.0 - entryOffsetPct / 100.0)
+    pendingBrokenLevel := longLevel
+    pendingLevelName := longLevelName
+    strategy.entry("Long", strategy.long, limit=pendingEntryPrice, comment="Long: " + pendingLevelName)
+
+pendingExpired = pendingDirection != 0 and not na(pendingBar) and entryExpiryBars > 0 and bar_index - pendingBar > entryExpiryBars
+pendingInvalid = pendingDirection != 0 and (pendingExpired or not inEntrySession or not beforeEod or dailyGreenLocked)
+
+if strategy.position_size == 0 and pendingInvalid
+    if pendingDirection == 1
+        strategy.cancel("Long")
+    if pendingDirection == -1
+        strategy.cancel("Short")
+    pendingDirection := 0
+    pendingBar := na
+    pendingEntryPrice := na
+    pendingBrokenLevel := na
+    pendingLevelName := ""
+
+newPositionOpened = strategy.position_size != 0 and nz(strategy.position_size[1]) == 0
+
+if newPositionOpened
+    tradeDirection := strategy.position_size > 0 ? 1 : -1
+    tradeEntryBar := bar_index
+    tradeEntryPrice := strategy.position_avg_price
+    initialStop := tradeDirection == 1 ? tradeEntryPrice * (1.0 - initialStopPct / 100.0) : tradeEntryPrice * (1.0 + initialStopPct / 100.0)
+    targetPrice := tradeDirection == 1 ? tradeEntryPrice * (1.0 + targetPct / 100.0) : tradeEntryPrice * (1.0 - targetPct / 100.0)
+    activeStop := initialStop
+    firstPostEntryCloseHandled := false
+    partialBooked := false
+    tradesToday += 1
+    pendingDirection := 0
+    pendingBar := na
+    pendingEntryPrice := na
+
+if strategy.position_size > 0 and barstate.isconfirmed and not na(tradeEntryPrice)
+    favorableClose = close > tradeEntryPrice
+    if not firstPostEntryCloseHandled and bar_index >= tradeEntryBar
+        if not favorableClose
+            activeStop := math.max(activeStop, tradeEntryPrice * (1.0 - weakCloseStopPct / 100.0))
+        firstPostEntryCloseHandled := true
+    if favorableClose
+        activeStop := math.max(activeStop, low * (1.0 - trailBufferPct / 100.0))
+        if not partialBooked
+            strategy.close("Long", qty_percent=partialQtyPct, comment="Book partial on favorable close", immediately=true)
+            partialBooked := true
+    strategy.exit("Long Exit", from_entry="Long", stop=activeStop, limit=targetPrice, comment_loss="Trailing / Initial SL", comment_profit="1% Target")
+
+if strategy.position_size < 0 and barstate.isconfirmed and not na(tradeEntryPrice)
+    favorableClose = close < tradeEntryPrice
+    if not firstPostEntryCloseHandled and bar_index >= tradeEntryBar
+        if not favorableClose
+            activeStop := math.min(activeStop, tradeEntryPrice * (1.0 + weakCloseStopPct / 100.0))
+        firstPostEntryCloseHandled := true
+    if favorableClose
+        activeStop := math.min(activeStop, high * (1.0 + trailBufferPct / 100.0))
+        if not partialBooked
+            strategy.close("Short", qty_percent=partialQtyPct, comment="Book partial on favorable close", immediately=true)
+            partialBooked := true
+    strategy.exit("Short Exit", from_entry="Short", stop=activeStop, limit=targetPrice, comment_loss="Trailing / Initial SL", comment_profit="1% Target")
+
+if eodExitBar and strategy.position_size != 0
+    strategy.close_all(comment="EOD Exit", immediately=true)
+
+positionJustClosed = strategy.position_size == 0 and nz(strategy.position_size[1]) != 0
+if positionJustClosed
+    tradeDirection := 0
+    tradeEntryBar := na
+    tradeEntryPrice := na
+    initialStop := na
+    targetPrice := na
+    activeStop := na
+    firstPostEntryCloseHandled := false
+    partialBooked := false
+
+plot(showLevels and useSameDayHighLow ? sameDayHighBefore : na, "Same Day High Before Bar", color=color.new(color.red, 35), linewidth=1, style=plot.style_linebr)
+plot(showLevels and useSameDayHighLow ? sameDayLowBefore : na, "Same Day Low Before Bar", color=color.new(color.lime, 35), linewidth=1, style=plot.style_linebr)
+plot(showLevels and usePreviousDayHighLow ? previousDayHigh : na, "Previous Day High", color=color.new(color.orange, 0), linewidth=1, style=plot.style_linebr)
+plot(showLevels and usePreviousDayHighLow ? previousDayLow : na, "Previous Day Low", color=color.new(color.aqua, 0), linewidth=1, style=plot.style_linebr)
+plot(showLevels and recentResistanceActive ? recentResistanceLevel : na, "Recent Pivot Resistance", color=color.new(color.fuchsia, 15), linewidth=1, style=plot.style_linebr)
+plot(showLevels and recentSupportActive ? recentSupportLevel : na, "Recent Pivot Support", color=color.new(color.teal, 15), linewidth=1, style=plot.style_linebr)
+plot(showLevels and manualResistance1 > 0 ? manualResistance1 : na, "Manual Resistance 1", color=color.new(color.red, 0), linewidth=1, style=plot.style_linebr)
+plot(showLevels and manualResistance2 > 0 ? manualResistance2 : na, "Manual Resistance 2", color=color.new(color.red, 20), linewidth=1, style=plot.style_linebr)
+plot(showLevels and manualResistance3 > 0 ? manualResistance3 : na, "Manual Resistance 3", color=color.new(color.red, 40), linewidth=1, style=plot.style_linebr)
+plot(showLevels and manualSupport1 > 0 ? manualSupport1 : na, "Manual Support 1", color=color.new(color.green, 0), linewidth=1, style=plot.style_linebr)
+plot(showLevels and manualSupport2 > 0 ? manualSupport2 : na, "Manual Support 2", color=color.new(color.green, 20), linewidth=1, style=plot.style_linebr)
+plot(showLevels and manualSupport3 > 0 ? manualSupport3 : na, "Manual Support 3", color=color.new(color.green, 40), linewidth=1, style=plot.style_linebr)
+
+plot(showTradeLines and pendingDirection != 0 ? pendingEntryPrice : na, "Pending Entry", color=color.new(color.yellow, 0), linewidth=2, style=plot.style_linebr)
+plot(showTradeLines and strategy.position_size != 0 ? activeStop : na, "Active Stop", color=color.new(color.red, 0), linewidth=2, style=plot.style_linebr)
+plot(showTradeLines and strategy.position_size != 0 ? targetPrice : na, "1% Target", color=color.new(color.green, 0), linewidth=2, style=plot.style_linebr)
+
+plotshape(showSignals and canArmSetup and shortSetupOk and not longSetupOk, title="Short Setup", style=shape.triangledown, location=location.abovebar, color=color.new(color.red, 0), size=size.small, text="S")
+plotshape(showSignals and canArmSetup and longSetupOk and not shortSetupOk, title="Long Setup", style=shape.triangleup, location=location.belowbar, color=color.new(color.lime, 0), size=size.small, text="L")
+plotshape(showSignals and dailyGreenLocked, title="Daily Green Lock", style=shape.circle, location=location.top, color=color.new(color.green, 0), size=size.tiny, text="LOCK")

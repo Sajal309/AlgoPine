@@ -1,0 +1,829 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+strategy("Liquidity Sweep Confirm BTC Delta Live 1H", overlay=true, max_lines_count=500, max_boxes_count=500, max_labels_count=500, max_bars_back=3000, pyramiding=0, process_orders_on_close=true, calc_on_order_fills=true)
+
+//=====================================================================
+// INPUTS
+//=====================================================================
+
+//--------------------
+// Liquidity
+//--------------------
+grpLiq = "Liquidity"
+
+dataMode        = input.string("Historical", "Data Mode", options=["Historical", "Same Day"], group=grpLiq)
+pivotLen        = input.int(3, "Pivot Length", minval=3, maxval=20, group=grpLiq)
+liqAtrLen       = input.int(14, "ATR Length", minval=1, group=grpLiq)
+marginInput     = input.float(5.0, "Margin", step=0.1, minval=2.0, maxval=7.0, group=grpLiq)
+minCluster      = input.int(3, "Min Equal High/Low Count", minval=2, maxval=10, group=grpLiq)
+visLiq          = input.int(50, "# Visible Liquidity Boxes", minval=1, maxval=50, group=grpLiq)
+
+showBuyLiq      = input.bool(true, "Show Buyside Liquidity", group=grpLiq)
+showSellLiq     = input.bool(true, "Show Sellside Liquidity", group=grpLiq)
+
+buyColor        = input.color(color.new(#fa451c, 0), "Buyside Color", group=grpLiq)
+sellColor       = input.color(color.new(#1ce4fa, 0), "Sellside Color", group=grpLiq)
+
+//--------------------
+// Liquidity Zone Time Filters
+//--------------------
+grpLiqTime = "Liquidity Zone Time Filter"
+
+useBuyLiqTimeFilter  = input.bool(true, "Use Buyside Liquidity Time Filter", group=grpLiqTime)
+buyLiqSession        = input.session("0000-2345", "Buyside Liquidity Session", group=grpLiqTime)
+
+useSellLiqTimeFilter = input.bool(true, "Use Sellside Liquidity Time Filter", group=grpLiqTime)
+sellLiqSession       = input.session("0000-2345", "Sellside Liquidity Session", group=grpLiqTime)
+
+//--------------------
+// Strategy Core
+//--------------------
+grpCore = "Strategy Core"
+
+enableLong       = input.bool(true, "Enable Long Entries", group=grpCore)
+enableShort      = input.bool(true, "Enable Short Entries", group=grpCore)
+
+triggerTfMin     = input.int(60, "Trigger Timeframe (min)", minval=1, group=grpCore)
+entryTfMin       = input.int(60, "Entry Timeframe (min)", minval=1, group=grpCore)
+entryExpiryBars  = input.int(0, "Entry Expiry (entry candles)", minval=0, group=grpCore, tooltip="0 = enter on the confirmation candle. 1,2,3... = skip confirmation candle and allow retest entry only within that many entry timeframe candles.")
+setupInvalidationPct = input.float(5.0, "Setup Invalidation Move (%) (0 = disabled)", minval=0.0, step=0.1, group=grpCore)
+
+//--------------------
+// Initial Stop Loss
+//--------------------
+grpInitSL = "Initial Stop Loss"
+
+useLiquiditySL   = input.bool(true, "Use Sweep High/Low SL", group=grpInitSL)
+useAtrInitSL     = input.bool(true, "Use ATR Initial SL", group=grpInitSL)
+initAtrLen       = input.int(10, "ATR Initial SL Length", minval=1, group=grpInitSL)
+initAtrMult      = input.float(5.2, "ATR Initial SL Multiplier", minval=0.1, step=0.1, group=grpInitSL)
+
+//--------------------
+// Exit / Trailing
+//--------------------
+grpExit = "Exit / Trailing"
+
+useAtrTrailSL        = input.bool(true, "Use ATR Trailing SL", group=grpExit)
+atrTrailTf           = input.timeframe("60", "ATR Trailing SL Timeframe", group=grpExit)
+atrTrailLen          = input.int(18, "ATR Trailing SL Length", minval=1, group=grpExit)
+atrTrailMult         = input.float(5.0, "ATR Trailing SL Multiplier", minval=0.1, step=0.1, group=grpExit)
+
+//--------------------
+// Sessions
+//--------------------
+grpSess = "Trade Sessions"
+
+enableSession1      = input.bool(true, "Enable Session 1", group=grpSess)
+session1Time        = input.session("0000-2345", "Session 1", group=grpSess)
+maxSession1Trades   = input.int(2, "Session 1 Max Trades", minval=0, group=grpSess)
+
+enableSession2      = input.bool(false, "Enable Session 2", group=grpSess)
+session2Time        = input.session("0900-1300", "Session 2", group=grpSess)
+maxSession2Trades   = input.int(1, "Session 2 Max Trades", minval=0, group=grpSess)
+
+enableSession3      = input.bool(false, "Enable Session 3", group=grpSess)
+session3Time        = input.session("1800-2300", "Session 3", group=grpSess)
+maxSession3Trades   = input.int(1, "Session 3 Max Trades", minval=0, group=grpSess)
+
+//--------------------
+// EOD Exit
+//--------------------
+grpEod = "EOD Exit"
+
+enableEodExit    = input.bool(false, "Enable EOD Exit", group=grpEod)
+eodHour          = input.int(15, "EOD Exit Hour", minval=0, maxval=23, group=grpEod)
+eodMinute        = input.int(15, "EOD Exit Minute", minval=0, maxval=59, group=grpEod)
+
+//--------------------
+// Delta Live Alerts
+//--------------------
+grpDelta = "Delta Live Alerts"
+
+deltaSymbol      = input.string("BTCUSD.P", "Delta Symbol", group=grpDelta)
+deltaQty         = input.int(2, "Order Quantity (Lots)", minval=1, group=grpDelta)
+deltaStrategyId  = input.string("c05a619688ce45e91cbb3e9642773f8b", "Strategy ID", group=grpDelta)
+
+//=====================================================================
+// CORE VALUES
+//=====================================================================
+n           = bar_index
+liqAtr      = ta.atr(liqAtrLen)
+a           = 10.0 / marginInput
+band        = liqAtr / a
+maxSize     = 50
+
+triggerTf   = str.tostring(triggerTfMin)
+entryTf     = str.tostring(entryTfMin)
+
+todayKey    = year(last_bar_time) * 10000 + month(last_bar_time) * 100 + dayofmonth(last_bar_time)
+barDayKey   = year * 10000 + month * 100 + dayofmonth
+scopeOK     = dataMode == "Historical" ? true : (barDayKey == todayKey)
+
+buyLiqTimeOK  = not useBuyLiqTimeFilter or not na(time(timeframe.period, buyLiqSession))
+sellLiqTimeOK = not useSellLiqTimeFilter or not na(time(timeframe.period, sellLiqSession))
+
+//=====================================================================
+// MTF SERIES
+//=====================================================================
+newTriggerBar  = ta.change(time(triggerTf)) != 0
+newEntryBar    = ta.change(time(entryTf)) != 0
+newAtrTrailBar = ta.change(time(atrTrailTf)) != 0
+newDay         = ta.change(time("D")) != 0
+
+trgClose      = request.security(syminfo.tickerid, triggerTf, close, lookahead=barmerge.lookahead_off)
+trgHigh       = request.security(syminfo.tickerid, triggerTf, high, lookahead=barmerge.lookahead_off)
+trgLow        = request.security(syminfo.tickerid, triggerTf, low, lookahead=barmerge.lookahead_off)
+
+entClose      = request.security(syminfo.tickerid, entryTf, close, lookahead=barmerge.lookahead_off)
+entHigh       = request.security(syminfo.tickerid, entryTf, high, lookahead=barmerge.lookahead_off)
+entLow        = request.security(syminfo.tickerid, entryTf, low, lookahead=barmerge.lookahead_off)
+
+initAtrEntry  = request.security(syminfo.tickerid, entryTf, ta.atr(initAtrLen), lookahead=barmerge.lookahead_off)
+atrTrailClose = request.security(syminfo.tickerid, atrTrailTf, close, lookahead=barmerge.lookahead_off)
+atrTrailValue = request.security(syminfo.tickerid, atrTrailTf, ta.atr(atrTrailLen), lookahead=barmerge.lookahead_off)
+
+//=====================================================================
+// DELTA HELPERS
+//=====================================================================
+buildDeltaPayload(string side) =>
+    string payload =
+         "{" +
+         "\"symbol\":\"" + deltaSymbol + "\"," +
+         "\"side\":\"" + side + "\"," +
+         "\"qty\":\"" + str.tostring(deltaQty) + "\"," +
+         "\"trigger_time\":\"" + str.tostring(timenow) + "\"," +
+         "\"strategy_id\":\"" + deltaStrategyId + "\"" +
+         "}"
+    payload
+
+//=====================================================================
+// TYPES
+//=====================================================================
+type Liquidity
+    box  bx
+    bool broken
+    bool brokenTop
+    bool brokenBtm
+    line ln
+
+//=====================================================================
+// STORAGE
+//=====================================================================
+var int[]   zzDir   = array.new_int()
+var int[]   zzBar   = array.new_int()
+var float[] zzPrice = array.new_float()
+
+var Liquidity[] buyZones  = array.new<Liquidity>()
+var Liquidity[] sellZones = array.new<Liquidity>()
+var int[] mitigatedBuyZoneLefts  = array.new_int()
+var int[] mitigatedSellZoneLefts = array.new_int()
+
+var int entryBarCounter = 0
+
+var int  session1Trades  = 0
+var int  session2Trades  = 0
+var int  session3Trades  = 0
+var bool eodDoneToday    = false
+
+var int   shortState            = 0
+var float shortZoneTop          = na
+var float shortZoneBottom       = na
+var float shortSweepHigh        = na
+var int   shortConfirmEntryBar  = na
+var int   shortZoneLeft         = na
+var int   invalidShortZoneLeft  = na
+
+var int   longState             = 0
+var float longZoneTop           = na
+var float longZoneBottom        = na
+var float longSweepLow          = na
+var int   longConfirmEntryBar   = na
+var int   longZoneLeft          = na
+var int   invalidLongZoneLeft   = na
+
+var bool  pendingLong           = false
+var bool  pendingShort          = false
+var float pendingLongInitStop   = na
+var float pendingShortInitStop  = na
+var int   pendingSessionType    = 0
+
+var float activeLongStop        = na
+var float activeShortStop       = na
+
+//=====================================================================
+// HELPERS
+//=====================================================================
+f_pushPivot(int dir, int x, float y) =>
+    array.unshift(zzDir, dir)
+    array.unshift(zzBar, x)
+    array.unshift(zzPrice, y)
+
+    if array.size(zzDir) > maxSize
+        array.pop(zzDir)
+        array.pop(zzBar)
+        array.pop(zzPrice)
+
+f_isMitigated(array<int> zoneLefts, int zoneLeft) =>
+    found = false
+    if not na(zoneLeft) and array.size(zoneLefts) > 0
+        for i = 0 to array.size(zoneLefts) - 1
+            if array.get(zoneLefts, i) == zoneLeft
+                found := true
+                break
+    found
+
+f_mitigateLiquidity(array<int> zoneLefts, int zoneLeft) =>
+    if not na(zoneLeft) and not f_isMitigated(zoneLefts, zoneLeft)
+        array.unshift(zoneLefts, zoneLeft)
+        if array.size(zoneLefts) > maxSize
+            array.pop(zoneLefts)
+
+//=====================================================================
+// SESSION LOGIC
+//=====================================================================
+if newDay
+    session1Trades := 0
+    session2Trades := 0
+    session3Trades := 0
+    eodDoneToday   := false
+
+inSession1     = enableSession1 and not na(time(timeframe.period, session1Time))
+inSession2     = enableSession2 and not na(time(timeframe.period, session2Time))
+inSession3     = enableSession3 and not na(time(timeframe.period, session3Time))
+useSessFilter  = enableSession1 or enableSession2 or enableSession3
+
+int sessionType = 0
+if inSession1 and session1Trades < maxSession1Trades
+    sessionType := 1
+else if inSession2 and session2Trades < maxSession2Trades
+    sessionType := 2
+else if inSession3 and session3Trades < maxSession3Trades
+    sessionType := 3
+else
+    sessionType := 0
+
+sessionAllowed = (not useSessFilter) or (sessionType != 0)
+
+if newEntryBar
+    entryBarCounter += 1
+
+//=====================================================================
+// LIQUIDITY CREATION
+//=====================================================================
+ph = ta.pivothigh(high, pivotLen, 1)
+pl = ta.pivotlow(low, pivotLen, 1)
+
+//--------------------
+// Pivot High -> Buyside liquidity
+//--------------------
+if not na(ph)
+    lastDir = array.size(zzDir) > 0 ? array.get(zzDir, 0) : 0
+    x2 = bar_index - 1
+    y2 = high[1]
+
+    if lastDir < 1
+        f_pushPivot(1, x2, y2)
+    else if lastDir == 1 and array.size(zzPrice) > 0 and y2 > array.get(zzPrice, 0)
+        array.set(zzBar, 0, x2)
+        array.set(zzPrice, 0, y2)
+
+    if scopeOK and buyLiqTimeOK and array.size(zzDir) > 0
+        count = 0
+        stP   = 0.0
+        stB   = 0
+        minP  = 0.0
+        maxP  = 10e6
+
+        sz = math.min(array.size(zzDir), 50)
+        for i = 0 to sz - 1
+            if array.get(zzDir, i) == 1
+                p = array.get(zzPrice, i)
+                if p > ph + band
+                    break
+                else if p > ph - band and p < ph + band
+                    count += 1
+                    stB := array.get(zzBar, i)
+                    stP := p
+                    if p > minP
+                        minP := p
+                    if p < maxP
+                        maxP := p
+
+        if count >= minCluster
+            zoneMid    = math.avg(minP, maxP)
+            zoneTop    = zoneMid + band
+            zoneBottom = zoneMid - band
+            updated    = false
+
+            if array.size(buyZones) > 0
+                z0 = array.get(buyZones, 0)
+                if z0.bx.get_left() == stB
+                    z0.bx.set_top(zoneTop)
+                    z0.bx.set_rightbottom(n + 10, zoneBottom)
+                    if not na(z0.ln)
+                        z0.ln.set_xy1(stB, stP)
+                        z0.ln.set_xy2(n - 1, stP)
+                    array.set(buyZones, 0, z0)
+                    updated := true
+
+            if not updated
+                liqLineColor = showBuyLiq ? color.new(buyColor, 0) : color.new(buyColor, 100)
+                liqTextColor = showBuyLiq ? color.new(buyColor, 25) : color.new(buyColor, 100)
+
+                newBuy = Liquidity.new(
+                     box.new(
+                         stB, zoneTop, n + 10, zoneBottom,
+                         text         = showBuyLiq ? "Buyside liquidity" : "",
+                         text_size    = size.tiny,
+                         text_halign  = text.align_left,
+                         text_valign  = text.align_bottom,
+                         text_color   = liqTextColor,
+                         bgcolor      = na,
+                         border_color = na
+                     ),
+                     false,
+                     false,
+                     false,
+                     line.new(stB, stP, n - 1, stP, color = liqLineColor)
+                 )
+
+                array.unshift(buyZones, newBuy)
+
+                if array.size(buyZones) > visLiq
+                    old = array.pop(buyZones)
+                    old.bx.delete()
+                    if not na(old.ln)
+                        old.ln.delete()
+
+//--------------------
+// Pivot Low -> Sellside liquidity
+//--------------------
+if not na(pl)
+    lastDir = array.size(zzDir) > 0 ? array.get(zzDir, 0) : 0
+    x2 = bar_index - 1
+    y2 = low[1]
+
+    if lastDir > -1
+        f_pushPivot(-1, x2, y2)
+    else if lastDir == -1 and array.size(zzPrice) > 0 and y2 < array.get(zzPrice, 0)
+        array.set(zzBar, 0, x2)
+        array.set(zzPrice, 0, y2)
+
+    if scopeOK and sellLiqTimeOK and array.size(zzDir) > 0
+        count = 0
+        stP   = 0.0
+        stB   = 0
+        minP  = 0.0
+        maxP  = 10e6
+
+        sz = math.min(array.size(zzDir), 50)
+        for i = 0 to sz - 1
+            if array.get(zzDir, i) == -1
+                p = array.get(zzPrice, i)
+                if p < pl - band
+                    break
+                else if p > pl - band and p < pl + band
+                    count += 1
+                    stB := array.get(zzBar, i)
+                    stP := p
+                    if p > minP
+                        minP := p
+                    if p < maxP
+                        maxP := p
+
+        if count >= minCluster
+            zoneMid    = math.avg(minP, maxP)
+            zoneTop    = zoneMid + band
+            zoneBottom = zoneMid - band
+            updated    = false
+
+            if array.size(sellZones) > 0
+                z0 = array.get(sellZones, 0)
+                if z0.bx.get_left() == stB
+                    z0.bx.set_top(zoneTop)
+                    z0.bx.set_rightbottom(n + 10, zoneBottom)
+                    if not na(z0.ln)
+                        z0.ln.set_xy1(stB, stP)
+                        z0.ln.set_xy2(n - 1, stP)
+                    array.set(sellZones, 0, z0)
+                    updated := true
+
+            if not updated
+                liqLineColor = showSellLiq ? color.new(sellColor, 0) : color.new(sellColor, 100)
+                liqTextColor = showSellLiq ? color.new(sellColor, 25) : color.new(sellColor, 100)
+
+                newSell = Liquidity.new(
+                     box.new(
+                         stB, zoneTop, n + 10, zoneBottom,
+                         text         = showSellLiq ? "Sellside liquidity" : "",
+                         text_size    = size.tiny,
+                         text_halign  = text.align_left,
+                         text_valign  = text.align_bottom,
+                         text_color   = liqTextColor,
+                         bgcolor      = na,
+                         border_color = na
+                     ),
+                     false,
+                     false,
+                     false,
+                     line.new(stB, stP, n - 1, stP, color = liqLineColor)
+                 )
+
+                array.unshift(sellZones, newSell)
+
+                if array.size(sellZones) > visLiq
+                    old = array.pop(sellZones)
+                    old.bx.delete()
+                    if not na(old.ln)
+                        old.ln.delete()
+
+//=====================================================================
+// LIQUIDITY BOX STATUS UPDATE
+//=====================================================================
+if array.size(buyZones) > 0
+    for i = 0 to array.size(buyZones) - 1
+        z = array.get(buyZones, i)
+        if not z.broken
+            z.bx.set_right(n + 3)
+            if not na(z.ln)
+                z.ln.set_x2(n + 3)
+
+            if not z.brokenTop and close > z.bx.get_top()
+                z.brokenTop := true
+
+            if not z.brokenBtm and close > z.bx.get_bottom()
+                z.brokenBtm := true
+
+            if z.brokenBtm
+                z.bx.set_bgcolor(showBuyLiq ? color.new(buyColor, 90) : na)
+                if not na(z.ln)
+                    z.ln.delete()
+                    z.ln := na
+                if z.brokenTop
+                    z.broken := true
+                    z.bx.set_right(n)
+
+            array.set(buyZones, i, z)
+
+if array.size(sellZones) > 0
+    for i = 0 to array.size(sellZones) - 1
+        z = array.get(sellZones, i)
+        if not z.broken
+            z.bx.set_right(n + 3)
+            if not na(z.ln)
+                z.ln.set_x2(n + 3)
+
+            if not z.brokenTop and close < z.bx.get_top()
+                z.brokenTop := true
+
+            if not z.brokenBtm and close < z.bx.get_bottom()
+                z.brokenBtm := true
+
+            if z.brokenTop
+                z.bx.set_bgcolor(showSellLiq ? color.new(sellColor, 90) : na)
+                if not na(z.ln)
+                    z.ln.delete()
+                    z.ln := na
+                if z.brokenBtm
+                    z.broken := true
+                    z.bx.set_right(n)
+
+            array.set(sellZones, i, z)
+
+//=====================================================================
+// LATEST / CLOSEST VALID ZONES
+//=====================================================================
+bool  buyZoneFound      = false
+float latestBuyTop      = na
+float latestBuyBot      = na
+int   latestBuyLeft     = na
+float latestBuyDistance = na
+
+if array.size(buyZones) > 0
+    for i = 0 to array.size(buyZones) - 1
+        z = array.get(buyZones, i)
+        zLeft = z.bx.get_left()
+        if not f_isMitigated(mitigatedBuyZoneLefts, zLeft) and (na(invalidShortZoneLeft) or zLeft != invalidShortZoneLeft)
+            zTop = z.bx.get_top()
+            zBot = z.bx.get_bottom()
+            zDistance = trgClose > zTop ? trgClose - zTop : trgClose < zBot ? zBot - trgClose : 0.0
+            if not buyZoneFound or zDistance < latestBuyDistance or (zDistance == latestBuyDistance and zLeft > latestBuyLeft)
+                buyZoneFound      := true
+                latestBuyTop      := zTop
+                latestBuyBot      := zBot
+                latestBuyLeft     := zLeft
+                latestBuyDistance := zDistance
+
+bool  sellZoneFound      = false
+float latestSellTop      = na
+float latestSellBot      = na
+int   latestSellLeft     = na
+float latestSellDistance = na
+
+if array.size(sellZones) > 0
+    for i = 0 to array.size(sellZones) - 1
+        z = array.get(sellZones, i)
+        zLeft = z.bx.get_left()
+        if not f_isMitigated(mitigatedSellZoneLefts, zLeft) and (na(invalidLongZoneLeft) or zLeft != invalidLongZoneLeft)
+            zTop = z.bx.get_top()
+            zBot = z.bx.get_bottom()
+            zDistance = trgClose > zTop ? trgClose - zTop : trgClose < zBot ? zBot - trgClose : 0.0
+            if not sellZoneFound or zDistance < latestSellDistance or (zDistance == latestSellDistance and zLeft > latestSellLeft)
+                sellZoneFound      := true
+                latestSellTop      := zTop
+                latestSellBot      := zBot
+                latestSellLeft     := zLeft
+                latestSellDistance := zDistance
+
+preferShortLiquidity = buyZoneFound and (not sellZoneFound or latestBuyDistance < latestSellDistance or (latestBuyDistance == latestSellDistance and latestBuyLeft > latestSellLeft))
+preferLongLiquidity  = sellZoneFound and (not buyZoneFound or latestSellDistance < latestBuyDistance or (latestSellDistance == latestBuyDistance and latestSellLeft > latestBuyLeft))
+
+bool shortConfirmedThisBar = false
+bool longConfirmedThisBar  = false
+
+//=====================================================================
+// TRIGGER LOGIC
+//=====================================================================
+if newTriggerBar and scopeOK and strategy.position_size == 0
+    if shortState != 0 and not preferShortLiquidity
+        shortState           := 0
+        shortZoneTop         := na
+        shortZoneBottom      := na
+        shortSweepHigh       := na
+        shortConfirmEntryBar := na
+        shortZoneLeft        := na
+
+    if longState != 0 and not preferLongLiquidity
+        longState            := 0
+        longZoneTop          := na
+        longZoneBottom       := na
+        longSweepLow         := na
+        longConfirmEntryBar  := na
+        longZoneLeft         := na
+
+    if enableShort and preferShortLiquidity
+        if shortState == 0
+            if (na(invalidShortZoneLeft) or latestBuyLeft != invalidShortZoneLeft) and trgClose > latestBuyTop
+                shortState      := 1
+                shortZoneTop    := latestBuyTop
+                shortZoneBottom := latestBuyBot
+                shortSweepHigh  := trgHigh
+                shortZoneLeft   := latestBuyLeft
+                if setupInvalidationPct > 0 and shortSweepHigh >= shortZoneTop * (1 + setupInvalidationPct / 100.0)
+                    shortState           := 0
+                    shortZoneTop         := na
+                    shortZoneBottom      := na
+                    shortSweepHigh       := na
+                    shortConfirmEntryBar := na
+                    invalidShortZoneLeft := latestBuyLeft
+                    shortZoneLeft        := na
+        else if shortState == 1
+            shortSweepHigh := math.max(shortSweepHigh, trgHigh)
+            if setupInvalidationPct > 0 and shortSweepHigh >= shortZoneTop * (1 + setupInvalidationPct / 100.0)
+                shortState           := 0
+                shortZoneTop         := na
+                shortZoneBottom      := na
+                shortSweepHigh       := na
+                shortConfirmEntryBar := na
+                invalidShortZoneLeft := shortZoneLeft
+                shortZoneLeft        := na
+            else if trgClose < shortZoneBottom
+                shortState           := 2
+                shortConfirmEntryBar := entryBarCounter
+                shortConfirmedThisBar := true
+
+    if enableLong and preferLongLiquidity
+        if longState == 0
+            if (na(invalidLongZoneLeft) or latestSellLeft != invalidLongZoneLeft) and trgClose < latestSellBot
+                longState      := 1
+                longZoneTop    := latestSellTop
+                longZoneBottom := latestSellBot
+                longSweepLow   := trgLow
+                longZoneLeft   := latestSellLeft
+                if setupInvalidationPct > 0 and longSweepLow <= longZoneBottom * (1 - setupInvalidationPct / 100.0)
+                    longState           := 0
+                    longZoneTop         := na
+                    longZoneBottom      := na
+                    longSweepLow        := na
+                    longConfirmEntryBar := na
+                    invalidLongZoneLeft := latestSellLeft
+                    longZoneLeft        := na
+        else if longState == 1
+            longSweepLow := math.min(longSweepLow, trgLow)
+            if setupInvalidationPct > 0 and longSweepLow <= longZoneBottom * (1 - setupInvalidationPct / 100.0)
+                longState           := 0
+                longZoneTop         := na
+                longZoneBottom      := na
+                longSweepLow        := na
+                longConfirmEntryBar := na
+                invalidLongZoneLeft := longZoneLeft
+                longZoneLeft        := na
+            else if trgClose > longZoneTop
+                longState           := 2
+                longConfirmEntryBar := entryBarCounter
+                longConfirmedThisBar := true
+
+//=====================================================================
+// ENTRY EXPIRY
+//=====================================================================
+if shortState == 2 and not na(shortConfirmEntryBar)
+    shortBarsSinceConfirm = entryBarCounter - shortConfirmEntryBar
+    if (entryExpiryBars == 0 and shortBarsSinceConfirm > 0) or (entryExpiryBars > 0 and shortBarsSinceConfirm > entryExpiryBars)
+        shortState           := 0
+        shortZoneTop         := na
+        shortZoneBottom      := na
+        shortSweepHigh       := na
+        shortConfirmEntryBar := na
+        shortZoneLeft        := na
+
+if longState == 2 and not na(longConfirmEntryBar)
+    longBarsSinceConfirm = entryBarCounter - longConfirmEntryBar
+    if (entryExpiryBars == 0 and longBarsSinceConfirm > 0) or (entryExpiryBars > 0 and longBarsSinceConfirm > entryExpiryBars)
+        longState            := 0
+        longZoneTop          := na
+        longZoneBottom       := na
+        longSweepLow         := na
+        longConfirmEntryBar  := na
+        longZoneLeft         := na
+
+//=====================================================================
+// ENTRY LOGIC
+//=====================================================================
+bool  shortEntrySignal = false
+bool  longEntrySignal  = false
+float shortInitStop    = na
+float longInitStop     = na
+int   entrySessType    = sessionType
+
+if scopeOK and strategy.position_size == 0 and sessionAllowed
+    if enableShort and shortState == 2
+        shortBarsSinceConfirm = not na(shortConfirmEntryBar) ? entryBarCounter - shortConfirmEntryBar : na
+        shortImmediateEntry   = entryExpiryBars == 0 and shortConfirmedThisBar
+        shortRetestWindow     = newEntryBar and entryExpiryBars > 0 and shortBarsSinceConfirm > 0 and shortBarsSinceConfirm <= entryExpiryBars
+        shortTouch            = entHigh >= shortZoneBottom and entLow <= shortZoneTop
+        if shortImmediateEntry or (shortRetestWindow and shortTouch)
+            float shortEntryPrice = shortImmediateEntry ? close : entClose
+            float liqStopShort = useLiquiditySL ? shortSweepHigh : na
+            float atrStopShort = useAtrInitSL ? (shortEntryPrice + initAtrEntry * initAtrMult) : na
+
+            if useLiquiditySL and useAtrInitSL
+                shortInitStop := math.min(liqStopShort, atrStopShort)
+            else if useLiquiditySL
+                shortInitStop := liqStopShort
+            else if useAtrInitSL
+                shortInitStop := atrStopShort
+            else
+                shortInitStop := shortSweepHigh
+
+            if not na(shortInitStop) and shortInitStop > shortEntryPrice
+                shortEntrySignal := true
+
+    if enableLong and longState == 2 and not shortEntrySignal
+        longBarsSinceConfirm = not na(longConfirmEntryBar) ? entryBarCounter - longConfirmEntryBar : na
+        longImmediateEntry   = entryExpiryBars == 0 and longConfirmedThisBar
+        longRetestWindow     = newEntryBar and entryExpiryBars > 0 and longBarsSinceConfirm > 0 and longBarsSinceConfirm <= entryExpiryBars
+        longTouch            = entLow <= longZoneTop and entHigh >= longZoneBottom
+        if longImmediateEntry or (longRetestWindow and longTouch)
+            float longEntryPrice = longImmediateEntry ? close : entClose
+            float liqStopLong = useLiquiditySL ? longSweepLow : na
+            float atrStopLong = useAtrInitSL ? (longEntryPrice - initAtrEntry * initAtrMult) : na
+
+            if useLiquiditySL and useAtrInitSL
+                longInitStop := math.max(liqStopLong, atrStopLong)
+            else if useLiquiditySL
+                longInitStop := liqStopLong
+            else if useAtrInitSL
+                longInitStop := atrStopLong
+            else
+                longInitStop := longSweepLow
+
+            if not na(longInitStop) and longInitStop < longEntryPrice
+                longEntrySignal := true
+
+if shortEntrySignal
+    string shortEntryPayload = buildDeltaPayload("sell")
+    pendingShort         := true
+    pendingLong          := false
+    pendingShortInitStop := shortInitStop
+    pendingLongInitStop  := na
+    pendingSessionType   := entrySessType
+
+    strategy.entry("Short", strategy.short, alert_message=shortEntryPayload)
+    f_mitigateLiquidity(mitigatedBuyZoneLefts, shortZoneLeft)
+
+    shortState           := 0
+    shortZoneTop         := na
+    shortZoneBottom      := na
+    shortSweepHigh       := na
+    shortConfirmEntryBar := na
+    shortZoneLeft        := na
+
+if longEntrySignal
+    string longEntryPayload = buildDeltaPayload("buy")
+    pendingLong          := true
+    pendingShort         := false
+    pendingLongInitStop  := longInitStop
+    pendingShortInitStop := na
+    pendingSessionType   := entrySessType
+
+    strategy.entry("Long", strategy.long, alert_message=longEntryPayload)
+    f_mitigateLiquidity(mitigatedSellZoneLefts, longZoneLeft)
+
+    longState            := 0
+    longZoneTop          := na
+    longZoneBottom       := na
+    longSweepLow         := na
+    longConfirmEntryBar  := na
+    longZoneLeft         := na
+
+//=====================================================================
+// ON POSITION OPEN
+//=====================================================================
+newLongPosition  = strategy.position_size > 0 and strategy.position_size[1] <= 0
+newShortPosition = strategy.position_size < 0 and strategy.position_size[1] >= 0
+
+if newLongPosition
+    if pendingSessionType == 1
+        session1Trades += 1
+    else if pendingSessionType == 2
+        session2Trades += 1
+    else if pendingSessionType == 3
+        session3Trades += 1
+
+    activeLongStop   := pendingLongInitStop
+
+    pendingLong         := false
+    pendingLongInitStop := na
+    pendingSessionType  := 0
+
+if newShortPosition
+    if pendingSessionType == 1
+        session1Trades += 1
+    else if pendingSessionType == 2
+        session2Trades += 1
+    else if pendingSessionType == 3
+        session3Trades += 1
+
+    activeShortStop   := pendingShortInitStop
+
+    pendingShort         := false
+    pendingShortInitStop := na
+    pendingSessionType   := 0
+
+//=====================================================================
+// ATR TRAILING UPDATE
+//=====================================================================
+if newAtrTrailBar and useAtrTrailSL
+    if strategy.position_size > 0 and not na(atrTrailValue)
+        float longAtrTrailStop = atrTrailClose - atrTrailValue * atrTrailMult
+        activeLongStop := na(activeLongStop) ? longAtrTrailStop : math.max(activeLongStop, longAtrTrailStop)
+
+    if strategy.position_size < 0 and not na(atrTrailValue)
+        float shortAtrTrailStop = atrTrailClose + atrTrailValue * atrTrailMult
+        activeShortStop := na(activeShortStop) ? shortAtrTrailStop : math.min(activeShortStop, shortAtrTrailStop)
+
+//=====================================================================
+// EXITS
+//=====================================================================
+if strategy.position_size > 0 and not na(activeLongStop)
+    string longExitPayload = buildDeltaPayload("sell")
+    strategy.exit("Long Exit", from_entry="Long", stop=activeLongStop, alert_message=longExitPayload)
+
+if strategy.position_size < 0 and not na(activeShortStop)
+    string shortExitPayload = buildDeltaPayload("buy")
+    strategy.exit("Short Exit", from_entry="Short", stop=activeShortStop, alert_message=shortExitPayload)
+
+//=====================================================================
+// EOD EXIT
+//=====================================================================
+curMinutes = hour * 60 + minute
+eodMinutes = eodHour * 60 + eodMinute
+
+if enableEodExit and strategy.position_size != 0 and not eodDoneToday
+    if curMinutes >= eodMinutes
+        string eodLongPayload  = buildDeltaPayload("sell")
+        string eodShortPayload = buildDeltaPayload("buy")
+        strategy.close("Long", comment="EOD Exit", alert_message=eodLongPayload)
+        strategy.close("Short", comment="EOD Exit", alert_message=eodShortPayload)
+        eodDoneToday := true
+
+//=====================================================================
+// RESET ACTIVE TRADE VARIABLES WHEN FLAT
+//=====================================================================
+positionClosed = strategy.position_size == 0 and strategy.position_size[1] != 0
+
+if positionClosed
+    activeLongStop      := na
+    activeShortStop     := na
+
+//=====================================================================
+// VISUALS
+//=====================================================================
+plotshape(shortState == 2 and strategy.position_size == 0 ? shortZoneTop : na, title="Short Setup Confirmed", style=shape.triangledown, location=location.absolute, color=color.new(color.red, 0), size=size.tiny)
+plotshape(longState == 2 and strategy.position_size == 0 ? longZoneBottom : na, title="Long Setup Confirmed", style=shape.triangleup, location=location.absolute, color=color.new(color.lime, 0), size=size.tiny)
+
+plotshape(shortEntrySignal ? high : na, title="Short Entry", style=shape.labeldown, location=location.abovebar, color=color.new(color.red, 0), text="Short", textcolor=color.white, size=size.tiny)
+plotshape(longEntrySignal ? low : na, title="Long Entry", style=shape.labelup, location=location.belowbar, color=color.new(color.green, 0), text="Long", textcolor=color.white, size=size.tiny)
+
+plot(strategy.position_size > 0 ? activeLongStop : na, title="Long SL Level", color=color.new(color.red, 0), linewidth=2, style=plot.style_linebr)
+plot(strategy.position_size < 0 ? activeShortStop : na, title="Short SL Level", color=color.new(color.green, 0), linewidth=2, style=plot.style_linebr)

@@ -20,7 +20,7 @@ MONTHLY_FORMAT = "%y%b"
 UNDERLYING_SPECS: dict[str, UnderlyingSpec] = {
     "NIFTY": UnderlyingSpec(symbol="NIFTY", strike_step=50, exchange="NSE", lot_size=65, weekly_expiry_weekday=1),
     "BANKNIFTY": UnderlyingSpec(symbol="BANKNIFTY", strike_step=100, exchange="NSE", lot_size=30),
-    "SENSEX": UnderlyingSpec(symbol="SENSEX", strike_step=100, exchange="BSE", lot_size=20),
+    "SENSEX": UnderlyingSpec(symbol="SENSEX", strike_step=100, exchange="BSE", lot_size=20, weekly_expiry_weekday=1),
 }
 
 
@@ -114,9 +114,14 @@ def generate_symbol_candidates(underlying: str, trade_date: date, strike: int, o
     candidates: list[str] = []
     seen: set[str] = set()
     spec = UNDERLYING_SPECS.get(underlying)
-    prefer_monthly = bool(spec and spec.weekly_expiry_weekday is not None and is_monthly_expiry_week(trade_date, spec.weekly_expiry_weekday))
 
     current_monthly, next_monthly = candidate_monthly_expiries(trade_date)
+    if spec is None or spec.weekly_expiry_weekday is None:
+        _add_candidate(candidates, seen, monthly_symbol(underlying, current_monthly, strike, option_side))
+        _add_candidate(candidates, seen, monthly_symbol(underlying, next_monthly, strike, option_side))
+        return candidates
+
+    prefer_monthly = is_monthly_expiry_week(trade_date, spec.weekly_expiry_weekday)
     if prefer_monthly:
         _add_candidate(candidates, seen, monthly_symbol(underlying, current_monthly, strike, option_side))
 

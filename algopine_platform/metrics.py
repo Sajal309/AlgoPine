@@ -44,6 +44,7 @@ def compute_detailed_metrics(
 
 def compute_group_metrics(trades: list[dict[str, Any]], initial_capital: float, benchmark_return_amount: float) -> dict[str, Any]:
     pnls = [float(trade["net_pnl_amount"]) for trade in trades]
+    transaction_costs = [float(trade.get("transaction_cost_amount", 0.0)) for trade in trades]
     profits = [value for value in pnls if value > 0]
     losses = [value for value in pnls if value < 0]
     returns = [float(trade["net_pnl_amount"]) / max(float(trade["position_size"]), 1.0) for trade in trades]
@@ -64,7 +65,7 @@ def compute_group_metrics(trades: list[dict[str, Any]], initial_capital: float, 
             "net_pnl": round(total_pnl, 2),
             "gross_profit": round(sum(profits), 2),
             "gross_loss": round(abs(sum(losses)), 2),
-            "commission_paid": 0.0,
+            "commission_paid": round(sum(transaction_costs), 2),
             "expected_payoff": round(mean(pnls), 2) if trades else 0.0,
         },
         "benchmarking": {
@@ -144,7 +145,7 @@ def build_analytics_series(
         "profit_loss_structure": {
             "total_profit": round(sum(value for value in pnl_values if value > 0), 2),
             "total_loss": round(abs(sum(value for value in pnl_values if value < 0)), 2),
-            "commission": 0.0,
+            "commission": round(sum(float(trade.get("transaction_cost_amount", 0.0)) for trade in trades), 2),
             "total_pnl": round(sum(pnl_values), 2),
         },
         "capital_usage_series": [
@@ -215,4 +216,3 @@ def _sortino(returns: list[float]) -> float | None:
     if stdev == 0:
         return None
     return round(float(arr.mean() / stdev * np.sqrt(len(arr))), 3)
-

@@ -1,4 +1,0 @@
-bucket,trades,wins,losses,win_rate_pct,net_points,avg_points,gross_profit_points,gross_loss_points,profit_factor_points,avg_winner_points,avg_loser_points_abs,risk_reward_ratio_points,expectancy_points,net_pnl_inr_1lot,avg_pnl_inr_1lot,max_drawdown_inr_1lot,avg_holding_minutes,overnight_trades
-2026-02,2,1,1,50.0,98.75,49.38,111.6,12.85,8.685,111.6,12.85,8.685,49.38,6418.75,3209.38,835.25,1530.0,1
-2026-03,6,2,4,33.33,1988.35,331.39,2188.0,199.65,10.959,1094.0,49.91,21.918,331.39,129242.75,21540.46,10273.25,6512.33,3
-2026-04,1,1,0,100.0,178.7,178.7,178.7,0,,178.7,0.0,,178.7,11615.5,11615.5,0.0,18805.0,1

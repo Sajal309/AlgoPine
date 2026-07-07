@@ -1,0 +1,4 @@
+interface:
+  display_name: "TradingView Custom-Date Backtest"
+  short_description: "Refresh and read TradingView Strategy Tester reports for custom date ranges"
+  default_prompt: "Use this skill when custom backtest dates or Strategy Tester metrics are involved."

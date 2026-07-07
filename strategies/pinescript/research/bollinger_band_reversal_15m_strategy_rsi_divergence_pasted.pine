@@ -1,0 +1,379 @@
+//@version=6
+// Run on a 15m chart. Confirmation waits for closed candles; stop entries can fill intrabar in realtime.
+strategy(
+     "Bollinger Band Reversal 15m Strategy",
+     overlay=true,
+     pyramiding=0,
+     initial_capital=100000,
+     calc_on_every_tick=true,
+     calc_on_order_fills=true,
+     process_orders_on_close=false,
+     max_labels_count=500,
+     max_lines_count=100
+)
+
+groupBands = "Bollinger Bands"
+bbLength = input.int(20, "BB Length", minval=1, group=groupBands)
+bbMult = input.float(2.0, "BB Multiplier", minval=0.1, step=0.1, group=groupBands)
+bbSource = input.source(close, "BB Source", group=groupBands)
+useMinOutsideCloses = input.bool(true, "Use Min Outside Closes", group=groupBands)
+minOutsideCloses = input.int(2, "Min Outside Closes", minval=1, group=groupBands)
+useBbExpansionFilter = input.bool(false, "Use BB Expansion Filter", group=groupBands)
+bbExpansionLookback = input.int(5, "BB Expansion Lookback Candles", minval=1, group=groupBands)
+bbExpansionMinPct = input.float(10.0, "Min BB Expansion %", minval=0.0, step=0.1, group=groupBands)
+
+groupTrade = "Trade Controls"
+enableLong = input.bool(true, "Enable Long", group=groupTrade)
+enableShort = input.bool(true, "Enable Short", group=groupTrade)
+entryBufferTicks = input.int(1, "Break Buffer (ticks)", minval=0, group=groupTrade)
+entrySession = input.session("0915-1515", "Entry Session", group=groupTrade)
+useDailyTradeLimit = input.bool(false, "Use Daily Trade Limit", group=groupTrade)
+maxTradesPerDay = input.int(1, "Max Trades Per Day", minval=1, group=groupTrade)
+useEntryExpiry = input.bool(true, "Use Entry Expiry", group=groupTrade)
+entryExpiryBars = input.int(2, "Entry Expiry Candles After Confirmation", minval=1, group=groupTrade)
+useMaxInitialSlPct = input.bool(true, "Use Max Initial SL %", group=groupTrade)
+maxInitialSlPct = input.float(0.5, "Max Initial SL %", minval=0.0, step=0.1, group=groupTrade)
+
+groupRsiDiv = "RSI Divergence Filter"
+useRsiDivFilter = input.bool(false, "Use RSI Divergence Filter", group=groupRsiDiv)
+rsiDivTf = input.timeframe("3", "RSI Divergence Timeframe", group=groupRsiDiv)
+rsiPivotLength = input.int(5, "RSI Divergence Pivot Length", minval=1, group=groupRsiDiv)
+rsiDivValidBars = input.int(20, "RSI Divergence Valid Bars (0 = Latest Direction)", minval=0, group=groupRsiDiv)
+rsiLength = 14
+
+groupExit = "Exit / Trailing"
+useAtrTrailSL = input.bool(true, "Use ATR Trailing SL", group=groupExit)
+atrTrailTf = input.timeframe("15", "ATR Trailing SL Timeframe", group=groupExit)
+atrTrailLength = input.int(5, "ATR Trailing SL Length", minval=1, group=groupExit)
+atrTrailMult = input.float(3.5, "ATR Trailing SL Multiplier", minval=0.1, step=0.1, group=groupExit)
+showAtrTrailMarkers = input.bool(true, "Show ATR Trail Update Markers", group=groupExit)
+
+groupEod = "EOD Exit"
+enableEodExit = input.bool(true, "Enable EOD Exit", group=groupEod)
+eodHour = input.int(15, "EOD Exit Hour", minval=0, maxval=23, group=groupEod)
+eodMinute = input.int(15, "EOD Exit Minute", minval=0, maxval=59, group=groupEod)
+
+basis = ta.sma(bbSource, bbLength)
+dev = bbMult * ta.stdev(bbSource, bbLength)
+upperBand = basis + dev
+lowerBand = basis - dev
+bbWidth = upperBand - lowerBand
+bbWidthLookbackValue = bbWidth[bbExpansionLookback]
+bbExpansionPct = not na(bbWidthLookbackValue) and bbWidthLookbackValue != 0 ? ((bbWidth - bbWidthLookbackValue) / bbWidthLookbackValue) * 100.0 : na
+bbExpansionOk = not useBbExpansionFilter or (not na(bbExpansionPct) and bbExpansionPct >= bbExpansionMinPct)
+
+plot(upperBand, "BB Upper", color=color.new(color.red, 0), linewidth=2)
+plot(lowerBand, "BB Lower", color=color.new(color.lime, 0), linewidth=2)
+
+is15MinuteChart = timeframe.isminutes and timeframe.multiplier == 15
+inEntrySession = not na(time(timeframe.period, entrySession))
+newAtrTrailBar = ta.change(time(atrTrailTf)) != 0
+newDay = ta.change(time("D")) != 0
+
+atrTrailClose = request.security(syminfo.tickerid, atrTrailTf, close, lookahead=barmerge.lookahead_off)
+atrTrailValue = request.security(syminfo.tickerid, atrTrailTf, ta.atr(atrTrailLength), lookahead=barmerge.lookahead_off)
+
+pricePivotLow = request.security(syminfo.tickerid, rsiDivTf, ta.pivotlow(low, rsiPivotLength, rsiPivotLength), lookahead=barmerge.lookahead_off)
+pricePivotHigh = request.security(syminfo.tickerid, rsiDivTf, ta.pivothigh(high, rsiPivotLength, rsiPivotLength), lookahead=barmerge.lookahead_off)
+prevPricePivotLow = request.security(syminfo.tickerid, rsiDivTf, ta.valuewhen(not na(ta.pivotlow(low, rsiPivotLength, rsiPivotLength)), ta.pivotlow(low, rsiPivotLength, rsiPivotLength), 1), lookahead=barmerge.lookahead_off)
+prevPricePivotHigh = request.security(syminfo.tickerid, rsiDivTf, ta.valuewhen(not na(ta.pivothigh(high, rsiPivotLength, rsiPivotLength)), ta.pivothigh(high, rsiPivotLength, rsiPivotLength), 1), lookahead=barmerge.lookahead_off)
+currRsiAtPivotLow = request.security(syminfo.tickerid, rsiDivTf, not na(ta.pivotlow(low, rsiPivotLength, rsiPivotLength)) ? ta.rsi(close, rsiLength)[rsiPivotLength] : na, lookahead=barmerge.lookahead_off)
+prevRsiAtPivotLow = request.security(syminfo.tickerid, rsiDivTf, ta.valuewhen(not na(ta.pivotlow(low, rsiPivotLength, rsiPivotLength)), ta.rsi(close, rsiLength)[rsiPivotLength], 1), lookahead=barmerge.lookahead_off)
+currRsiAtPivotHigh = request.security(syminfo.tickerid, rsiDivTf, not na(ta.pivothigh(high, rsiPivotLength, rsiPivotLength)) ? ta.rsi(close, rsiLength)[rsiPivotLength] : na, lookahead=barmerge.lookahead_off)
+prevRsiAtPivotHigh = request.security(syminfo.tickerid, rsiDivTf, ta.valuewhen(not na(ta.pivothigh(high, rsiPivotLength, rsiPivotLength)), ta.rsi(close, rsiLength)[rsiPivotLength], 1), lookahead=barmerge.lookahead_off)
+
+bullishRsiDivergence = not na(pricePivotLow) and not na(prevPricePivotLow) and not na(currRsiAtPivotLow) and not na(prevRsiAtPivotLow) and pricePivotLow < prevPricePivotLow and currRsiAtPivotLow > prevRsiAtPivotLow
+bearishRsiDivergence = not na(pricePivotHigh) and not na(prevPricePivotHigh) and not na(currRsiAtPivotHigh) and not na(prevRsiAtPivotHigh) and pricePivotHigh > prevPricePivotHigh and currRsiAtPivotHigh < prevRsiAtPivotHigh
+
+eodCloseTimestamp = timestamp(
+     syminfo.timezone,
+     year(time_close, syminfo.timezone),
+     month(time_close, syminfo.timezone),
+     dayofmonth(time_close, syminfo.timezone),
+     eodHour,
+     eodMinute
+)
+eodExitBar = enableEodExit and is15MinuteChart and time < eodCloseTimestamp and time_close >= eodCloseTimestamp
+beforeEod = not enableEodExit or time_close < eodCloseTimestamp
+afterEod = enableEodExit and (time >= eodCloseTimestamp or (eodExitBar and barstate.isconfirmed))
+
+var int lowerOutsideCount = 0
+var int upperOutsideCount = 0
+var int pendingDirection = 0
+var int pendingConfirmBar = na
+var float pendingEntryPrice = na
+var float pendingInitialStop = na
+var float pendingConfirmHigh = na
+var float pendingConfirmLow = na
+
+var int tradeDirection = 0
+var float tradeEntryPrice = na
+var float tradeInitialStop = na
+var float activeStop = na
+var float tradeRisk = na
+var bool movedToCost = false
+var bool atrTrailMoved = false
+var string lastExitReason = ""
+var int lastEodDayKey = na
+var int dailyTradeCount = 0
+var int lastRsiDivDirection = 0
+var int lastRsiDivBar = na
+
+bool longConfirmation = false
+bool shortConfirmation = false
+bool longFailed = false
+bool shortFailed = false
+bool longEntryMarked = false
+bool shortEntryMarked = false
+bool longExitMarked = false
+bool shortExitMarked = false
+bool longBreakevenMarked = false
+bool shortBreakevenMarked = false
+bool longAtrTrailMarked = false
+bool shortAtrTrailMarked = false
+bool eodExitMarked = false
+newClosedTrade = strategy.closedtrades > strategy.closedtrades[1]
+
+outsideLower = close < lowerBand
+outsideUpper = close > upperBand
+insideBands = close > lowerBand and close < upperBand
+entryBuffer = entryBufferTicks * syminfo.mintick
+requiredOutsideCloses = useMinOutsideCloses ? minOutsideCloses : 1
+dailyTradeLimitOk = not useDailyTradeLimit or dailyTradeCount < maxTradesPerDay
+longSetupEntryPrice = high + entryBuffer
+shortSetupEntryPrice = low - entryBuffer
+longInitialSlPct = longSetupEntryPrice > 0 ? ((longSetupEntryPrice - low) / longSetupEntryPrice) * 100.0 : na
+shortInitialSlPct = shortSetupEntryPrice > 0 ? ((high - shortSetupEntryPrice) / shortSetupEntryPrice) * 100.0 : na
+longInitialSlOk = not useMaxInitialSlPct or (not na(longInitialSlPct) and longInitialSlPct <= maxInitialSlPct)
+shortInitialSlOk = not useMaxInitialSlPct or (not na(shortInitialSlPct) and shortInitialSlPct <= maxInitialSlPct)
+
+if newDay
+    lowerOutsideCount := 0
+    upperOutsideCount := 0
+    if pendingDirection != 0
+        strategy.cancel("Long")
+        strategy.cancel("Short")
+    pendingDirection := 0
+    pendingConfirmBar := na
+    pendingEntryPrice := na
+    pendingInitialStop := na
+    pendingConfirmHigh := na
+    pendingConfirmLow := na
+    dailyTradeCount := 0
+    lastRsiDivDirection := 0
+    lastRsiDivBar := na
+
+if bullishRsiDivergence
+    lastRsiDivDirection := 1
+    lastRsiDivBar := bar_index - rsiPivotLength
+else if bearishRsiDivergence
+    lastRsiDivDirection := -1
+    lastRsiDivBar := bar_index - rsiPivotLength
+
+rsiBullAllowed = not useRsiDivFilter or (lastRsiDivDirection == 1 and not na(lastRsiDivBar) and (rsiDivValidBars == 0 or bar_index - lastRsiDivBar <= rsiDivValidBars))
+rsiBearAllowed = not useRsiDivFilter or (lastRsiDivDirection == -1 and not na(lastRsiDivBar) and (rsiDivValidBars == 0 or bar_index - lastRsiDivBar <= rsiDivValidBars))
+
+canArmSetup = strategy.position_size == 0 and pendingDirection == 0 and inEntrySession and beforeEod and dailyTradeLimitOk and is15MinuteChart
+
+if barstate.isconfirmed
+    if outsideLower
+        lowerOutsideCount += 1
+        upperOutsideCount := 0
+    else if outsideUpper
+        upperOutsideCount += 1
+        lowerOutsideCount := 0
+    else if insideBands
+        longConfirmation := enableLong and canArmSetup and lowerOutsideCount >= requiredOutsideCloses and bbExpansionOk and rsiBullAllowed and longInitialSlOk
+        shortConfirmation := enableShort and canArmSetup and upperOutsideCount >= requiredOutsideCloses and bbExpansionOk and rsiBearAllowed and shortInitialSlOk
+
+        if longConfirmation
+            pendingDirection := 1
+            pendingConfirmBar := bar_index
+            pendingConfirmHigh := high
+            pendingConfirmLow := low
+            pendingEntryPrice := longSetupEntryPrice
+            pendingInitialStop := low
+            strategy.entry("Long", strategy.long, stop=pendingEntryPrice, comment="Entry Candle Long")
+
+        if shortConfirmation
+            pendingDirection := -1
+            pendingConfirmBar := bar_index
+            pendingConfirmHigh := high
+            pendingConfirmLow := low
+            pendingEntryPrice := shortSetupEntryPrice
+            pendingInitialStop := high
+            strategy.entry("Short", strategy.short, stop=pendingEntryPrice, comment="Entry Candle Short")
+
+        lowerOutsideCount := 0
+        upperOutsideCount := 0
+    else
+        lowerOutsideCount := 0
+        upperOutsideCount := 0
+
+if pendingDirection != 0 and useEntryExpiry and barstate.isconfirmed and bar_index >= pendingConfirmBar + entryExpiryBars and strategy.position_size == 0
+    if pendingDirection == 1
+        strategy.cancel("Long")
+        longFailed := true
+        label.new(bar_index, high, "Failed Long\nNo break", style=label.style_label_down, textcolor=color.white, color=color.new(color.gray, 0))
+    else
+        strategy.cancel("Short")
+        shortFailed := true
+        label.new(bar_index, low, "Failed Short\nNo break", style=label.style_label_up, textcolor=color.white, color=color.new(color.gray, 0))
+
+    pendingDirection := 0
+    pendingConfirmBar := na
+    pendingEntryPrice := na
+    pendingInitialStop := na
+    pendingConfirmHigh := na
+    pendingConfirmLow := na
+
+if pendingDirection != 0 and afterEod and strategy.position_size == 0
+    strategy.cancel("Long")
+    strategy.cancel("Short")
+    pendingDirection := 0
+    pendingConfirmBar := na
+    pendingEntryPrice := na
+    pendingInitialStop := na
+    pendingConfirmHigh := na
+    pendingConfirmLow := na
+
+if strategy.position_size > 0 and tradeDirection != 1
+    tradeDirection := 1
+    dailyTradeCount += 1
+    tradeEntryPrice := strategy.position_avg_price
+    tradeInitialStop := pendingInitialStop
+    activeStop := tradeInitialStop
+    tradeRisk := math.max(tradeEntryPrice - tradeInitialStop, syminfo.mintick)
+    movedToCost := false
+    atrTrailMoved := false
+    lastExitReason := ""
+    longEntryMarked := true
+    label.new(bar_index, tradeEntryPrice, "Long Entry\nBreak confirm high", style=label.style_label_up, textcolor=color.white, color=color.new(color.green, 0))
+    label.new(bar_index, tradeInitialStop, "Initial SL", style=label.style_label_up, textcolor=color.white, color=color.new(color.red, 0))
+    pendingDirection := 0
+    pendingConfirmBar := na
+
+if strategy.position_size < 0 and tradeDirection != -1
+    tradeDirection := -1
+    dailyTradeCount += 1
+    tradeEntryPrice := strategy.position_avg_price
+    tradeInitialStop := pendingInitialStop
+    activeStop := tradeInitialStop
+    tradeRisk := math.max(tradeInitialStop - tradeEntryPrice, syminfo.mintick)
+    movedToCost := false
+    atrTrailMoved := false
+    lastExitReason := ""
+    shortEntryMarked := true
+    label.new(bar_index, tradeEntryPrice, "Short Entry\nBreak confirm low", style=label.style_label_down, textcolor=color.white, color=color.new(color.red, 0))
+    label.new(bar_index, tradeInitialStop, "Initial SL", style=label.style_label_down, textcolor=color.white, color=color.new(color.red, 0))
+    pendingDirection := 0
+    pendingConfirmBar := na
+
+if strategy.position_size > 0 and tradeDirection == 1
+    target2R = tradeEntryPrice + (tradeRisk * 2.0)
+    if not movedToCost and high >= target2R
+        movedToCost := true
+        activeStop := tradeEntryPrice
+        longBreakevenMarked := true
+        label.new(bar_index, activeStop, "1:2 Hit\nSL to Cost", style=label.style_label_up, textcolor=color.black, color=color.new(color.yellow, 0))
+
+    if newAtrTrailBar and useAtrTrailSL and not na(atrTrailValue) and not na(atrTrailClose)
+        prevActiveStop = activeStop
+        longAtrTrailStop = atrTrailClose - atrTrailValue * atrTrailMult
+        activeStop := na(activeStop) ? longAtrTrailStop : math.max(activeStop, longAtrTrailStop)
+        longAtrTrailMarked := showAtrTrailMarkers and not na(prevActiveStop) and activeStop > prevActiveStop
+        atrTrailMoved := atrTrailMoved or (not na(prevActiveStop) and activeStop > prevActiveStop)
+        if longAtrTrailMarked
+            label.new(bar_index, activeStop, "ATR Trail", style=label.style_label_up, textcolor=color.white, color=color.new(color.red, 0))
+
+    if not na(activeStop)
+        strategy.exit("Long Exit", from_entry="Long", stop=activeStop, comment=(movedToCost or atrTrailMoved) ? "Trailing SL" : "Initial SL")
+
+if strategy.position_size < 0 and tradeDirection == -1
+    target2R = tradeEntryPrice - (tradeRisk * 2.0)
+    if not movedToCost and low <= target2R
+        movedToCost := true
+        activeStop := tradeEntryPrice
+        shortBreakevenMarked := true
+        label.new(bar_index, activeStop, "1:2 Hit\nSL to Cost", style=label.style_label_down, textcolor=color.black, color=color.new(color.yellow, 0))
+
+    if newAtrTrailBar and useAtrTrailSL and not na(atrTrailValue) and not na(atrTrailClose)
+        prevActiveStop = activeStop
+        shortAtrTrailStop = atrTrailClose + atrTrailValue * atrTrailMult
+        activeStop := na(activeStop) ? shortAtrTrailStop : math.min(activeStop, shortAtrTrailStop)
+        shortAtrTrailMarked := showAtrTrailMarkers and not na(prevActiveStop) and activeStop < prevActiveStop
+        atrTrailMoved := atrTrailMoved or (not na(prevActiveStop) and activeStop < prevActiveStop)
+        if shortAtrTrailMarked
+            label.new(bar_index, activeStop, "ATR Trail", style=label.style_label_down, textcolor=color.white, color=color.new(color.green, 0))
+
+    if not na(activeStop)
+        strategy.exit("Short Exit", from_entry="Short", stop=activeStop, comment=(movedToCost or atrTrailMoved) ? "Trailing SL" : "Initial SL")
+
+eodDayKey = year(time_close, syminfo.timezone) * 10000 + month(time_close, syminfo.timezone) * 100 + dayofmonth(time_close, syminfo.timezone)
+eodAlreadyHandled = lastEodDayKey == eodDayKey
+eodExitNow = eodExitBar and barstate.isconfirmed and not eodAlreadyHandled
+eodForceFlatNow = enableEodExit and is15MinuteChart and barstate.isconfirmed and time_close >= eodCloseTimestamp and strategy.position_size != 0
+if eodExitNow or eodForceFlatNow
+    hasEodPosition = strategy.position_size != 0
+    showEodLabel = hasEodPosition and not eodAlreadyHandled
+    lastExitReason := hasEodPosition ? "EOD Exit" : lastExitReason
+    lastEodDayKey := eodDayKey
+    strategy.cancel_all()
+    if hasEodPosition
+        eodExitMarked := true
+        longExitMarked := strategy.position_size > 0
+        shortExitMarked := strategy.position_size < 0
+        eodLabelStyle = strategy.position_size > 0 ? label.style_label_down : label.style_label_up
+        if showEodLabel
+            label.new(time_close, close, "EOD Exit", xloc=xloc.bar_time, yloc=yloc.price, style=eodLabelStyle, textcolor=color.white, color=color.new(color.fuchsia, 0))
+        strategy.close_all(comment="EOD Exit", immediately=true)
+
+if newClosedTrade and lastExitReason != "EOD Exit"
+    closedTradeIndex = strategy.closedtrades - 1
+    closedTradeExitPrice = strategy.closedtrades.exit_price(closedTradeIndex)
+    closedTradeEntryId = strategy.closedtrades.entry_id(closedTradeIndex)
+    closedLongTrade = closedTradeEntryId == "Long"
+    exitLabelText = closedLongTrade ? "Long Exit" : "Short Exit"
+    exitLabelStyle = closedLongTrade ? label.style_label_down : label.style_label_up
+    longExitMarked := closedLongTrade
+    shortExitMarked := not closedLongTrade
+    label.new(bar_index, closedTradeExitPrice, exitLabelText, yloc=yloc.price, style=exitLabelStyle, textcolor=color.black, color=color.new(color.yellow, 0))
+
+positionClosed = strategy.position_size == 0 and (strategy.position_size[1] != 0 or newClosedTrade)
+if positionClosed
+    tradeDirection := 0
+    tradeEntryPrice := na
+    tradeInitialStop := na
+    activeStop := na
+    tradeRisk := na
+    movedToCost := false
+    atrTrailMoved := false
+    lastExitReason := ""
+
+plot(strategy.position_size != 0 ? tradeInitialStop : na, "Initial SL", color=color.new(color.red, 45), linewidth=1, style=plot.style_linebr)
+plot(strategy.position_size > 0 ? activeStop : na, "Long SL Level", color=color.new(color.red, 0), linewidth=2, style=plot.style_linebr)
+plot(strategy.position_size < 0 ? activeStop : na, "Short SL Level", color=color.new(color.green, 0), linewidth=2, style=plot.style_linebr)
+
+plotshape(longConfirmation, title="Long Confirmation Candle", style=shape.labelup, location=location.belowbar, text="Confirm L", textcolor=color.white, color=color.new(color.green, 0), size=size.tiny)
+plotshape(shortConfirmation, title="Short Confirmation Candle", style=shape.labeldown, location=location.abovebar, text="Confirm S", textcolor=color.white, color=color.new(color.red, 0), size=size.tiny)
+plotshape(longEntryMarked, title="Long Entry Candle", style=shape.labelup, location=location.belowbar, text="Long", textcolor=color.white, color=color.new(color.green, 0), size=size.tiny)
+plotshape(shortEntryMarked, title="Short Entry Candle", style=shape.labeldown, location=location.abovebar, text="Short", textcolor=color.white, color=color.new(color.red, 0), size=size.tiny)
+plotshape(longFailed, title="Failed Long", style=shape.xcross, location=location.abovebar, text="Fail L", textcolor=color.white, color=color.new(color.gray, 0), size=size.tiny)
+plotshape(shortFailed, title="Failed Short", style=shape.xcross, location=location.belowbar, text="Fail S", textcolor=color.white, color=color.new(color.gray, 0), size=size.tiny)
+plotshape(longBreakevenMarked, title="Long 1:2 Breakeven", style=shape.circle, location=location.abovebar, text="BE L", textcolor=color.black, color=color.new(color.yellow, 0), size=size.tiny)
+plotshape(shortBreakevenMarked, title="Short 1:2 Breakeven", style=shape.circle, location=location.belowbar, text="BE S", textcolor=color.black, color=color.new(color.yellow, 0), size=size.tiny)
+plotshape(longAtrTrailMarked ? activeStop : na, title="Long ATR Trail Update", style=shape.circle, location=location.absolute, text="Trail", textcolor=color.white, color=color.new(color.red, 0), size=size.tiny)
+plotshape(shortAtrTrailMarked ? activeStop : na, title="Short ATR Trail Update", style=shape.circle, location=location.absolute, text="Trail", textcolor=color.white, color=color.new(color.green, 0), size=size.tiny)
+plotshape(longExitMarked, title="Long Exit", style=shape.labeldown, location=location.abovebar, text="Long Exit", textcolor=eodExitMarked ? color.white : color.black, color=eodExitMarked ? color.new(color.fuchsia, 0) : color.new(color.yellow, 0), size=size.tiny)
+plotshape(shortExitMarked, title="Short Exit", style=shape.labelup, location=location.belowbar, text="Short Exit", textcolor=eodExitMarked ? color.white : color.black, color=eodExitMarked ? color.new(color.fuchsia, 0) : color.new(color.yellow, 0), size=size.tiny)
+
+var table timeframeWarning = table.new(position.top_right, 1, 1)
+if barstate.islast
+    table.cell(
+         timeframeWarning,
+         0,
+         0,
+         is15MinuteChart ? "15m BB Reversal" : "Use this strategy on a 15m chart",
+         text_color=color.white,
+         bgcolor=is15MinuteChart ? color.new(color.green, 70) : color.new(color.red, 0)
+    )
