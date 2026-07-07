@@ -1,0 +1,4 @@
+interface:
+  display_name: "TradingView Replay Bar"
+  short_description: "Operate TradingView Bar Replay without disturbing prepared charts"
+  default_prompt: "Use this skill when a task involves TradingView Bar Replay controls or historical stepping."

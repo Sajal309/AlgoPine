@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT="/Users/sajal/Documents/AlgoPine/Trading View MCP/scripts/tv-daily-trade-archive.mjs"
+
+exec node "$SCRIPT" "$@"

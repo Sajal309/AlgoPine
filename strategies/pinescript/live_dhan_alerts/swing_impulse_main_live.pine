@@ -1,0 +1,746 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+strategy(
+     title="Swing Impulse Test",
+     overlay=true,
+     pyramiding=0,
+     initial_capital=100000,
+     default_qty_type=strategy.percent_of_equity,
+     default_qty_value=100,
+     commission_type=strategy.commission.percent,
+     commission_value=0.03,
+     calc_on_every_tick=true,
+     calc_on_order_fills=true,
+     process_orders_on_close=false,
+     use_bar_magnifier=true,
+     max_lines_count=500,
+     max_boxes_count=200,
+     max_labels_count=500)
+
+//────────────────────────────────────────────
+// INPUT GROUPS
+//────────────────────────────────────────────
+grpImpulse = "1. Impulse Move"
+grpClean   = "2. NovaWealth Filter"
+grpEntry   = "3. Pullback Entry"
+grpSL      = "4. Initial Stoploss"
+grpTrail   = "5. ATR Trailing Stop"
+grpBuffer  = "6. Initial SL Buffer"
+grpInvalid = "7. Setup Invalidation"
+grpVisual  = "8. Visuals"
+grpDhan    = "9. Dhan Live Alerts"
+
+//────────────────────────────────────────────
+// IMPULSE INPUTS
+//────────────────────────────────────────────
+useImpulseFilter = input.bool(true, "Enable impulse setup", group=grpImpulse)
+minImpulsePct    = input.float(10.0, "Minimum impulse move %", minval=0.1, step=0.1, group=grpImpulse)
+
+use1Candle       = input.bool(true, "Allow 1-candle impulse", group=grpImpulse)
+use2Candles      = input.bool(true, "Allow 2-candle impulse", group=grpImpulse)
+use3Candles      = input.bool(true, "Allow 3-candle impulse", group=grpImpulse)
+use4Candles      = input.bool(true, "Allow 4-candle impulse only if clean", group=grpImpulse)
+upgradeCleanImpulse = input.bool(true, "Upgrade active impulse with subsequent clean candles", group=grpImpulse)
+
+requireHHHL      = input.bool(true, "Require Higher Highs + Higher Lows", group=grpImpulse)
+
+requirePrevSwingBreak = input.bool(false, "Impulse must break previous swing high", group=grpImpulse)
+prevSwingLookbackBars = input.int(50, "Previous swing high lookback bars", minval=1, group=grpImpulse)
+
+//────────────────────────────────────────────
+// NOVAWEALTH INPUTS
+//────────────────────────────────────────────
+requireNovaWealthGreen = input.bool(true, "Require NovaWealth green candles", group=grpClean)
+novaGreenThreshold     = input.float(20.0, "NovaWealth green threshold: upper wick % below", minval=0.1, step=0.1, group=grpClean)
+
+//────────────────────────────────────────────
+// ENTRY INPUTS
+//────────────────────────────────────────────
+entryZonePct     = input.float(3.0, "Pullback zone % from first impulse candle low", minval=0.1, step=0.1, group=grpEntry)
+placeOnlyInZone  = input.bool(false, "Place limit only after price enters zone", group=grpEntry)
+useTarget        = input.bool(true, "Use impulse high as target", group=grpEntry)
+
+//────────────────────────────────────────────
+// INITIAL SL INPUTS
+//────────────────────────────────────────────
+useBaseLowSL     = input.bool(true, "Use first impulse candle low SL", group=grpSL)
+baseLowSLPct     = input.float(0.5, "SL % below first impulse candle low", minval=0.1, step=0.1, group=grpSL)
+
+useFixedSL       = input.bool(false, "Use fixed % initial SL", group=grpSL)
+fixedSLPct       = input.float(3.0, "Fixed initial SL % from entry", minval=0.1, step=0.1, group=grpSL)
+
+useInitialAtrSL  = input.bool(false, "Use ATR initial SL", group=grpSL)
+initialAtrTFIn   = input.timeframe("", "Initial ATR timeframe blank = chart", group=grpSL)
+initialAtrLen    = input.int(14, "Initial ATR length", minval=1, group=grpSL)
+initialAtrMult   = input.float(2.0, "Initial ATR multiplier", minval=0.1, step=0.1, group=grpSL)
+
+//────────────────────────────────────────────
+// TRAILING SL INPUTS
+//────────────────────────────────────────────
+useAtrTrail      = input.bool(true, "Use ATR trailing SL", group=grpTrail)
+trailAtrTFIn     = input.timeframe("", "Trailing ATR timeframe blank = chart", group=grpTrail)
+trailAtrLen      = input.int(5, "Trailing ATR length", minval=1, group=grpTrail)
+trailAtrMult     = input.float(3.0, "Trailing ATR multiplier", minval=0.1, step=0.1, group=grpTrail)
+moveSLToCostAt2RR = input.bool(false, "Move SL to Cost at 1:2 RR", group=grpTrail)
+
+//────────────────────────────────────────────
+// INITIAL SL BUFFER INPUTS
+//────────────────────────────────────────────
+useSLBuffer      = input.bool(false, "Enable initial SL buffer", group=grpBuffer)
+slBufferTrigger  = input.float(3.5, "Add buffer when initial SL % is ≤", minval=0.1, step=0.1, group=grpBuffer)
+slBufferPct      = input.float(0.1, "Extra initial SL buffer %", minval=0.0, step=0.1, group=grpBuffer)
+
+//────────────────────────────────────────────
+// INVALIDATION INPUTS
+//────────────────────────────────────────────
+useTimeInvalid   = input.bool(true, "Cancel setup if not filled within days", group=grpInvalid)
+validityDays     = input.int(60, "Setup validity days", minval=1, group=grpInvalid)
+
+cancelIfSLHitBeforeFill = input.bool(true, "Cancel setup if SL is hit before fill", group=grpInvalid)
+invalidateActiveSetupOnNewSetup = input.bool(true, "Invalidate active setup when new valid setup forms", group=grpInvalid)
+
+//────────────────────────────────────────────
+// VISUAL INPUTS
+//────────────────────────────────────────────
+showLevels       = input.bool(true, "Show entry / stop / target lines", group=grpVisual)
+showZones        = input.bool(true, "Show risk / reward zones", group=grpVisual)
+showLabels       = input.bool(true, "Show setup labels", group=grpVisual)
+showPlots        = input.bool(true, "Show active level plots", group=grpVisual)
+showTradeMarkers = input.bool(true, "Mark every completed trade", group=grpVisual)
+showDhanAlertMarkers = input.bool(true, "Mark every Dhan buy alert", group=grpVisual)
+
+//────────────────────────────────────────────
+// DHAN LIVE ALERT INPUTS
+//────────────────────────────────────────────
+dhanSecret      = input.string("VKMso", "Dhan Secret", group=grpDhan)
+isBseSymbol     = syminfo.prefix == "BSE" or str.startswith(syminfo.tickerid, "BSE:")
+equityExchange  = isBseSymbol ? "BSE" : "NSE"
+productType     = input.string("C", "Product Type", group=grpDhan)
+entryOrderType  = "LMT"
+instrumentType  = input.string("EQ", "Instrument Type", group=grpDhan)
+capitalPerTrade = input.float(20000.0, "Capital Per Stock", minval=1.0, step=500.0, group=grpDhan)
+
+//────────────────────────────────────────────
+// ATR TIMEFRAMES
+//────────────────────────────────────────────
+initialAtrTF = initialAtrTFIn == "" ? timeframe.period : initialAtrTFIn
+trailAtrTF   = trailAtrTFIn == "" ? timeframe.period : trailAtrTFIn
+
+initialAtr = request.security(syminfo.tickerid, initialAtrTF, ta.atr(initialAtrLen), barmerge.gaps_off, barmerge.lookahead_off)
+trailAtr   = request.security(syminfo.tickerid, trailAtrTF, ta.atr(trailAtrLen), barmerge.gaps_off, barmerge.lookahead_off)
+
+//────────────────────────────────────────────
+// NOVAWEALTH CANDLE LOGIC
+//────────────────────────────────────────────
+f_novaWealthGreen(int i) =>
+    float candleRange  = high[i] - low[i]
+    float safeRange    = candleRange > 0.0 ? candleRange : na
+    float upperWick    = high[i] - math.max(open[i], close[i])
+    float upperWickPct = upperWick / safeRange * 100.0
+
+    not na(upperWickPct) and upperWickPct < novaGreenThreshold
+
+f_cleanBull(int i) =>
+    bool priceGreen = close[i] > open[i]
+    bool novaOk = not requireNovaWealthGreen or f_novaWealthGreen(i)
+
+    priceGreen and novaOk
+
+//────────────────────────────────────────────
+// IMPULSE DETECTION
+//────────────────────────────────────────────
+f_hhhl(int cnt) =>
+    bool ok = true
+    if requireHHHL and cnt > 1
+        for k = 0 to cnt - 2
+            int newer = cnt - 2 - k
+            int older = cnt - 1 - k
+            ok := ok and high[newer] > high[older] and low[newer] > low[older]
+    ok
+
+f_bullImpulse(int cnt) =>
+    bool ok = bar_index >= cnt - 1
+
+    if ok
+        for i = 0 to cnt - 1
+            ok := ok and f_cleanBull(i)
+
+        ok := ok and f_hhhl(cnt)
+
+        float firstLow = low[cnt - 1]
+        float lastHigh = high
+        float movePct = firstLow > 0 ? (lastHigh - firstLow) / firstLow * 100 : 0.0
+
+        ok := ok and movePct >= minImpulsePct
+
+    ok
+
+f_applyInitialSLBuffer(float entry, float stop) =>
+    float finalStop = stop
+    float initialSLPct = entry > 0 and not na(stop) ? (entry - stop) / entry * 100.0 : na
+    float bufferedSLPct = slBufferTrigger + slBufferPct
+
+    if useSLBuffer and not na(initialSLPct) and initialSLPct <= slBufferTrigger
+        finalStop := entry * (1 - bufferedSLPct / 100)
+
+    finalStop
+
+calcStockQuantity(float referencePrice) =>
+    int(math.max(1, math.floor(capitalPerTrade / math.max(referencePrice, syminfo.mintick))))
+
+f_dhanTickSize(float referenceClose) =>
+    referenceClose < 250 ? 0.01 :
+     referenceClose <= 1000 ? 0.05 :
+     referenceClose <= 5000 ? 0.10 :
+     referenceClose <= 10000 ? 0.50 :
+     referenceClose <= 20000 ? 1.00 :
+     5.00
+
+f_roundBuyLimit(float price, float tickSize) =>
+    math.ceil(price / tickSize - 1e-9) * tickSize
+
+previousDailyClose = request.security(syminfo.tickerid, "D", close[1], barmerge.gaps_off, barmerge.lookahead_on)
+referenceClosingPrice = nz(previousDailyClose, close)
+dhanTickSize = f_dhanTickSize(referenceClosingPrice)
+
+buildAlertPayload(string transactionType, int quantityValue, string payloadOrderType, float limitPrice) =>
+    string payloadPrice = payloadOrderType == "MKT" ? "0" : str.tostring(limitPrice, format.mintick)
+    string payload =
+         "{" +
+         "\"secret\":\"" + dhanSecret + "\"," +
+         "\"alertType\":\"multi_leg_order\"," +
+         "\"order_legs\":[" +
+         "{" +
+         "\"transactionType\":\"" + transactionType + "\"," +
+         "\"orderType\":\"" + payloadOrderType + "\"," +
+         "\"quantity\":\"" + str.tostring(quantityValue) + "\"," +
+         "\"exchange\":\"" + equityExchange + "\"," +
+         "\"symbol\":\"" + syminfo.ticker + "\"," +
+         "\"instrument\":\"" + instrumentType + "\"," +
+         "\"productType\":\"" + productType + "\"," +
+         "\"sort_order\":\"1\"," +
+         "\"price\":\"" + payloadPrice + "\"" +
+         "}" +
+         "]" +
+         "}"
+    payload
+
+// Previous swing high is checked using wick high, before the impulse starts.
+// This does not wait for candle close; the current candle high can confirm the break intrabar.
+prevSwingHigh4 = ta.highest(high[4], prevSwingLookbackBars)
+prevSwingHigh3 = ta.highest(high[3], prevSwingLookbackBars)
+prevSwingHigh2 = ta.highest(high[2], prevSwingLookbackBars)
+prevSwingHigh1 = ta.highest(high[1], prevSwingLookbackBars)
+
+breakPrevSwing4 = not requirePrevSwingBreak or (not na(prevSwingHigh4) and high > prevSwingHigh4)
+breakPrevSwing3 = not requirePrevSwingBreak or (not na(prevSwingHigh3) and high > prevSwingHigh3)
+breakPrevSwing2 = not requirePrevSwingBreak or (not na(prevSwingHigh2) and high > prevSwingHigh2)
+breakPrevSwing1 = not requirePrevSwingBreak or (not na(prevSwingHigh1) and high > prevSwingHigh1)
+
+impulse4 = useImpulseFilter and use4Candles and f_bullImpulse(4) and breakPrevSwing4
+impulse3 = useImpulseFilter and use3Candles and f_bullImpulse(3) and breakPrevSwing3
+impulse2 = useImpulseFilter and use2Candles and f_bullImpulse(2) and breakPrevSwing2
+impulse1 = useImpulseFilter and use1Candle and f_bullImpulse(1) and breakPrevSwing1
+
+// Prefer the largest clean impulse.
+impulseCount = impulse4 ? 4 : impulse3 ? 3 : impulse2 ? 2 : impulse1 ? 1 : 0
+impulseFound = impulseCount > 0
+
+detectedFirstLow =
+     impulse4 ? low[3] :
+     impulse3 ? low[2] :
+     impulse2 ? low[1] :
+     impulse1 ? low :
+     na
+
+detectedStartBar =
+     impulse4 ? bar_index - 3 :
+     impulse3 ? bar_index - 2 :
+     impulse2 ? bar_index - 1 :
+     impulse1 ? bar_index :
+     na
+
+detectedImpulseHigh = impulseFound ? high : na
+
+//────────────────────────────────────────────
+// STATE VARIABLES
+//────────────────────────────────────────────
+var bool  setupActive  = false
+var bool  orderPlaced  = false
+var bool  setupEntryUsed = false
+
+var int   setupBar     = na
+var int   setupTime    = na
+var int   setupClosedTradesBaseline = na
+var int   setupImpulseCount = na
+
+var float baseLow      = na
+var float entryPrice   = na
+var float targetPrice  = na
+var float initialStop  = na
+var float activeStop   = na
+
+var bool  atrTrailEngaged = false
+var int   entryFillBar = na
+var int   markedClosedTrades = 0
+var int   markedOpenTradeEntryBar = na
+var float markedOpenTradeEntryPrice = na
+var int   selectedTradeQuantity = na
+// Survives realtime rollback: one buy submission for the setup's original impulse bar.
+// Impulse upgrades and limit-price changes do not unlock another alert for that setup.
+varip int submittedSetupBar = na
+varip int submittedEntryBar = na
+
+var line entryLine     = na
+var line stopLine      = na
+var line targetLine    = na
+var line baseLine      = na
+
+var box rewardBox      = na
+var box riskBox        = na
+
+longId = "LONG_PULLBACK"
+exitId = "LONG_EXIT"
+
+//────────────────────────────────────────────
+// NEW SETUP CREATION
+//────────────────────────────────────────────
+newSetupCanReplaceActive =
+     setupActive and
+     not setupEntryUsed and
+     strategy.position_size == 0 and
+     invalidateActiveSetupOnNewSetup and
+     impulseFound and
+     not na(setupBar) and
+     detectedStartBar != setupBar
+
+canCreateSetup =
+     strategy.position_size == 0 and
+     impulseFound and
+     (not setupActive or newSetupCanReplaceActive)
+
+if canCreateSetup
+    float tempBaseLow = detectedFirstLow
+    float tempEntry   = tempBaseLow * (1 + entryZonePct / 100)
+    float tempTarget  = detectedImpulseHigh
+
+    float baseSL      = tempBaseLow * (1 - baseLowSLPct / 100)
+    float fixedSL     = tempEntry * (1 - fixedSLPct / 100)
+    float atrSL       = tempEntry - initialAtr * initialAtrMult
+
+    float chosenSL = na
+
+    if useBaseLowSL
+        chosenSL := baseSL
+
+    if useFixedSL
+        chosenSL := na(chosenSL) ? fixedSL : math.max(chosenSL, fixedSL)
+
+    if useInitialAtrSL
+        chosenSL := na(chosenSL) ? atrSL : math.max(chosenSL, atrSL)
+
+    // Safety fallback: first impulse candle low SL.
+    if na(chosenSL)
+        chosenSL := baseSL
+
+    chosenSL := f_applyInitialSLBuffer(tempEntry, chosenSL)
+
+    bool validSetup = tempEntry < tempTarget and chosenSL < tempEntry
+
+    if validSetup
+        if newSetupCanReplaceActive
+            strategy.cancel(longId)
+
+            if showLabels
+                label.new(bar_index, low, "INVALID\nNew setup formed", style=label.style_label_up, textcolor=color.white, color=color.new(color.red, 0))
+
+        setupActive := true
+        orderPlaced := false
+        setupEntryUsed := false
+        setupClosedTradesBaseline := strategy.closedtrades
+        setupImpulseCount := impulseCount
+
+        setupBar    := detectedStartBar
+        setupTime   := time
+
+        baseLow     := tempBaseLow
+        entryPrice  := tempEntry
+        targetPrice := tempTarget
+        initialStop := chosenSL
+        activeStop  := chosenSL
+        atrTrailEngaged := false
+        entryFillBar := na
+        selectedTradeQuantity := na
+
+        if showLevels
+            entryLine  := line.new(setupBar, entryPrice, bar_index, entryPrice, xloc=xloc.bar_index, color=color.new(color.aqua, 0), width=2, style=line.style_dashed)
+            stopLine   := line.new(setupBar, initialStop, bar_index, initialStop, xloc=xloc.bar_index, color=color.new(color.red, 0), width=2, style=line.style_dashed)
+            targetLine := line.new(setupBar, targetPrice, bar_index, targetPrice, xloc=xloc.bar_index, color=color.new(color.lime, 0), width=2, style=line.style_dashed)
+            baseLine   := line.new(setupBar, baseLow, bar_index, baseLow, xloc=xloc.bar_index, color=color.new(color.gray, 20), width=1, style=line.style_dotted)
+
+        if showZones
+            rewardBox := box.new(setupBar, targetPrice, bar_index, entryPrice, xloc=xloc.bar_index, bgcolor=color.new(color.lime, 88), border_color=color.new(color.lime, 75))
+            riskBox   := box.new(setupBar, entryPrice, bar_index, initialStop, xloc=xloc.bar_index, bgcolor=color.new(color.red, 88), border_color=color.new(color.red, 75))
+
+        if showLabels
+            label.new(bar_index, high, "NOVAWEALTH IMPULSE\n" + str.tostring(impulseCount) + " candles\nMove ≥ " + str.tostring(minImpulsePct) + "%", style=label.style_label_down, textcolor=color.white, color=color.new(color.green, 0))
+
+//────────────────────────────────────────────
+// ACTIVE IMPULSE UPGRADE BEFORE FILL
+//────────────────────────────────────────────
+canUpgradeImpulse =
+     setupActive and
+     not setupEntryUsed and
+     strategy.position_size == 0 and
+     upgradeCleanImpulse and
+     impulseFound and
+     not na(setupBar) and
+     detectedStartBar == setupBar and
+     impulseCount > nz(setupImpulseCount, 0)
+
+if canUpgradeImpulse
+    float tempBaseLow = detectedFirstLow
+    float tempEntry   = tempBaseLow * (1 + entryZonePct / 100)
+    float tempTarget  = detectedImpulseHigh
+
+    float baseSL      = tempBaseLow * (1 - baseLowSLPct / 100)
+    float fixedSL     = tempEntry * (1 - fixedSLPct / 100)
+    float atrSL       = tempEntry - initialAtr * initialAtrMult
+
+    float chosenSL = na
+
+    if useBaseLowSL
+        chosenSL := baseSL
+
+    if useFixedSL
+        chosenSL := na(chosenSL) ? fixedSL : math.max(chosenSL, fixedSL)
+
+    if useInitialAtrSL
+        chosenSL := na(chosenSL) ? atrSL : math.max(chosenSL, atrSL)
+
+    // Safety fallback: first impulse candle low SL.
+    if na(chosenSL)
+        chosenSL := baseSL
+
+    chosenSL := f_applyInitialSLBuffer(tempEntry, chosenSL)
+
+    bool validUpgrade = tempEntry < tempTarget and chosenSL < tempEntry
+
+    if validUpgrade
+        if orderPlaced
+            strategy.cancel(longId)
+            orderPlaced := false
+
+        setupImpulseCount := impulseCount
+        setupTime := time
+
+        baseLow     := tempBaseLow
+        entryPrice  := tempEntry
+        targetPrice := tempTarget
+        initialStop := chosenSL
+        activeStop  := chosenSL
+        atrTrailEngaged := false
+        entryFillBar := na
+        selectedTradeQuantity := na
+
+        if showLabels
+            label.new(bar_index, high, "IMPULSE UPGRADED\n" + str.tostring(impulseCount) + " candles", style=label.style_label_down, textcolor=color.white, color=color.new(color.green, 0))
+
+//────────────────────────────────────────────
+// SETUP INVALIDATION BEFORE FILL
+//────────────────────────────────────────────
+validityMs = validityDays * 24 * 60 * 60 * 1000
+
+timedOut =
+     setupActive and
+     not setupEntryUsed and
+     strategy.position_size == 0 and
+     useTimeInvalid and
+     not na(setupTime) and
+     time - setupTime > validityMs
+
+slHitBeforeFill =
+     setupActive and
+     not setupEntryUsed and
+     strategy.position_size == 0 and
+     cancelIfSLHitBeforeFill and
+     low <= initialStop
+
+if setupActive and strategy.position_size == 0 and not setupEntryUsed and (timedOut or slHitBeforeFill)
+    strategy.cancel(longId)
+
+    if showLabels
+        string reason = timedOut ? "INVALID\nTime expired" : "INVALID\nSL hit before fill"
+        label.new(bar_index, low, reason, style=label.style_label_up, textcolor=color.white, color=color.new(color.red, 0))
+
+    setupActive := false
+    orderPlaced := false
+    setupEntryUsed := false
+    setupClosedTradesBaseline := na
+    setupImpulseCount := na
+
+    baseLow     := na
+    entryPrice  := na
+    targetPrice := na
+    initialStop := na
+    activeStop  := na
+    atrTrailEngaged := false
+    entryFillBar := na
+    selectedTradeQuantity := na
+    setupBar    := na
+    setupTime   := na
+
+//────────────────────────────────────────────
+// ONE ENTRY PER SETUP GUARD
+//────────────────────────────────────────────
+closedTradeThisSetup =
+     setupActive and
+     not na(setupClosedTradesBaseline) and
+     strategy.closedtrades > setupClosedTradesBaseline
+
+if setupActive and strategy.position_size > 0 and not setupEntryUsed
+    setupEntryUsed := true
+    orderPlaced := false
+    strategy.cancel(longId)
+
+if setupActive and strategy.position_size == 0 and closedTradeThisSetup
+    strategy.cancel(longId)
+
+    if showLabels
+        label.new(bar_index, close, "TRADE CLOSED", style=label.style_label_left, textcolor=color.white, color=color.new(color.gray, 0))
+
+    setupActive := false
+    orderPlaced := false
+    setupEntryUsed := false
+    setupClosedTradesBaseline := na
+    setupImpulseCount := na
+
+    baseLow     := na
+    entryPrice  := na
+    targetPrice := na
+    initialStop := na
+    activeStop  := na
+    atrTrailEngaged := false
+    entryFillBar := na
+    selectedTradeQuantity := na
+    setupBar    := na
+    setupTime   := na
+
+//────────────────────────────────────────────
+// LIMIT ENTRY LOGIC
+//────────────────────────────────────────────
+// Intrabar pullback-zone trigger.
+// Since calc_on_every_tick=true and process_orders_on_close=false,
+// the limit order is placed as soon as the wick/price reaches the zone.
+// No candle-close confirmation is required.
+// The 1D realtime bar can update during NSE pre-open, so gate live Dhan entries
+// explicitly to the continuous equity session. Historical backtests remain unchanged.
+dhanSessionStart = timestamp(
+     syminfo.timezone,
+     year(timenow, syminfo.timezone),
+     month(timenow, syminfo.timezone),
+     dayofmonth(timenow, syminfo.timezone),
+     9,
+     15)
+dhanSessionEnd = timestamp(
+     syminfo.timezone,
+     year(timenow, syminfo.timezone),
+     month(timenow, syminfo.timezone),
+     dayofmonth(timenow, syminfo.timezone),
+     15,
+     30)
+dhanOrderWindowOpen = not barstate.isrealtime or (timenow >= dhanSessionStart and timenow < dhanSessionEnd)
+
+priceEnteredZone = setupActive and not setupEntryUsed and strategy.position_size == 0 and low <= entryPrice
+entryNotSubmittedForThisSetup = na(submittedSetupBar) or submittedSetupBar != setupBar
+
+if setupActive and not setupEntryUsed and strategy.position_size == 0
+    if placeOnlyInZone
+        if priceEnteredZone
+            orderPlaced := true
+    else
+        orderPlaced := true
+
+if setupActive and not setupEntryUsed and strategy.position_size == 0 and orderPlaced
+    validEntryLimit = f_roundBuyLimit(entryPrice, dhanTickSize)
+    selectedTradeQuantity := calcStockQuantity(validEntryLimit)
+    entryAlertPayload = buildAlertPayload("B", selectedTradeQuantity, entryOrderType, validEntryLimit)
+    strategy.entry(
+         id=longId,
+         direction=strategy.long,
+         limit=entryPrice,
+         comment="Pullback Buy Limit",
+         alert_message=entryAlertPayload,
+         disable_alert=not dhanOrderWindowOpen or not entryNotSubmittedForThisSetup)
+
+//────────────────────────────────────────────
+// ACTIVE TRADE MANAGEMENT
+//────────────────────────────────────────────
+newLongPosition = setupActive and strategy.position_size > 0 and strategy.position_size[1] <= 0
+
+if newLongPosition
+    setupEntryUsed := true
+    orderPlaced := false
+    activeStop := initialStop
+    atrTrailEngaged := false
+    entryFillBar := bar_index
+    submittedSetupBar := setupBar
+    submittedEntryBar := bar_index
+    strategy.cancel(longId)
+
+    if showLabels
+        label.new(bar_index, strategy.position_avg_price, "FILLED", style=label.style_label_up, textcolor=color.white, color=color.new(color.aqua, 0))
+
+if strategy.position_size > 0
+    float avgEntry = strategy.position_avg_price
+
+    activeStop := na(activeStop) ? initialStop : activeStop
+
+    // Move SL to cost-to-cost when 1:2 RR is achieved.
+    float initialRisk = avgEntry - initialStop
+    float rr2Price = avgEntry + initialRisk * 2.0
+    if moveSLToCostAt2RR and initialRisk > 0 and high >= rr2Price
+        activeStop := math.max(activeStop, avgEntry)
+
+    // ATR trailing SL.
+    // Starts only after the entry-fill bar, so the fill candle high cannot trail SL using
+    // price action that may have happened before the actual entry fill. Fixed target remains active.
+    if useAtrTrail and not na(trailAtr) and not na(entryFillBar) and bar_index > entryFillBar
+        float prevActiveStop = activeStop
+        float atrTrailStop = high - trailAtr * trailAtrMult
+        activeStop := math.max(activeStop, atrTrailStop)
+
+        if not atrTrailEngaged and activeStop > prevActiveStop
+            atrTrailEngaged := true
+
+            if showLabels
+                label.new(bar_index, activeStop, "ATR TRAIL\nENGAGED", style=label.style_label_up, textcolor=color.white, color=color.new(color.orange, 0))
+
+    if useTarget
+        exitQuantity = nz(selectedTradeQuantity, calcStockQuantity(avgEntry))
+        initialSlMarketPayload = buildAlertPayload("S", exitQuantity, "MKT", 0.0)
+        atrTrailMarketPayload = buildAlertPayload("S", exitQuantity, "MKT", 0.0)
+        targetMarketPayload = buildAlertPayload("S", exitQuantity, "MKT", 0.0)
+        stopMarketPayload = atrTrailEngaged ? atrTrailMarketPayload : initialSlMarketPayload
+        strategy.exit(
+             id=exitId,
+             from_entry=longId,
+             stop=activeStop,
+             limit=targetPrice,
+             comment="ATR Trail SL / Target Exit",
+             alert_message=stopMarketPayload,
+             alert_profit=targetMarketPayload,
+             alert_loss=stopMarketPayload)
+    else
+        exitQuantity = nz(selectedTradeQuantity, calcStockQuantity(avgEntry))
+        initialSlMarketPayload = buildAlertPayload("S", exitQuantity, "MKT", 0.0)
+        atrTrailMarketPayload = buildAlertPayload("S", exitQuantity, "MKT", 0.0)
+        stopMarketPayload = atrTrailEngaged ? atrTrailMarketPayload : initialSlMarketPayload
+        strategy.exit(
+             id=exitId,
+             from_entry=longId,
+             stop=activeStop,
+             comment="ATR Trail SL Exit",
+             alert_message=stopMarketPayload,
+             alert_loss=stopMarketPayload)
+
+//────────────────────────────────────────────
+// TRADE MARKERS
+//────────────────────────────────────────────
+if showTradeMarkers and strategy.closedtrades > markedClosedTrades
+    for tradeNo = markedClosedTrades to strategy.closedtrades - 1
+        int tradeLabelNo = tradeNo + 1
+        int markedEntryBar = strategy.closedtrades.entry_bar_index(tradeNo)
+        int markedExitBar = strategy.closedtrades.exit_bar_index(tradeNo)
+        float markedEntryPrice = strategy.closedtrades.entry_price(tradeNo)
+        float markedExitPrice = strategy.closedtrades.exit_price(tradeNo)
+        float markedProfit = strategy.closedtrades.profit(tradeNo)
+        bool markedWin = markedProfit >= 0
+        bool entryAlreadyMarkedAsOpen = not na(markedOpenTradeEntryBar) and not na(markedOpenTradeEntryPrice) and markedEntryBar == markedOpenTradeEntryBar and math.abs(markedEntryPrice - markedOpenTradeEntryPrice) <= syminfo.mintick / 2.0
+
+        if not entryAlreadyMarkedAsOpen
+            label.new(markedEntryBar, markedEntryPrice, "BUY\n#" + str.tostring(tradeLabelNo), xloc=xloc.bar_index, style=label.style_label_up, textcolor=color.white, color=color.new(color.aqua, 0), size=size.small)
+
+        label.new(markedExitBar, markedExitPrice, (markedWin ? "EXIT WIN\n#" : "EXIT LOSS\n#") + str.tostring(tradeLabelNo), xloc=xloc.bar_index, style=label.style_label_down, textcolor=color.white, color=markedWin ? color.new(color.lime, 0) : color.new(color.red, 0), size=size.small)
+
+    markedClosedTrades := strategy.closedtrades
+
+if showTradeMarkers and strategy.opentrades > 0
+    int openTradeIndex = strategy.opentrades - 1
+    int openTradeLabelNo = strategy.closedtrades + strategy.opentrades
+    int openEntryBar = strategy.opentrades.entry_bar_index(openTradeIndex)
+    float openEntryPrice = strategy.opentrades.entry_price(openTradeIndex)
+
+    if na(markedOpenTradeEntryBar) or openEntryBar != markedOpenTradeEntryBar
+        label.new(openEntryBar, openEntryPrice, "BUY\n#" + str.tostring(openTradeLabelNo), xloc=xloc.bar_index, style=label.style_label_up, textcolor=color.white, color=color.new(color.aqua, 0), size=size.small)
+        markedOpenTradeEntryBar := openEntryBar
+        markedOpenTradeEntryPrice := openEntryPrice
+
+if strategy.opentrades == 0 and strategy.closedtrades == markedClosedTrades
+    markedOpenTradeEntryBar := na
+    markedOpenTradeEntryPrice := na
+
+//────────────────────────────────────────────
+// VISUAL UPDATES
+//────────────────────────────────────────────
+if setupActive
+    float stopToShow = strategy.position_size > 0 ? activeStop : initialStop
+
+    if showLevels
+        if not na(entryLine)
+            line.set_x2(entryLine, bar_index)
+            line.set_y1(entryLine, entryPrice)
+            line.set_y2(entryLine, entryPrice)
+
+        if not na(stopLine)
+            line.set_x2(stopLine, bar_index)
+            line.set_y1(stopLine, stopToShow)
+            line.set_y2(stopLine, stopToShow)
+
+        if not na(targetLine)
+            line.set_x2(targetLine, bar_index)
+            line.set_y1(targetLine, targetPrice)
+            line.set_y2(targetLine, targetPrice)
+
+        if not na(baseLine)
+            line.set_x2(baseLine, bar_index)
+            line.set_y1(baseLine, baseLow)
+            line.set_y2(baseLine, baseLow)
+
+    if showZones
+        if not na(rewardBox)
+            box.set_right(rewardBox, bar_index)
+            box.set_top(rewardBox, targetPrice)
+            box.set_bottom(rewardBox, entryPrice)
+
+        if not na(riskBox)
+            box.set_right(riskBox, bar_index)
+            box.set_top(riskBox, entryPrice)
+            box.set_bottom(riskBox, stopToShow)
+
+//────────────────────────────────────────────
+// PLOTS
+//────────────────────────────────────────────
+plot(showPlots and setupActive ? entryPrice : na, title="Pullback Entry", color=color.new(color.aqua, 0), style=plot.style_linebr, linewidth=2)
+plot(showPlots and setupActive ? targetPrice : na, title="Target - Impulse High", color=color.new(color.lime, 0), style=plot.style_linebr, linewidth=2)
+plot(showPlots and setupActive ? activeStop : na, title="Active Stop", color=color.new(color.red, 0), style=plot.style_linebr, linewidth=2)
+plot(showPlots and setupActive ? baseLow : na, title="First Impulse Candle Low", color=color.new(color.gray, 40), style=plot.style_linebr)
+
+plotshape(
+     showDhanAlertMarkers and submittedEntryBar == bar_index,
+     title="Dhan Buy Alert Sent",
+     style=shape.labelup,
+     location=location.belowbar,
+     color=color.new(color.blue, 0),
+     textcolor=color.white,
+     size=size.small,
+     text="BUY\nALERT")
+
+plotshape(
+     impulseFound and canCreateSetup,
+     title="NovaWealth Impulse Found",
+     style=shape.triangleup,
+     location=location.belowbar,
+     color=color.new(color.lime, 0),
+     size=size.tiny,
+     text="IMP")

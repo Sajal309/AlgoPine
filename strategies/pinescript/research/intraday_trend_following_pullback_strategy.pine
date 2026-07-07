@@ -1,0 +1,427 @@
+//@version=6
+// Run on a 5 minute chart. The script detects one sharp opening impulse, waits for a pullback,
+// then places a stop entry back at the impulse high/low.
+
+strategy(
+    "Intraday Trend Following Pullback",
+    overlay=true,
+    pyramiding=0,
+    initial_capital=100000,
+    calc_on_every_tick=true,
+    calc_on_order_fills=true,
+    process_orders_on_close=true,
+    max_labels_count=500,
+    max_lines_count=500
+)
+
+grpCore = "Core Setup"
+enableLong = input.bool(true, "Enable Long", group=grpCore)
+enableShort = input.bool(true, "Enable Short", group=grpCore)
+entryTfMinutes = input.int(5, "Entry Timeframe Minutes", minval=1, group=grpCore)
+openingSession = input.session("0915-1000", "Opening Move Window", group=grpCore)
+entrySession = input.session("0915-1505", "Entry Session", group=grpCore)
+useFirstImpulseBias = input.bool(true, "Use First Qualified Opening Bias", group=grpCore)
+usePreviousDayHighLowFilter = input.bool(false, "Use Previous Day High/Low Filter", group=grpCore)
+
+grpImpulse = "Opening Impulse"
+useSharpMoveFilter = input.bool(true, "Use Sharp Opening Move Filter", group=grpImpulse)
+minOpeningMovePct = input.float(0.75, "Min Opening Move %", minval=0.0, step=0.05, group=grpImpulse)
+useMaxOpeningMovePct = input.bool(false, "Use Max Opening Move %", group=grpImpulse)
+maxOpeningMovePct = input.float(5.0, "Max Opening Move %", minval=0.0, step=0.05, group=grpImpulse)
+minOpeningMovePoints = input.float(0.0, "Min Opening Move Points (0 = Off)", minval=0.0, step=0.05, group=grpImpulse)
+useDirectionalCandleFilter = input.bool(true, "Use Same Direction Candle Filter", group=grpImpulse)
+minDirectionalCandles = input.int(2, "Min Same Direction Candles", minval=1, group=grpImpulse)
+
+grpPullback = "Pullback Confirmation"
+usePullbackCloseConfirmation = input.bool(true, "Use Pullback Close Confirmation", group=grpPullback)
+minPullbackCloses = input.int(2, "Min Pullback Closes", minval=1, group=grpPullback)
+useMinPullbackPct = input.bool(false, "Use Min Pullback %", group=grpPullback)
+minPullbackPct = input.float(0.25, "Min Pullback %", minval=0.0, step=0.05, group=grpPullback)
+useMaxPullbackPct = input.bool(false, "Use Max Pullback %", group=grpPullback)
+maxPullbackPct = input.float(3.0, "Max Pullback %", minval=0.0, step=0.05, group=grpPullback)
+useConsecutivePullbackCloses = input.bool(true, "Require Consecutive Pullback Closes", group=grpPullback)
+useEntryExpiry = input.bool(false, "Use Entry Expiry After Pullback", group=grpPullback)
+entryExpiryBars = input.int(60, "Entry Expiry Bars After Pullback", minval=1, group=grpPullback)
+
+grpRisk = "Risk Controls"
+useInitialSlBuffer = input.bool(true, "Use Initial SL Buffer", group=grpRisk)
+initialSlBufferPct = input.float(0.10, "Initial SL Buffer %", minval=0.0, step=0.01, group=grpRisk)
+useMoveSlToCost = input.bool(true, "Move SL To Cost", group=grpRisk)
+moveToCostRr = input.float(2.0, "Move To Cost At RR", minval=0.1, step=0.1, group=grpRisk)
+
+grpTrail = "ATR Trailing SL"
+useAtrTrailSL = input.bool(true, "Use ATR Trailing SL", group=grpTrail)
+atrTrailTf = input.timeframe("5", "ATR Trailing SL Timeframe", group=grpTrail)
+atrTrailLength = input.int(2, "ATR Trailing SL Length", minval=1, group=grpTrail)
+atrTrailMult = input.float(5.0, "ATR Trailing SL Multiplier", minval=0.1, step=0.1, group=grpTrail)
+
+grpTrade = "Trade Limits"
+useDailyTradeLimit = input.bool(true, "Use Daily Trade Limit", group=grpTrade)
+maxTradesPerDay = input.int(1, "Max Trades Per Day", minval=1, group=grpTrade)
+
+grpEod = "EOD Exit"
+enableEodExit = input.bool(true, "Enable EOD Exit", group=grpEod)
+eodHour = input.int(15, "EOD Exit Hour", minval=0, maxval=23, group=grpEod)
+eodMinute = input.int(10, "EOD Exit Minute", minval=0, maxval=59, group=grpEod)
+
+grpVisual = "Visuals"
+showSetupLevels = input.bool(true, "Show Setup Levels", group=grpVisual)
+showActiveStop = input.bool(true, "Show Active Stop", group=grpVisual)
+showSignals = input.bool(true, "Show Signals", group=grpVisual)
+
+isEntryTimeframeChart = timeframe.isminutes and timeframe.multiplier == entryTfMinutes
+inOpeningSession = not na(time(timeframe.period, openingSession))
+inEntrySession = not na(time(timeframe.period, entrySession))
+newDay = ta.change(time("D")) != 0
+eodExitNow = enableEodExit and hour(time_close, syminfo.timezone) == eodHour and minute(time_close, syminfo.timezone) == eodMinute
+newAtrTrailBar = ta.change(time(atrTrailTf)) != 0
+
+atrTrailClose = request.security(syminfo.tickerid, atrTrailTf, close, lookahead=barmerge.lookahead_off)
+atrTrailValue = request.security(syminfo.tickerid, atrTrailTf, ta.atr(atrTrailLength), lookahead=barmerge.lookahead_off)
+previousDayHigh = request.security(syminfo.tickerid, "D", high[1], lookahead=barmerge.lookahead_on)
+previousDayLow = request.security(syminfo.tickerid, "D", low[1], lookahead=barmerge.lookahead_on)
+
+var float sessionOpen = na
+var int openingBias = 0
+var int upDirectionalCandles = 0
+var int downDirectionalCandles = 0
+var int tradesToday = 0
+
+var int longState = 0
+var float longEntryLevel = na
+var float longPullbackLow = na
+var int longLevelBar = na
+var int longPullbackCloseCount = 0
+var int longConfirmedBar = na
+var float pendingLongStop = na
+
+var int shortState = 0
+var float shortEntryLevel = na
+var float shortPullbackHigh = na
+var int shortLevelBar = na
+var int shortPullbackCloseCount = 0
+var int shortConfirmedBar = na
+var float pendingShortStop = na
+
+var float activeStop = na
+var float initialStop = na
+var float entryRisk = na
+var float longAtrStop = na
+var float shortAtrStop = na
+var bool movedToCost = false
+
+initialSlDistancePct(float entryPrice, float stopPrice) =>
+    not na(entryPrice) and entryPrice != 0 and not na(stopPrice) ? math.abs(entryPrice - stopPrice) / math.abs(entryPrice) * 100.0 : na
+
+bufferInitialStop(float entryPrice, float stopPrice, int direction) =>
+    float adjustedStop = stopPrice
+    if useInitialSlBuffer and not na(entryPrice) and not na(stopPrice)
+        float bufferValue = math.abs(entryPrice) * initialSlBufferPct / 100.0
+        adjustedStop := direction == 1 ? stopPrice - bufferValue : stopPrice + bufferValue
+    adjustedStop
+
+pullbackDistancePct(float entryLevel, float pullbackExtreme) =>
+    not na(entryLevel) and entryLevel != 0 and not na(pullbackExtreme) ? math.abs(entryLevel - pullbackExtreme) / math.abs(entryLevel) * 100.0 : na
+
+pullbackSizeOk(float entryLevel, float pullbackExtreme) =>
+    float pullbackPct = pullbackDistancePct(entryLevel, pullbackExtreme)
+    bool minOk = not useMinPullbackPct or (not na(pullbackPct) and pullbackPct >= minPullbackPct)
+    bool maxOk = not useMaxPullbackPct or (not na(pullbackPct) and pullbackPct <= maxPullbackPct)
+    minOk and maxOk
+
+canTradeToday = not useDailyTradeLimit or tradesToday < maxTradesPerDay
+
+if newDay
+    sessionOpen := na
+    openingBias := 0
+    upDirectionalCandles := 0
+    downDirectionalCandles := 0
+    tradesToday := 0
+    activeStop := na
+    initialStop := na
+    entryRisk := na
+    longAtrStop := na
+    shortAtrStop := na
+    movedToCost := false
+    longState := 0
+    longEntryLevel := na
+    longPullbackLow := na
+    longLevelBar := na
+    longPullbackCloseCount := 0
+    longConfirmedBar := na
+    pendingLongStop := na
+    shortState := 0
+    shortEntryLevel := na
+    shortPullbackHigh := na
+    shortLevelBar := na
+    shortPullbackCloseCount := 0
+    shortConfirmedBar := na
+    pendingShortStop := na
+    strategy.cancel("Long")
+    strategy.cancel("Short")
+
+if inOpeningSession and na(sessionOpen)
+    sessionOpen := open
+
+if inOpeningSession
+    upDirectionalCandles += close > open ? 1 : 0
+    downDirectionalCandles += close < open ? 1 : 0
+
+float longOpeningMovePct = not na(sessionOpen) and sessionOpen != 0 ? (high - sessionOpen) / sessionOpen * 100.0 : na
+float shortOpeningMovePct = not na(sessionOpen) and sessionOpen != 0 ? (sessionOpen - low) / sessionOpen * 100.0 : na
+float longOpeningMovePoints = not na(sessionOpen) ? high - sessionOpen : na
+float shortOpeningMovePoints = not na(sessionOpen) ? sessionOpen - low : na
+
+bool longMovePctOk = not useSharpMoveFilter or (not na(longOpeningMovePct) and longOpeningMovePct >= minOpeningMovePct)
+bool shortMovePctOk = not useSharpMoveFilter or (not na(shortOpeningMovePct) and shortOpeningMovePct >= minOpeningMovePct)
+bool longMaxMovePctOk = not useMaxOpeningMovePct or (not na(longOpeningMovePct) and longOpeningMovePct <= maxOpeningMovePct)
+bool shortMaxMovePctOk = not useMaxOpeningMovePct or (not na(shortOpeningMovePct) and shortOpeningMovePct <= maxOpeningMovePct)
+bool longMovePointsOk = minOpeningMovePoints <= 0 or (not na(longOpeningMovePoints) and longOpeningMovePoints >= minOpeningMovePoints)
+bool shortMovePointsOk = minOpeningMovePoints <= 0 or (not na(shortOpeningMovePoints) and shortOpeningMovePoints >= minOpeningMovePoints)
+bool longDirectionOk = not useDirectionalCandleFilter or upDirectionalCandles >= minDirectionalCandles
+bool shortDirectionOk = not useDirectionalCandleFilter or downDirectionalCandles >= minDirectionalCandles
+bool longPreviousDayOk = not usePreviousDayHighLowFilter or (not na(previousDayHigh) and high > previousDayHigh)
+bool shortPreviousDayOk = not usePreviousDayHighLowFilter or (not na(previousDayLow) and low < previousDayLow)
+bool longOpeningImpulseOk = enableLong and longMovePctOk and longMaxMovePctOk and longMovePointsOk and longDirectionOk and longPreviousDayOk
+bool shortOpeningImpulseOk = enableShort and shortMovePctOk and shortMaxMovePctOk and shortMovePointsOk and shortDirectionOk and shortPreviousDayOk
+
+if inOpeningSession and useFirstImpulseBias and openingBias == 0
+    if longOpeningImpulseOk or shortOpeningImpulseOk
+        openingBias := nz(longOpeningMovePct, 0.0) >= nz(shortOpeningMovePct, 0.0) ? 1 : -1
+
+bool longBiasOk = not useFirstImpulseBias or openingBias == 0 or openingBias == 1
+bool shortBiasOk = not useFirstImpulseBias or openingBias == 0 or openingBias == -1
+
+if strategy.position_size == 0 and canTradeToday and inOpeningSession and longOpeningImpulseOk and longBiasOk and longState < 2
+    if na(longEntryLevel) or high > longEntryLevel
+        longState := 1
+        longEntryLevel := high
+        longPullbackLow := na
+        longLevelBar := bar_index
+        longPullbackCloseCount := 0
+        longConfirmedBar := na
+        pendingLongStop := na
+        if useFirstImpulseBias
+            shortState := 0
+            shortEntryLevel := na
+            shortPullbackHigh := na
+            shortLevelBar := na
+            shortPullbackCloseCount := 0
+            shortConfirmedBar := na
+            pendingShortStop := na
+            strategy.cancel("Short")
+
+if strategy.position_size == 0 and canTradeToday and inOpeningSession and shortOpeningImpulseOk and shortBiasOk and shortState < 2
+    if na(shortEntryLevel) or low < shortEntryLevel
+        shortState := 1
+        shortEntryLevel := low
+        shortPullbackHigh := na
+        shortLevelBar := bar_index
+        shortPullbackCloseCount := 0
+        shortConfirmedBar := na
+        pendingShortStop := na
+        if useFirstImpulseBias
+            longState := 0
+            longEntryLevel := na
+            longPullbackLow := na
+            longLevelBar := na
+            longPullbackCloseCount := 0
+            longConfirmedBar := na
+            pendingLongStop := na
+            strategy.cancel("Long")
+
+bool longCanWatchPullback = strategy.position_size == 0 and longState > 0 and not na(longEntryLevel) and bar_index > longLevelBar
+if longCanWatchPullback
+    if close < longEntryLevel
+        longPullbackLow := na(longPullbackLow) ? low : math.min(longPullbackLow, low)
+        longPullbackCloseCount += 1
+        if (not usePullbackCloseConfirmation or longPullbackCloseCount >= minPullbackCloses) and pullbackSizeOk(longEntryLevel, longPullbackLow) and longState == 1
+            longState := 2
+            longConfirmedBar := bar_index
+    else if longState == 1
+        longPullbackCloseCount := useConsecutivePullbackCloses ? 0 : longPullbackCloseCount
+        longPullbackLow := useConsecutivePullbackCloses ? na : longPullbackLow
+
+bool shortCanWatchPullback = strategy.position_size == 0 and shortState > 0 and not na(shortEntryLevel) and bar_index > shortLevelBar
+if shortCanWatchPullback
+    if close > shortEntryLevel
+        shortPullbackHigh := na(shortPullbackHigh) ? high : math.max(shortPullbackHigh, high)
+        shortPullbackCloseCount += 1
+        if (not usePullbackCloseConfirmation or shortPullbackCloseCount >= minPullbackCloses) and pullbackSizeOk(shortEntryLevel, shortPullbackHigh) and shortState == 1
+            shortState := 2
+            shortConfirmedBar := bar_index
+    else if shortState == 1
+        shortPullbackCloseCount := useConsecutivePullbackCloses ? 0 : shortPullbackCloseCount
+        shortPullbackHigh := useConsecutivePullbackCloses ? na : shortPullbackHigh
+
+if strategy.position_size == 0 and longState == 2 and close < longEntryLevel
+    longPullbackLow := na(longPullbackLow) ? low : math.min(longPullbackLow, low)
+
+if strategy.position_size == 0 and shortState == 2 and close > shortEntryLevel
+    shortPullbackHigh := na(shortPullbackHigh) ? high : math.max(shortPullbackHigh, high)
+
+bool longEntryExpired = useEntryExpiry and longState == 2 and not na(longConfirmedBar) and bar_index - longConfirmedBar > entryExpiryBars
+bool shortEntryExpired = useEntryExpiry and shortState == 2 and not na(shortConfirmedBar) and bar_index - shortConfirmedBar > entryExpiryBars
+
+if longEntryExpired
+    longState := 0
+    longEntryLevel := na
+    longPullbackLow := na
+    longLevelBar := na
+    longPullbackCloseCount := 0
+    longConfirmedBar := na
+    pendingLongStop := na
+    strategy.cancel("Long")
+
+if shortEntryExpired
+    shortState := 0
+    shortEntryLevel := na
+    shortPullbackHigh := na
+    shortLevelBar := na
+    shortPullbackCloseCount := 0
+    shortConfirmedBar := na
+    pendingShortStop := na
+    strategy.cancel("Short")
+
+bool canPlaceEntryOrders = isEntryTimeframeChart and strategy.position_size == 0 and canTradeToday and inEntrySession and not eodExitNow
+
+if canPlaceEntryOrders and longState == 2 and enableLong and not na(longEntryLevel) and not na(longPullbackLow) and longPullbackLow < longEntryLevel and (not usePreviousDayHighLowFilter or (not na(previousDayHigh) and longEntryLevel > previousDayHigh))
+    if pullbackSizeOk(longEntryLevel, longPullbackLow)
+        pendingLongStop := bufferInitialStop(longEntryLevel, longPullbackLow, 1)
+        strategy.entry("Long", strategy.long, stop=longEntryLevel, comment="Pullback Long")
+    else
+        pendingLongStop := na
+        strategy.cancel("Long")
+
+if canPlaceEntryOrders and shortState == 2 and enableShort and not na(shortEntryLevel) and not na(shortPullbackHigh) and shortPullbackHigh > shortEntryLevel and (not usePreviousDayHighLowFilter or (not na(previousDayLow) and shortEntryLevel < previousDayLow))
+    if pullbackSizeOk(shortEntryLevel, shortPullbackHigh)
+        pendingShortStop := bufferInitialStop(shortEntryLevel, shortPullbackHigh, -1)
+        strategy.entry("Short", strategy.short, stop=shortEntryLevel, comment="Pullback Short")
+    else
+        pendingShortStop := na
+        strategy.cancel("Short")
+
+bool newLongPosition = strategy.position_size > 0 and strategy.position_size[1] <= 0
+bool newShortPosition = strategy.position_size < 0 and strategy.position_size[1] >= 0
+bool flatNow = strategy.position_size == 0
+bool newlyFlat = flatNow and strategy.position_size[1] != 0
+
+if newLongPosition
+    tradesToday += 1
+    initialStop := na(pendingLongStop) ? bufferInitialStop(strategy.position_avg_price, low, 1) : pendingLongStop
+    entryRisk := math.max(strategy.position_avg_price - initialStop, syminfo.mintick)
+    activeStop := initialStop
+    longAtrStop := na
+    shortAtrStop := na
+    movedToCost := false
+    longState := 0
+    longEntryLevel := na
+    longPullbackLow := na
+    longLevelBar := na
+    longPullbackCloseCount := 0
+    longConfirmedBar := na
+    pendingLongStop := na
+    shortState := 0
+    shortEntryLevel := na
+    shortPullbackHigh := na
+    shortLevelBar := na
+    shortPullbackCloseCount := 0
+    shortConfirmedBar := na
+    pendingShortStop := na
+    strategy.cancel("Short")
+
+if newShortPosition
+    tradesToday += 1
+    initialStop := na(pendingShortStop) ? bufferInitialStop(strategy.position_avg_price, high, -1) : pendingShortStop
+    entryRisk := math.max(initialStop - strategy.position_avg_price, syminfo.mintick)
+    activeStop := initialStop
+    longAtrStop := na
+    shortAtrStop := na
+    movedToCost := false
+    longState := 0
+    longEntryLevel := na
+    longPullbackLow := na
+    longLevelBar := na
+    longPullbackCloseCount := 0
+    longConfirmedBar := na
+    pendingLongStop := na
+    shortState := 0
+    shortEntryLevel := na
+    shortPullbackHigh := na
+    shortLevelBar := na
+    shortPullbackCloseCount := 0
+    shortConfirmedBar := na
+    pendingShortStop := na
+    strategy.cancel("Long")
+
+if newlyFlat
+    activeStop := na
+    initialStop := na
+    entryRisk := na
+    longAtrStop := na
+    shortAtrStop := na
+    movedToCost := false
+
+if strategy.position_size > 0 and not eodExitNow
+    float entryPrice = strategy.position_avg_price
+    if useMoveSlToCost and not movedToCost and not na(entryRisk) and high >= entryPrice + entryRisk * moveToCostRr
+        movedToCost := true
+    float nextStop = initialStop
+    if movedToCost
+        nextStop := math.max(nextStop, entryPrice)
+    if useAtrTrailSL and newAtrTrailBar and not na(atrTrailClose) and not na(atrTrailValue)
+        float nextAtrStop = atrTrailClose - atrTrailValue * atrTrailMult
+        longAtrStop := na(longAtrStop) ? nextAtrStop : math.max(longAtrStop, nextAtrStop)
+    if useAtrTrailSL and not na(longAtrStop)
+        nextStop := math.max(nextStop, longAtrStop)
+    activeStop := nextStop
+    strategy.exit("Long Exit", from_entry="Long", stop=activeStop, comment=movedToCost ? "Trail / Cost SL" : "Initial / Trail SL")
+
+if strategy.position_size < 0 and not eodExitNow
+    float entryPrice = strategy.position_avg_price
+    if useMoveSlToCost and not movedToCost and not na(entryRisk) and low <= entryPrice - entryRisk * moveToCostRr
+        movedToCost := true
+    float nextStop = initialStop
+    if movedToCost
+        nextStop := math.min(nextStop, entryPrice)
+    if useAtrTrailSL and newAtrTrailBar and not na(atrTrailClose) and not na(atrTrailValue)
+        float nextAtrStop = atrTrailClose + atrTrailValue * atrTrailMult
+        shortAtrStop := na(shortAtrStop) ? nextAtrStop : math.min(shortAtrStop, nextAtrStop)
+    if useAtrTrailSL and not na(shortAtrStop)
+        nextStop := math.min(nextStop, shortAtrStop)
+    activeStop := nextStop
+    strategy.exit("Short Exit", from_entry="Short", stop=activeStop, comment=movedToCost ? "Trail / Cost SL" : "Initial / Trail SL")
+
+if eodExitNow
+    longState := 0
+    longEntryLevel := na
+    longPullbackLow := na
+    longLevelBar := na
+    longPullbackCloseCount := 0
+    longConfirmedBar := na
+    pendingLongStop := na
+    shortState := 0
+    shortEntryLevel := na
+    shortPullbackHigh := na
+    shortLevelBar := na
+    shortPullbackCloseCount := 0
+    shortConfirmedBar := na
+    pendingShortStop := na
+    strategy.cancel("Long")
+    strategy.cancel("Short")
+    if strategy.position_size != 0
+        strategy.close_all(comment="EOD Exit", immediately=true)
+
+plot(showSetupLevels ? longEntryLevel : na, "Long Entry Level", color=color.new(color.lime, 0), linewidth=2, style=plot.style_linebr)
+plot(showSetupLevels ? shortEntryLevel : na, "Short Entry Level", color=color.new(color.red, 0), linewidth=2, style=plot.style_linebr)
+plot(showSetupLevels ? pendingLongStop : na, "Pending Long Initial SL", color=color.new(color.orange, 0), linewidth=1, style=plot.style_linebr)
+plot(showSetupLevels ? pendingShortStop : na, "Pending Short Initial SL", color=color.new(color.orange, 0), linewidth=1, style=plot.style_linebr)
+plot(showActiveStop ? activeStop : na, "Active Stop", color=color.new(color.yellow, 0), linewidth=2, style=plot.style_linebr)
+plot(showActiveStop and useAtrTrailSL ? longAtrStop : na, "Long ATR Trail", color=color.new(color.aqua, 0), linewidth=1, style=plot.style_linebr)
+plot(showActiveStop and useAtrTrailSL ? shortAtrStop : na, "Short ATR Trail", color=color.new(color.aqua, 0), linewidth=1, style=plot.style_linebr)
+
+plotshape(showSignals and longState == 2 and longState[1] != 2, "Long Pullback Confirmed", shape.triangleup, location.belowbar, color=color.new(color.lime, 0), size=size.tiny, text="PB")
+plotshape(showSignals and shortState == 2 and shortState[1] != 2, "Short Pullback Confirmed", shape.triangledown, location.abovebar, color=color.new(color.red, 0), size=size.tiny, text="PB")
+plotshape(showSignals and newLongPosition, "Long Entry", shape.labelup, location.belowbar, color=color.new(color.lime, 0), textcolor=color.black, size=size.tiny, text="L")
+plotshape(showSignals and newShortPosition, "Short Entry", shape.labeldown, location.abovebar, color=color.new(color.red, 0), textcolor=color.white, size=size.tiny, text="S")
+plotshape(showSignals and movedToCost and not movedToCost[1] ? activeStop : na, "SL To Cost", shape.circle, location.absolute, color=color.new(color.yellow, 0), size=size.tiny, text="BE")

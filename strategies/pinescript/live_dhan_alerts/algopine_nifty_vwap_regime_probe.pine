@@ -1,0 +1,24 @@
+//@version=6
+indicator("AlgoPine NIFTY VWAP Regime Probe", overlay=false)
+
+grpRegime = "NIFTY VWAP Regime"
+
+regimeSymbol           = input.symbol("NSE:NIFTY", "Regime Symbol", group=grpRegime)
+regimeTf               = input.timeframe("5", "Regime Timeframe", group=grpRegime)
+regimeVwapTolerancePct = input.float(0.0, "VWAP Tolerance (%)", minval=0.0, step=0.01, group=grpRegime)
+
+niftyClose = request.security(regimeSymbol, regimeTf, close[1], gaps=barmerge.gaps_off, lookahead=barmerge.lookahead_off)
+niftyVwap  = request.security(regimeSymbol, regimeTf, ta.vwap(hlc3)[1], gaps=barmerge.gaps_off, lookahead=barmerge.lookahead_off)
+niftyCandleTime = request.security(regimeSymbol, regimeTf, time[1], gaps=barmerge.gaps_off, lookahead=barmerge.lookahead_off)
+
+niftyVwapDiffPct = not na(niftyClose) and not na(niftyVwap) and niftyVwap != 0.0 ? ((niftyClose - niftyVwap) / niftyVwap) * 100.0 : na
+niftyRegime = na(niftyVwapDiffPct) ? 0 : niftyVwapDiffPct > regimeVwapTolerancePct ? 1 : niftyVwapDiffPct < -regimeVwapTolerancePct ? -1 : 0
+
+plot(niftyRegime, title="AlgoPine Regime", display=display.data_window)
+plot(niftyClose, title="AlgoPine NIFTY Close", display=display.data_window)
+plot(niftyVwap, title="AlgoPine NIFTY VWAP", display=display.data_window)
+plot(niftyVwapDiffPct, title="AlgoPine NIFTY VWAP Diff %", display=display.data_window)
+plot(niftyCandleTime, title="AlgoPine NIFTY Candle Time", display=display.data_window)
+
+hline(0, "Neutral", color=color.new(color.gray, 70))
+plot(niftyRegime, title="Regime Plot", color=niftyRegime > 0 ? color.lime : niftyRegime < 0 ? color.red : color.gray, linewidth=2)

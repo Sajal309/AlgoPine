@@ -1,0 +1,558 @@
+//@version=6
+// Run on a 15m chart. Confirmation waits for closed candles; stop entries can fill intrabar in realtime.
+strategy(
+     "BB ADX main Live with RSI",
+     overlay=true,
+     pyramiding=0,
+     initial_capital=100000,
+     calc_on_every_tick=true,
+     calc_on_order_fills=true,
+     process_orders_on_close=true,
+     max_labels_count=500,
+     max_lines_count=100
+)
+
+groupBands = "Bollinger Bands"
+bbLength = input.int(20, "BB Length", minval=1, group=groupBands)
+bbMult = input.float(2.0, "BB Multiplier", minval=0.1, step=0.1, group=groupBands)
+bbSource = input.source(close, "BB Source", group=groupBands)
+useMinOutsideCloses = input.bool(true, "Use Min Outside Closes", group=groupBands)
+minOutsideCloses = input.int(3, "Min Outside Closes", minval=1, group=groupBands)
+useBbExpansionFilter = input.bool(false, "Use BB Expansion Filter", group=groupBands)
+bbExpansionLookback = input.int(5, "BB Expansion Lookback Candles", minval=1, group=groupBands)
+bbExpansionMinPct = input.float(10.0, "Min BB Expansion %", minval=0.0, step=0.1, group=groupBands)
+
+groupTrade = "Trade Controls"
+enableLong = input.bool(true, "Enable Long", group=groupTrade)
+enableShort = input.bool(true, "Enable Short", group=groupTrade)
+entryBufferTicks = input.int(1, "Break Buffer (ticks)", minval=0, group=groupTrade)
+entrySession = input.session("0915-1115", "Entry Session", group=groupTrade)
+useEntryValidityCandles = input.bool(true, "Use Entry Validity Candles", group=groupTrade)
+entryValidityCandles = input.int(1, "Entry Validity Candles", minval=1, group=groupTrade)
+useDailyTradeLimit = input.bool(true, "Use Daily Trade Limit", group=groupTrade)
+maxTradesPerDay = input.int(1, "Max Trades Per Day", minval=1, group=groupTrade)
+
+groupAdx = "ADX / DMI Filter"
+useAdxFilter = input.bool(true, "Enable ADX/DMI Filter", group=groupAdx)
+takeFailedAdx = input.bool(false, "Invert ADX (Execute Failed Trades)", tooltip="Check this if you want to EXECUTE trades when the ADX filter FAILS.", group=groupAdx)
+adxTf = input.timeframe("", "ADX Timeframe", group=groupAdx)
+adxDiLength = input.int(14, "ADX DI Length", minval=1, group=groupAdx)
+longMaxDiPlus = input.float(20.0, "LONG: ADX DI Positive Less Than (<=)", group=groupAdx)
+longMinDiMinus = input.float(30.0, "LONG: ADX DI Negative Greater Than (>=)", group=groupAdx)
+shortMaxDiMinus = input.float(20.0, "SHORT: ADX DI Negative Less Than (<=)", group=groupAdx)
+shortMinDiPlus = input.float(30.0, "SHORT: ADX DI Positive Greater Than (>=)", group=groupAdx)
+
+groupRsi = "RSI Filter"
+useRsiFilter = input.bool(true, "Enable RSI Filter", group=groupRsi)
+rsiTf = input.timeframe("60", "RSI Timeframe", group=groupRsi)
+rsiLength = input.int(14, "RSI Length", minval=1, group=groupRsi)
+longMinRsiLimit = input.float(30.0, "LONG: RSI Less Than/Equal (<=)", group=groupRsi)
+shortMaxRsiLimit = input.float(70.0, "SHORT: RSI Greater Than/Equal (>=)", group=groupRsi)
+
+groupRisk = "Risk Controls"
+useConfirmCandleHeightFilter = input.bool(false, "Use Confirmation Candle Height Filter", group=groupRisk)
+maxConfirmCandleHeightPct = input.float(0.5, "Max Confirmation Candle Height %", minval=0.0, step=0.05, group=groupRisk)
+useInitialSlFloor = input.bool(false, "Use Initial SL Floor", group=groupRisk)
+initialSlFloorTriggerPct = input.float(0.2, "Initial SL Floor Trigger %", minval=0.0, step=0.05, group=groupRisk)
+initialSlFloorPct = input.float(0.5, "Initial SL Floor %", minval=0.0, step=0.05, group=groupRisk)
+useInitialSlBuffer = input.bool(true, "Use Initial SL Buffer", group=groupRisk)
+initialSlBufferTriggerPct = input.float(1, "Initial SL Buffer Trigger %", minval=0.0, step=0.05, group=groupRisk)
+initialSlBufferPct = input.float(0.1, "Initial SL Buffer %", minval=0.0, step=0.01, group=groupRisk)
+useMaxInitialSlCap = input.bool(true, "Use Max Initial SL Cap", group=groupRisk)
+maxInitialSlPct = input.float(1.15, "Max Initial SL %", minval=0.0, step=0.05, group=groupRisk)
+
+groupExit = "Exit / Trailing"
+useTrailingSL = input.bool(true, "Use Trailing SL", group=groupExit)
+useMoveSlToCostAt2R = input.bool(false, "Move SL to Cost at 1:2 RR", group=groupExit)
+trailSlType = input.string("ATR", "Trailing SL Type", options=["ATR", "SuperTrend"], group=groupExit)
+atrTrailTf = input.timeframe("10", "ATR Trailing SL Timeframe", group=groupExit)
+atrTrailLength = input.int(5, "ATR Trailing SL Length", minval=1, group=groupExit)
+atrTrailMult = input.float(3.5, "ATR Trailing SL Multiplier", minval=0.1, step=0.1, group=groupExit)
+stTrailTf = input.timeframe("10", "SuperTrend SL Timeframe", group=groupExit)
+stTrailLength = input.int(10, "SuperTrend SL Length", minval=1, group=groupExit)
+stTrailMult = input.float(3.0, "SuperTrend SL Multiplier", minval=0.1, step=0.1, group=groupExit)
+showTrailMarkers = input.bool(false, "Show Trail Update Markers", group=groupExit)
+
+groupEod = "EOD Exit"
+enableEodExit = input.bool(true, "Enable EOD Exit", group=groupEod)
+eodHour = input.int(15, "EOD Exit Hour", minval=0, maxval=23, group=groupEod)
+eodMinute = input.int(15, "EOD Exit Minute", minval=0, maxval=59, group=groupEod)
+
+groupDhan = "Dhan Live Alerts"
+dhanSecret = input.string("CZ9Ar", "Dhan Secret", group=groupDhan)
+equityExchange = input.string("NSE", "Equity Exchange", group=groupDhan)
+productType = input.string("I", "Product Type", group=groupDhan)
+orderType = input.string("MKT", "Order Type", group=groupDhan)
+instrumentType = input.string("EQ", "Instrument Type", group=groupDhan)
+capitalPerTrade = input.float(20000.0, "Base Capital Per Trade", minval=1.0, step=500.0, group=groupDhan)
+intradayMarginMult = input.float(5.0, "Intraday Margin Multiplier", minval=1.0, step=0.5, group=groupDhan)
+
+basis = ta.sma(bbSource, bbLength)
+dev = bbMult * ta.stdev(bbSource, bbLength)
+upperBand = basis + dev
+lowerBand = basis - dev
+bbWidth = upperBand - lowerBand
+bbWidthLookbackValue = bbWidth[bbExpansionLookback]
+bbExpansionPct = not na(bbWidthLookbackValue) and bbWidthLookbackValue != 0 ? ((bbWidth - bbWidthLookbackValue) / bbWidthLookbackValue) * 100.0 : na
+bbExpansionOk = not useBbExpansionFilter or (not na(bbExpansionPct) and bbExpansionPct >= bbExpansionMinPct)
+
+plot(upperBand, "BB Upper", color=color.new(color.red, 0), linewidth=2)
+plot(lowerBand, "BB Lower", color=color.new(color.lime, 0), linewidth=2)
+
+is15MinuteChart = timeframe.isminutes and timeframe.multiplier == 15
+inEntrySession = not na(time(timeframe.period, entrySession))
+newAtrTrailBar = ta.change(time(atrTrailTf)) != 0
+newStTrailBar = ta.change(time(stTrailTf)) != 0
+newDay = ta.change(time("D")) != 0
+
+atrTrailClose = request.security(syminfo.tickerid, atrTrailTf, close, lookahead=barmerge.lookahead_off)
+atrTrailValue = request.security(syminfo.tickerid, atrTrailTf, ta.atr(atrTrailLength), lookahead=barmerge.lookahead_off)
+
+[stValue, stDirection] = request.security(syminfo.tickerid, stTrailTf, ta.supertrend(stTrailMult, stTrailLength), lookahead=barmerge.lookahead_off)
+
+// --- ADX / DMI Calculation ---
+[diPlusLocal, diMinusLocal, adxLocal] = ta.dmi(adxDiLength, adxDiLength)
+
+diPlusHTF = request.security(syminfo.tickerid, adxTf, diPlusLocal, lookahead=barmerge.lookahead_off)
+diMinusHTF = request.security(syminfo.tickerid, adxTf, diMinusLocal, lookahead=barmerge.lookahead_off)
+
+// Avoid 1-bar delays by completely bypassing security() if using current timeframe
+isLocalTf = adxTf == "" or adxTf == timeframe.period
+diPlus = isLocalTf ? diPlusLocal : diPlusHTF
+diMinus = isLocalTf ? diMinusLocal : diMinusHTF
+
+longAdxPass = (not na(diPlus) and not na(diMinus) and diPlus <= longMaxDiPlus and diMinus >= longMinDiMinus)
+shortAdxPass = (not na(diPlus) and not na(diMinus) and diMinus <= shortMaxDiMinus and diPlus >= shortMinDiPlus)
+
+adxLongOk = not useAdxFilter or (takeFailedAdx ? (not na(diPlus) and not na(diMinus) and not longAdxPass) : longAdxPass)
+adxShortOk = not useAdxFilter or (takeFailedAdx ? (not na(diPlus) and not na(diMinus) and not shortAdxPass) : shortAdxPass)
+// ------------------------------
+
+// --- RSI Calculation ---
+rsiLocal = ta.rsi(close, rsiLength)
+rsiHTF = request.security(syminfo.tickerid, rsiTf, rsiLocal, lookahead=barmerge.lookahead_off)
+isRsiLocalTf = rsiTf == "" or rsiTf == timeframe.period
+rsiValue = isRsiLocalTf ? rsiLocal : rsiHTF
+
+rsiLongOk = not useRsiFilter or (not na(rsiValue) and rsiValue <= longMinRsiLimit)
+rsiShortOk = not useRsiFilter or (not na(rsiValue) and rsiValue >= shortMaxRsiLimit)
+// ------------------------------
+
+initialSlDistancePct(float entryPrice, float stopPrice) =>
+    not na(entryPrice) and entryPrice != 0 and not na(stopPrice) ? (math.abs(entryPrice - stopPrice) / math.abs(entryPrice)) * 100.0 : na
+
+adjustInitialStop(float entryPrice, float stopPrice, int direction) =>
+    float adjustedStop = stopPrice
+    float riskPct = initialSlDistancePct(entryPrice, adjustedStop)
+    if useInitialSlFloor and not na(riskPct) and riskPct < initialSlFloorTriggerPct
+        adjustedStop := direction == 1 ? entryPrice * (1 - initialSlFloorPct / 100.0) : entryPrice * (1 + initialSlFloorPct / 100.0)
+        riskPct := initialSlFloorPct
+    if useInitialSlBuffer and not na(riskPct) and riskPct < initialSlBufferTriggerPct
+        float bufferValue = entryPrice * initialSlBufferPct / 100.0
+        adjustedStop := direction == 1 ? adjustedStop - bufferValue : adjustedStop + bufferValue
+        riskPct := initialSlDistancePct(entryPrice, adjustedStop)
+    if useMaxInitialSlCap and not na(riskPct) and riskPct > maxInitialSlPct
+        adjustedStop := direction == 1 ? entryPrice * (1 - maxInitialSlPct / 100.0) : entryPrice * (1 + maxInitialSlPct / 100.0)
+    adjustedStop
+
+capInitialStopToMaxRisk(float entryPrice, float stopPrice, int direction) =>
+    float cappedStop = stopPrice
+    float riskPct = initialSlDistancePct(entryPrice, cappedStop)
+    if useMaxInitialSlCap and not na(riskPct) and riskPct > maxInitialSlPct
+        cappedStop := direction == 1 ? entryPrice * (1 - maxInitialSlPct / 100.0) : entryPrice * (1 + maxInitialSlPct / 100.0)
+    cappedStop
+
+calcStockQuantity(float referencePrice) =>
+    int(math.max(1, math.floor((capitalPerTrade * intradayMarginMult) / math.max(referencePrice, syminfo.mintick))))
+
+buildAlertPayload(string transactionType, int quantityValue) =>
+    string payload =
+         "{" +
+         "\"secret\":\"" + dhanSecret + "\"," +
+         "\"alertType\":\"multi_leg_order\"," +
+         "\"order_legs\":[" +
+         "{" +
+         "\"transactionType\":\"" + transactionType + "\"," +
+         "\"orderType\":\"" + orderType + "\"," +
+         "\"quantity\":\"" + str.tostring(quantityValue) + "\"," +
+         "\"exchange\":\"" + equityExchange + "\"," +
+         "\"symbol\":\"" + syminfo.ticker + "\"," +
+         "\"instrument\":\"" + instrumentType + "\"," +
+         "\"productType\":\"" + productType + "\"," +
+         "\"sort_order\":\"1\"," +
+         "\"price\":\"0\"" +
+         "}" +
+         "]" +
+         "}"
+    payload
+
+eodCloseTimestamp = timestamp(
+     syminfo.timezone,
+     year(time_close, syminfo.timezone),
+     month(time_close, syminfo.timezone),
+     dayofmonth(time_close, syminfo.timezone),
+     eodHour,
+     eodMinute
+)
+eodExitBar = enableEodExit and is15MinuteChart and time < eodCloseTimestamp and time_close >= eodCloseTimestamp
+beforeEod = not enableEodExit or time_close < eodCloseTimestamp
+afterEod = enableEodExit and (time >= eodCloseTimestamp or (eodExitBar and barstate.isconfirmed))
+
+var int lowerOutsideCount = 0
+var int upperOutsideCount = 0
+var int pendingDirection = 0
+var int pendingConfirmBar = na
+var float pendingEntryPrice = na
+var float pendingInitialStop = na
+var float pendingConfirmHigh = na
+var float pendingConfirmLow = na
+
+var int tradeDirection = 0
+var float tradeEntryPrice = na
+var float tradeInitialStop = na
+var float activeStop = na
+var float tradeRisk = na
+var bool movedToCost = false
+var bool trailMoved = false
+var string lastExitReason = ""
+var int lastEodDayKey = na
+var int dailyTradeCount = 0
+var int selectedTradeQuantity = na
+
+bool longConfirmation = false
+bool shortConfirmation = false
+bool longFailed = false
+bool shortFailed = false
+bool longAdxBlocked = false
+bool shortAdxBlocked = false
+bool longRsiBlocked = false
+bool shortRsiBlocked = false
+bool longEntryMarked = false
+bool shortEntryMarked = false
+bool longExitMarked = false
+bool shortExitMarked = false
+bool longBreakevenMarked = false
+bool shortBreakevenMarked = false
+bool longTrailMarked = false
+bool shortTrailMarked = false
+bool eodExitMarked = false
+newClosedTrade = strategy.closedtrades > strategy.closedtrades[1]
+
+outsideLower = close < lowerBand
+outsideUpper = close > upperBand
+insideBands = close > lowerBand and close < upperBand
+entryBuffer = entryBufferTicks * syminfo.mintick
+requiredOutsideCloses = useMinOutsideCloses ? minOutsideCloses : 1
+dailyTradeLimitOk = not useDailyTradeLimit or dailyTradeCount < maxTradesPerDay
+confirmCandleHeightBase = math.max(math.abs(low), syminfo.mintick)
+confirmCandleHeightPct = not na(high) and not na(low) ? ((high - low) / confirmCandleHeightBase) * 100.0 : na
+confirmCandleHeightOk = not useConfirmCandleHeightFilter or (not na(confirmCandleHeightPct) and confirmCandleHeightPct <= maxConfirmCandleHeightPct)
+
+if newDay
+    lowerOutsideCount := 0
+    upperOutsideCount := 0
+    if pendingDirection != 0
+        strategy.cancel("Long")
+        strategy.cancel("Short")
+    pendingDirection := 0
+    pendingConfirmBar := na
+    pendingEntryPrice := na
+    pendingInitialStop := na
+    pendingConfirmHigh := na
+    pendingConfirmLow := na
+    if strategy.position_size == 0
+        selectedTradeQuantity := na
+    dailyTradeCount := 0
+
+canArmSetup = strategy.position_size == 0 and pendingDirection == 0 and inEntrySession and beforeEod and dailyTradeLimitOk and is15MinuteChart
+
+if barstate.isconfirmed
+    if outsideLower
+        lowerOutsideCount += 1
+        upperOutsideCount := 0
+    else if outsideUpper
+        upperOutsideCount += 1
+        lowerOutsideCount := 0
+    else if insideBands
+        longBaseCond = enableLong and canArmSetup and lowerOutsideCount >= requiredOutsideCloses and bbExpansionOk and confirmCandleHeightOk
+        shortBaseCond = enableShort and canArmSetup and upperOutsideCount >= requiredOutsideCloses and bbExpansionOk and confirmCandleHeightOk
+        
+        longConfirmation := longBaseCond and adxLongOk and rsiLongOk
+        shortConfirmation := shortBaseCond and adxShortOk and rsiShortOk
+
+        if longBaseCond and not adxLongOk
+            longAdxBlocked := true
+            
+        if shortBaseCond and not adxShortOk
+            shortAdxBlocked := true
+
+        if longBaseCond and not rsiLongOk
+            longRsiBlocked := true
+
+        if shortBaseCond and not rsiShortOk
+            shortRsiBlocked := true
+
+        if longConfirmation
+            pendingDirection := 1
+            pendingConfirmBar := bar_index
+            pendingConfirmHigh := high
+            pendingConfirmLow := low
+            pendingEntryPrice := high + entryBuffer
+            pendingInitialStop := adjustInitialStop(pendingEntryPrice, low, 1)
+            selectedTradeQuantity := calcStockQuantity(pendingEntryPrice)
+            longEntryPayload = buildAlertPayload("B", selectedTradeQuantity)
+            strategy.entry("Long", strategy.long, stop=pendingEntryPrice, comment="Entry Candle Long", alert_message=longEntryPayload)
+            longExitPayload = buildAlertPayload("S", selectedTradeQuantity)
+            strategy.exit("Long Exit", from_entry="Long", stop=pendingInitialStop, comment="Initial SL", alert_message=longExitPayload)
+
+        if shortConfirmation
+            pendingDirection := -1
+            pendingConfirmBar := bar_index
+            pendingConfirmHigh := high
+            pendingConfirmLow := low
+            pendingEntryPrice := low - entryBuffer
+            pendingInitialStop := adjustInitialStop(pendingEntryPrice, high, -1)
+            selectedTradeQuantity := calcStockQuantity(pendingEntryPrice)
+            shortEntryPayload = buildAlertPayload("S", selectedTradeQuantity)
+            strategy.entry("Short", strategy.short, stop=pendingEntryPrice, comment="Entry Candle Short", alert_message=shortEntryPayload)
+            shortExitPayload = buildAlertPayload("B", selectedTradeQuantity)
+            strategy.exit("Short Exit", from_entry="Short", stop=pendingInitialStop, comment="Initial SL", alert_message=shortExitPayload)
+
+        lowerOutsideCount := 0
+        upperOutsideCount := 0
+    else
+        lowerOutsideCount := 0
+        upperOutsideCount := 0
+
+entryValidityExpired = useEntryValidityCandles and pendingDirection != 0 and not na(pendingConfirmBar) and barstate.isconfirmed and bar_index >= pendingConfirmBar + entryValidityCandles and strategy.position_size == 0
+if entryValidityExpired
+    if pendingDirection == 1
+        strategy.cancel("Long")
+        longFailed := true
+        label.new(bar_index, high, "Failed Long\nNo break", style=label.style_label_down, textcolor=color.white, color=color.new(color.gray, 0))
+    else
+        strategy.cancel("Short")
+        shortFailed := true
+        label.new(bar_index, low, "Failed Short\nNo break", style=label.style_label_up, textcolor=color.white, color=color.new(color.gray, 0))
+
+    pendingDirection := 0
+    pendingConfirmBar := na
+    pendingEntryPrice := na
+    pendingInitialStop := na
+    pendingConfirmHigh := na
+    pendingConfirmLow := na
+    selectedTradeQuantity := na
+
+if pendingDirection != 0 and afterEod and strategy.position_size == 0
+    strategy.cancel("Long")
+    strategy.cancel("Short")
+    pendingDirection := 0
+    pendingConfirmBar := na
+    pendingEntryPrice := na
+    pendingInitialStop := na
+    pendingConfirmHigh := na
+    pendingConfirmLow := na
+    selectedTradeQuantity := na
+
+if strategy.position_size > 0 and tradeDirection != 1
+    tradeDirection := 1
+    dailyTradeCount += 1
+    tradeEntryPrice := strategy.position_avg_price
+    tradeInitialStop := capInitialStopToMaxRisk(tradeEntryPrice, pendingInitialStop, 1)
+    activeStop := tradeInitialStop
+    tradeRisk := math.max(tradeEntryPrice - tradeInitialStop, syminfo.mintick)
+    movedToCost := false
+    trailMoved := false
+    lastExitReason := ""
+    longEntryMarked := true
+    int longEntryMarkerBar = strategy.opentrades > 0 ? strategy.opentrades.entry_bar_index(0) : bar_index
+    label.new(longEntryMarkerBar, tradeEntryPrice, "Long Entry\nBreak confirm high", style=label.style_label_up, textcolor=color.white, color=color.new(color.green, 0))
+    label.new(longEntryMarkerBar, tradeInitialStop, "Initial SL", style=label.style_label_up, textcolor=color.white, color=color.new(color.red, 0))
+    pendingDirection := 0
+    pendingConfirmBar := na
+
+if strategy.position_size < 0 and tradeDirection != -1
+    tradeDirection := -1
+    dailyTradeCount += 1
+    tradeEntryPrice := strategy.position_avg_price
+    tradeInitialStop := capInitialStopToMaxRisk(tradeEntryPrice, pendingInitialStop, -1)
+    activeStop := tradeInitialStop
+    tradeRisk := math.max(tradeInitialStop - tradeEntryPrice, syminfo.mintick)
+    movedToCost := false
+    trailMoved := false
+    lastExitReason := ""
+    shortEntryMarked := true
+    int shortEntryMarkerBar = strategy.opentrades > 0 ? strategy.opentrades.entry_bar_index(0) : bar_index
+    label.new(shortEntryMarkerBar, tradeEntryPrice, "Short Entry\nBreak confirm low", style=label.style_label_down, textcolor=color.white, color=color.new(color.red, 0))
+    label.new(shortEntryMarkerBar, tradeInitialStop, "Initial SL", style=label.style_label_down, textcolor=color.white, color=color.new(color.red, 0))
+    pendingDirection := 0
+    pendingConfirmBar := na
+
+if strategy.position_size > 0 and tradeDirection == 1
+    target2R = tradeEntryPrice + (tradeRisk * 2.0)
+    if useMoveSlToCostAt2R and not movedToCost and high >= target2R
+        movedToCost := true
+        activeStop := tradeEntryPrice
+        longBreakevenMarked := true
+        label.new(bar_index, activeStop, "1:2 Hit\nSL to Cost", style=label.style_label_up, textcolor=color.black, color=color.new(color.yellow, 0))
+
+    if useTrailingSL
+        prevActiveStop = activeStop
+        
+        if trailSlType == "ATR" and newAtrTrailBar and not na(atrTrailValue) and not na(atrTrailClose)
+            longAtrTrailStop = atrTrailClose - atrTrailValue * atrTrailMult
+            activeStop := na(activeStop) ? longAtrTrailStop : math.max(activeStop, longAtrTrailStop)
+            longTrailMarked := showTrailMarkers and not na(prevActiveStop) and activeStop > prevActiveStop
+            trailMoved := trailMoved or (not na(prevActiveStop) and activeStop > prevActiveStop)
+            if longTrailMarked
+                label.new(bar_index, activeStop, "ATR Trail", style=label.style_label_up, textcolor=color.white, color=color.new(color.red, 0))
+        
+        if trailSlType == "SuperTrend" and newStTrailBar and not na(stValue) and stDirection < 0
+            longStTrailStop = stValue
+            activeStop := na(activeStop) ? longStTrailStop : math.max(activeStop, longStTrailStop)
+            longTrailMarked := showTrailMarkers and not na(prevActiveStop) and activeStop > prevActiveStop
+            trailMoved := trailMoved or (not na(prevActiveStop) and activeStop > prevActiveStop)
+            if longTrailMarked
+                label.new(bar_index, activeStop, "ST Trail", style=label.style_label_up, textcolor=color.white, color=color.new(color.red, 0))
+
+    if not na(activeStop)
+        longExitPayload = buildAlertPayload("S", nz(selectedTradeQuantity, calcStockQuantity(close)))
+        strategy.exit("Long Exit", from_entry="Long", stop=activeStop, comment=(movedToCost or trailMoved) ? "Trailing SL" : "Initial SL", alert_message=longExitPayload)
+
+if strategy.position_size < 0 and tradeDirection == -1
+    target2R = tradeEntryPrice - (tradeRisk * 2.0)
+    if useMoveSlToCostAt2R and not movedToCost and low <= target2R
+        movedToCost := true
+        activeStop := tradeEntryPrice
+        shortBreakevenMarked := true
+        label.new(bar_index, activeStop, "1:2 Hit\nSL to Cost", style=label.style_label_down, textcolor=color.black, color=color.new(color.yellow, 0))
+
+    if useTrailingSL
+        prevActiveStop = activeStop
+        
+        if trailSlType == "ATR" and newAtrTrailBar and not na(atrTrailValue) and not na(atrTrailClose)
+            shortAtrTrailStop = atrTrailClose + atrTrailValue * atrTrailMult
+            activeStop := na(activeStop) ? shortAtrTrailStop : math.min(activeStop, shortAtrTrailStop)
+            shortTrailMarked := showTrailMarkers and not na(prevActiveStop) and activeStop < prevActiveStop
+            trailMoved := trailMoved or (not na(prevActiveStop) and activeStop < prevActiveStop)
+            if shortTrailMarked
+                label.new(bar_index, activeStop, "ATR Trail", style=label.style_label_down, textcolor=color.white, color=color.new(color.green, 0))
+                
+        if trailSlType == "SuperTrend" and newStTrailBar and not na(stValue) and stDirection > 0
+            shortStTrailStop = stValue
+            activeStop := na(activeStop) ? shortStTrailStop : math.min(activeStop, shortStTrailStop)
+            shortTrailMarked := showTrailMarkers and not na(prevActiveStop) and activeStop < prevActiveStop
+            trailMoved := trailMoved or (not na(prevActiveStop) and activeStop < prevActiveStop)
+            if shortTrailMarked
+                label.new(bar_index, activeStop, "ST Trail", style=label.style_label_down, textcolor=color.white, color=color.new(color.green, 0))
+
+    if not na(activeStop)
+        shortExitPayload = buildAlertPayload("B", nz(selectedTradeQuantity, calcStockQuantity(close)))
+        strategy.exit("Short Exit", from_entry="Short", stop=activeStop, comment=(movedToCost or trailMoved) ? "Trailing SL" : "Initial SL", alert_message=shortExitPayload)
+
+eodDayKey = year(time_close, syminfo.timezone) * 10000 + month(time_close, syminfo.timezone) * 100 + dayofmonth(time_close, syminfo.timezone)
+eodAlreadyHandled = lastEodDayKey == eodDayKey
+eodExitNow = eodExitBar and barstate.isconfirmed and not eodAlreadyHandled
+eodForceFlatNow = enableEodExit and is15MinuteChart and barstate.isconfirmed and time_close >= eodCloseTimestamp and strategy.position_size != 0
+if eodExitNow or eodForceFlatNow
+    hasEodPosition = strategy.position_size != 0
+    showEodLabel = hasEodPosition and not eodAlreadyHandled
+    lastExitReason := hasEodPosition ? "EOD Exit" : lastExitReason
+    lastEodDayKey := eodDayKey
+    strategy.cancel_all()
+    if hasEodPosition
+        eodExitMarked := true
+        longExitMarked := strategy.position_size > 0
+        shortExitMarked := strategy.position_size < 0
+        eodLabelStyle = strategy.position_size > 0 ? label.style_label_down : label.style_label_up
+        if showEodLabel
+            label.new(time_close, close, "EOD Exit", xloc=xloc.bar_time, yloc=yloc.price, style=eodLabelStyle, textcolor=color.white, color=color.new(color.fuchsia, 0))
+        eodExitPayload = buildAlertPayload(strategy.position_size > 0 ? "S" : "B", nz(selectedTradeQuantity, calcStockQuantity(close)))
+        strategy.close_all(comment="EOD Exit", alert_message=eodExitPayload, immediately=true)
+
+if newClosedTrade and lastExitReason != "EOD Exit"
+    closedTradeIndex = strategy.closedtrades - 1
+    closedTradeExitPrice = strategy.closedtrades.exit_price(closedTradeIndex)
+    closedTradeEntryId = strategy.closedtrades.entry_id(closedTradeIndex)
+    closedLongTrade = closedTradeEntryId == "Long"
+    exitLabelText = closedLongTrade ? "Long Exit" : "Short Exit"
+    exitLabelStyle = closedLongTrade ? label.style_label_down : label.style_label_up
+    longExitMarked := closedLongTrade
+    shortExitMarked := not closedLongTrade
+    label.new(bar_index, closedTradeExitPrice, exitLabelText, yloc=yloc.price, style=exitLabelStyle, textcolor=color.black, color=color.new(color.yellow, 0))
+
+positionClosed = strategy.position_size == 0 and (strategy.position_size[1] != 0 or newClosedTrade)
+if positionClosed
+    tradeDirection := 0
+    tradeEntryPrice := na
+    tradeInitialStop := na
+    activeStop := na
+    tradeRisk := na
+    movedToCost := false
+    trailMoved := false
+    lastExitReason := ""
+    selectedTradeQuantity := na
+
+plot(strategy.position_size != 0 ? tradeInitialStop : na, "Initial SL", color=color.new(color.red, 45), linewidth=1, style=plot.style_linebr)
+plot(strategy.position_size > 0 ? activeStop : na, "Long SL Level", color=color.new(color.red, 0), linewidth=2, style=plot.style_linebr)
+plot(strategy.position_size < 0 ? activeStop : na, "Short SL Level", color=color.new(color.green, 0), linewidth=2, style=plot.style_linebr)
+
+plotshape(longConfirmation, title="Long Confirmation Candle", style=shape.labelup, location=location.belowbar, text="Confirm L", textcolor=color.white, color=color.new(color.green, 0), size=size.tiny)
+plotshape(shortConfirmation, title="Short Confirmation Candle", style=shape.labeldown, location=location.abovebar, text="Confirm S", textcolor=color.white, color=color.new(color.red, 0), size=size.tiny)
+plotshape(longEntryMarked, title="Long Entry Candle", style=shape.labelup, location=location.belowbar, text="Long", textcolor=color.white, color=color.new(color.green, 0), size=size.tiny)
+plotshape(shortEntryMarked, title="Short Entry Candle", style=shape.labeldown, location=location.abovebar, text="Short", textcolor=color.white, color=color.new(color.red, 0), size=size.tiny)
+plotshape(longFailed, title="Failed Long", style=shape.xcross, location=location.abovebar, text="Fail L", textcolor=color.white, color=color.new(color.gray, 0), size=size.tiny)
+plotshape(shortFailed, title="Failed Short", style=shape.xcross, location=location.belowbar, text="Fail S", textcolor=color.white, color=color.new(color.gray, 0), size=size.tiny)
+
+// Added Plots to visually see exact candles blocked by the ADX Filter
+plotshape(longAdxBlocked, title="ADX Blocked Long", style=shape.xcross, location=location.belowbar, text="ADX Block L", textcolor=color.white, color=color.new(color.orange, 0), size=size.tiny)
+plotshape(shortAdxBlocked, title="ADX Blocked Short", style=shape.xcross, location=location.abovebar, text="ADX Block S", textcolor=color.white, color=color.new(color.orange, 0), size=size.tiny)
+
+// Added Plots to visually see exact candles blocked by the RSI Filter
+plotshape(longRsiBlocked, title="RSI Blocked Long", style=shape.xcross, location=location.belowbar, text="RSI Block L", textcolor=color.white, color=color.new(color.blue, 0), size=size.tiny)
+plotshape(shortRsiBlocked, title="RSI Blocked Short", style=shape.xcross, location=location.abovebar, text="RSI Block S", textcolor=color.white, color=color.new(color.blue, 0), size=size.tiny)
+
+plotshape(longBreakevenMarked, title="Long 1:2 Breakeven", style=shape.circle, location=location.abovebar, text="BE L", textcolor=color.black, color=color.new(color.yellow, 0), size=size.tiny)
+plotshape(shortBreakevenMarked, title="Short 1:2 Breakeven", style=shape.circle, location=location.belowbar, text="BE S", textcolor=color.black, color=color.new(color.yellow, 0), size=size.tiny)
+plotshape(longTrailMarked ? activeStop : na, title="Long Trail Update", style=shape.circle, location=location.absolute, text="Trail", textcolor=color.white, color=color.new(color.red, 0), size=size.tiny)
+plotshape(shortTrailMarked ? activeStop : na, title="Short Trail Update", style=shape.circle, location=location.absolute, text="Trail", textcolor=color.white, color=color.new(color.green, 0), size=size.tiny)
+plotshape(longExitMarked, title="Long Exit", style=shape.labeldown, location=location.abovebar, text="Long Exit", textcolor=eodExitMarked ? color.white : color.black, color=eodExitMarked ? color.new(color.fuchsia, 0) : color.new(color.yellow, 0), size=size.tiny)
+plotshape(shortExitMarked, title="Short Exit", style=shape.labelup, location=location.belowbar, text="Short Exit", textcolor=eodExitMarked ? color.white : color.black, color=eodExitMarked ? color.new(color.fuchsia, 0) : color.new(color.yellow, 0), size=size.tiny)
+
+var table timeframeWarning = table.new(position.top_right, 1, 1)
+if barstate.islast
+    table.cell(
+         timeframeWarning,
+         0,
+         0,
+         is15MinuteChart ? "15m BB Reversal" : "Use this strategy on a 15m chart",
+         text_color=color.white,
+         bgcolor=is15MinuteChart ? color.new(color.green, 70) : color.new(color.red, 0)
+    )
+
+// Debug export plots only. Do not use these series in strategy logic.
+debugAdx = isLocalTf ? adxLocal : request.security(syminfo.tickerid, adxTf, adxLocal, lookahead=barmerge.lookahead_off)
+debugConfirmationCandle = longConfirmation or shortConfirmation
+debugInitialSl = strategy.position_size != 0 ? tradeInitialStop : pendingInitialStop
+debugTrailingSl = strategy.position_size != 0 ? activeStop : na
+
+plot(basis, "bb_basis", display=display.data_window)
+plot(upperBand, "bb_upper", display=display.data_window)
+plot(lowerBand, "bb_lower", display=display.data_window)
+plot(debugAdx, "adx", display=display.data_window)
+plot(diPlus, "di_plus", display=display.data_window)
+plot(diMinus, "di_minus", display=display.data_window)
+plot(atrTrailValue, "atr", display=display.data_window)
+plot(debugConfirmationCandle ? 1 : 0, "confirmation_candle", display=display.data_window)
+plot(pendingDirection == 1 ? 1 : 0, "long_setup_active", display=display.data_window)
+plot(pendingDirection == -1 ? 1 : 0, "short_setup_active", display=display.data_window)
+plot(pendingDirection == 1 ? pendingEntryPrice : na, "long_trigger_level", display=display.data_window)
+plot(pendingDirection == -1 ? pendingEntryPrice : na, "short_trigger_level", display=display.data_window)
+plot(longEntryMarked ? 1 : 0, "long_entry_triggered", display=display.data_window)
+plot(shortEntryMarked ? 1 : 0, "short_entry_triggered", display=display.data_window)
+plot(debugInitialSl, "initial_sl", display=display.data_window)
+plot(debugTrailingSl, "trailing_sl", display=display.data_window)
+plot(strategy.position_size, "position_size", display=display.data_window)
+plot(strategy.position_avg_price, "position_avg_price", display=display.data_window)
+plot(longExitMarked ? 1 : 0, "long_exit_triggered", display=display.data_window)
+plot(shortExitMarked ? 1 : 0, "short_exit_triggered", display=display.data_window)

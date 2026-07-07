@@ -1,0 +1,4 @@
+interface:
+  display_name: "TradingView Quadrant Scanner"
+  short_description: "Run and validate AlgoPine's 4-pane TradingView scanner"
+  default_prompt: "Use this skill when working on the AlgoPine quadrant watchlist scanner."

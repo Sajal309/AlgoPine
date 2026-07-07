@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+TV_CLI="/Users/sajal/tradingview-mcp-jackson/src/cli/index.js"
+RULES="/Users/sajal/tradingview-mcp-jackson/rules.json"
+
+exec node "$TV_CLI" brief --rules "$RULES" "$@"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TradingView Virtual Watchlist"
+  short_description: "Navigate and verify virtualized TradingView watchlists"
+  default_prompt: "Use this skill before scanning or syncing a large TradingView watchlist."

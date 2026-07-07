@@ -1,0 +1,2 @@
+"""Swing Autopilot worker package."""
+

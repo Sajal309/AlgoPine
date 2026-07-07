@@ -275,6 +275,35 @@ f_pushPivot(int dir, int x, float y) =>
 // SESSION LOGIC
 //=====================================================================
 if newDay
+    while array.size(buyZones) > 0
+        z = array.pop(buyZones)
+        z.bx.delete()
+        if not na(z.ln)
+            z.ln.delete()
+
+    while array.size(sellZones) > 0
+        z = array.pop(sellZones)
+        z.bx.delete()
+        if not na(z.ln)
+            z.ln.delete()
+
+    array.clear(zzDir)
+    array.clear(zzBar)
+    array.clear(zzPrice)
+
+    shortState           := 0
+    shortZoneTop         := na
+    shortZoneBottom      := na
+    shortSweepHigh       := na
+    shortConfirmEntryBar := na
+
+    longState            := 0
+    longZoneTop          := na
+    longZoneBottom       := na
+    longSweepLow         := na
+    longConfirmEntryBar  := na
+
+    entryBarCounter  := 0
     morningTrades   := 0
     afternoonTrades := 0
     eodDoneToday    := false

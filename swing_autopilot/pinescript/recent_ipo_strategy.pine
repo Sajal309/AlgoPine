@@ -1,0 +1,66 @@
+//@version=6
+strategy("Swing Autopilot Recent IPO", overlay=true, pyramiding=2, process_orders_on_close=true, calc_on_order_fills=true)
+
+grpCore = "Core"
+webhookSecret = input.string("replace-me", "Webhook Secret", group=grpCore)
+baseLookback = input.int(20, "Base lookback", minval=10, group=grpCore)
+emaLength = input.int(21, "21 DMA trail", minval=5, group=grpCore)
+atrLength = input.int(14, "ATR length", minval=5, group=grpCore)
+atrStopMult = input.float(1.8, "ATR stop multiple", minval=0.5, step=0.1, group=grpCore)
+addLookback = input.int(10, "Second buy breakout lookback", minval=5, group=grpCore)
+
+track = "recent_ipo"
+ema21 = ta.ema(close, emaLength)
+atr = ta.atr(atrLength)
+baseHigh = ta.highest(high, baseLookback)[1]
+baseLow = ta.lowest(low, baseLookback)[1]
+firstEntrySignal = close > baseHigh and close > ema21 and strategy.position_size <= 0
+addSignal = strategy.position_size > 0 and strategy.opentrades == 1 and close > ta.highest(high, addLookback)[1] and close > ema21
+trailSignal = strategy.position_size > 0 and close < ema21
+stopPrice = strategy.position_size > 0 ? math.max(ema21, strategy.position_avg_price - atr * atrStopMult) : baseLow - atr * 0.3
+
+buildSetupId() =>
+    track + ":" + syminfo.ticker + ":" + str.tostring(time("D"))
+
+buildChecksum(string action) =>
+    action + ":" + buildSetupId() + ":" + str.tostring(time_close)
+
+jsonPair(string key, string value) =>
+    "\"" + key + "\":\"" + value + "\""
+
+jsonNumber(string key, float value) =>
+    "\"" + key + "\":" + str.tostring(value, "#.##")
+
+buildPayload(string action, float entryPrice, float stopLevel, string trailState) =>
+    "{" +
+    jsonPair("secret", webhookSecret) + "," +
+    jsonPair("track", track) + "," +
+    jsonPair("symbol", syminfo.ticker) + "," +
+    jsonPair("action", action) + "," +
+    jsonPair("setup_id", buildSetupId()) + "," +
+    jsonNumber("entry_price", entryPrice) + "," +
+    jsonNumber("stop_price", stopLevel) + "," +
+    jsonPair("trail_state", trailState) + "," +
+    jsonPair("timestamp", str.tostring(time_close)) + "," +
+    jsonPair("checksum", buildChecksum(action)) +
+    "}"
+
+if firstEntrySignal
+    strategy.entry("ipo-entry", strategy.long)
+    alert(buildPayload("entry", close, stopPrice, "base_breakout"), alert.freq_once_per_bar_close)
+
+if addSignal
+    strategy.entry("ipo-add", strategy.long)
+    alert(buildPayload("add", close, stopPrice, "continuation_add"), alert.freq_once_per_bar_close)
+
+if strategy.position_size > 0
+    strategy.exit("ipo-exit", "ipo-entry", stop=stopPrice)
+    strategy.exit("ipo-add-exit", "ipo-add", stop=stopPrice)
+
+if trailSignal
+    strategy.close_all()
+    alert(buildPayload("trail_exit", close, stopPrice, "21dma_break"), alert.freq_once_per_bar_close)
+
+plot(ema21, "21 DMA", color=color.new(color.aqua, 0))
+plot(baseHigh, "Base breakout", color=color.new(color.lime, 30))
+

@@ -1,0 +1,333 @@
+//@version=6
+// Run on the entry timeframe chart, normally 5m.
+// Higher-timeframe confirmation is armed only after the confirmation candle is available.
+// Realtime retest entries use calc_on_every_tick plus limit orders at the armed Fibonacci point.
+
+strategy(
+     "Fibonacci Pivot + VWAP Trend Continuation",
+     overlay=true,
+     calc_on_every_tick=true,
+     process_orders_on_close=false,
+     pyramiding=0,
+     initial_capital=100000
+)
+
+enableLong                 = input.bool(true, "Enable Long")
+enableShort                = input.bool(true, "Enable Short")
+entryTfMinutes             = input.int(5, "Entry TF (Minutes)", minval=1)
+confirmationTfMinutes      = input.int(15, "Confirmation TF (Minutes)", minval=1)
+pivotTimeframe             = input.timeframe("D", "Fibonacci Pivot Timeframe")
+enableEntryExpiry          = input.bool(true, "Entry Expiry After Confirmation ON")
+entryExpiryBars            = input.int(5, "Entry Expiry Bars After Confirmation", minval=1)
+
+enableFibS1                = input.bool(false, "Enable Fib S1")
+enableFibS2                = input.bool(false, "Enable Fib S2")
+enableFibS3                = input.bool(false, "Enable Fib S3")
+enableFibCenter            = input.bool(true, "Enable Fib Center PP")
+enableFibR1                = input.bool(false, "Enable Fib R1")
+enableFibR2                = input.bool(false, "Enable Fib R2")
+enableFibR3                = input.bool(false, "Enable Fib R3")
+
+enablePivotVwapSideFilter  = input.bool(true, "Pivot Above/Below VWAP Filter ON")
+enablePivotVwapGapFilter   = input.bool(true, "Max Pivot-VWAP Gap % Filter ON")
+maxPivotVwapGapPct         = input.float(0.10, "Max Pivot-VWAP Gap %", minval=0.0, step=0.01)
+
+enableSessionFilter        = input.bool(true, "Entry Session Filter ON")
+enableMorningSession       = input.bool(true, "Morning Session ON")
+morningSession             = input.session("1000-1200", "Morning Session")
+enableAfternoonSession     = input.bool(true, "Afternoon Session ON")
+afternoonSession           = input.session("1300-1430", "Afternoon Session")
+enableSessionTradeLimit    = input.bool(true, "Max Trades Per Session ON")
+maxTradesPerSession        = input.int(1, "Max Trades Per Session (0 = Unlimited)", minval=0)
+
+enableInitialVwapSl        = input.bool(true, "Initial VWAP SL ON")
+enableInitialSlBuffer      = input.bool(true, "Initial SL Buffer ON")
+initialSlBufferPct         = input.float(0.10, "Initial SL Buffer %", minval=0.0, step=0.01)
+
+enableAtrTrailing          = input.bool(true, "ATR Trailing SL ON")
+atrTfMinutes               = input.int(5, "ATR Timeframe (Minutes)", minval=1)
+atrLength                  = input.int(14, "ATR Length", minval=1)
+atrMultiplier              = input.float(1.0, "ATR Multiplier", minval=0.0, step=0.1)
+
+enableEodExit              = input.bool(true, "EOD Exit ON")
+eodHour                    = input.int(15, "EOD Exit Hour", minval=0, maxval=23)
+eodMinute                  = input.int(20, "EOD Exit Minute", minval=0, maxval=59)
+
+confirmTf                  = str.tostring(confirmationTfMinutes)
+atrTf                      = str.tostring(atrTfMinutes)
+isEntryTimeframeChart      = timeframe.isminutes and timeframe.multiplier == entryTfMinutes
+
+inMorningSession           = enableMorningSession and not na(time(timeframe.period, morningSession))
+inAfternoonSession         = enableAfternoonSession and not na(time(timeframe.period, afternoonSession))
+inConfiguredEntrySession   = inMorningSession or inAfternoonSession
+inEntrySession             = not enableSessionFilter or inConfiguredEntrySession
+sessionId                  = inMorningSession ? 1 : inAfternoonSession ? 2 : 0
+
+prevPivotHigh              = request.security(syminfo.tickerid, pivotTimeframe, high[1], lookahead=barmerge.lookahead_on)
+prevPivotLow               = request.security(syminfo.tickerid, pivotTimeframe, low[1], lookahead=barmerge.lookahead_on)
+prevPivotClose             = request.security(syminfo.tickerid, pivotTimeframe, close[1], lookahead=barmerge.lookahead_on)
+
+fibPP                      = (prevPivotHigh + prevPivotLow + prevPivotClose) / 3.0
+pivotRange                 = prevPivotHigh - prevPivotLow
+fibR1                      = fibPP + 0.382 * pivotRange
+fibR2                      = fibPP + 0.618 * pivotRange
+fibR3                      = fibPP + 1.000 * pivotRange
+fibS1                      = fibPP - 0.382 * pivotRange
+fibS2                      = fibPP - 0.618 * pivotRange
+fibS3                      = fibPP - 1.000 * pivotRange
+
+confirmClose               = request.security(syminfo.tickerid, confirmTf, close, lookahead=barmerge.lookahead_off)
+confirmBarStart            = request.security(syminfo.tickerid, confirmTf, time, lookahead=barmerge.lookahead_off)
+newConfirmedBar            = ta.change(confirmBarStart) != 0
+
+currentVwap                = ta.vwap(hlc3)
+atrValue                   = request.security(syminfo.tickerid, atrTf, ta.atr(atrLength), lookahead=barmerge.lookahead_off)
+
+eodExitNow                 = enableEodExit and hour(time, syminfo.timezone) == eodHour and minute(time, syminfo.timezone) == eodMinute
+newDay                     = ta.change(time("D")) != 0
+
+pivotEnabled(int idx) =>
+    switch idx
+        0 => enableFibS3
+        1 => enableFibS2
+        2 => enableFibS1
+        3 => enableFibCenter
+        4 => enableFibR1
+        5 => enableFibR2
+        6 => enableFibR3
+        => false
+
+pivotValue(int idx) =>
+    switch idx
+        0 => fibS3
+        1 => fibS2
+        2 => fibS1
+        3 => fibPP
+        4 => fibR1
+        5 => fibR2
+        6 => fibR3
+        => na
+
+pivotName(int idx) =>
+    switch idx
+        0 => "S3"
+        1 => "S2"
+        2 => "S1"
+        3 => "PP"
+        4 => "R1"
+        5 => "R2"
+        6 => "R3"
+        => ""
+
+pivotVwapGapPct(float level) =>
+    not na(level) and not na(currentVwap) and currentVwap != 0 ? math.abs(level - currentVwap) / currentVwap * 100.0 : na
+
+longPivotCandidate(float level, float currentBest) =>
+    float gapPct = pivotVwapGapPct(level)
+    bool sideOk = not enablePivotVwapSideFilter or level > currentVwap
+    bool gapOk = not enablePivotVwapGapFilter or (not na(gapPct) and gapPct <= maxPivotVwapGapPct)
+    bool valid = not na(level) and not na(confirmClose) and not na(currentVwap) and confirmClose > currentVwap and confirmClose > level and sideOk and gapOk
+    valid and (na(currentBest) or level > currentBest) ? level : currentBest
+
+shortPivotCandidate(float level, float currentBest) =>
+    float gapPct = pivotVwapGapPct(level)
+    bool sideOk = not enablePivotVwapSideFilter or level < currentVwap
+    bool gapOk = not enablePivotVwapGapFilter or (not na(gapPct) and gapPct <= maxPivotVwapGapPct)
+    bool valid = not na(level) and not na(confirmClose) and not na(currentVwap) and confirmClose < currentVwap and confirmClose < level and sideOk and gapOk
+    valid and (na(currentBest) or level < currentBest) ? level : currentBest
+
+float candidateLongPivot = na
+candidateLongPivot := enableFibS3 ? longPivotCandidate(fibS3, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibS2 ? longPivotCandidate(fibS2, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibS1 ? longPivotCandidate(fibS1, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibCenter ? longPivotCandidate(fibPP, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibR1 ? longPivotCandidate(fibR1, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibR2 ? longPivotCandidate(fibR2, candidateLongPivot) : candidateLongPivot
+candidateLongPivot := enableFibR3 ? longPivotCandidate(fibR3, candidateLongPivot) : candidateLongPivot
+
+float candidateShortPivot = na
+candidateShortPivot := enableFibS3 ? shortPivotCandidate(fibS3, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibS2 ? shortPivotCandidate(fibS2, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibS1 ? shortPivotCandidate(fibS1, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibCenter ? shortPivotCandidate(fibPP, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibR1 ? shortPivotCandidate(fibR1, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibR2 ? shortPivotCandidate(fibR2, candidateShortPivot) : candidateShortPivot
+candidateShortPivot := enableFibR3 ? shortPivotCandidate(fibR3, candidateShortPivot) : candidateShortPivot
+
+var string armedDirection      = ""
+var string armedPivotName      = ""
+var float armedPivot           = na
+var int armedBarIndex          = na
+var int morningTradeCount      = 0
+var int afternoonTradeCount    = 0
+var int pendingEntrySession    = 0
+var float longInitialStop      = na
+var float shortInitialStop     = na
+var float longTrailStop        = na
+var float shortTrailStop       = na
+
+if newDay
+    morningTradeCount := 0
+    afternoonTradeCount := 0
+    armedDirection := ""
+    armedPivotName := ""
+    armedPivot := na
+    armedBarIndex := na
+    pendingEntrySession := 0
+    strategy.cancel("Long")
+    strategy.cancel("Short")
+
+if strategy.position_size == 0 and newConfirmedBar
+    if enableLong and not na(candidateLongPivot)
+        armedDirection := "long"
+        armedPivot := candidateLongPivot
+        armedPivotName := ""
+        for i = 0 to 6
+            if pivotEnabled(i) and pivotValue(i) == candidateLongPivot
+                armedPivotName := pivotName(i)
+                break
+        armedBarIndex := bar_index
+        strategy.cancel("Short")
+    else if enableShort and not na(candidateShortPivot)
+        armedDirection := "short"
+        armedPivot := candidateShortPivot
+        armedPivotName := ""
+        for i = 0 to 6
+            if pivotEnabled(i) and pivotValue(i) == candidateShortPivot
+                armedPivotName := pivotName(i)
+                break
+        armedBarIndex := bar_index
+        strategy.cancel("Long")
+
+bool flat = strategy.position_size == 0
+int barsSinceConfirmation = not na(armedBarIndex) ? bar_index - armedBarIndex : na
+bool entryWindowOpen = not enableEntryExpiry or (not na(barsSinceConfirmation) and barsSinceConfirmation < entryExpiryBars)
+bool entryWindowExpired = enableEntryExpiry and flat and not na(barsSinceConfirmation) and barsSinceConfirmation >= entryExpiryBars
+
+if entryWindowExpired
+    strategy.cancel("Long")
+    strategy.cancel("Short")
+    armedDirection := ""
+    armedPivotName := ""
+    armedPivot := na
+    armedBarIndex := na
+    pendingEntrySession := 0
+
+bool sessionTradeLimitOk = true
+if enableSessionFilter and enableSessionTradeLimit
+    if maxTradesPerSession == 0
+        sessionTradeLimitOk := true
+    else if sessionId == 1
+        sessionTradeLimitOk := morningTradeCount < maxTradesPerSession
+    else if sessionId == 2
+        sessionTradeLimitOk := afternoonTradeCount < maxTradesPerSession
+    else
+        sessionTradeLimitOk := false
+
+bool canSubmitEntry = isEntryTimeframeChart and flat and inEntrySession and sessionTradeLimitOk and entryWindowOpen and not eodExitNow
+bool longOrderOk = canSubmitEntry and enableLong and armedDirection == "long" and not na(armedPivot) and close >= armedPivot
+bool shortOrderOk = canSubmitEntry and enableShort and armedDirection == "short" and not na(armedPivot) and close <= armedPivot
+
+if eodExitNow
+    strategy.close_all(comment="EOD Exit")
+    strategy.cancel("Long")
+    strategy.cancel("Short")
+    armedDirection := ""
+    armedPivotName := ""
+    armedPivot := na
+    armedBarIndex := na
+    pendingEntrySession := 0
+
+if longOrderOk
+    strategy.entry("Long", strategy.long, limit=armedPivot, comment="Long " + armedPivotName + " touch")
+    pendingEntrySession := sessionId
+else
+    strategy.cancel("Long")
+
+if shortOrderOk
+    strategy.entry("Short", strategy.short, limit=armedPivot, comment="Short " + armedPivotName + " touch")
+    pendingEntrySession := sessionId
+else
+    strategy.cancel("Short")
+
+bool newLongFill = strategy.position_size > 0 and strategy.position_size[1] <= 0
+bool newShortFill = strategy.position_size < 0 and strategy.position_size[1] >= 0
+float stopBuffer = enableInitialSlBuffer ? initialSlBufferPct / 100.0 : 0.0
+
+if newLongFill
+    if pendingEntrySession == 1
+        morningTradeCount += 1
+    if pendingEntrySession == 2
+        afternoonTradeCount += 1
+    longInitialStop := enableInitialVwapSl ? currentVwap * (1.0 - stopBuffer) : na
+    shortInitialStop := na
+    longTrailStop := enableAtrTrailing and not na(atrValue) ? close - atrValue * atrMultiplier : na
+    shortTrailStop := na
+    armedDirection := ""
+    armedPivotName := ""
+    armedPivot := na
+    armedBarIndex := na
+    pendingEntrySession := 0
+
+if newShortFill
+    if pendingEntrySession == 1
+        morningTradeCount += 1
+    if pendingEntrySession == 2
+        afternoonTradeCount += 1
+    shortInitialStop := enableInitialVwapSl ? currentVwap * (1.0 + stopBuffer) : na
+    longInitialStop := na
+    shortTrailStop := enableAtrTrailing and not na(atrValue) ? close + atrValue * atrMultiplier : na
+    longTrailStop := na
+    armedDirection := ""
+    armedPivotName := ""
+    armedPivot := na
+    armedBarIndex := na
+    pendingEntrySession := 0
+
+float activeLongStop = na
+float activeShortStop = na
+
+if strategy.position_size > 0
+    if enableAtrTrailing and not na(atrValue)
+        float nextLongTrail = close - atrValue * atrMultiplier
+        longTrailStop := na(longTrailStop) ? nextLongTrail : math.max(longTrailStop, nextLongTrail)
+    activeLongStop := enableInitialVwapSl and not na(longInitialStop) ? longInitialStop : na
+    if enableAtrTrailing and not na(longTrailStop)
+        activeLongStop := na(activeLongStop) ? longTrailStop : math.max(activeLongStop, longTrailStop)
+    if not na(activeLongStop)
+        strategy.exit("Long Exit", "Long", stop=activeLongStop)
+else
+    strategy.cancel("Long Exit")
+
+if strategy.position_size < 0
+    if enableAtrTrailing and not na(atrValue)
+        float nextShortTrail = close + atrValue * atrMultiplier
+        shortTrailStop := na(shortTrailStop) ? nextShortTrail : math.min(shortTrailStop, nextShortTrail)
+    activeShortStop := enableInitialVwapSl and not na(shortInitialStop) ? shortInitialStop : na
+    if enableAtrTrailing and not na(shortTrailStop)
+        activeShortStop := na(activeShortStop) ? shortTrailStop : math.min(activeShortStop, shortTrailStop)
+    if not na(activeShortStop)
+        strategy.exit("Short Exit", "Short", stop=activeShortStop)
+else
+    strategy.cancel("Short Exit")
+
+if strategy.position_size == 0 and strategy.position_size[1] != 0
+    longInitialStop := na
+    shortInitialStop := na
+    longTrailStop := na
+    shortTrailStop := na
+
+plot(fibPP, "Fib PP", color=color.new(color.orange, 0), linewidth=2)
+plot(enableFibR1 ? fibR1 : na, "Fib R1", color=color.new(color.orange, 45))
+plot(enableFibR2 ? fibR2 : na, "Fib R2", color=color.new(color.orange, 55))
+plot(enableFibR3 ? fibR3 : na, "Fib R3", color=color.new(color.orange, 65))
+plot(enableFibS1 ? fibS1 : na, "Fib S1", color=color.new(color.orange, 45))
+plot(enableFibS2 ? fibS2 : na, "Fib S2", color=color.new(color.orange, 55))
+plot(enableFibS3 ? fibS3 : na, "Fib S3", color=color.new(color.orange, 65))
+plot(currentVwap, "VWAP", color=color.new(color.blue, 0), linewidth=2)
+plot(not na(armedPivot) ? armedPivot : na, "Armed Fib Point", color=color.new(color.yellow, 0), linewidth=3, style=plot.style_linebr)
+plot(activeLongStop, "Long Active SL", color=color.new(color.red, 0), style=plot.style_linebr)
+plot(activeShortStop, "Short Active SL", color=color.new(color.red, 0), style=plot.style_linebr)
+
+plotshape(newConfirmedBar and not na(candidateLongPivot), title="Long Confirmation", style=shape.triangleup, location=location.belowbar, color=color.new(color.green, 0), size=size.tiny, text="L")
+plotshape(newConfirmedBar and not na(candidateShortPivot), title="Short Confirmation", style=shape.triangledown, location=location.abovebar, color=color.new(color.red, 0), size=size.tiny, text="S")

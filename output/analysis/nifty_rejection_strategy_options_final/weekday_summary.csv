@@ -1,7 +1,0 @@
-bucket,trades,wins,losses,win_rate_pct,net_points,avg_points,gross_profit_points,gross_loss_points,profit_factor_points,avg_winner_points,avg_loser_points_abs,risk_reward_ratio_points,expectancy_points,net_pnl_inr_1lot,avg_pnl_inr_1lot,max_drawdown_inr_1lot,avg_holding_minutes,overnight_trades
-Friday,17,12,5,70.59,190.2,11.19,232.1,41.9,5.539,19.34,8.38,2.308,11.19,12363.0,727.24,1651.0,150.29,2
-Monday,24,17,7,70.83,332.05,13.84,378.9,46.85,8.088,22.29,6.69,3.33,13.84,21583.25,899.3,1358.5,32.71,0
-Sunday,6,5,1,83.33,314.4,52.4,335.1,20.7,16.188,67.02,20.7,3.238,52.4,20436.0,3406.0,1345.5,16.67,0
-Thursday,29,20,9,68.97,346.4,11.94,377.6,31.2,12.103,18.88,3.47,5.446,11.94,22516.0,776.41,737.75,64.83,1
-Tuesday,19,10,9,52.63,941.0,49.53,990.55,49.55,19.991,99.05,5.51,17.992,49.53,61165.0,3219.21,1612.0,79.21,1
-Wednesday,29,22,7,75.86,526.4,18.15,572.9,46.5,12.32,26.04,6.64,3.92,18.15,34216.0,1179.86,1615.25,109.83,2

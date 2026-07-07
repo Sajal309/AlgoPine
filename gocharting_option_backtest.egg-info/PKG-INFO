@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: gocharting-option-backtest
-Version: 0.1.0
-Summary: TradingView utilities and direct Dhan trading engine
-Requires-Python: >=3.11
-Requires-Dist: certifi>=2024.0.0
-Requires-Dist: pyarrow>=15.0.0
-Requires-Dist: websockets>=12.0

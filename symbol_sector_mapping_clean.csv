@@ -1,0 +1,812 @@
+Symbol,Industry
+3MINDIA,Diversified
+ABB,Capital Goods
+ACC,Construction Materials
+AIAENG,Capital Goods
+APLAPOLLO,Capital Goods
+AUBANK,Financial Services
+AAVAS,Financial Services
+ADANIGREEN,Power
+ADANIPORTS,Services
+ADANIPOWER,Power
+ADANITRANS,Oil Gas & Consumable Fuels
+ABCAPITAL,Financial Services
+ABFRL,Consumer Services
+ADVENZYMES,Consumer Durables
+AEGISCHEM,Oil Gas & Consumable Fuels
+AJANTPHARM,Healthcare
+AKZOINDIA,Consumer Durables
+APLLTD,Healthcare
+ALKEM,Healthcare
+ALBK,Financial Services
+ALLCARGO,Services
+AMARAJABAT,Automobile and Auto Components
+AMBUJACEM,Construction Materials
+ANDHRABANK,Financial Services
+APOLLOHOSP,Healthcare
+APOLLOTYRE,Automobile and Auto Components
+ASHOKLEY,Capital Goods
+ASHOKA,Construction
+ASIANPAINT,Consumer Durables
+ASTERDM,Healthcare
+ASTRAZEN,Healthcare
+ASTRAL,Capital Goods
+ATUL,Chemicals
+AUROPHARMA,Healthcare
+AVANTIFEED,Consumer Durables
+DMART,Consumer Services
+AXISBANK,Financial Services
+BASF,Chemicals
+BEML,Capital Goods
+BSE,Financial Services
+BAJAJ-AUTO,Automobile and Auto Components
+BAJAJCON,Consumer Durables
+BAJAJELEC,Consumer Durables
+BAJFINANCE,Financial Services
+BAJAJFINSV,Financial Services
+BAJAJHLDNG,Financial Services
+BALKRISIND,Automobile and Auto Components
+BALMLAWRIE,Services
+BALRAMCHIN,Fast Moving Consumer Goods
+BANDHANBNK,Financial Services
+BANKBARODA,Financial Services
+BANKINDIA,Financial Services
+MAHABANK,Financial Services
+BATAINDIA,Consumer Durables
+BERGEPAINT,Consumer Durables
+BDL,Capital Goods
+BEL,Capital Goods
+BHARATFORG,Automobile and Auto Components
+BHEL,Capital Goods
+BPCL,Oil Gas & Consumable Fuels
+BHARTIARTL,Telecommunication
+INFRATEL,Telecommunication
+BIOCON,Healthcare
+BIRLACORPN,Construction Materials
+BLISSGVS,Healthcare
+BLUEDART,Services
+BLUESTARCO,Consumer Durables
+BBTC,Fast Moving Consumer Goods
+BOMDYEING,Textiles
+BOSCHLTD,Automobile and Auto Components
+BRIGADE,Realty
+BRITANNIA,Fast Moving Consumer Goods
+CARERATING,Financial Services
+CCL,Fast Moving Consumer Goods
+CESC,Power
+CGPOWER,Capital Goods
+CRISIL,Financial Services
+CADILAHC,Healthcare
+CANFINHOME,Financial Services
+CANBK,Financial Services
+CAPLIPOINT,Healthcare
+CARBORUNIV,Capital Goods
+CASTROLIND,Oil Gas & Consumable Fuels
+CEATLTD,Automobile and Auto Components
+CENTRALBK,Financial Services
+CDSL,Financial Services
+CENTURYPLY,Consumer Durables
+CERA,Construction
+CHAMBLFERT,Chemicals
+CHENNPETRO,Oil Gas & Consumable Fuels
+CHOLAHLDNG,Financial Services
+CHOLAFIN,Financial Services
+CIPLA,Healthcare
+CUB,Financial Services
+COALINDIA,Oil Gas & Consumable Fuels
+COCHINSHIP,Capital Goods
+COFFEEDAY,Consumer Durables
+COLPAL,Fast Moving Consumer Goods
+CONCOR,Services
+COROMANDEL,Chemicals
+CORPBANK,Financial Services
+COX&KINGS,Services
+CREDITACC,Financial Services
+CROMPTON,Consumer Durables
+CUMMINSIND,Capital Goods
+CYIENT,Information Technology
+DBCORP,Media Entertainment & Publication
+DCBBANK,Financial Services
+DCMSHRIRAM,Diversified
+DLF,Realty
+DABUR,Fast Moving Consumer Goods
+DEEPAKFERT,Chemicals
+DEEPAKNTR,Chemicals
+DELTACORP,Services
+DHFL,Financial Services
+DBL,Construction
+DISHTV,Media Entertainment & Publication
+DCAL,Healthcare
+DIVISLAB,Healthcare
+DIXON,Consumer Durables
+LALPATHLAB,Healthcare
+DRREDDY,Healthcare
+EIDPARRY,Fast Moving Consumer Goods
+EIHOTEL,Consumer Services
+EDELWEISS,Financial Services
+EICHERMOT,Automobile and Auto Components
+ELGIEQUIP,Capital Goods
+EMAMILTD,Fast Moving Consumer Goods
+ENDURANCE,Automobile and Auto Components
+ENGINERSIN,Construction
+EQUITAS,Financial Services
+ERIS,Healthcare
+ESCORTS,Capital Goods
+ESSELPACK,Capital Goods
+EXIDEIND,Automobile and Auto Components
+FDC,Healthcare
+FEDERALBNK,Financial Services
+FINEORG,Chemicals
+FINCABLES,Capital Goods
+FINPIPE,Capital Goods
+FSL,Services
+FORTIS,Healthcare
+FCONSUMER,Consumer Durables
+FLFL,Consumer Durables
+FRETAIL,Consumer Durables
+GAIL,Oil Gas & Consumable Fuels
+GEPIL,Capital Goods
+GET&D,Capital Goods
+GHCL,Chemicals
+GMRINFRA,Construction
+GALAXYSURF,Chemicals
+GDL,Services
+GAYAPROJ,Construction
+GICRE,Financial Services
+GILLETTE,Fast Moving Consumer Goods
+GSKCONS,Consumer Durables
+GLAXO,Healthcare
+GLENMARK,Healthcare
+GODFRYPHLP,Fast Moving Consumer Goods
+GODREJAGRO,Consumer Durables
+GODREJCP,Fast Moving Consumer Goods
+GODREJIND,Diversified
+GODREJPROP,Realty
+GRANULES,Healthcare
+GRAPHITE,Capital Goods
+GRASIM,Construction Materials
+GESHIP,Services
+GREAVESCOT,Capital Goods
+GRINDWELL,Capital Goods
+GRUH,Financial Services
+GUJALKALI,Chemicals
+GUJFLUORO,Chemicals
+GUJGASLTD,Oil Gas & Consumable Fuels
+GMDCLTD,Metals & Mining
+GNFC,Chemicals
+GPPL,Services
+GSFC,Chemicals
+GSPL,Oil Gas & Consumable Fuels
+GULFOILLUB,Oil Gas & Consumable Fuels
+HEG,Capital Goods
+HCLTECH,Information Technology
+HDFCAMC,Financial Services
+HDFCBANK,Financial Services
+HDFCLIFE,Financial Services
+HATHWAY,Media Entertainment & Publication
+HATSUN,Consumer Durables
+HAVELLS,Consumer Durables
+HEIDELBERG,Construction Materials
+HERITGFOOD,Consumer Durables
+HEROMOTOCO,Automobile and Auto Components
+HEXAWARE,Information Technology
+HFCL,Telecommunication
+HSCL,Chemicals
+HIMATSEIDE,Textiles
+HINDALCO,Metals & Mining
+HAL,Capital Goods
+HINDCOPPER,Metals & Mining
+HINDPETRO,Oil Gas & Consumable Fuels
+HINDUNILVR,Fast Moving Consumer Goods
+HINDZINC,Metals & Mining
+HONAUT,Capital Goods
+HUDCO,Financial Services
+HDFC,Financial Services
+ICICIBANK,Financial Services
+ICICIGI,Financial Services
+ICICIPRULI,Financial Services
+ISEC,Financial Services
+ICRA,Financial Services
+IDBI,Financial Services
+IDFCFIRSTB,Financial Services
+IDFC,Financial Services
+IFBIND,Consumer Durables
+IFCI,Financial Services
+IRB,Construction
+IRCON,Construction
+ITC,Fast Moving Consumer Goods
+ITDCEM,Construction
+ITI,Telecommunication
+INDIACEM,Construction Materials
+ITDC,Services
+IBULHSGFIN,Financial Services
+IBULISL,Information Technology
+IBREALEST,Construction
+IBVENTURES,Financial Services
+INDIANB,Financial Services
+IEX,Financial Services
+INDHOTEL,Consumer Services
+IOC,Oil Gas & Consumable Fuels
+IOB,Financial Services
+INDOSTAR,Financial Services
+INDOCO,Healthcare
+IGL,Oil Gas & Consumable Fuels
+INDUSINDBK,Financial Services
+INFIBEAM,Information Technology
+NAUKRI,Consumer Services
+INFY,Information Technology
+INOXLEISUR,Media Entertainment & Publication
+INOXWIND,Capital Goods
+INTELLECT,Information Technology
+INDIGO,Services
+IPCALAB,Healthcare
+JBCHEPHARM,Healthcare
+JKCEMENT,Construction Materials
+JKLAKSHMI,Construction Materials
+JKPAPER,Construction Materials
+JKTYRE,Automobile and Auto Components
+JMFINANCIL,Financial Services
+JSWENERGY,Power
+JSWSTEEL,Metals & Mining
+JAGRAN,Media Entertainment & Publication
+JAICORPLTD,Capital Goods
+JISLJALEQS,Capital Goods
+JPASSOCIAT,Construction Materials
+J&KBANK,Financial Services
+JAMNAAUTO,Automobile and Auto Components
+JETAIRWAYS,Services
+JINDALSAW,Capital Goods
+JSLHISAR,Metals & Mining
+JSL,Metals & Mining
+JINDALSTEL,Metals & Mining
+JUBLFOOD,Consumer Services
+JUBILANT,Healthcare
+JUSTDIAL,Information Technology
+JYOTHYLAB,Consumer Durables
+KPRMILL,Textiles
+KEI,Capital Goods
+KIOCL,Metals & Mining
+KNRCON,Construction
+KRBL,Consumer Durables
+KAJARIACER,Consumer Durables
+KALPATPOWR,Oil Gas & Consumable Fuels
+KANSAINER,Consumer Durables
+KTKBANK,Financial Services
+KARURVYSYA,Financial Services
+KSCL,Consumer Durables
+KEC,Construction
+KIRLOSENG,Capital Goods
+KOLTEPATIL,Construction
+KOTAKBANK,Financial Services
+L&TFH,Financial Services
+LTTS,Information Technology
+LICHSGFIN,Financial Services
+LAXMIMACH,Capital Goods
+LAKSHVILAS,Financial Services
+LTI,Information Technology
+LT,Construction
+LAURUSLABS,Healthcare
+LEMONTREE,Consumer Services
+LINDEINDIA,Chemicals
+LUPIN,Healthcare
+LUXIND,Textiles
+MASFIN,Financial Services
+MMTC,Services
+MOIL,Metals & Mining
+MRF,Automobile and Auto Components
+MAGMA,Financial Services
+MGL,Oil Gas & Consumable Fuels
+MAHSCOOTER,Automobile and Auto Components
+MAHSEAMLES,Metals & Mining
+M&MFIN,Financial Services
+M&M,Automobile and Auto Components
+MAHINDCIE,Capital Goods
+MHRIL,Services
+MAHLOG,Services
+MANAPPURAM,Financial Services
+MRPL,Oil Gas & Consumable Fuels
+MARICO,Fast Moving Consumer Goods
+MARUTI,Automobile and Auto Components
+MFSL,Financial Services
+MAXINDIA,Healthcare
+MINDTREE,Information Technology
+MINDACORP,Automobile and Auto Components
+MINDAIND,Automobile and Auto Components
+MONSANTO,Chemicals
+MOTHERSUMI,Automobile and Auto Components
+MOTILALOFS,Financial Services
+MPHASIS,Information Technology
+MUTHOOTFIN,Financial Services
+NATCOPHARM,Healthcare
+NBCC,Construction
+NCC,Construction
+NESCO,Services
+NHPC,Power
+NIITTECH,Information Technology
+NLCINDIA,Power
+NMDC,Metals & Mining
+NTPC,Power
+NH,Healthcare
+NATIONALUM,Metals & Mining
+NFL,Chemicals
+NBVENTURES,Oil Gas & Consumable Fuels
+NAVINFLUOR,Chemicals
+NETWORK18,Media Entertainment & Publication
+NILKAMAL,Capital Goods
+OBEROIRLTY,Realty
+ONGC,Oil Gas & Consumable Fuels
+OIL,Oil Gas & Consumable Fuels
+OMAXE,Construction
+OFSS,Information Technology
+ORIENTCEM,Construction Materials
+ORIENTELEC,Consumer Durables
+ORIENTBANK,Financial Services
+PCJEWELLER,Consumer Durables
+PIIND,Chemicals
+PNBHOUSING,Financial Services
+PNCINFRA,Construction
+PTC,Oil Gas & Consumable Fuels
+PVR,Media Entertainment & Publication
+PAGEIND,Textiles
+PARAGMILK,Consumer Durables
+PERSISTENT,Information Technology
+PETRONET,Oil Gas & Consumable Fuels
+PFIZER,Healthcare
+PHILIPCARB,Chemicals
+PHOENIXLTD,Realty
+PIDILITIND,Chemicals
+PEL,Healthcare
+PFC,Financial Services
+POWERGRID,Power
+PRAJIND,Capital Goods
+PRESTIGE,Realty
+PRSMJOHNSN,Construction Materials
+PGHL,Healthcare
+PGHH,Consumer Durables
+PNB,Financial Services
+QUESS,Services
+RBLBANK,Financial Services
+RECLTD,Financial Services
+RITES,Construction
+RADICO,Fast Moving Consumer Goods
+RAIN,Chemicals
+RAJESHEXPO,Consumer Durables
+RALLIS,Chemicals
+RKFORGE,Automobile and Auto Components
+RCF,Chemicals
+RAYMOND,Textiles
+REDINGTON,Services
+RELAXO,Consumer Durables
+RELCAPITAL,Financial Services
+RCOM,Telecommunication
+RHFL,Financial Services
+RELIANCE,Oil Gas & Consumable Fuels
+RELINFRA,Oil Gas & Consumable Fuels
+RNAM,Financial Services
+RPOWER,Power
+REPCOHOME,Financial Services
+RUPA,Textiles
+SHK,Consumer Durables
+SBILIFE,Financial Services
+SJVN,Power
+SKFINDIA,Capital Goods
+SREINFRA,Financial Services
+SRF,Chemicals
+SADBHAV,Construction
+SANOFI,Healthcare
+SCHAEFFLER,Automobile and Auto Components
+SIS,Services
+SHANKARA,Metals & Mining
+SHARDACROP,Chemicals
+SFL,Consumer Durables
+SHILPAMED,Healthcare
+SCI,Services
+SHOPERSTOP,Consumer Durables
+SHREECEM,Construction Materials
+RENUKA,Consumer Durables
+SHRIRAMCIT,Financial Services
+SRTRANSFIN,Financial Services
+SIEMENS,Capital Goods
+SPTL,Capital Goods
+SOBHA,Realty
+SOLARINDS,Chemicals
+SONATSOFTW,Information Technology
+SOUTHBANK,Financial Services
+STARCEMENT,Construction Materials
+SBIN,Financial Services
+SAIL,Metals & Mining
+STRTECH,Telecommunication
+STAR,Healthcare
+SUDARSCHEM,Chemicals
+SPARC,Healthcare
+SUNPHARMA,Healthcare
+SUNTV,Media Entertainment & Publication
+SUNCLAYLTD,Automobile and Auto Components
+SUNDARMFIN,Financial Services
+SUNDRMFAST,Automobile and Auto Components
+SUNTECK,Construction
+SUPRAJIT,Automobile and Auto Components
+SUPREMEIND,Capital Goods
+SUVEN,Healthcare
+SUZLON,Capital Goods
+SWANENERGY,Textiles
+SYMPHONY,Consumer Durables
+SYNDIBANK,Financial Services
+SYNGENE,Healthcare
+TCNSBRANDS,Textiles
+TTKPRESTIG,Consumer Durables
+TVTODAY,Media Entertainment & Publication
+TV18BRDCST,Media Entertainment & Publication
+TVSMOTOR,Automobile and Auto Components
+TAKE,Information Technology
+TNPL,Construction Materials
+TATACHEM,Chemicals
+TATACOFFEE,Consumer Durables
+TCS,Information Technology
+TATAELXSI,Information Technology
+TATAGLOBAL,Consumer Durables
+TATAINVEST,Financial Services
+TATAMTRDVR,Automobile and Auto Components
+TATAMOTORS,Automobile and Auto Components
+TATAPOWER,Power
+TATASTEEL,Metals & Mining
+TEAMLEASE,Services
+TECHM,Information Technology
+NIACL,Financial Services
+RAMCOCEM,Construction Materials
+THERMAX,Capital Goods
+THOMASCOOK,Services
+THYROCARE,Healthcare
+TIMETECHNO,Capital Goods
+TIMKEN,Capital Goods
+TITAN,Consumer Durables
+TORNTPHARM,Healthcare
+TORNTPOWER,Power
+TRENT,Consumer Services
+TRIDENT,Textiles
+TRITURBINE,Capital Goods
+TIINDIA,Automobile and Auto Components
+UCOBANK,Financial Services
+UFLEX,Capital Goods
+UPL,Chemicals
+UJJIVAN,Financial Services
+ULTRACEMCO,Construction Materials
+UNIONBANK,Financial Services
+UBL,Fast Moving Consumer Goods
+MCDOWELL-N,Consumer Durables
+VGUARD,Consumer Durables
+VMART,Consumer Durables
+VIPIND,Consumer Durables
+VRLLOG,Services
+VSTIND,Consumer Durables
+WABAG,Services
+VAKRANGEE,Information Technology
+VTL,Textiles
+VARROC,Automobile and Auto Components
+VBL,Fast Moving Consumer Goods
+VEDL,Metals & Mining
+VENKEYS,Consumer Durables
+VINATIORGA,Chemicals
+IDEA,Telecommunication
+VOLTAS,Consumer Durables
+WABCOINDIA,Automobile and Auto Components
+WELCORP,Capital Goods
+WELSPUNIND,Textiles
+WHIRLPOOL,Consumer Durables
+WIPRO,Information Technology
+WOCKPHARMA,Healthcare
+YESBANK,Financial Services
+ZEEL,Media Entertainment & Publication
+ZENSARTECH,Information Technology
+ZYDUSWELL,Fast Moving Consumer Goods
+ECLERX,Services
+360ONE,Financial Services
+ACMESOLAR,Power
+AWL,Fast Moving Consumer Goods
+AADHARHFC,Financial Services
+AARTIIND,Chemicals
+ABBOTINDIA,Healthcare
+ACE,Capital Goods
+ACUTAAS,Healthcare
+ADANIENSOL,Power
+ADANIENT,Metals & Mining
+ATGL,Oil Gas & Consumable Fuels
+ABLBL,Consumer Services
+ABREL,Realty
+ABSLAMC,Financial Services
+CPPLUS,Capital Goods
+AEGISLOG,Oil Gas & Consumable Fuels
+AEGISVOPAK,Oil Gas & Consumable Fuels
+AFCONS,Construction
+AFFLE,Information Technology
+ABDL,Fast Moving Consumer Goods
+ARE&M,Automobile and Auto Components
+AMBER,Consumer Durables
+ANANDRATHI,Financial Services
+ANANTRAJ,Realty
+ANGELONE,Financial Services
+ANTHEM,Healthcare
+ANURAS,Chemicals
+APARINDS,Capital Goods
+APTUS,Financial Services
+ASAHIINDIA,Automobile and Auto Components
+ATHERENERG,Automobile and Auto Components
+AIIL,Financial Services
+BLS,Consumer Services
+BAJAJHFL,Financial Services
+BAYERCROP,Chemicals
+BELRISE,Automobile and Auto Components
+BHARTIHEXA,Telecommunication
+BIKAJI,Fast Moving Consumer Goods
+GROWW,Financial Services
+BSOFT,Information Technology
+BLUEJET,Healthcare
+FIRSTCRY,Consumer Services
+MAPMYINDIA,Information Technology
+CANHLIFE,Financial Services
+CGCL,Financial Services
+CARTRADE,Consumer Services
+CEMPRO,Construction
+CHALET,Consumer Services
+CHOICEIN,Financial Services
+CLEAN,Chemicals
+COFORGE,Information Technology
+COHANCE,Healthcare
+CAMS,Financial Services
+CONCORDBIO,Healthcare
+CRAFTSMAN,Automobile and Auto Components
+DOMS,Fast Moving Consumer Goods
+DALBHARAT,Construction Materials
+DATAPATTNS,Capital Goods
+DELHIVERY,Services
+DEVYANI,Consumer Services
+ELECON,Capital Goods
+EMCURE,Healthcare
+EMMVEE,Capital Goods
+ETERNAL,Consumer Services
+NYKAA,Consumer Services
+FACT,Chemicals
+FIVESTAR,Financial Services
+FORCEMOT,Automobile and Auto Components
+GVT&D,Capital Goods
+GMRAIRPORT,Services
+GABRIEL,Automobile and Auto Components
+GALLANTT,Capital Goods
+GRSE,Capital Goods
+GLAND,Healthcare
+MEDANTA,Healthcare
+GODIGIT,Financial Services
+GPIL,Capital Goods
+GRAVITA,Metals & Mining
+FLUOROCHEM,Chemicals
+HBLENGINE,Capital Goods
+HDBFS,Financial Services
+HEXT,Information Technology
+POWERINDIA,Capital Goods
+HOMEFIRST,Financial Services
+HONASA,Fast Moving Consumer Goods
+HYUNDAI,Automobile and Auto Components
+ICICIAMC,Financial Services
+IIFL,Financial Services
+ITCHOTELS,Consumer Services
+INDGN,Healthcare
+INDIAMART,Consumer Services
+IRCTC,Consumer Services
+IRFC,Financial Services
+IREDA,Financial Services
+INDUSTOWER,Telecommunication
+IGIL,Services
+IKS,Information Technology
+JBMA,Automobile and Auto Components
+JSWCEMENT,Construction Materials
+JSWINFRA,Services
+JAINREC,Metals & Mining
+JPPOWER,Power
+JIOFIN,Financial Services
+JUBLINGREA,Chemicals
+JUBLPHARMA,Healthcare
+JWL,Capital Goods
+JYOTICNC,Capital Goods
+KPITTECH,Information Technology
+KPIL,Construction
+KALYANKJIL,Consumer Durables
+KAYNES,Capital Goods
+KFINTECH,Financial Services
+KIMS,Healthcare
+LTF,Financial Services
+LGEINDIA,Consumer Durables
+LTFOODS,Fast Moving Consumer Goods
+LTM,Information Technology
+LATENTVIEW,Information Technology
+THELEELA,Consumer Services
+LENSKART,Consumer Services
+LICI,Financial Services
+LLOYDSME,Metals & Mining
+LODHA,Realty
+MANKIND,Healthcare
+MAXHEALTH,Healthcare
+MAZDOCK,Capital Goods
+MEESHO,Consumer Services
+MSUMI,Automobile and Auto Components
+MCX,Financial Services
+NSLNISP,Metals & Mining
+NTPCGREEN,Power
+NAVA,Power
+NESTLEIND,Fast Moving Consumer Goods
+NETWEB,Information Technology
+NEULANDLAB,Healthcare
+NEWGEN,Information Technology
+NAM-INDIA,Financial Services
+NIVABUPA,Financial Services
+NUVAMA,Financial Services
+NUVOCO,Construction Materials
+OLAELEC,Automobile and Auto Components
+OLECTRA,Automobile and Auto Components
+PAYTM,Financial Services
+ONESOURCE,Healthcare
+POLICYBZR,Financial Services
+PCBL,Chemicals
+PGEL,Consumer Durables
+PTCIL,Capital Goods
+PVRINOX,Media Entertainment & Publication
+PARADEEP,Chemicals
+PATANJALI,Fast Moving Consumer Goods
+PWL,Consumer Services
+PINELABS,Financial Services
+PIRAMALFIN,Financial Services
+PPLPHARMA,Healthcare
+POLYMED,Healthcare
+POLYCAB,Capital Goods
+POONAWALLA,Financial Services
+PREMIERENE,Capital Goods
+RRKABEL,Capital Goods
+RHIM,Capital Goods
+RVNL,Construction
+RAILTEL,Telecommunication
+RAINBOW,Healthcare
+SBFC,Financial Services
+SBICARD,Financial Services
+SAGILITY,Information Technology
+SAILIFE,Healthcare
+SAMMAANCAP,Financial Services
+MOTHERSON,Automobile and Auto Components
+SAPPHIRE,Consumer Services
+SARDAEN,Metals & Mining
+SAREGAMA,Media Entertainment & Publication
+SCHNEIDER,Capital Goods
+SHRIRAMFIN,Financial Services
+SHYAMMETL,Capital Goods
+ENRIN,Capital Goods
+SIGNATURE,Realty
+SONACOMS,Automobile and Auto Components
+STARHEALTH,Financial Services
+SUMICHEM,Chemicals
+SPLPETRO,Chemicals
+SWANCORP,Chemicals
+SWIGGY,Consumer Services
+SYRMA,Capital Goods
+TBOTEK,Consumer Services
+TATACAP,Financial Services
+TATACOMM,Telecommunication
+TATACONSUM,Fast Moving Consumer Goods
+TMCV,Capital Goods
+TMPV,Automobile and Auto Components
+TATATECH,Information Technology
+TTML,Telecommunication
+TECHNOE,Construction
+TEGA,Capital Goods
+TEJASNET,Telecommunication
+TENNIND,Automobile and Auto Components
+TITAGARH,Capital Goods
+TARIL,Capital Goods
+TRAVELFOOD,Consumer Services
+UNOMINDA,Automobile and Auto Components
+UTIAMC,Financial Services
+UNITDSPR,Fast Moving Consumer Goods
+URBANCO,Consumer Services
+USHAMART,Capital Goods
+VIJAYA,Healthcare
+VMM,Consumer Services
+WAAREEENER,Capital Goods
+WELSPUNLIV,Textiles
+ZFCVINDIA,Automobile and Auto Components
+ZENTEC,Capital Goods
+ZYDUSLIFE,Healthcare
+CHEMPLASTS,Chemicals
+AGARWALEYE,Healthcare
+ACI,Chemicals
+BALAMINES,Chemicals
+CSBBANK,Financial Services
+ALOKINDS,Textiles
+BCG,Information Technology
+ALIVUS,Healthcare
+CCAVENUE,Financial Services
+BHARATRAS,Chemicals
+ALEMBICLTD,Realty
+AETHER,Chemicals
+AARTIDRUGS,Healthcare
+ARVINDFASN,Consumer Services
+DBREALTY,Consumer Services
+DEN,Media Entertainment & Publication
+BORORENEW,Capital Goods
+ALKYLAMINE,Chemicals
+BAJAJ_AUTO,Automobile and Auto Components
+CELLO,Consumer Durables
+EASEMYTRIP,Consumer Services
+DHANUKA,Chemicals
+EQUITASBNK,Financial Services
+EMBDL,Realty
+EPIGRAL,Chemicals
+FMGOETZE,Automobile and Auto Components
+ESABINDIA,Capital Goods
+GAEL,Fast Moving Consumer Goods
+GARFIBRES,Textiles
+GRINFRA,Construction
+HAPPSTMNDS,Information Technology
+GREENPANEL,Construction Materials
+GOCOLORS,Consumer Services
+GMMPFAUDLR,Capital Goods
+KENNAMET,Capital Goods
+INOXINDIA,Capital Goods
+MANYAVAR,Consumer Services
+MAHLIFE,Realty
+MASTEK,Information Technology
+MAXIND,Financial Services
+METROBRAND,Consumer Durables
+KIRLFER,Metals & Mining
+MEDPLUS,Consumer Services
+METROPOLIS,Healthcare
+MIDHANI,Capital Goods
+NAZARA,Media Entertainment & Publication
+NIITLTD,Consumer Services
+POLYPLEX,Capital Goods
+NOCIL,Chemicals
+PRINCEPIPE,Capital Goods
+PRIVISCL,Chemicals
+KSB,Capital Goods
+JAIBALAJI,Metals & Mining
+PSPPROJECT,Construction
+ROSSARI,Chemicals
+ROUTE,Telecommunication
+IBULLSLTD,Financial Services
+ICIL,Textiles
+HLEGLAS,Capital Goods
+HIKAL,Healthcare
+HGS,Information Technology
+HEMIPROP,Realty
+SAFARI,Consumer Durables
+LAOPALA,Consumer Durables
+KIRLOSBROS,Capital Goods
+TCI,Services
+LXCHEM,Chemicals
+RATNAMANI,Metals & Mining
+RTNINDIA,Consumer Services
+SPANDANA,Financial Services
+VIYASH,Healthcare
+TCIEXP,Services
+JINDWORLD,Textiles
+RESPONIND,Consumer Durables
+TVSSCS,Services
+TMB,Financial Services
+INGERRAND,Capital Goods
+VAIBHAVGBL,Consumer Services
+INDIGOPNTS,Consumer Durables
+WESTLIFE,Consumer Services
+SOLARA,Healthcare
+SWARAJENG,Capital Goods
+RUSTOMJEE,Realty
+UJJIVANSFB,Financial Services
+VALIANTORG,Chemicals
+JSWDULUX,Consumer Durables
+JTEKTINDIA,Automobile and Auto Components
+JSWHL,Financial Services
+TASTYBITE,Fast Moving Consumer Goods
+SWSOLAR,Construction
+TANLA,Information Technology
+NAM_INDIA,Financial Services
+CIEINDIA,Automobile and Auto Components
+HAPPYFORGE,Capital Goods
+IOLCP,Healthcare
+NAVNETEDUL,Media Entertainment & Publication
+VENTIVE,Consumer Services
+VESUVIUS,Capital Goods
